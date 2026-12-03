@@ -1,0 +1,653 @@
+{
+  "slug": "insights-articles-building-what-matters-with-marty-cagan",
+  "type": "article",
+  "renderBranch": "A′",
+  "template": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+  "modules": [
+    "story-banner",
+    "back-row",
+    "social-share",
+    "tags",
+    "byline",
+    "story-body",
+    "quote",
+    "media-text",
+    "content-cards",
+    "cta-band"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-banner"
+  ],
+  "canonShas": {
+    "header": "9adbea0ea271",
+    "footer": "28bcba37a698",
+    "css": "b249654b4590"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks",
+    "description": "AI makes it faster to build products. But are teams building the right ones? Explore insights from a conversation with Marty Cagan.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks",
+    "description": "AI makes it faster to build products. But are teams building the right ones? Explore insights from a conversation with Marty Cagan.",
+    "mainEntityOfPage": "https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan"
+  },
+  "migratedAt": "2026-12-01T03:17:00Z",
+  "designMdSha": "170d20d402dd",
+  "designJsonSha": "c1bbc2bcb867",
+  "sourceCurrentSha": "0a643372f65b",
+  "sourceProposedSha": "bbc60cc07132",
+  "fidelityTier": "sibling",
+  "archetypeSource": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+  "archetypeSha": null,
+  "variants": [
+    "story-banner hero small",
+    "quote image",
+    "media-text article",
+    "story-body video",
+    "content-cards related toggle gap-tb pad-t"
+  ],
+  "gatesPassed": [
+    "content-fidelity",
+    "delivery-lint",
+    "variance-probe"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "clone.mjs moves source text verbatim (innerHTML); encode.mjs round-trips the archetype exactly; content-presence MISSING 0 / HIDDEN 0 at 1440 and 360; deviations logged",
+    "pixel-gate-1440": "OPEN: no row in the pixel table (all-1440) — run gate-all.mjs so the page is measured",
+    "content-count": "OPEN: content-diff: 312 (72 structural 🔴) (ca-cdiff-cagan.log)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /insights/articles/building-what-matters-with-marty-cagan)",
+    "variance-probe": "■ https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan: 8 delta(s) — variants [story-banner hero small, quote image, media-text article, story-body video, content-cards related toggle gap-tb pad-t] (ca-variance.log)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "merge",
+      "source": "author-dates__published: two spans 'Published: …' / '| Last updated: …'",
+      "target": "one byline paragraph 'Published: November 26, 2026 | Last updated: November 26, 2026'",
+      "reason": "byline block authors the dates as one paragraph (archetype model); text verbatim"
+    },
+    {
+      "kind": "dedupe",
+      "source": "quote with image: cmp-quote__with-image + cmp-quote__without-image (same quote twice, one per breakpoint)",
+      "target": "one quote image block (image shown >= 992 px)",
+      "reason": "responsive duplicate collapsed; one authored copy"
+    },
+    {
+      "kind": "transform",
+      "source": "span.pop-out-icon after external links",
+      "target": "CSS ::after glyph on external links (story-body article, media-text article)",
+      "reason": "presentational icon, not authored content"
+    }
+  ],
+  "assetsBundled": 14,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.thoughtworks.com/en-au/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-br/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/pt-br",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-ca/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-cl/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-cl",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-cn/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/zh-cn",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-ec/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-ec",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-de/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/de-de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-in/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-sg/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-es/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-es",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-th/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-gb/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/tai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/legacy-modernization",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/customer-experience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/data-modernization",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/product-development",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/technology-advisory-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/managed-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/how-we-work",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/how-we-work",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/ai/works",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/agent/works",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/automotive",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/public-sector",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/cleantech-energy-utilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/media-publishing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/retail-ecommerce",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/financial-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/not-for-profit",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/travel-transport",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/power-and-utilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/manufacturing-and-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients/life-sciences-and-medtech",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/topic/machine-learning-and-ai",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/topic/cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/topic/customer-experience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/topic/legacy-modernization",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/topic/platforms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/radar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/perspectives",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/decoder",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/looking-glass",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/articles",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/blog",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/books",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/podcasts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/careers/our-process",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/careers/graduates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/careers/jobs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/careers/access",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/careers/learning-and-development",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/careers/benefits",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/our-purpose",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/leaders",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/diversity-and-inclusion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/social-change",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/sustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/news",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/news/media-resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/awards-recognition",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/contact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/tai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-au/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-br/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/pt-br",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-ca/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-cl/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-cl",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-cn/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/zh-cn",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-ec/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-ec",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-de/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/de-de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-in/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-sg/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-es/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-es",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-th/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-gb/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/articles",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/topic/product-innovation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/machine-learning-artifical-intelligence",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/articles",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/profiles/service-line-leads/joe-murray",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-br/insights/e-books/product-thinking-playbook",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/articles/the-action-gap-customer-insight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/articles/quality-is-speed-AI-era",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/podcasts/pragmatism-in-practice/beyond-the-ai-facade--tokenomics--board-pressure-and-product-led",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/product-development",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/clients",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/ai/works",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/agent/works",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/news",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/diversity-and-inclusion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/contact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/preference-center",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/articles",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/blog",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/books",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/insights/podcasts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/accessibility",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/compliance",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "insights/articles/building-what-matters-with-marty-cagan/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "insights/articles/building-what-matters-with-marty-cagan/_meta.json",
+  "driverVersion": "1"
+}

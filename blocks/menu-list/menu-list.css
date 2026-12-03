@@ -1,0 +1,207 @@
+/* stylelint-disable no-descending-specificity -- fold / hover states follow their base rules */
+
+/* menu-list — source cmp "menu list with icons" (clientlib-site .cmp-menu-list-with-icons),
+   24 / 32 px / 10 % grid */
+.menu-list {
+  padding: 0 24px;
+}
+
+.menu-list.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.menu-list.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.menu-list .menu-list-head h2 {
+  margin: 0 0 20px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.menu-list .menu-list-head p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.menu-list .menu-list-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 36px 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-list.is-folded:not(.is-open) .menu-list-entry:nth-child(n + 11) {
+  display: none;
+}
+
+.menu-list .menu-list-entry {
+  width: 100%;
+}
+
+.menu-list .menu-list-item {
+  display: flex;
+  padding: 16px 0;
+  color: var(--c-ink);
+  text-decoration: none;
+}
+
+.menu-list .menu-list-item > p {
+  flex: none;
+  margin: 5px 20px 0 0;
+}
+
+.menu-list .menu-list-item img {
+  display: block;
+  width: 34px;
+  height: 22px;
+  object-fit: cover;
+}
+
+.menu-list .menu-list-text {
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+}
+
+.menu-list .menu-list-text p {
+  display: inline;
+  margin: 0;
+  border-bottom: 3px solid transparent;
+  line-height: 28px;
+}
+
+.menu-list .menu-list-item:hover .menu-list-text p,
+.menu-list .menu-list-item:focus .menu-list-text p {
+  border-bottom-color: var(--c-flamingo);
+}
+
+.menu-list .menu-list-arrow {
+  display: inline-block;
+  align-self: center;
+  width: 9px;
+  height: 9px;
+  margin-left: 8px;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: none;
+  border-left: none;
+  transform: rotate(45deg);
+}
+
+.menu-list .menu-list-toggle {
+  font-weight: var(--fw-semibold);
+  text-align: center;
+  cursor: pointer;
+}
+
+.menu-list .menu-list-toggle p {
+  display: inline;
+  margin: 0;
+  line-height: 19.2px;
+}
+
+.menu-list .menu-list-more,
+.menu-list .menu-list-less {
+  display: block;
+}
+
+.menu-list .menu-list-chevron {
+  display: block;
+  width: 12px;
+  height: 12px;
+  margin: 0 auto;
+  border-right: 2px solid var(--c-flamingo);
+  border-bottom: 2px solid var(--c-flamingo);
+  transform: rotate(45deg);
+  transition: all 0.4s ease;
+}
+
+.menu-list .menu-list-less .menu-list-chevron {
+  transform: rotate(225deg);
+}
+
+.menu-list.is-open .menu-list-more,
+.menu-list:not(.is-open) .menu-list-less {
+  display: none;
+}
+
+@media (width >= 576px) {
+  .menu-list {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 768px) {
+  .menu-list .menu-list-head h2 {
+    margin-bottom: 16px;
+  }
+
+  .menu-list .menu-list-items {
+    flex-flow: row wrap;
+    margin: 40px 0 16px;
+  }
+
+  .menu-list .menu-list-entry {
+    width: calc(50% - 0.375rem);
+  }
+
+  .menu-list .menu-list-item {
+    max-height: 60px;
+  }
+
+  .menu-list.is-folded:not(.is-open) .menu-list-entry:nth-child(n + 11) {
+    display: list-item;
+  }
+
+  .menu-list .menu-list-toggle {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  .menu-list .menu-list-head h2 {
+    font-size: 32px;
+  }
+
+  .menu-list .menu-list-head p {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1024px) {
+  .menu-list .menu-list-entry {
+    width: calc(33.3333% - 0.5rem);
+  }
+
+  .menu-list .menu-list-item {
+    max-height: unset;
+  }
+
+  .menu-list .menu-list-arrow {
+    display: none;
+  }
+}
+
+@media (width >= 1200px) {
+  .menu-list {
+    padding-right: max(10%, (100% - 1624px) / 2);
+    padding-left: max(10%, (100% - 1624px) / 2);
+  }
+
+  .menu-list .menu-list-head h2 {
+    font-size: 40px;
+  }
+}
+
+@media (width >= 1440px) {
+  .menu-list .menu-list-entry {
+    width: calc(25% - 0.5625rem);
+  }
+}

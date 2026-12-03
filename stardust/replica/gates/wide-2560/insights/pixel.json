@@ -1,0 +1,221 @@
+{
+  "a": "stardust/replica/gates/wide-2560/insights/origin.png",
+  "b": "stardust/replica/gates/wide-2560/insights/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4416,
+    "mode": "overlap"
+  },
+  "heightDelta": 30,
+  "differingPixels": 844637,
+  "pct": 7.47,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/insights/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 25.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 14.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4416,
+      "pct": 0.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.02,
+    "differingPixels": 685067,
+    "compared": {
+      "width": 2560,
+      "height": 4446,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2789,
+        "shift": -20,
+        "cumulative": -20
+      },
+      {
+        "y": 4290,
+        "shift": -10,
+        "cumulative": -30
+      }
+    ],
+    "maxOffset": 30,
+    "totalShift": 30,
+    "insertedRows": 0,
+    "deletedRows": 30,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 25.7,
+        "unaligned": 25.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.4,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 16.2,
+        "unaligned": 14.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.6,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4446,
+        "pct": 2.9,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/insights/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 44,
+    "totalShift": 30,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/insights",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/insights",
+      "source": "https://www.thoughtworks.com/insights",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "a3e6788c74b60464",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "201bab5ed49f9acd",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b4a4150e3569f894",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "6ec74826184456bb",
+      "shared code": "454f3c4645a2bec0",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block inline-media": "6fba5a0dba02340e",
+      "block news-carousel": "d6eabf1af939e2da",
+      "block side-intro": "a21f8e564c2a85f1",
+      "block stat-cards": "c19c8b3a0ad7e722",
+      "block topic-index": "94e5eba078c8c655",
+      "block vtabs": "0a3167a560427d08"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 10,
+          "textNodes": 107,
+          "controls": 83,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 6,
+          "within": 12,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-01T10:56:39.862Z"
+  }
+}

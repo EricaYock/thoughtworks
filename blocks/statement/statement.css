@@ -1,0 +1,150 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Text with CTA, left aligned (prototype en-us-clients-retail-ecommerce.css) ---------- */
+.statement {
+  padding: 32px 0;
+}
+
+.statement.flush {
+  padding-bottom: 0;
+}
+
+.statement.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.statement .statement-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.statement .statement-text {
+  font-size: 18px;
+  font-weight: 360;
+  line-height: 1.5;
+}
+
+.statement .statement-text strong {
+  font-weight: 700;
+}
+
+.statement .statement-cta {
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.statement .statement-cta a.button {
+  min-width: 220px;
+  font-size: 20px;
+  line-height: 1.5;
+  padding: 12px 24px;
+}
+
+@media (width >= 576px) {
+  .statement .statement-inner {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .statement .statement-text {
+    font-size: 20px;
+  }
+
+  .statement .statement-cta a.button {
+    padding: 20px 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .statement .statement-inner {
+    flex-direction: row;
+  }
+
+  .statement .statement-text {
+    flex: 1 1 auto;
+  }
+
+  .statement .statement-cta {
+    width: 25%;
+  }
+
+  .statement .statement-cta a.button {
+    width: 100%;
+  }
+}
+
+@media (width >= 1200px) {
+  .statement .statement-inner {
+    width: 80%;
+    max-width: 1624px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .statement .statement-text {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1440px) {
+  .statement .statement-cta {
+    width: 20%;
+  }
+}
+
+/* ---------- industry siblings (cluster-industry): `pad-t` white space above ---------- */
+.statement.pad-t {
+  padding-top: var(--section-pad);
+}
+
+/* authored copy beside the statement line (industry siblings): heading and paragraph
+   type of the source text component; the h6 statement line keeps the block scale */
+.statement .statement-text p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.statement .statement-text h2 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.statement .statement-text h3 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (width >= 992px) {
+  .statement .statement-text p {
+    font-size: 18px;
+  }
+
+  .statement .statement-text h2 {
+    font-size: 32px;
+  }
+
+  .statement .statement-text h3 {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .statement .statement-text h2 {
+    font-size: 40px;
+  }
+
+  .statement .statement-text h3 {
+    font-size: 32px;
+  }
+}

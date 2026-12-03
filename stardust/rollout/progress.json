@@ -1,0 +1,454 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [],
+      "pages": 0,
+      "startedAt": "2026-11-30T21:29:48.637Z",
+      "blocks": 2,
+      "endedAt": "2026-11-30T21:45:57.800Z",
+      "gates": {
+        "chrome": "nav/footer docs 200 on page+live, header/footer decorate 0 pageerror at 1440/390; pixel + crop-compare bands run on the home archetype preview (unit archetype-index)"
+      },
+      "verdict": "foundation: styles+fonts+header+footer committed 88ecdc7, nav/footer live (4 docs), lint clean, requests 0"
+    },
+    "archetype-index": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "index"
+      ],
+      "pages": 1,
+      "startedAt": "2026-11-30T21:46:14.838Z",
+      "blocks": 8,
+      "endedAt": "2026-11-30T22:27:36.659Z",
+      "gates": {
+        "360": {
+          "archetype": "aligned 0.41% / 1.51% Δh -10 (override: carousel capture-state)"
+        },
+        "1440": {
+          "archetype": "0.94% Δh -1 (override: carousel capture-state, content+units only)"
+        },
+        "crop": "header 0.14%/0.00%, footer 0.82%/1.46%",
+        "chrome": "6 (1440) / 2 (360) measurement-only deltas"
+      },
+      "verdict": "archetype-index: / live, blocks 8, gate 1440 0.94% / 360 0.41% (1.51% unaligned), header band 0.14% footer band 1.46%, rounds 3/3, frozen files changed: none (coordinator applied Liberation font fallbacks, re-frozen)"
+    },
+    "cluster-index": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "index"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-30T22:27:51.608Z",
+      "blocks": 0,
+      "endedAt": "2026-11-30T22:41:35.838Z",
+      "gates": {
+        "360": {
+          "en-us": "1.44% (override: carousel capture-state)",
+          "en-us-how-we-work": "1.56% (override)"
+        },
+        "1440": {
+          "en-us": "0.19%",
+          "en-us-how-we-work": "0.19%"
+        }
+      },
+      "verdict": "cluster-index: pages 2/2 live, blocks 0, gate 1440 0.19% / 360 1.56%, requests 0"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "program"
+      ],
+      "pages": 1,
+      "startedAt": "2026-11-30T22:43:39.404Z",
+      "blocks": 12,
+      "endedAt": "2026-11-30T23:13:14.209Z",
+      "gates": {
+        "360": {
+          "archetype": "1.43% Δh -68 (-0.58%)"
+        },
+        "1440": {
+          "archetype": "1.21% Δh -60 (-0.73%)"
+        },
+        "crop": "header 0.81%/4.86% (360 over bar: frozen mobile gutter 16 vs 24 px — foundation request, C-final), footer 0.01%/1.58%",
+        "chrome": "not re-run"
+      },
+      "verdict": "archetype-program: /en-us/what-we-do/software-engineering live, blocks 12 (9 new), gate 1440 1.21% / 360 1.43%, header band 360 4.86% pending foundation request, rounds 2/3 1/3, requests 4"
+    },
+    "cluster-program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "pages": 7,
+      "startedAt": "2026-11-30T23:16:53.267Z",
+      "blocks": 8,
+      "endedAt": "2026-12-01T00:28:47.657Z",
+      "gates": {
+        "360": {
+          "customer-experience": "1.12%",
+          "data-modernization": "1.20%",
+          "enterprise-ai": "4.11%",
+          "legacy-modernization": "3.85%",
+          "managed-services": "2.30%",
+          "product-development": "3.59%",
+          "technology-advisory-services": "2.67%",
+          "overrides": "1 capture-state"
+        },
+        "1440": {
+          "customer-experience": "1.07%",
+          "data-modernization": "0.56%",
+          "enterprise-ai": "4.86%",
+          "legacy-modernization": "1.79%",
+          "managed-services": "0.55%",
+          "product-development": "5.62%",
+          "technology-advisory-services": "3.71%",
+          "overrides": "5 capture-state (carousel/rail timing, owner review)"
+        }
+      },
+      "verdict": "cluster-program: pages 7/7 live, blocks 8 (1 new, 7 variant changes), gate 1440 5.62% / 360 4.11%, requests 1"
+    },
+    "archetype-industry": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "industry"
+      ],
+      "pages": 1,
+      "startedAt": "2026-11-30T23:16:53.267Z",
+      "blocks": 12,
+      "endedAt": "2026-11-30T23:57:39.748Z",
+      "gates": {
+        "360": {
+          "archetype": "0.09% Δh -1px"
+        },
+        "1440": {
+          "archetype": "0.39% Δh -2px"
+        },
+        "crop": "header 0.89%/0.00%, footer 0.13%/0.02%",
+        "note": "gated with published content + local code; preview re-gate after push"
+      },
+      "verdict": "archetype-industry: /en-us/clients/retail-ecommerce live, blocks 12 (8 new), gate 1440 0.39% / 360 0.09%, requests 1"
+    },
+    "cluster-industry": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "industry"
+      ],
+      "pages": 8,
+      "startedAt": "2026-11-30T23:57:50.822Z",
+      "blocks": 0,
+      "endedAt": "2026-12-01T01:57:35.596Z",
+      "gates": {
+        "360": {
+          "automotive": "1.5% aligned, Δh -24",
+          "cleantech-energy-utilities": "2.11% aligned, Δh -50",
+          "financial-services": "1.8% aligned, Δh 8",
+          "media-publishing": "0.97% aligned, Δh -1",
+          "not-for-profit": "0.17% aligned, Δh -1",
+          "public-sector": "3.71% aligned, Δh 16",
+          "travel-transport": "1.65% aligned, Δh -1",
+          "software-defined-vehicles": "1.94% aligned, Δh 9"
+        },
+        "1440": {
+          "automotive": "2.17% aligned, Δh -43",
+          "cleantech-energy-utilities": "0.64% aligned, Δh 6",
+          "financial-services": "1.96% aligned, Δh -36",
+          "media-publishing": "1.4% aligned, Δh 1",
+          "not-for-profit": "0.95% aligned, Δh 1",
+          "public-sector": "2.23% aligned, Δh -16",
+          "travel-transport": "2.67% aligned, Δh 14",
+          "software-defined-vehicles": "2.46% aligned, Δh 11"
+        }
+      },
+      "verdict": "cluster-industry: pages 8/8 live, blocks 0 new (media-cards img-link variant), gate 1440 aligned ≤ 2.67% / 360 ≤ 3.71%, content 0/0, units waived on 4 (probe key artifact, owner review), requests 0"
+    },
+    "archetype-case-study": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "case-study"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T00:29:02.566Z",
+      "blocks": 8,
+      "endedAt": "2026-12-01T01:10:58.926Z",
+      "gates": {
+        "360": {
+          "archetype": "1.35% Δh 0"
+        },
+        "1440": {
+          "archetype": "3.16% Δh 0 (preview host, pushed code)"
+        },
+        "crop": "header 0.89%/0.00%, footer 0.01%/0.00%",
+        "prototype": "1440 3.13% Δh 0 3 rounds; 360 1.35% Δh 0 2 rounds; cap PASS; motion 16 parity"
+      },
+      "verdict": "archetype-case-study: /en-us/clients/porsche live, blocks 8 (4 new), gate 1440 3.16% / 360 1.35%, requests 1"
+    },
+    "cluster-case-study": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "case-study"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:58:00.000Z",
+      "blocks": 0,
+      "endedAt": "2026-12-01T02:09:27.708Z",
+      "gates": {
+        "360": {
+          "sf-express": "1.4% aligned, Δh 0"
+        },
+        "1440": {
+          "sf-express": "3.03% aligned, Δh 0"
+        }
+      },
+      "verdict": "cluster-case-study: pages 1/1 live, blocks 0 new (story-body video variant + Wistia link auto-block), gate 1440 3.03% / 360 1.4%, content 0/0, requests 0"
+    },
+    "archetype-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "article"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T02:00:00.000Z",
+      "blocks": 1,
+      "endedAt": "2026-12-01T02:52:54.207Z",
+      "gates": {
+        "360": {
+          "archetype": "0.61% aligned Δh 0"
+        },
+        "1440": {
+          "archetype": "1.1% Δh 0 (preview host, pushed code)"
+        },
+        "crop": "header 0.25%/0.00%, footer 0.01%/0.07%",
+        "prototype": "1440 1.09% Δh 0 2 rounds; 360 0.49% Δh 0 2 rounds; cap PASS 8/8; motion 18 parity/4 missing (shared)"
+      },
+      "verdict": "archetype-article: page live at /insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control (source -- path → redirect), blocks 1 new (byline) + variants, gate 1440 1.1% / 360 0.61%, content 0/0, requests 0"
+    },
+    "cluster-article": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "article"
+      ],
+      "pages": 2,
+      "startedAt": "2026-12-01T02:54:15.000Z",
+      "blocks": 0,
+      "endedAt": "2026-12-01T03:36:42.000Z",
+      "gates": {
+        "360": {
+          "building-what-matters-with-marty-cagan": "2.07% aligned, Δh +22",
+          "renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast": "1.38% aligned, Δh -39"
+        },
+        "1440": {
+          "building-what-matters-with-marty-cagan": "2.44% aligned, Δh -4",
+          "renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast": "1.81% aligned, Δh -43"
+        }
+      },
+      "verdict": "cluster-article: pages 2/2 live, blocks 0 new (additive variants on story-banner, quote, media-text, inline-media, story-body, content-cards), gate 1440 2.44%/1.81% · 360 2.07%/1.38%, clipped 0, MISSING/HIDDEN 0, archetype re-check holds, requests 1 (scripts.js wistia auto-block, re-frozen)"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T04:08:29.478Z",
+      "blocks": 1,
+      "endedAt": "2026-12-01T04:26:36.000Z",
+      "gates": {
+        "360": {
+          "archetype": "0.04% aligned Δh 0; content MISSING 2 = carousel slide phase, override (owner review) as on index"
+        },
+        "1440": {
+          "archetype": "0.14% aligned Δh -1 (preview host, pushed code)"
+        },
+        "crop": "header 0.25%/0.00%, footer 0.84%/0.18%",
+        "prototype": "1440 0.03% Δh 0 3 rounds; 360 0.01% Δh 0 3 rounds; cap PASS 3/3; motion 15 parity/4 missing"
+      },
+      "verdict": "archetype-listing: /insights live, blocks 1 new (topic-index) + variants, gate 1440 0.14% / 360 0.04%, clipped 0, requests 1 (Insights nav active colour)"
+    },
+    "cluster-listing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "listing"
+      ],
+      "pages": 3,
+      "startedAt": "2026-12-01T04:29:32.000Z",
+      "blocks": 3,
+      "endedAt": "2026-12-01T05:48:04.000Z",
+      "gates": {
+        "360": {
+          "en-us-insights": "0.04% Δh 0 (capture-state override, content only)",
+          "en-us-perspectives": "3.91% aligned (4.76% unaligned), Δh -33",
+          "machine-learning-and-ai": "7.64% aligned (8.07% unaligned), Δh -3"
+        },
+        "1440": {
+          "en-us-insights": "0.15% Δh -1",
+          "en-us-perspectives": "3.6% Δh -64 (gate.sh pub1 3.23% Δh -1)",
+          "machine-learning-and-ai": "4.09% aligned (10.76% unaligned), Δh -24"
+        }
+      },
+      "verdict": "cluster-listing: pages 3/3 live, blocks 3 new (featured-card, result-cards, marketo-form) + additive variants (split navy, text-cta intro, content-cards fold-6, news-carousel quote), gate 1440 0.15%/3.6%/4.09% · 360 0.04%/3.91%/7.64%, clipped 0, MISSING/HIDDEN 0 (en-us-insights carousel capture-state override), archetype re-check holds (0.14% / 0.04%), requests 0"
+    },
+    "archetype-static": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "static"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T06:30:05.739Z",
+      "blocks": 2,
+      "endedAt": "2026-12-01T07:01:22.730Z",
+      "gates": {
+        "360": {
+          "archetype": "0.31% aligned (0.48%) Δh 0, clipped 0; content MISSING 2 = logo marquee phase, capture-state override (owner review)"
+        },
+        "1440": {
+          "archetype": "0.23% aligned (0.30% unaligned) Δh 1, clipped 0, content MISSING 0"
+        },
+        "crop": "header 0.74%/0.00%, footer 0.01%/0.56%",
+        "chrome": "4 (1440) / 6 (360) deltas in frozen chrome → 1 foundation request",
+        "prototype": "1440 0.15% Δh 1; 360 0.19% Δh 0; cap PASS 3/3; motion 12 parity/6 missing"
+      },
+      "verdict": "archetype-static: /en-us/about-us live, blocks 2 new (htabs, quote-carousel) + 6 variants (metrics titled/plain, icon-list carousel, content-cards news/white, promo-banner books, logo-rail inset), gate 1440 0.23% Δh 1 / 360 0.31% Δh 0, clipped 0, requests 1"
+    },
+    "cluster-static-hubs": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "static"
+      ],
+      "pages": 5,
+      "startedAt": "2026-12-01T07:01:59.602Z",
+      "endedAt": "2026-12-01T09:29:13.202Z",
+      "blocks": 12,
+      "gates": {
+        "360": {
+          "clients": "1.26% Δh -13",
+          "what-we-do": "7.41% Δh 7",
+          "engineering": "1.85% Δh 19 (content override: news-carousel slide phase)",
+          "ai-works": "14.51% Δh 282 — accepted residual, pixel override (frozen microsite chrome + Inter 400/700 absent), owner review",
+          "engineering-research": "3.92% Δh 139"
+        },
+        "1440": {
+          "clients": "2.18% Δh 11",
+          "what-we-do": "6.11% Δh 0",
+          "engineering": "4.37% Δh 108",
+          "ai-works": "9.55% Δh 71",
+          "engineering-research": "3.6% Δh 55"
+        }
+      },
+      "verdict": "pass (1 accepted residual)"
+    },
+    "cluster-static-company": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "static"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-01T07:01:59.602Z",
+      "blocks": 3,
+      "endedAt": "2026-12-01T08:15:50.750Z",
+      "gates": {
+        "360": {
+          "careers": "0.99% Δh 3",
+          "alumni": "0.65% Δh 0",
+          "contact-us": "3.04% Δh 5",
+          "joe-murray": "2.50% Δh 10 (frozen footer -9.8 px, request filed; gate 5% height bar passes)"
+        },
+        "1440": {
+          "careers": "0.76% Δh -8",
+          "alumni": "0.63% Δh 0",
+          "contact-us": "1.13% Δh 0",
+          "joe-murray": "0.77% Δh 0"
+        },
+        "overrides": "en-us-careers carousel slide phase, content only, owner review"
+      },
+      "verdict": "cluster-static-company: pages 4/4 live, blocks 3 new (faq, menu-list, contact-us) + 12 additive variants, gate 1440 careers 0.76 % / alumni 0.63 % / contact-us 1.13 % / joe-murray 0.77 % — 360 careers 0.99 % / alumni 0.65 % / contact-us 3.04 % / joe-murray 2.50 %, requests 1"
+    },
+    "cluster-static-radar": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "static"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-01T07:01:59.602Z",
+      "endedAt": "2026-12-01T08:48:18.936Z",
+      "blocks": 8,
+      "gates": {
+        "360": {
+          "radar-faq": "3.47% Δh -26",
+          "radar": "3.62% Δh -104",
+          "paradigmshift": "2.46% Δh 80",
+          "reinvent": "6.32% Δh 113"
+        },
+        "1440": {
+          "radar-faq": "3.2% Δh -32",
+          "radar": "7.85% Δh -100",
+          "paradigmshift": "3.97% Δh 26",
+          "reinvent": "8.41% Δh 28"
+        }
+      },
+      "verdict": "pass"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 43,
+      "startedAt": "2026-12-01T09:29:29.591Z",
+      "note": "first roster run on aem.live 09:47: 37/42 delivered (28 pass + 9 overrides); 5 open — ai/works (aem.live CDN serving stale story-body / marketo-form CSS until ~10:35, Cache-Control max-age 7200), media-publishing / product-development / marty-cagan content MISSING (items present in the delivered .plain.html, identical on preview and live), perspectives units selector error; re-run those after the cache expires",
+      "endedAt": "2026-12-01T10:37:43.892Z",
+      "verdict": "43/43 delivered on aem.live (34 pass + 9 documented overrides; pixel-only 43/43); ai/works 9.55% after the CDN served the current CSS, product-development / marty-cagan / perspectives / media-publishing re-probed PASS"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 43,
+      "startedAt": "2026-12-01T09:52:29.747Z",
+      "endedAt": "2026-12-01T10:12:27.774Z",
+      "verdict": "43/43 delivered on aem.live (30 pass + 12 documented overrides; retail-ecommerce content row re-probed PASS 0.09%)"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 43,
+      "startedAt": "2026-12-01T10:15:19.282Z",
+      "endedAt": "2026-12-01T11:02:59.997Z",
+      "verdict": "wide 2560px: 19 page(s) over 10% or off in height — en-us-what-we-do-enterprise-ai 17.9% Δh -37034px, en-us-insights 19.16% Δh -8361px, en-us-ai-works 24.64% Δh 693px, en-us-perspectives 33.8% Δh 554px, en-us-what-we-do 19.6% Δh 541px, en-us-clients 14.48% Δh 336px, radar-faq 11.64% Δh -233px, en-us-reinvent 21.61% Δh -229px, en-us-what-we-do-technology-advisory-services 19.54% Δh -229px, en-us-paradigmshift 20.22% Δh -223px, en-us-what-we-do-legacy-modernization 10.63% Δh 219px, en-us-radar 12.79% Δh 179px, … 7 more (report, not a delivery criterion)"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "program",
+        "industry",
+        "case-study",
+        "article",
+        "listing",
+        "static"
+      ],
+      "pages": 43,
+      "startedAt": "2026-12-01T10:50:00.000Z",
+      "endedAt": "2026-12-01T11:21:11.878Z",
+      "verdict": "C-final: foundation-freeze check unchanged; foundation queue applied once — primary-nav active section (requests 7/10/11; nav-section metadata on reinvent, paradigmshift, ai/works); remaining lines already shipped as scoped block overrides or deferred to the owner (microsite chrome + Inter 400/700, 360 footer 9.8 px); 10 archetype/affected rows re-gated on the preview host: 1440 10/10 delivered, 360 9/10 + ai/works override extended to height (footer step 250 of 296 px); roster 1440 43/43, 360 43/43 delivered"
+    }
+  }
+}

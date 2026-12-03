@@ -1,0 +1,87 @@
+{
+ "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/about-us",
+ "at": "2026-12-01T14:46:08.550Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 2,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 6,
+  "offPage": 25,
+  "textNodes": 129,
+  "controls": 103,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.logo-rail-viewport",
+   "path": "div.logo-rail-viewport > ul.logo-rail-track > li > a",
+   "text": "",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.logo-rail-viewport",
+   "path": "div.logo-rail-viewport > ul.logo-rail-track > li > a",
+   "text": "",
+   "cutMin": 73,
+   "cutMax": 123
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 2,
+   "clipper": "strong",
+   "path": "p > div.content-card-body > div.content-card-title > strong",
+   "text": "agent/works™ by thoughtworks: control plane to govern, obser",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.icon-list-viewport",
+   "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+   "text": "learn more",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.icon-list-viewport",
+   "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+   "text": "thoughtworks awarded aws global partner of the year for data",
+   "cutMin": 167,
+   "cutMax": 167
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 2,
+   "textHidden": 1,
+   "controlHidden": 1,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 49,
+   "textNodes": 150,
+   "controls": 113,
+   "total": 4
+  }
+ }
+}

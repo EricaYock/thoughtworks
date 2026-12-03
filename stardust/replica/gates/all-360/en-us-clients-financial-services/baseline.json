@@ -1,0 +1,78 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-01T01:41:38.377Z",
+  "url": "https://www.thoughtworks.com/en-us/clients/financial-services",
+  "width": 360,
+  "vh": 900,
+  "height": 8150,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 5,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 28,
+    "intervals": 15,
+    "chains": 13,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      19998,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8150,
+    "pct": 0.1,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    8150,
+    8150
+  ],
+  "noiseFloor": 0.07,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4232,
+      "h": 96,
+      "pct": 11.1
+    }
+  ],
+  "variableShare": 1.18,
+  "maskArg": "4232:96",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-01T01:42:18.408Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,6173 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T10:01:13.520Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/engineering",
+  "at": "2026-12-01T10:01:13.347Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8978,
+  "root": "main.placeholder-content-height.compensate-header-height--short",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__logo-section > a.cmp-header__logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "href": "/en-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo-section > a.cmp-header__logo > img#tw-logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "file": "thoughtworks-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__icon > a#cmp-header__icon__button--open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__icon > a#cmp-header__icon__button--open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "label": "trigger",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.backgroundWhite > div.aem-responsive-grid.cmp-sidebyside-text-wcta-mobile > h1.cmp-sidebyside-text-wcta-title",
+    "x": 24,
+    "y": 114,
+    "w": 312,
+    "h": 38,
+    "level": 1,
+    "text": "engineering stack"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > b",
+    "x": 24,
+    "y": 194,
+    "w": 297,
+    "h": 44,
+    "text": "Your essential resource for in-depth technical content from Thoughtworks."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-wcta-description__container.text-typography > div > p",
+    "x": 24,
+    "y": 264,
+    "w": 312,
+    "h": 120,
+    "text": "Get expert technical insights on topics from AI to software delivery. Here, we'v"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-wcta-description__container.text-typography > div > p",
+    "x": 24,
+    "y": 411,
+    "w": 276,
+    "h": 74,
+    "text": "Go beyond surface-level trends with analysis, experiments and real-world practic"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-container > div > a.cmp__link-btn--default.ce-module-tracking",
+    "x": 24,
+    "y": 509,
+    "w": 312,
+    "h": 68,
+    "text": "engineering rss feed",
+    "href": "/rss/engineering.xml"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-container > div > a.cmp__link-btn--secondary.ce-module-tracking",
+    "x": 24,
+    "y": 587,
+    "w": 312,
+    "h": 68,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-content-carousel.aem-Grid > div.aem-responsive-grid-peak-effect--right > h2.cmp-content-carousel__heading",
+    "x": 24,
+    "y": 748,
+    "w": 336,
+    "h": 29,
+    "level": 2,
+    "text": "featured content"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-and-text__container > div.cmp-image-and-text__container__image.play-pause-show-hide > img.lazyloaded",
+    "x": -304,
+    "y": 809,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "en_content_carousel_llm_system"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-and-text__container > div.cmp-image-and-text__container__image.play-pause-show-hide > img.ls-is-cached.lazyloaded",
+    "x": 24,
+    "y": 809,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "en_content_carousel_black_box"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-and-text__container__text.text-on-left > div.cmp-image-and-text__container__text-wrapper > h2.cmp-image-and-text__container__text__title",
+    "x": 42,
+    "y": 1074,
+    "w": 276,
+    "h": 48,
+    "level": 2,
+    "text": "on the psychology of software teams"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta.aem-GridColumn > div.cta-container > a.ctaDefaultLink.cmp__link-with-arrow",
+    "x": 42,
+    "y": 1142,
+    "w": 105,
+    "h": 20,
+    "text": "listen now",
+    "href": "/en-us/insights/podcasts/technology-podcasts/psychology-software-teams-cat-hicks"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-and-text__container > div.cmp-image-and-text__container__image.play-pause-show-hide > img.ls-is-cached.lazyloaded",
+    "x": 352,
+    "y": 809,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "en_content_carousel_ai_evals"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.aem-responsive-grid-peak-effect--right > div.cmp-content-carousel__slides > div.cmp-content-carousel-announcement",
+    "x": 24,
+    "y": -9191,
+    "w": 178,
+    "h": 19,
+    "text": "Showing next slide card"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid-peak-effect--right > div.cmp-content-carousel__controls.cmp-carousel-controls > button.cmp-carousel-controls__control.cmp-carousel-controls__control--pause",
+    "x": 24,
+    "y": 1224,
+    "w": 44,
+    "h": 44,
+    "text": "pause carousel"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-carousel-controls__navigation > div.cmp-carousel-controls__nav-buttons > button.cmp-carousel-controls__control.cmp-carousel-controls__control--prev",
+    "x": 232,
+    "y": 1224,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-carousel-controls__navigation > div.cmp-carousel-controls__nav-buttons > button.cmp-carousel-controls__control.cmp-carousel-controls__control--next",
+    "x": 292,
+    "y": 1224,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__container > div.horizontal-tabs-with-cards__focus > h2.horizontal-tabs-with-cards__focus-title",
+    "x": 24,
+    "y": 1362,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "hands on engineering knowledge"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__tabs > div.horizontal-tabs-with-cards__tab-nav > button#tab-0",
+    "x": 24,
+    "y": 1446,
+    "w": 120,
+    "h": 52,
+    "text": "ai research"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__tabs > div.horizontal-tabs-with-cards__tab-nav > button#tab-1",
+    "x": 164,
+    "y": 1446,
+    "w": 120,
+    "h": 52,
+    "text": "in-depth"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__tabs > div.horizontal-tabs-with-cards__tab-nav > button#tab-2",
+    "x": 24,
+    "y": 1518,
+    "w": 222,
+    "h": 52,
+    "text": "ai-first software delivery"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__tab-panel-inner > div.horizontal-tabs-with-cards__tab-description > p",
+    "x": 24,
+    "y": 1618,
+    "w": 312,
+    "h": 96,
+    "text": "Thoughtworks isn’t just implementing AI, we’re advancing it. Get the latest insi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__tab-panel-inner > div.cta-container > a.ctaDefaultLink.cmp__link-with-arrow",
+    "x": 24,
+    "y": 1764,
+    "w": 153,
+    "h": 20,
+    "text": "more ai research",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__cards-container.cards-container > div.horizontal-tabs-with-cards__card > a.horizontal-tabs-with-cards__card-content",
+    "x": 28,
+    "y": 1830,
+    "w": 246,
+    "h": 144,
+    "text": "blog putting nvidia nemotron 3.5 lightning to the test",
+    "href": "/en-us/insights/blog/generative-ai/putting-nvidia-nemotron-3-5-lightning-test"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.horizontal-tabs-with-cards__card-content > div.horizontal-tabs-with-cards__card-text > h3.horizontal-tabs-with-cards__card-title",
+    "x": 50,
+    "y": 1886,
+    "w": 202,
+    "h": 66,
+    "level": 3,
+    "text": "putting nvidia nemotron 3.5 lightning to the test"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__cards-container.cards-container > div.horizontal-tabs-with-cards__card > a.horizontal-tabs-with-cards__card-content",
+    "x": 302,
+    "y": 1830,
+    "w": 246,
+    "h": 144,
+    "text": "blog min-p sampling for llms",
+    "href": "/en-us/insights/blog/generative-ai/Min-p-sampling-for-LLMs"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.horizontal-tabs-with-cards__card-content > div.horizontal-tabs-with-cards__card-text > h3.horizontal-tabs-with-cards__card-title",
+    "x": 324,
+    "y": 1897,
+    "w": 202,
+    "h": 44,
+    "level": 3,
+    "text": "min-p sampling for llms"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__cards-section > div.carousel-navigation-buttons.horizontal-tabs-with-cards__nav > button.prev-btn",
+    "x": 228,
+    "y": 2000,
+    "w": 46,
+    "h": 46,
+    "text": "previous button"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.horizontal-tabs-with-cards__cards-section > div.carousel-navigation-buttons.horizontal-tabs-with-cards__nav > button.next-btn",
+    "x": 290,
+    "y": 2000,
+    "w": 46,
+    "h": 46,
+    "text": "next button"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-card.aem-Grid > div.aem-Grid.aem-responsive-grid > h2.featured-card__header",
+    "x": 24,
+    "y": 2124,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "thoughtworks technology podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-responsive-grid > div.featured-card__container > a.featured-card__container__link.featured-card__container__image-wrapper",
+    "x": 24,
+    "y": 2213,
+    "w": 312,
+    "h": 537,
+    "text": "generative ai what does the concept of the platform mean in an era of ai agents?",
+    "href": "/en-us/insights/podcasts/technology-podcasts/what-does-the-concept-of-the-platform-mean-in-an-era-of-ai-agents"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.foundation-collection-item-thumbnail > picture > img.lazyloaded",
+    "x": 24,
+    "y": 2213,
+    "w": 293,
+    "h": 193,
+    "text": "",
+    "file": "pod_featured_card_technology_podcasts-1:"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#coveo-engine > div.enRFPLPvs7Pu1b38yWIW.WUD89l_cY_4fG94ACNU4 > h2.U2XZvHbRlMvWz6mtDzU4",
+    "x": 24,
+    "y": 2826,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "explore all"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.YjDzJicALWDX5HdEuP1F > div.qibKLC3zPK7DxT90K5Tb > button.lm1_e9jNrckduBt_bOgA",
+    "x": 24,
+    "y": 2872,
+    "w": 312,
+    "h": 60,
+    "text": "filter results"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.enRFPLPvs7Pu1b38yWIW.WUD89l_cY_4fG94ACNU4 > div.joGDnBxoR2_y8OokKYaB > h3",
+    "x": 24,
+    "y": 2948,
+    "w": 99,
+    "h": 24,
+    "level": 3,
+    "text": "explore all"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.enRFPLPvs7Pu1b38yWIW.WUD89l_cY_4fG94ACNU4 > div.joGDnBxoR2_y8OokKYaB > button.Yg37a2NdqS0rLdxEnqnc.erSaCBVlD3DrC6ADvRGN",
+    "x": 24,
+    "y": 2984,
+    "w": 226,
+    "h": 44,
+    "text": "engineering effectiveness"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 3068,
+    "w": 312,
+    "h": 194,
+    "text": "generative ai understanding the context development lifecycle read more",
+    "href": "/en-us/insights/blog/generative-ai/understanding-context-development-lifecycle"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 3286,
+    "w": 312,
+    "h": 173,
+    "text": "ai and ml the ai factory stack read more",
+    "href": "/en-us/insights/blog/machine-learning-and-ai/ai-factory-stack"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 3483,
+    "w": 312,
+    "h": 215,
+    "text": "generative ai how sensible harness can help teams create an ai-first delivery en",
+    "href": "/en-us/insights/blog/generative-ai/how-sensible-harness-help-teams-create-ai-first-delivery-environment"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 3722,
+    "w": 312,
+    "h": 215,
+    "text": "generative ai cheaper code won't kill software development, but it’s already res",
+    "href": "/en-us/insights/articles/cheaper-code-wont-kill-software-development"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 3961,
+    "w": 312,
+    "h": 215,
+    "text": "generative ai jev and the rise of decision models: what you need to know and why",
+    "href": "/en-us/insights/blog/generative-ai/jev-decision-models-what-need-know-why"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 4200,
+    "w": 312,
+    "h": 194,
+    "text": "generative ai why generative ai won't create 10x developers read more",
+    "href": "/en-us/insights/blog/generative-ai/why-generative-ai-wont-create-ten-x-developers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 4418,
+    "w": 312,
+    "h": 194,
+    "text": "generative ai putting nvidia nemotron 3.5 lightning to the test read more",
+    "href": "/en-us/insights/blog/generative-ai/putting-nvidia-nemotron-3-5-lightning-test"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 4636,
+    "w": 312,
+    "h": 194,
+    "text": "generative ai kimi k3: are we entering a new multi-model era? read more",
+    "href": "/en-us/insights/blog/generative-ai/kimi-k3-new-multi-model-era"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 4854,
+    "w": 312,
+    "h": 215,
+    "text": "generative ai sakana ai's fugu: is this where model routing should live? read mo",
+    "href": "/en-us/insights/blog/generative-ai/sakana-ai-fugu-is-this-where-model-routing-should-live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tiBb0_GsIcdL_O5sCoQi.hnsjdgUcXX71tem_Yfp8 > div.U22Vk5fzFTjIHogWmH5M > a.VfavzG6KsDD2Sxt1m5lb",
+    "x": 24,
+    "y": 5093,
+    "w": 312,
+    "h": 194,
+    "text": "programming languages should we still design code for humans? read more",
+    "href": "/en-us/insights/blog/programming-languages/should-still-design-code-humans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.SO7OiHqjs8Ds74clhuUi.mHjDTnBvnocTxFqnEKvK > ul.iIWkJxkTDC6SPGQZ6Uaj > div.dhIcSq9VQAb_WXrzhsmz",
+    "x": 24,
+    "y": -97190,
+    "w": 118,
+    "h": 19,
+    "text": "Showing page 1"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.iIWkJxkTDC6SPGQZ6Uaj > li.mGF1xvo8JelUTSJz0U8A > button.t0Ho5RcAMO2rTTKJHZzc",
+    "x": 24,
+    "y": 5348,
+    "w": 90,
+    "h": 20,
+    "text": "previous"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wPDXT03LI95h5j0aTf8L > li > button.haUQG0KKKDPDxCFJIL26.CB66www3c5gIqO2WVOei",
+    "x": 156,
+    "y": 5303,
+    "w": 1,
+    "h": 18,
+    "text": "1"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wPDXT03LI95h5j0aTf8L > li > button.haUQG0KKKDPDxCFJIL26",
+    "x": 164,
+    "y": 5303,
+    "w": 1,
+    "h": 18,
+    "text": "2"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wPDXT03LI95h5j0aTf8L > li > button.haUQG0KKKDPDxCFJIL26",
+    "x": 174,
+    "y": 5303,
+    "w": 2,
+    "h": 18,
+    "text": "3"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wPDXT03LI95h5j0aTf8L > li > button.haUQG0KKKDPDxCFJIL26",
+    "x": 184,
+    "y": 5303,
+    "w": 2,
+    "h": 18,
+    "text": "4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wPDXT03LI95h5j0aTf8L > li > button.haUQG0KKKDPDxCFJIL26",
+    "x": 194,
+    "y": 5303,
+    "w": 1,
+    "h": 18,
+    "text": "5"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.iIWkJxkTDC6SPGQZ6Uaj > li.CjwrmV1rHK_sBvyitI5b > button.t0Ho5RcAMO2rTTKJHZzc",
+    "x": 282,
+    "y": 5347,
+    "w": 54,
+    "h": 20,
+    "text": "next"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__top-row > div.cmp-image-grid-with-cta__image > img.image.lazyloaded",
+    "x": 24,
+    "y": 5439,
+    "w": 104,
+    "h": 104,
+    "text": "rachel laycock",
+    "file": "en_image_gridwithcta_rachel"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__top-row > div.cmp-image-grid-with-cta__image > img.image.lazyloaded",
+    "x": 128,
+    "y": 5439,
+    "w": 104,
+    "h": 104,
+    "text": "alexey boas",
+    "file": "en_image_gridwithcta_alexey"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__top-row > div.cmp-image-grid-with-cta__image > img.image.lazyloaded",
+    "x": 232,
+    "y": 5439,
+    "w": 104,
+    "h": 104,
+    "text": "shayan mohanty",
+    "file": "en_image_gridwithcta_shayan"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__mobile-layout > div.cmp-image-grid-with-cta__main-section.cmp-image-grid-with-cta__main-section--wave > h2.cmp-image-grid-with-cta__title",
+    "x": 48,
+    "y": 5587,
+    "w": 264,
+    "h": 78,
+    "level": 2,
+    "text": "the faces at the forefront of technology innovation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__bottom-section > div.cmp-image-grid-with-cta__image.cmp-image-grid-with-cta__image--mobile-3 > img.image.lazyloaded",
+    "x": 24,
+    "y": 5709,
+    "w": 104,
+    "h": 104,
+    "text": "bharani subramaniam",
+    "file": "en_image_gridwithcta_bharani"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__bottom-section > div.cmp-image-grid-with-cta__image.cmp-image-grid-with-cta__image--mobile-4 > img.image.lazyloaded",
+    "x": 128,
+    "y": 5709,
+    "w": 104,
+    "h": 104,
+    "text": "nimisha asthagiri",
+    "file": "pro_nimisha%20asthagiri"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__bottom-section > div.cmp-image-grid-with-cta__image.cmp-image-grid-with-cta__image--mobile-5 > img.image.lazyloaded",
+    "x": 232,
+    "y": 5709,
+    "w": 104,
+    "h": 104,
+    "text": "vanya seth",
+    "file": "pro_vanya"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__bottom-section > div.cmp-image-grid-with-cta__image.cmp-image-grid-with-cta__image--mobile-6 > img.image.lazyloaded",
+    "x": 24,
+    "y": 5813,
+    "w": 104,
+    "h": 104,
+    "text": "sudhir tiwari",
+    "file": "en_image_gridwithcta_sudhir"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__bottom-section > div.cmp-image-grid-with-cta__image.cmp-image-grid-with-cta__image--mobile-7 > img.image.lazyloaded",
+    "x": 128,
+    "y": 5813,
+    "w": 104,
+    "h": 104,
+    "text": "james lewis",
+    "file": "en_image_gridwithcta_james"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-grid-with-cta__bottom-section > div.cmp-image-grid-with-cta__image.cmp-image-grid-with-cta__image--mobile-8 > img.image.lazyloaded",
+    "x": 232,
+    "y": 5813,
+    "w": 104,
+    "h": 104,
+    "text": "",
+    "file": "tw_image_gridwithcta_texture"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-magazine-content > div.left-coloumn > h2",
+    "x": 24,
+    "y": 5977,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "what’s new on martinfowler.com"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-profile > div.featured-profile__image-section > img.lazyloaded",
+    "x": 24,
+    "y": 6059,
+    "w": 312,
+    "h": 312,
+    "text": "",
+    "file": "pro_martin_fowler"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-profile > div.featured-profile__text-section > h3",
+    "x": 48,
+    "y": 6395,
+    "w": 264,
+    "h": 24,
+    "level": 3,
+    "text": "martin fowler"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-profile > div.featured-profile__text-section > div.featured-profile__title",
+    "x": 48,
+    "y": 6431,
+    "w": 264,
+    "h": 19,
+    "text": "Chief Scientist, Thoughtworks"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-insights > div.featured-insights__text-section > h3",
+    "x": 24,
+    "y": 6506,
+    "w": 312,
+    "h": 48,
+    "level": 3,
+    "text": "tech trends in focus: a fireside chat with martin fowler"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-insights__text-section > div > p",
+    "x": 24,
+    "y": 6562,
+    "w": 312,
+    "h": 115,
+    "text": "Andy Nolan, Director of Emerging Technologies, delves into Martin's deep roots i"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-magazine-content > div.right-coloumn > h3",
+    "x": 24,
+    "y": 6948,
+    "w": 312,
+    "h": 54,
+    "level": 3,
+    "text": "latest insights from martin's site"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sidebar-listing > div.sidebar-listing__item > div.sidebar-listing__item__tag",
+    "x": 44,
+    "y": 7022,
+    "w": 272,
+    "h": 19,
+    "text": "Article"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sidebar-listing > div.sidebar-listing__item > h4",
+    "x": 44,
+    "y": 7053,
+    "w": 272,
+    "h": 43,
+    "level": 4,
+    "text": "the economic benefit of refactoring"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sidebar-listing > div.sidebar-listing__item > a.sidebar-listing__item__cta.pop-out",
+    "x": 44,
+    "y": 7108,
+    "w": 103,
+    "h": 19,
+    "text": "read now",
+    "href": "/articles/exploring-gen-ai/refactoring-economic-benefit.html"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sidebar-listing > div.sidebar-listing__item > div.sidebar-listing__item__tag",
+    "x": 356,
+    "y": 7022,
+    "w": 272,
+    "h": 19,
+    "text": "Article"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sidebar-listing > div.sidebar-listing__item > h4",
+    "x": 356,
+    "y": 7053,
+    "w": 272,
+    "h": 22,
+    "level": 4,
+    "text": "the orchestrator's tax"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sidebar-listing > div.sidebar-listing__item > a.sidebar-listing__item__cta.pop-out",
+    "x": 356,
+    "y": 7087,
+    "w": 103,
+    "h": 19,
+    "text": "read now",
+    "href": "/articles/orchestrator-tax.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sidebar-listing-container > div.sidebar-listing__controls.navigation-buttons > button.prev-btn",
+    "x": 234,
+    "y": 7174,
+    "w": 43,
+    "h": 43,
+    "text": "button disabled"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sidebar-listing-container > div.sidebar-listing__controls.navigation-buttons > button.next-btn",
+    "x": 293,
+    "y": 7174,
+    "w": 43,
+    "h": 43,
+    "text": "next slide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.right-coloumn > div.sidebar-featured-card > div.sidebar-featured-card__title",
+    "x": 48,
+    "y": 7297,
+    "w": 264,
+    "h": 115,
+    "text": "AI/works™ Thoughtworks' Agentic Development Platform"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.right-coloumn > div.sidebar-featured-card > a.sidebar-featured-card__cta",
+    "x": 48,
+    "y": 7472,
+    "w": 130,
+    "h": 54,
+    "text": "learn more",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.backgroundWhite > div.aem-responsive-grid.cmp-sidebyside-text-wcta-mobile > h2.cmp-sidebyside-text-wcta-title",
+    "x": 24,
+    "y": 7581,
+    "w": 312,
+    "h": 101,
+    "level": 2,
+    "text": "books by thoughtworkers shaping tech’s future"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-wcta-description__container.text-typography > div > p",
+    "x": 44,
+    "y": 7811,
+    "w": 272,
+    "h": 144,
+    "text": "We write, speak, and build with purpose, sharing what we learn to move the indus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-link-container > div.cta-container > a.ctaDefaultLink.cmp__link-with-arrow",
+    "x": 44,
+    "y": 7983,
+    "w": 220,
+    "h": 20,
+    "text": "subscribe to medium",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-link-container > div.cta-container > a.ctaDefaultLink.cmp__link-with-arrow",
+    "x": 44,
+    "y": 8022,
+    "w": 211,
+    "h": 20,
+    "text": "engineering rss feed chevron_right",
+    "href": "/rss/engineering.xml"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-socialIcons-wrapper > div.socialIcons-container > div.socialIcons-title",
+    "x": 44,
+    "y": 8069,
+    "w": 272,
+    "h": 22,
+    "text": "Follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-icons > li.social-icons__item > a#linkedin-link",
+    "x": 44,
+    "y": 8104,
+    "w": 21,
+    "h": 20,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-icons > li.social-icons__item > a#facebook-link",
+    "x": 81,
+    "y": 8105,
+    "w": 10,
+    "h": 20,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-icons > li.social-icons__item > a#twitter-link",
+    "x": 107,
+    "y": 8105,
+    "w": 22,
+    "h": 20,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-icons > li.social-icons__item > a#wechat-link",
+    "x": 144,
+    "y": 8105,
+    "w": 26,
+    "h": 20,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-icons > li.social-icons__item > a#youtube-link",
+    "x": 186,
+    "y": 8105,
+    "w": 24,
+    "h": 20,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-icons > li.social-icons__item > a#instagram-link",
+    "x": 226,
+    "y": 8105,
+    "w": 24,
+    "h": 20,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-container.cta-container-fixed-spacing > div > a.cmp__link-btn--default.ce-module-tracking",
+    "x": 24,
+    "y": 7716,
+    "w": 312,
+    "h": 51,
+    "text": "explore our library",
+    "href": "/en-us/insights/books"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 8162,
+    "w": 360,
+    "h": 73,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8234,
+    "w": 67,
+    "h": 20,
+    "text": "about us",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8273,
+    "w": 89,
+    "h": 20,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8312,
+    "w": 94,
+    "h": 20,
+    "text": "partnerships",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8352,
+    "w": 137,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8391,
+    "w": 74,
+    "h": 20,
+    "text": "ai/works™",
+    "href": "/en-us/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8430,
+    "w": 104,
+    "h": 20,
+    "text": "agent/works™",
+    "href": "/en-us/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8469,
+    "w": 55,
+    "h": 20,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8508,
+    "w": 43,
+    "h": 20,
+    "text": "news",
+    "href": "/en-us/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8548,
+    "w": 223,
+    "h": 20,
+    "text": "diversity, equity and inclusion",
+    "href": "/en-us/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8587,
+    "w": 58,
+    "h": 20,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 8626,
+    "w": 82,
+    "h": 20,
+    "text": "contact us",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 8677,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 8750,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > h2.footer__connect-with-us",
+    "x": 0,
+    "y": 8839,
+    "w": 360,
+    "h": 24,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#linkedin-link",
+    "x": 77,
+    "y": 8888,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#facebook-link",
+    "x": 114,
+    "y": 8889,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#twitter-link",
+    "x": 139,
+    "y": 8889,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#wechat-link",
+    "x": 177,
+    "y": 8889,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#youtube-link",
+    "x": 219,
+    "y": 8889,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#instagram-link",
+    "x": 259,
+    "y": 8889,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > div.footer__copyright",
+    "x": 0,
+    "y": 8920,
+    "w": 360,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 1,
+    "scrollHidden": 0,
+    "horizontal": 8,
+    "offPage": 60,
+    "textNodes": 149,
+    "controls": 93,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-content-carousel__slides",
+     "path": "div.aem-responsive-grid-peak-effect--right > div.cmp-content-carousel__slides > ul.cmp-content-carousel__slides__list > li.cmp-content-carousel__slides__list-item",
+     "text": "<img src='/content/dam/thoughtworks/images/photography/conte",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-content-carousel__slides",
+     "path": "div.aem-responsive-grid-peak-effect--right > div.cmp-content-carousel__slides > ul.cmp-content-carousel__slides__list > li.cmp-content-carousel__slides__list-item",
+     "text": "<img src='/content/dam/thoughtworks/images/photography/conte",
+     "cutMin": 304,
+     "cutMax": 304
+    },
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-content-carousel__slides",
+     "path": "div.cmp-content-carousel.aem-Grid > div.aem-responsive-grid-peak-effect--right > div.cmp-content-carousel__slides > div.cmp-content-carousel-announcement",
+     "text": "showing next slide card",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.horizontal-tabs-with-cards__cards-container-wrapper",
+     "path": "div.horizontal-tabs-with-cards__cards-container-wrapper > div.horizontal-tabs-with-cards__cards-container.cards-container > div.horizontal-tabs-with-cards__card > a.horizontal-tabs-with-cards__card-content",
+     "text": "blog min-p sampling for llms",
+     "cutMin": 187,
+     "cutMax": 187
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.horizontal-tabs-with-cards__cards-container-wrapper",
+     "path": "a.horizontal-tabs-with-cards__card-content > div.horizontal-tabs-with-cards__card-text > h3.horizontal-tabs-with-cards__card-title > span",
+     "text": "min-p sampling for llms",
+     "cutMin": 128,
+     "cutMax": 128
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.sidebar-listing",
+     "path": "div.sidebar-listing-container > div.sidebar-listing > div.sidebar-listing__item > div.sidebar-listing__item__tag",
+     "text": "article",
+     "cutMin": 44,
+     "cutMax": 44
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.sidebar-listing",
+     "path": "div.sidebar-listing-container > div.sidebar-listing > div.sidebar-listing__item > h4",
+     "text": "the orchestrator's tax",
+     "cutMin": 188,
+     "cutMax": 188
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.sidebar-listing",
+     "path": "div.sidebar-listing-container > div.sidebar-listing > div.sidebar-listing__item > a.sidebar-listing__item__cta.pop-out",
+     "text": "read now chevron_right",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.sidebar-listing",
+     "path": "div.sidebar-listing > div.sidebar-listing__item > a.sidebar-listing__item__cta.pop-out > span.cta-text",
+     "text": "read now",
+     "cutMin": 72,
+     "cutMax": 72
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering",
+  "at": "2026-12-01T10:01:12.920Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8959,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a.site-header-logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "href": "/en-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-header-logo > picture > img",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "file": "media_1f9e7a6f48da36daf529922db036050137"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a#menu-open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a#menu-open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "label": "trigger",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-inner > div.side-intro-title > h1#engineering-stack",
+    "x": 24,
+    "y": 114,
+    "w": 312,
+    "h": 38,
+    "level": 1,
+    "text": "engineering stack"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-desc > p > strong",
+    "x": 24,
+    "y": 194,
+    "w": 297,
+    "h": 44,
+    "text": "Your essential resource for in-depth technical content from Thoughtworks."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-inner > div.side-intro-desc > p",
+    "x": 24,
+    "y": 264,
+    "w": 312,
+    "h": 120,
+    "text": "Get expert technical insights on topics from AI to software delivery. Here, we'v"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-inner > div.side-intro-desc > p",
+    "x": 24,
+    "y": 411,
+    "w": 276,
+    "h": 74,
+    "text": "Go beyond surface-level trends with analysis, experiments and real-world practic"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-ctas > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 509,
+    "w": 312,
+    "h": 68,
+    "text": "engineering rss feed",
+    "href": "/rss/engineering.xml"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-ctas > p.button-wrapper > a.button.secondary",
+    "x": 24,
+    "y": 587,
+    "w": 312,
+    "h": 68,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel.list > div.news-carousel-heading > h2#featured-content",
+    "x": 24,
+    "y": 748,
+    "w": 336,
+    "h": 29,
+    "level": 2,
+    "text": "featured content"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-slide-media > picture > img",
+    "x": 24,
+    "y": 809,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "media_1bea2fe3a4d4f7a905c35a4c8e978ad93a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-slide-text > div.news-slide-tag > p",
+    "x": 42,
+    "y": 1035,
+    "w": 37,
+    "h": 27,
+    "text": "Blog"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-slide-text > div.news-slide-title > h2#understanding-the-context-development-lifecycle",
+    "x": 42,
+    "y": 1074,
+    "w": 276,
+    "h": 48,
+    "level": 2,
+    "text": "understanding the context development lifecycle"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-slide-cta > p.button-wrapper > a.button.secondary",
+    "x": 42,
+    "y": 1142,
+    "w": 104,
+    "h": 20,
+    "text": "read more",
+    "href": "/en-us/insights/blog/generative-ai/understanding-context-development-lifecycle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-slide-media > picture > img",
+    "x": 352,
+    "y": 809,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "media_1431a9582434816a7787659547f8e644e8"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel.list > div.carousel-controls.counter > button.carousel-controls-btn",
+    "x": 24,
+    "y": 1224,
+    "w": 44,
+    "h": 44,
+    "text": "pause carousel"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-controls-nav > div.carousel-controls-buttons > button.carousel-controls-btn",
+    "x": 232,
+    "y": 1224,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-controls-nav > div.carousel-controls-buttons > button.carousel-controls-btn",
+    "x": 292,
+    "y": 1224,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tab-cards-inner > div.tab-cards-head > h2#hands-on-engineering-knowledge",
+    "x": 24,
+    "y": 1362,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "hands on engineering knowledge"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tab-cards-inner > div.tab-cards-tablist > div#tab-cards-1-0",
+    "x": 24,
+    "y": 1446,
+    "w": 127,
+    "h": 55,
+    "label": "tab selected",
+    "value": "ai research",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#tab-cards-panel-1-0 > div.tab-cards-desc > p",
+    "x": 24,
+    "y": 1616,
+    "w": 312,
+    "h": 96,
+    "text": "Thoughtworks isn’t just implementing AI, we’re advancing it. Get the latest insi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tab-cards-desc > p.button-wrapper > a.button.secondary",
+    "x": 24,
+    "y": 1765,
+    "w": 149,
+    "h": 20,
+    "text": "more ai research",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card",
+    "x": 24,
+    "y": 1848,
+    "w": 265,
+    "h": 142,
+    "text": "blog putting nvidia nemotron 3.5 lightning to the test",
+    "href": "/en-us/insights/blog/generative-ai/putting-nvidia-nemotron-3-5-lightning-test"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tab-cards-track > a.tab-cards-card > h3#putting-nvidia-nemotron-35-lightning-to-the-test",
+    "x": 50,
+    "y": 1898,
+    "w": 213,
+    "h": 72,
+    "level": 3,
+    "text": "putting nvidia nemotron 3.5 lightning to the test"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card",
+    "x": 313,
+    "y": 1848,
+    "w": 265,
+    "h": 142,
+    "text": "blog min-p sampling for llms",
+    "href": "/en-us/insights/blog/generative-ai/Min-p-sampling-for-LLMs"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tab-cards-track > a.tab-cards-card > h3#min-p-sampling-for-llms",
+    "x": 339,
+    "y": 1910,
+    "w": 213,
+    "h": 48,
+    "level": 3,
+    "text": "min-p sampling for llms"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tab-cards-row > div.tab-cards-nav > button.tab-cards-prev",
+    "x": 228,
+    "y": 2013,
+    "w": 48,
+    "h": 48,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tab-cards-row > div.tab-cards-nav > button.tab-cards-next",
+    "x": 288,
+    "y": 2013,
+    "w": 48,
+    "h": 48,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-card-inner > div.featured-card-heading > h2#thoughtworks-technology-podcast",
+    "x": 24,
+    "y": 2121,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "thoughtworks technology podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-card.pad-t > div.featured-card-inner > a.featured-card-link",
+    "x": 24,
+    "y": 2211,
+    "w": 312,
+    "h": 507,
+    "text": "generative ai what does the concept of the platform mean in an era of ai agents?",
+    "href": "/en-us/insights/podcasts/technology-podcasts/what-does-the-concept-of-the-platform-mean-in-an-era-of-ai-agents"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-card-media > picture > img",
+    "x": 24,
+    "y": 2211,
+    "w": 293,
+    "h": 163,
+    "text": "",
+    "file": "media_1c6e9eb9ea87c4e45021f35f9f88ca3f97"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rgrid > div.client-stories-title > h2#explore-all",
+    "x": 24,
+    "y": 2825,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "explore all"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rgrid > div.client-stories-featured > h3#explore-all-1",
+    "x": 24,
+    "y": 2947,
+    "w": 99,
+    "h": 24,
+    "level": 3,
+    "text": "explore all"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rgrid > div.client-stories-featured > p",
+    "x": 24,
+    "y": 2983,
+    "w": 222,
+    "h": 44,
+    "text": "Engineering effectiveness"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rgrid > div.client-stories-mobile-bar > button.client-stories-filter-btn",
+    "x": 24,
+    "y": 2871,
+    "w": 312,
+    "h": 60,
+    "text": "filter results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 3067,
+    "w": 312,
+    "h": 194,
+    "text": "generative ai understanding the context development lifecycle read more",
+    "href": "/en-us/insights/blog/generative-ai/understanding-context-development-lifecycle"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 3285,
+    "w": 312,
+    "h": 173,
+    "text": "ai and ml the ai factory stack read more",
+    "href": "/en-us/insights/blog/machine-learning-and-ai/ai-factory-stack"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 3482,
+    "w": 312,
+    "h": 215,
+    "text": "generative ai how sensible harness can help teams create an ai-first delivery en",
+    "href": "/en-us/insights/blog/generative-ai/how-sensible-harness-help-teams-create-ai-first-delivery-environment"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 3721,
+    "w": 312,
+    "h": 215,
+    "text": "generative ai cheaper code won't kill software development, but it’s already res",
+    "href": "/en-us/insights/articles/cheaper-code-wont-kill-software-development"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 3960,
+    "w": 312,
+    "h": 215,
+    "text": "generative ai jev and the rise of decision models: what you need to know and why",
+    "href": "/en-us/insights/blog/generative-ai/jev-decision-models-what-need-know-why"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 4199,
+    "w": 312,
+    "h": 194,
+    "text": "generative ai why generative ai won't create 10x developers read more",
+    "href": "/en-us/insights/blog/generative-ai/why-generative-ai-wont-create-ten-x-developers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 4417,
+    "w": 312,
+    "h": 194,
+    "text": "generative ai putting nvidia nemotron 3.5 lightning to the test read more",
+    "href": "/en-us/insights/blog/generative-ai/putting-nvidia-nemotron-3-5-lightning-test"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 4635,
+    "w": 312,
+    "h": 194,
+    "text": "generative ai kimi k3: are we entering a new multi-model era? read more",
+    "href": "/en-us/insights/blog/generative-ai/kimi-k3-new-multi-model-era"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 4853,
+    "w": 312,
+    "h": 215,
+    "text": "generative ai sakana ai's fugu: is this where model routing should live? read mo",
+    "href": "/en-us/insights/blog/generative-ai/sakana-ai-fugu-is-this-where-model-routing-should-live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.client-stories-grid > li.story-card.story-card-text > a.story-card-link",
+    "x": 24,
+    "y": 5092,
+    "w": 312,
+    "h": 194,
+    "text": "programming languages should we still design code for humans? read more",
+    "href": "/en-us/insights/blog/programming-languages/should-still-design-code-humans"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.client-stories-results > div.pager > button.pager-step.prev",
+    "x": 24,
+    "y": 5345,
+    "w": 90,
+    "h": 20,
+    "text": "previous"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.pager-pages > li > button.pager-page.is-current",
+    "x": 140,
+    "y": 5302,
+    "w": 1,
+    "h": 18,
+    "text": "1"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.pager-pages > li > button.pager-page",
+    "x": 156,
+    "y": 5302,
+    "w": 1,
+    "h": 18,
+    "text": "2"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.pager-pages > li > button.pager-page",
+    "x": 174,
+    "y": 5302,
+    "w": 2,
+    "h": 18,
+    "text": "3"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.pager-pages > li > button.pager-page",
+    "x": 192,
+    "y": 5302,
+    "w": 2,
+    "h": 18,
+    "text": "4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.pager-pages > li > button.pager-page",
+    "x": 210,
+    "y": 5302,
+    "w": 1,
+    "h": 18,
+    "text": "5"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.client-stories-results > div.pager > button.pager-step.next",
+    "x": 282,
+    "y": 5345,
+    "w": 54,
+    "h": 20,
+    "text": "next"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-grid > div.image-grid-panel > h2#the-faces-at-the-forefront-of-technology-innovation",
+    "x": 48,
+    "y": 5586,
+    "w": 264,
+    "h": 78,
+    "level": 2,
+    "text": "the faces at the forefront of technology innovation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-item.image-grid-lead > picture > img",
+    "x": 24,
+    "y": 5438,
+    "w": 104,
+    "h": 104,
+    "text": "rachel laycock",
+    "file": "media_1ec590e0d1c17c9b9a1373529cbe8488eb"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-item.image-grid-lead > picture > img",
+    "x": 128,
+    "y": 5438,
+    "w": 104,
+    "h": 104,
+    "text": "alexey boas",
+    "file": "media_1f41f6aeb178a02455ea70149e9c1f4081"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-item.image-grid-lead > picture > img",
+    "x": 232,
+    "y": 5438,
+    "w": 104,
+    "h": 104,
+    "text": "shayan mohanty",
+    "file": "media_1c71d052ec35ca59c1a78f9f2858dd08b0"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-item > picture > img",
+    "x": 24,
+    "y": 5708,
+    "w": 104,
+    "h": 104,
+    "text": "bharani subramaniam",
+    "file": "media_1329225004437761d19901112494a1a2f6"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-item > picture > img",
+    "x": 128,
+    "y": 5708,
+    "w": 104,
+    "h": 104,
+    "text": "nimisha asthagiri",
+    "file": "media_1138bfe798d6021c4b55a9afc39d1bb0fd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-item > picture > img",
+    "x": 232,
+    "y": 5708,
+    "w": 104,
+    "h": 104,
+    "text": "vanya seth",
+    "file": "media_188253dabf1ced99cb2604434298ba792b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-item > picture > img",
+    "x": 24,
+    "y": 5812,
+    "w": 104,
+    "h": 104,
+    "text": "sudhir tiwari",
+    "file": "media_15fe33381a2da253a34b7ac9d5cfbcb916"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-item > picture > img",
+    "x": 128,
+    "y": 5812,
+    "w": 104,
+    "h": 104,
+    "text": "james lewis",
+    "file": "media_166d7a189cfe7d2afb8849416fbc11361b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-grid-item > picture > img",
+    "x": 232,
+    "y": 5812,
+    "w": 104,
+    "h": 104,
+    "text": "",
+    "file": "media_1e82ad8077b28518ed0a57e258e447f68f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-main > div.magazine-head > h2#whats-new-on-martinfowlercom",
+    "x": 24,
+    "y": 5976,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "what’s new on martinfowler.com"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-profile-image > picture > img",
+    "x": 24,
+    "y": 6058,
+    "w": 312,
+    "h": 312,
+    "text": "",
+    "file": "media_14d83509e47e85d1d9f1bca757290ddef7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-profile > div.magazine-profile-text > h3#martin-fowler",
+    "x": 48,
+    "y": 6394,
+    "w": 264,
+    "h": 24,
+    "level": 3,
+    "text": "martin fowler"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-profile > div.magazine-profile-text > p",
+    "x": 48,
+    "y": 6418,
+    "w": 264,
+    "h": 19,
+    "text": "Chief Scientist, Thoughtworks"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-main > div.magazine-feature > h3#tech-trends-in-focus-a-fireside-chat-with-martin-fowler",
+    "x": 24,
+    "y": 6493,
+    "w": 312,
+    "h": 48,
+    "level": 3,
+    "text": "tech trends in focus: a fireside chat with martin fowler"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-main > div.magazine-feature > p",
+    "x": 24,
+    "y": 6553,
+    "w": 312,
+    "h": 115,
+    "text": "Andy Nolan, Director of Emerging Technologies, delves into Martin's deep roots i"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-side > div.magazine-side-head > h3#latest-insights-from-martins-site",
+    "x": 24,
+    "y": 6938,
+    "w": 312,
+    "h": 54,
+    "level": 3,
+    "text": "latest insights from martin's site"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-list > div.magazine-item > p",
+    "x": 44,
+    "y": 7011,
+    "w": 272,
+    "h": 19,
+    "text": "Article"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-list > div.magazine-item > h4#the-economic-benefit-of-refactoring",
+    "x": 44,
+    "y": 7042,
+    "w": 272,
+    "h": 43,
+    "level": 4,
+    "text": "the economic benefit of refactoring"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-item > p.button-wrapper > a.button.secondary",
+    "x": 44,
+    "y": 7100,
+    "w": 94,
+    "h": 20,
+    "text": "read now",
+    "href": "/articles/exploring-gen-ai/refactoring-economic-benefit.html"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-list > div.magazine-item > p",
+    "x": 356,
+    "y": 7011,
+    "w": 272,
+    "h": 19,
+    "text": "Article"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-list > div.magazine-item > h4#the-orchestrators-tax",
+    "x": 356,
+    "y": 7042,
+    "w": 272,
+    "h": 22,
+    "level": 4,
+    "text": "the orchestrator's tax"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-item > p.button-wrapper > a.button.secondary",
+    "x": 356,
+    "y": 7078,
+    "w": 94,
+    "h": 20,
+    "text": "read now",
+    "href": "/articles/orchestrator-tax.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-side > div.magazine-nav > button.magazine-prev",
+    "x": 228,
+    "y": 7179,
+    "w": 48,
+    "h": 48,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-side > div.magazine-nav > button.magazine-next",
+    "x": 288,
+    "y": 7179,
+    "w": 48,
+    "h": 48,
+    "text": "next slide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-promo > p > strong",
+    "x": 48,
+    "y": 7291,
+    "w": 245,
+    "h": 114,
+    "text": "AI/works™ Thoughtworks' Agentic Development Platform"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.magazine-promo > p.button-wrapper > a.button.primary",
+    "x": 48,
+    "y": 7466,
+    "w": 130,
+    "h": 54,
+    "text": "learn more",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-inner > div.side-intro-title > h2#books-by-thoughtworkers-shaping-techs-future",
+    "x": 24,
+    "y": 7559,
+    "w": 312,
+    "h": 101,
+    "level": 2,
+    "text": "books by thoughtworkers shaping tech’s future"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-inner > div.side-intro-desc > p",
+    "x": 44,
+    "y": 7789,
+    "w": 272,
+    "h": 144,
+    "text": "We write, speak, and build with purpose, sharing what we learn to move the indus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-links > p.button-wrapper > a.button.secondary",
+    "x": 44,
+    "y": 7960,
+    "w": 203,
+    "h": 21,
+    "text": "subscribe to medium",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-links > p.button-wrapper > a.button.secondary",
+    "x": 44,
+    "y": 8000,
+    "w": 211,
+    "h": 21,
+    "text": "engineering rss feed chevron_right",
+    "href": "/rss/engineering.xml"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-more > div.side-intro-follow > p",
+    "x": 44,
+    "y": 8049,
+    "w": 272,
+    "h": 22,
+    "text": "Follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-follow > p > a",
+    "x": 44,
+    "y": 8079,
+    "w": 16,
+    "h": 27,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-social-linkedin > img",
+    "x": 44,
+    "y": 8082,
+    "w": 16,
+    "h": 20,
+    "text": "",
+    "file": "social-linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-follow > p > a",
+    "x": 76,
+    "y": 8079,
+    "w": 16,
+    "h": 27,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-social-facebook > img",
+    "x": 76,
+    "y": 8082,
+    "w": 16,
+    "h": 20,
+    "text": "",
+    "file": "social-facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-follow > p > a",
+    "x": 108,
+    "y": 8079,
+    "w": 16,
+    "h": 27,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-social-twitter > img",
+    "x": 108,
+    "y": 8082,
+    "w": 16,
+    "h": 20,
+    "text": "",
+    "file": "social-twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-follow > p > a",
+    "x": 140,
+    "y": 8079,
+    "w": 16,
+    "h": 27,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": "/en-us/engineering"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-social-wechat > img",
+    "x": 140,
+    "y": 8082,
+    "w": 16,
+    "h": 20,
+    "text": "",
+    "file": "social-wechat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-follow > p > a",
+    "x": 172,
+    "y": 8079,
+    "w": 16,
+    "h": 27,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-social-youtube > img",
+    "x": 172,
+    "y": 8082,
+    "w": 16,
+    "h": 20,
+    "text": "",
+    "file": "social-youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-follow > p > a",
+    "x": 204,
+    "y": 8079,
+    "w": 16,
+    "h": 27,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-social-instagram > img",
+    "x": 204,
+    "y": 8082,
+    "w": 16,
+    "h": 20,
+    "text": "",
+    "file": "social-instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-ctas > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 7694,
+    "w": 312,
+    "h": 51,
+    "text": "explore our library",
+    "href": "/en-us/insights/books"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list.is-open > h2#company",
+    "x": 0,
+    "y": 8143,
+    "w": 360,
+    "h": 73,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8215,
+    "w": 67,
+    "h": 20,
+    "text": "about us",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8254,
+    "w": 89,
+    "h": 20,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8293,
+    "w": 94,
+    "h": 20,
+    "text": "partnerships",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8332,
+    "w": 137,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8372,
+    "w": 74,
+    "h": 20,
+    "text": "ai/works™",
+    "href": "/en-us/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8411,
+    "w": 104,
+    "h": 20,
+    "text": "agent/works™",
+    "href": "/en-us/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8450,
+    "w": 55,
+    "h": 20,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8489,
+    "w": 43,
+    "h": 20,
+    "text": "news",
+    "href": "/en-us/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8528,
+    "w": 223,
+    "h": 20,
+    "text": "diversity, equity and inclusion",
+    "href": "/en-us/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8568,
+    "w": 58,
+    "h": 20,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8607,
+    "w": 82,
+    "h": 20,
+    "text": "contact us",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#insights",
+    "x": 0,
+    "y": 8658,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#site-info",
+    "x": 0,
+    "y": 8731,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer > h2#connect-with-us",
+    "x": 0,
+    "y": 8820,
+    "w": 360,
+    "h": 24,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 77,
+    "y": 8869,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-linkedin > img",
+    "x": 77,
+    "y": 8860,
+    "w": 21,
+    "h": 21,
+    "text": "",
+    "file": "social-linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 114,
+    "y": 8870,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 139,
+    "y": 8870,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-twitter > img",
+    "x": 139,
+    "y": 8860,
+    "w": 22,
+    "h": 22,
+    "text": "",
+    "file": "social-twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a.js-wechat",
+    "x": 177,
+    "y": 8870,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": "/en-us/engineering"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.js-wechat > span.icon.icon-social-wechat > img",
+    "x": 177,
+    "y": 8860,
+    "w": 26,
+    "h": 22,
+    "text": "",
+    "file": "social-wechat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 219,
+    "y": 8870,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-youtube > img",
+    "x": 219,
+    "y": 8860,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 259,
+    "y": 8870,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-instagram > img",
+    "x": 259,
+    "y": 8860,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-instagram"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.site-footer-copyright > p",
+    "x": 0,
+    "y": 8901,
+    "w": 360,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 7,
+    "offPage": 19,
+    "textNodes": 123,
+    "controls": 72,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.tab-cards.pad-t",
+     "path": "div.tab-cards-row > div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card",
+     "text": "blogmin-p sampling for llms",
+     "cutMin": 218,
+     "cutMax": 218
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.tab-cards.pad-t",
+     "path": "div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card > p",
+     "text": "blog",
+     "cutMin": 12,
+     "cutMax": 12
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.tab-cards.pad-t",
+     "path": "div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card > h3#min-p-sampling-for-llms",
+     "text": "min-p sampling for llms",
+     "cutMin": 162,
+     "cutMax": 162
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.magazine-list",
+     "path": "div.magazine-side > div.magazine-list > div.magazine-item > p",
+     "text": "article",
+     "cutMin": 44,
+     "cutMax": 44
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.magazine-list",
+     "path": "div.magazine-side > div.magazine-list > div.magazine-item > h4#the-orchestrators-tax",
+     "text": "the orchestrator's tax",
+     "cutMin": 188,
+     "cutMax": 188
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.magazine-list",
+     "path": "div.magazine-list > div.magazine-item > p.button-wrapper > a.button.secondary",
+     "text": "read now",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.magazine-list",
+     "path": "div.magazine-list > div.magazine-item > p.button-wrapper > a.button.secondary",
+     "text": "read now",
+     "cutMin": 72,
+     "cutMax": 72
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 218,
+     "path": "div.tab-cards-row > div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card",
+     "text": "blogmin-p sampling for llms",
+     "clipper": "div.tab-cards.pad-t",
+     "rect": {
+      "l": 313,
+      "t": 1848,
+      "r": 578,
+      "b": 1990,
+      "w": 265,
+      "h": 142
+     },
+     "clip": {
+      "l": 0,
+      "t": 1284,
+      "r": 360,
+      "b": 2061,
+      "w": 360,
+      "h": 777
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 12,
+     "path": "div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card > p",
+     "text": "blog",
+     "clipper": "div.tab-cards.pad-t",
+     "rect": {
+      "l": 339,
+      "t": 1879,
+      "r": 372,
+      "b": 1899,
+      "w": 33,
+      "h": 20
+     },
+     "clip": {
+      "l": 0,
+      "t": 1284,
+      "r": 360,
+      "b": 2061,
+      "w": 360,
+      "h": 777
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 162,
+     "path": "div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card > h3#min-p-sampling-for-llms",
+     "text": "min-p sampling for llms",
+     "clipper": "div.tab-cards.pad-t",
+     "rect": {
+      "l": 339,
+      "t": 1910,
+      "r": 522,
+      "b": 1934,
+      "w": 183,
+      "h": 24
+     },
+     "clip": {
+      "l": 0,
+      "t": 1284,
+      "r": 360,
+      "b": 2061,
+      "w": 360,
+      "h": 777
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 44,
+     "path": "div.magazine-side > div.magazine-list > div.magazine-item > p",
+     "text": "article",
+     "clipper": "div.magazine-list",
+     "rect": {
+      "l": 356,
+      "t": 7010,
+      "r": 404,
+      "b": 7030,
+      "w": 48,
+      "h": 20
+     },
+     "clip": {
+      "l": 24,
+      "t": 6991,
+      "r": 336,
+      "b": 7141,
+      "w": 312,
+      "h": 150
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 188,
+     "path": "div.magazine-side > div.magazine-list > div.magazine-item > h4#the-orchestrators-tax",
+     "text": "the orchestrator's tax",
+     "clipper": "div.magazine-list",
+     "rect": {
+      "l": 356,
+      "t": 7042,
+      "r": 548,
+      "b": 7063,
+      "w": 192,
+      "h": 21
+     },
+     "clip": {
+      "l": 24,
+      "t": 6991,
+      "r": 336,
+      "b": 7141,
+      "w": 312,
+      "h": 150
+     },
+     "lines": 1
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "path": "div.magazine-list > div.magazine-item > p.button-wrapper > a.button.secondary",
+     "text": "read now",
+     "clipper": "div.magazine-list",
+     "rect": {
+      "l": 356,
+      "t": 7078,
+      "r": 450,
+      "b": 7098,
+      "w": 94,
+      "h": 20
+     },
+     "clip": {
+      "l": 24,
+      "t": 6991,
+      "r": 336,
+      "b": 7141,
+      "w": 312,
+      "h": 150
+     }
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 72,
+     "path": "div.magazine-list > div.magazine-item > p.button-wrapper > a.button.secondary",
+     "text": "read now",
+     "clipper": "div.magazine-list",
+     "rect": {
+      "l": 356,
+      "t": 7078,
+      "r": 432,
+      "b": 7098,
+      "w": 76,
+      "h": 20
+     },
+     "clip": {
+      "l": 24,
+      "t": 6991,
+      "r": 336,
+      "b": 7141,
+      "w": 312,
+      "h": 150
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "engineering stack",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "featured content",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 3,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 1
+   },
+   "findings": [
+    "MISSING HEADING",
+    "MISSING LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "hands on engineering knowledge",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 3,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 1,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "putting nvidia nemotron 3.5 lightning to the test",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 5,
+   "heading": "thoughtworks technology podcast",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "explore all",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "explore all",
+   "variable": false,
+   "origin": {
+    "link": 10,
+    "button": 8,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 0,
+    "button": 7,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 8,
+   "heading": "the faces at the forefront of technology innovation",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 6
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 6,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "what’s new on martinfowler.com",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "martin fowler",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "tech trends in focus: a fireside chat with martin fowler",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "latest insights from martin's site",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 2,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 1,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 1,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 13,
+   "heading": "books by thoughtworkers shaping tech’s future",
+   "variable": false,
+   "origin": {
+    "link": 9,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 9,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 6,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🔴",
+   "kind": "MISSING HEADING",
+   "msg": "h2 \"on the psychology of software teams\" (origin y 1074) has no served heading",
+   "band": 2,
+   "text": "on the psychology of software teams"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"listen now\" → /en-us/insights/podcasts/technology-podcasts/psychology-software-teams-cat-hicks in band \"featured content\" (origin y 1142) not on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "listen now",
+   "href": "/en-us/insights/podcasts/technology-podcasts/psychology-software-teams-cat-hicks"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"ai research\" in band \"hands on engineering knowledge\" (origin y 1446) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "ai research"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"in-depth\" in band \"hands on engineering knowledge\" (origin y 1446) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "in-depth"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"ai-first software delivery\" in band \"hands on engineering knowledge\" (origin y 1518) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "ai-first software delivery"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"previous button\" in band \"putting nvidia nemotron 3.5 lightning to the test\" (origin y 2000) not on the served page",
+   "band": 4,
+   "n": 1,
+   "text": "previous button"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"next button\" in band \"putting nvidia nemotron 3.5 lightning to the test\" (origin y 2000) not on the served page",
+   "band": 4,
+   "n": 1,
+   "text": "next button"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"engineering effectiveness\" in band \"explore all\" (origin y 2984) not on the served page",
+   "band": 7,
+   "n": 1,
+   "text": "engineering effectiveness"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"button disabled\" in band \"latest insights from martin's site\" (origin y 7174) not on the served page",
+   "band": 12,
+   "n": 1,
+   "text": "button disabled"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"understanding the context development lifecycle\" (y 1074) has no origin heading",
+   "text": "understanding the context development lifecycle"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"read more\" served in band \"featured content\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "read more"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"books by thoughtworkers shaping tech’s future\": 0 origin → 6 served visible",
+   "band": 13,
+   "origin": 0,
+   "eds": 6,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 1,
+  "hiddenHeadings": 0,
+  "extraHeadings": 1,
+  "missingLinks": 1,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 7,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 12,
+  "structural": 2,
+  "missing": 2,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 274,
+    "y": 18,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 114,
+    "w": 278,
+    "h": 38
+   },
+   {
+    "x": 24,
+    "y": 194,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 218,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 266,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 290,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 314,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 338,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 362,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 411,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 438,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 465,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 97,
+    "y": 533,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 151,
+    "y": 611,
+    "w": 57,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 747,
+    "w": 199,
+    "h": 29
+   },
+   {
+    "x": 42,
+    "y": 1038,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 42,
+    "y": 1074,
+    "w": 206,
+    "h": 24
+   },
+   {
+    "x": 42,
+    "y": 1098,
+    "w": 151,
+    "h": 24
+   },
+   {
+    "x": 42,
+    "y": 1142,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 185,
+    "y": 1236,
+    "w": 11,
+    "h": 21
+   },
+   {
+    "x": 196,
+    "y": 1236,
+    "w": 6,
+    "h": 21
+   },
+   {
+    "x": 203,
+    "y": 1236,
+    "w": 11,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1362,
+    "w": 254,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 1391,
+    "w": 127,
+    "h": 29
+   },
+   {
+    "x": 40,
+    "y": 1462,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 190,
+    "y": 1462,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 38,
+    "y": 1534,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1620,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1644,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1668,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1692,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1764,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 1852,
+    "w": 37,
+    "h": 21
+   },
+   {
+    "x": 50,
+    "y": 1886,
+    "w": 130,
+    "h": 21
+   },
+   {
+    "x": 50,
+    "y": 1908,
+    "w": 119,
+    "h": 21
+   },
+   {
+    "x": 50,
+    "y": 1930,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 324,
+    "y": 1863,
+    "w": 37,
+    "h": 21
+   },
+   {
+    "x": 324,
+    "y": 1897,
+    "w": 164,
+    "h": 21
+   },
+   {
+    "x": 324,
+    "y": 1919,
+    "w": 47,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2123,
+    "w": 311,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2152,
+    "w": 95,
+    "h": 29
+   },
+   {
+    "x": 48,
+    "y": 2314,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 2366,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 58,
+    "y": 2390,
+    "w": 228,
+    "h": 24
+   },
+   {
+    "x": 58,
+    "y": 2414,
+    "w": 163,
+    "h": 24
+   },
+   {
+    "x": 58,
+    "y": 2451,
+    "w": 260,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 2483,
+    "w": 232,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 2515,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 2547,
+    "w": 254,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 2579,
+    "w": 240,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 2611,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 2643,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 2704,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2825,
+    "w": 119,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2891,
+    "w": 108,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2948,
+    "w": 99,
+    "h": 24
+   },
+   {
+    "x": 36,
+    "y": 2996,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3094,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3128,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3149,
+    "w": 191,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3216,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3312,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3346,
+    "w": 175,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3413,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3509,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3543,
+    "w": 231,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3564,
+    "w": 248,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3585,
+    "w": 184,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3652,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3748,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3782,
+    "w": 203,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3803,
+    "w": 263,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3824,
+    "w": 172,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3891,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3987,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4021,
+    "w": 238,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4042,
+    "w": 223,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4063,
+    "w": 230,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4130,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4226,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4260,
+    "w": 211,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4281,
+    "w": 192,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4348,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4444,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4478,
+    "w": 253,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4499,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4566,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4662,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4696,
+    "w": 229,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4717,
+    "w": 189,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4784,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4880,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4914,
+    "w": 209,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4935,
+    "w": 243,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4956,
+    "w": 40,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 5023,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 5119,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 5153,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 5174,
+    "w": 108,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 5241,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": -97191,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 5347,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 156,
+    "y": 5302,
+    "w": 8,
+    "h": 20
+   },
+   {
+    "x": 164,
+    "y": 5302,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 174,
+    "y": 5302,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 184,
+    "y": 5302,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 5302,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 282,
+    "y": 5346,
+    "w": 37,
+    "h": 20
+   },
+   {
+    "x": 97,
+    "y": 5587,
+    "w": 166,
+    "h": 25
+   },
+   {
+    "x": 59,
+    "y": 5613,
+    "w": 242,
+    "h": 25
+   },
+   {
+    "x": 124,
+    "y": 5639,
+    "w": 111,
+    "h": 25
+   },
+   {
+    "x": 24,
+    "y": 5976,
+    "w": 169,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6005,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 48,
+    "y": 6395,
+    "w": 133,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 6430,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6506,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6530,
+    "w": 228,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6561,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6580,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6599,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6618,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6637,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6657,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6956,
+    "w": 285,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 7021,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7053,
+    "w": 212,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 7075,
+    "w": 96,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 7107,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 356,
+    "y": 7021,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 356,
+    "y": 7053,
+    "w": 192,
+    "h": 21
+   },
+   {
+    "x": 356,
+    "y": 7086,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 7297,
+    "w": 129,
+    "h": 28
+   },
+   {
+    "x": 48,
+    "y": 7325,
+    "w": 172,
+    "h": 28
+   },
+   {
+    "x": 48,
+    "y": 7354,
+    "w": 245,
+    "h": 28
+   },
+   {
+    "x": 48,
+    "y": 7383,
+    "w": 101,
+    "h": 28
+   },
+   {
+    "x": 64,
+    "y": 7488,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 7580,
+    "w": 124,
+    "h": 34
+   },
+   {
+    "x": 24,
+    "y": 7614,
+    "w": 225,
+    "h": 34
+   },
+   {
+    "x": 24,
+    "y": 7647,
+    "w": 284,
+    "h": 34
+   },
+   {
+    "x": 44,
+    "y": 7813,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7837,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7861,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7885,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7909,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7933,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7982,
+    "w": 185,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 8021,
+    "w": 187,
+    "h": 21
+   },
+   {
+    "x": 231,
+    "y": 8019,
+    "w": 24,
+    "h": 28
+   },
+   {
+    "x": 44,
+    "y": 8069,
+    "w": 81,
+    "h": 21
+   },
+   {
+    "x": 100,
+    "y": 7731,
+    "w": 159,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 8189,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8234,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8273,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8312,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8352,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8391,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8430,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8469,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8508,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8548,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8587,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8626,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8703,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8776,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 117,
+    "y": 8841,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 8921,
+    "w": 154,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 274,
+    "y": 18,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 114,
+    "w": 278,
+    "h": 38
+   },
+   {
+    "x": 24,
+    "y": 194,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 218,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 266,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 290,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 314,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 338,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 362,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 411,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 438,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 465,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 97,
+    "y": 533,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 151,
+    "y": 611,
+    "w": 57,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 747,
+    "w": 199,
+    "h": 29
+   },
+   {
+    "x": 42,
+    "y": 1038,
+    "w": 37,
+    "h": 21
+   },
+   {
+    "x": 42,
+    "y": 1074,
+    "w": 260,
+    "h": 24
+   },
+   {
+    "x": 42,
+    "y": 1098,
+    "w": 212,
+    "h": 24
+   },
+   {
+    "x": 42,
+    "y": 1142,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 178,
+    "y": 1236,
+    "w": 8,
+    "h": 21
+   },
+   {
+    "x": 186,
+    "y": 1236,
+    "w": 6,
+    "h": 21
+   },
+   {
+    "x": 193,
+    "y": 1236,
+    "w": 11,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1361,
+    "w": 254,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 1390,
+    "w": 127,
+    "h": 29
+   },
+   {
+    "x": 38,
+    "y": 1462,
+    "w": 99,
+    "h": 21
+   },
+   {
+    "x": 185,
+    "y": 1462,
+    "w": 76,
+    "h": 21
+   },
+   {
+    "x": 38,
+    "y": 1529,
+    "w": 218,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1618,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1642,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1666,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1690,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1765,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 1867,
+    "w": 33,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 1898,
+    "w": 144,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 1922,
+    "w": 132,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 1946,
+    "w": 195,
+    "h": 24
+   },
+   {
+    "x": 339,
+    "y": 1879,
+    "w": 33,
+    "h": 20
+   },
+   {
+    "x": 339,
+    "y": 1910,
+    "w": 183,
+    "h": 24
+   },
+   {
+    "x": 339,
+    "y": 1934,
+    "w": 52,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2120,
+    "w": 311,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2149,
+    "w": 95,
+    "h": 29
+   },
+   {
+    "x": 47,
+    "y": 2277,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 57,
+    "y": 2333,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2357,
+    "w": 228,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2381,
+    "w": 163,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2418,
+    "w": 260,
+    "h": 21
+   },
+   {
+    "x": 57,
+    "y": 2450,
+    "w": 232,
+    "h": 21
+   },
+   {
+    "x": 57,
+    "y": 2482,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 57,
+    "y": 2514,
+    "w": 254,
+    "h": 21
+   },
+   {
+    "x": 57,
+    "y": 2546,
+    "w": 240,
+    "h": 21
+   },
+   {
+    "x": 57,
+    "y": 2578,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 57,
+    "y": 2610,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 57,
+    "y": 2671,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2824,
+    "w": 119,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2947,
+    "w": 99,
+    "h": 24
+   },
+   {
+    "x": 34,
+    "y": 2995,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2891,
+    "w": 108,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3093,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3127,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3148,
+    "w": 191,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3215,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3311,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3345,
+    "w": 175,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3412,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3508,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3542,
+    "w": 231,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3563,
+    "w": 248,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3584,
+    "w": 184,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3651,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3747,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3781,
+    "w": 203,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3802,
+    "w": 263,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3823,
+    "w": 172,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 3890,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3986,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4020,
+    "w": 238,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4041,
+    "w": 223,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4062,
+    "w": 230,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4129,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4225,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4259,
+    "w": 211,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4280,
+    "w": 192,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4347,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4443,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4477,
+    "w": 253,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4498,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4565,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4661,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4695,
+    "w": 229,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4716,
+    "w": 189,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4783,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4879,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 4913,
+    "w": 209,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4934,
+    "w": 243,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 4955,
+    "w": 40,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 5022,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 5118,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 5152,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 5173,
+    "w": 108,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 5240,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 5344,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 140,
+    "y": 5301,
+    "w": 8,
+    "h": 20
+   },
+   {
+    "x": 156,
+    "y": 5301,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 174,
+    "y": 5301,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 5301,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 210,
+    "y": 5301,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 282,
+    "y": 5344,
+    "w": 37,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 5586,
+    "w": 172,
+    "h": 26
+   },
+   {
+    "x": 57,
+    "y": 5612,
+    "w": 247,
+    "h": 26
+   },
+   {
+    "x": 124,
+    "y": 5638,
+    "w": 111,
+    "h": 26
+   },
+   {
+    "x": 24,
+    "y": 5975,
+    "w": 169,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6004,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 48,
+    "y": 6394,
+    "w": 133,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 6417,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6493,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6517,
+    "w": 228,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6552,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6571,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6590,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6610,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6629,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6648,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6946,
+    "w": 285,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 7010,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7042,
+    "w": 212,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 7064,
+    "w": 96,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 7100,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 356,
+    "y": 7010,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 356,
+    "y": 7042,
+    "w": 192,
+    "h": 21
+   },
+   {
+    "x": 356,
+    "y": 7078,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 7291,
+    "w": 129,
+    "h": 28
+   },
+   {
+    "x": 48,
+    "y": 7319,
+    "w": 172,
+    "h": 28
+   },
+   {
+    "x": 48,
+    "y": 7348,
+    "w": 245,
+    "h": 28
+   },
+   {
+    "x": 48,
+    "y": 7377,
+    "w": 101,
+    "h": 28
+   },
+   {
+    "x": 64,
+    "y": 7482,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 7558,
+    "w": 124,
+    "h": 34
+   },
+   {
+    "x": 24,
+    "y": 7592,
+    "w": 225,
+    "h": 34
+   },
+   {
+    "x": 24,
+    "y": 7626,
+    "w": 284,
+    "h": 34
+   },
+   {
+    "x": 44,
+    "y": 7791,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7815,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7839,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7863,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7887,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7911,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7960,
+    "w": 185,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 8000,
+    "w": 187,
+    "h": 21
+   },
+   {
+    "x": 235,
+    "y": 8000,
+    "w": 20,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 8049,
+    "w": 81,
+    "h": 21
+   },
+   {
+    "x": 100,
+    "y": 7709,
+    "w": 159,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 8169,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8215,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8254,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8293,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8332,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8372,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8411,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8450,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8489,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8528,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8568,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8607,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8684,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8757,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 117,
+    "y": 8822,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 8902,
+    "w": 154,
+    "h": 15
+   }
+  ]
+ }
+}

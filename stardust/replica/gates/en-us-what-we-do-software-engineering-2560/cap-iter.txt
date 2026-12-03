@@ -1,0 +1,12 @@
+cap-probe  base 1440 → probe 2560 (from stardust/current/DESIGN.json)
+live   https://www.thoughtworks.com/en-us/what-we-do/software-engineering
+  modules  2 sections: capped 1624 ×2 · full-bleed ×0
+  contentMaxWidth 1624px (module) · shellMaxWidth fluid · root #page-9a19d3ad46 > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > main.placeholder-content-height.compensate-header-height--long
+build  http://localhost:8792/en-us-what-we-do-software-engineering-proposed.html
+  modules  2 sections: capped 1624 ×2 · full-bleed ×0
+  contentMaxWidth 1624px (module) · shellMaxWidth fluid · root body.program-page > main.compensate-header-height--long
+rows
+  ✓ content cap: live 1624px = build 1624px (±20, shared module cap)
+  ✓ module 1/2: 1624px = 1624px
+  ✓ module 2/2: 1624px = 1624px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/en-us-what-we-do-software-engineering-2560/cap-iter.json)

@@ -1,0 +1,110 @@
+[live-session] waiting to pace live navigations to www.thoughtworks.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 511 ms
+unit-geometry @ 360px, tol 4px — https://www.thoughtworks.com/ vs http://localhost:8791/index-proposed.html
+unit 1 of stat-card (required) .cmp-service-cards__card=.stat-card: origin 15,1504 329×272 vs served 15,1504 329×272 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 3 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "50% faster order verification" | 16,40 297×24 | 16,40 297×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "with agentic ai, turning specialist " | 16,80 297×96 | 16,80 297×96 | 0 | 0 | 0 | 0 | ✓ |
+| text "read the story" | 16,202 113×20 | 16,202 113×20 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 140,206 13×13 | — | | | | | ✗ missing |
+unit 2 of stat-card (required) .cmp-service-cards__card=.stat-card: origin 15,1808 329×248 vs served 15,1808 329×248 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 3 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "90% cost savings" | 16,40 297×24 | 16,40 297×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "with 80% faster analysis of the lega" | 16,80 297×72 | 16,80 297×72 | 0 | 0 | 0 | 0 | ✓ |
+| text "read the story" | 16,178 113×20 | 16,178 113×20 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 140,182 13×13 | — | | | | | ✗ missing |
+unit 3 of stat-card (required) .cmp-service-cards__card=.stat-card: origin 15,2088 329×272 vs served 15,2088 329×272 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 3 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "429% projected roi" | 16,40 297×24 | 16,40 297×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "over three years and a four-month pa" | 16,80 297×96 | 16,80 297×96 | 0 | 0 | 0 | 0 | ✓ |
+| text "read the story" | 16,202 113×20 | 16,202 113×20 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 140,206 13×13 | — | | | | | ✗ missing |
+unit 1 of media-card (required) .cmp-collection-of-media__card=.media-card: origin 4,4205 353×265 vs served 4,4205 353×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 4 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.image.lazyloaded#1" | 13,0 328×6 | 13,0 328×6 | 0 | 0 | 0 | 0 | ✓ |
+| heading "rebuild core systems" | 13,22 328×26 | 13,22 328×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "modernize core systems and move deli" | 13,65 328×96 | 13,65 328×96 | 0 | 0 | 0 | 0 | ✓ |
+| link "legacy modernization" | 13,179 194×20 | 13,179 193×20 | 0 | 0 | -1 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 195,183 13×13 | — | | | | | ✗ missing |
+unit 2 of media-card (required) .cmp-collection-of-media__card=.media-card: origin 4,4470 353×289 vs served 4,4470 353×289 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 4 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.image.lazyloaded#1" | 13,0 328×6 | 13,0 328×6 | 0 | 0 | 0 | 0 | ✓ |
+| heading "rewire for agents" | 13,22 328×26 | 13,22 328×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "start with a critical workflow or tr" | 13,65 328×120 | 13,65 328×120 | 0 | 0 | 0 | 0 | ✓ |
+| link "enterprise ai" | 13,203 122×20 | 13,203 122×20 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 123,207 13×13 | — | | | | | ✗ missing |
+unit 3 of media-card (required) .cmp-collection-of-media__card=.media-card: origin 4,4758 353×265 vs served 4,4758 353×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 4 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.image.ls-is-cached#1" | 13,0 328×6 | 13,0 328×6 | 0 | 0 | 0 | 0 | ✓ |
+| heading "reimagine for growth" | 13,22 328×26 | 13,22 328×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "when building costs less, ideas you " | 13,65 328×96 | 13,65 328×96 | 0 | 0 | 0 | 0 | ✓ |
+| link "product development" | 13,179 188×20 | 13,179 188×20 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 190,183 13×13 | — | | | | | ✗ missing |
+unit 1 of footer-list (required) .footer__list=.site-footer__list: origin 0,7736 360×505 vs served 0,7736 360×505 → Δx 0 Δy 0 Δw 0 Δh 0; 12 elements: 12 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "company" | 0,0 360×73 | 0,0 360×73 | 0 | 0 | 0 | 0 | ✓ |
+| link "about us" | 16,72 67×20 | 16,72 67×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "what we do" | 16,111 89×20 | 16,111 89×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "partnerships" | 16,150 94×20 | 16,150 94×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "who we work with" | 16,190 137×20 | 16,190 137×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "ai/works™" | 16,229 74×20 | 16,229 74×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "agent/works™" | 16,268 104×20 | 16,268 104×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "ai labs" | 16,307 55×20 | 16,307 55×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "news" | 16,346 43×20 | 16,346 43×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "diversity, equity and inclusion" | 16,386 223×20 | 16,386 223×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "careers" | 16,425 58×20 | 16,425 58×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "contact us" | 16,464 82×20 | 16,464 82×20 | 0 | 0 | 0 | 0 | ✓ |
+| button "company" | — | 0,0 360×73 | | | | | 🟡 extra |
+unit 2 of footer-list (required) .footer__list=.site-footer__list: origin 0,8241 360×73 vs served 0,8241 360×73 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "insights" | 0,0 360×72 | 0,0 360×72 | 0 | 0 | 0 | 0 | ✓ |
+| button "insights" | — | 0,0 360×72 | | | | | 🟡 extra |
+unit 3 of footer-list (required) .footer__list=.site-footer__list: origin 0,8314 360×73 vs served 0,8314 360×73 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "site info" | 0,0 360×72 | 0,0 360×72 | 0 | 0 | 0 | 0 | ✓ |
+| button "site info" | — | 0,0 360×72 | | | | | 🟡 extra |
+unit 1 of logo-tile (advisory) .cmp-image-tile-carousel .cmp-image-tile-item=.logo-rail__track li: origin -116,920 146×58 vs served 16,920 146×58 → Δx +132 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.cmp-image-tile__wrapper__imag" | 0,0 146×58 | 0,0 146×58 | 0 | 0 | 0 | 0 | ✓ |
+| image "latam" | 0,0 146×58 | 0,0 146×58 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of logo-tile (advisory) .cmp-image-tile-carousel .cmp-image-tile-item=.logo-rail__track li: origin 50,920 146×58 vs served 182,920 146×58 → Δx +132 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.cmp-image-tile__wrapper__imag" | 0,0 146×58 | 0,0 146×58 | 0 | 0 | 0 | 0 | ✓ |
+| image "paypal" | 0,0 146×58 | 0,0 146×58 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of logo-tile (advisory) .cmp-image-tile-carousel .cmp-image-tile-item=.logo-rail__track li: origin 216,920 146×58 vs served 348,920 146×58 → Δx +132 Δy 0 Δw 0 Δh 0; 2 elements: 0 within 4px, 0 off, 2 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.cmp-image-tile__wrapper__imag" | 0,0 146×58 | 0,0 146×58 | 0 | 0 | 0 | 0 | ✗ hidden (clipped) |
+| image "porche" | 0,0 146×58 | 0,0 146×58 | 0 | 0 | 0 | 0 | ✗ hidden (clipped) |
+unit 1 of news-slide (advisory) .cmp-content-carousel__slides__list-item=.news-slide: origin 16,2570 320×420 vs served 16,2570 320×420 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 3 within 4px, 1 off, 0 hidden, 2 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.lazyloaded#1" | 0,0 320×213 | 0,0 320×213 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.cmp-image-and-text__containe" | 0,213 320×189 | 0,213 320×189 | 0 | 0 | 0 | 0 | ✓ |
+| text "blog" ≈ "news and stories" (by position) | 18,231 37×27 | 18,231 146×27 | 0 | 0 | +109 | 0 | ✗ |
+| heading "renting the frontier, owning the cor" ≈ "microsoft partner of" (by position) | 18,270 284×48 | 18,270 284×48 | 0 | 0 | 0 | 0 | ✓ |
+| link "read more" | 18,362 104×20 | — | | | | | ✗ missing |
+| box "box:span.cta-arrow#1" | 111,366 13×13 | — | | | | | ✗ missing |
+| link "learn more about our partnerhip" | — | 18,362 273×20 | | | | | 🟡 extra |
+unit 2 of news-slide (advisory) .cmp-content-carousel__slides__list-item=.news-slide: origin 352,2570 320×420 vs served 352,2570 320×420 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 2 within 4px, 4 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.ls-is-cached.lazyloaded#1" | 0,0 320×213 | 0,0 320×213 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| box "box:div.cmp-image-and-text__containe" | 0,213 320×189 | 0,213 320×189 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "report" ≈ "publication" (by position) | 18,231 57×27 | 18,231 93×27 | 0 | 0 | +36 | 0 | ✗ |
+| heading "heading:h2.cmp-image-and-text__conta" | 18,270 284×72 | 18,270 284×48 | 0 | 0 | 0 | -24 | ✗ |
+| link "link:a.ctaDefaultLink.cmp__link-with" | 18,362 108×20 | 18,362 185×20 | 0 | 0 | +77 | 0 | ✗ |
+| text "learn more" ≈ "explore latest editi" (by position) | 18,362 91×20 | 18,362 163×20 | 0 | 0 | +72 | 0 | ✗ |
+| box "box:span.cta-arrow#1" | 115,366 13×13 | — | | | | | ✗ missing |
+Units: 14 compared; elements within 44, off 5, hidden 2, missing 9 → FAIL
+json → stardust/replica/gates/index-360/units-iter1.json

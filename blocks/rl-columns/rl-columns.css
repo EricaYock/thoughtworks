@@ -1,0 +1,87 @@
+/* rl-columns — source .cmp-text-block (research.thoughtworks.com). Measured on the live source:
+   1440 → the 1096 px grid, two 548 px columns, padding 96 50 96 0 | 96 0 96 50, the second with
+   a 1 px rgb(0 0 0 / 24%) left rule; mist band with top and bottom rules; h3 Bitter 32/38.4
+   (mb 20), copy 20/30 360. `dark`: rgb(22 60 77), white, no rules.
+   360 → stacked columns, padding 24 16, h3 22/26.4, copy 18/27. */
+.rl-columns {
+  border-top: 1px solid rgb(0 0 0 / 24%);
+  border-bottom: 1px solid rgb(0 0 0 / 24%);
+  background-color: rgb(237 241 243);
+  color: #000;
+  font-family: var(--font-sans);
+}
+
+.rl-columns.dark {
+  border: 0;
+  background-color: rgb(22 60 77);
+  color: #fff;
+}
+
+.rl-columns .rl-columns-row {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 1fr;
+  padding: 0 16px;
+}
+
+.rl-columns .rl-columns-col {
+  padding: 24px 16px;
+}
+
+.rl-columns h3 {
+  margin: 0 0 20px;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 26.4px;
+}
+
+.rl-columns p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 27px;
+}
+
+.rl-columns a:any-link {
+  color: inherit;
+}
+
+@media (width >= 1200px) {
+  .rl-columns .rl-columns-row {
+    grid-template-columns: 1fr 1fr;
+    max-width: 1096px;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .rl-columns .rl-columns-col {
+    padding: 96px 50px 96px 0;
+  }
+
+  .rl-columns .rl-columns-col + .rl-columns-col {
+    padding: 96px 0 96px 50px;
+    border-left: 1px solid rgb(0 0 0 / 24%);
+  }
+
+  .rl-columns.dark .rl-columns-col + .rl-columns-col {
+    border-left: 0;
+  }
+
+  /* a column without a title keeps the title's line (the source's empty title wrap) */
+  .rl-columns .rl-columns-row:has(h3) .rl-columns-col:not(:has(h3))::before {
+    content: '';
+    display: block;
+    height: 58.4px;
+  }
+
+  .rl-columns h3 {
+    font-size: 32px;
+    line-height: 38.4px;
+  }
+
+  .rl-columns p {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}

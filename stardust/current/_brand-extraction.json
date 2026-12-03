@@ -1,0 +1,1662 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-30T20:24:41Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_crawl-log.json",
+      "stardust/current/_vision-check.json",
+      "stardust/current/pages/*.json (43)",
+      "stardust/current/pages/*.html (43)",
+      "stardust/state.json (read-only: page types)",
+      "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site.min.ACSHASHdccf24651591babd3cf2ef146d0dc526.css",
+      "https://static.thoughtworks.com/fonts/inter/inter-v2.css",
+      "https://static.thoughtworks.com/fonts/bitter/bitter.css",
+      "https://static.thoughtworks.com/fonts/icons/material-symbols-outlined-icons-v1.css"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.49.0",
+    "mode": "prep (replica, descriptive)",
+    "notes": [
+      "Two crawled pages render outside the main AEM chrome: en-us-ai-works (Next.js AI/works microsite, dark teal, own header/footer, rounded corners, 33 CSS custom properties) and en-us-clients-engineering-research (redirects off-site to https://research.thoughtworks.com/, AI Labs design). Their values stay in the census but are not allowed to set palette roles, the signature radius or system components; they are cited where they explain an outlier.",
+      "Radius divergence: the census radius mode is 4px (45) and the area mode 60px, but every listed source for 4px/60px/24px/12px/40px/76px is /en-us/ai/works (and /radar/faq video tiles). Every measured button on the main AEM site has border-radius 0px (census buttons, 41 pages). Signature radius recorded as 0px; the AI/works radii are kept under motifs.borderRadius.occurrences with the attribution.",
+      "Palette capped at 8. Dropped opaque colors (census weight): #151314 (200, near-black h2 text on about-us/clients/careers), #696767 (86, header border/video controls), #333333 (62, Marketo form labels), #e16a7c (52, blockquote borders on articles, Radar quadrant), #71777d (45, Coveo facet borders), #221d1f (32, case-study body text), #3e97a3 (30, Radar quadrant + research.thoughtworks.com), #595959 (26), #cc850a (23, Radar quadrant), #002a36 (8, AI/works), #634f7d (7), #6b9e78 (6), #7b796a (4), #fcf8e3 (3), #bf0000 (15, form error text). Alpha-channel colors (#0000003d, #70707025, #aaaaaa*, #545454*, #ffffff80…) are video-player / overlay chrome and not palette entries.",
+      "#003d4f is kept as accent-1 on area, not frequency: bgArea 30.2M px² (4th largest background) on the AI/works body, the engineering stack band, the blog-article title band and the AI topic hub; it is also the logo wordmark fill (assets/logo.svg .cls-2).",
+      "Hover/pressed colors come from census aggregate.hover and clientlib-site.css (.cmp__link-btn--default:hover #9b293c, :active #f2617a); #9b293c is not in the color census because hover states are not resting colors.",
+      "Inter is served as static faces only (300, 300 italic, 600, 600 italic from static.thoughtworks.com/fonts/inter/inter-v2.css) while the CSS requests weights 360, 630 and 700. Inferred: browsers resolve 360 to the Light (300) face and 630/700 to the SemiBold (600) face; the census reports the requested computed weight.",
+      "Bitter is served at 700 only (5 unicode-range subsets); the 15 pages whose H1 computes to Bitter 400 render the 700 face (no 400 face is declared).",
+      "Favicon: _crawl-log.json#favicon is null and /favicon.ico was unreachable for the crawler, but every rendered head declares link[rel=icon] under /etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/ — captured from there.",
+      "en-us-how-we-work redirects to /en-us (duplicate of the home page) and en-us / index / insights / en-us-insights are locale duplicates (_vision-check.json); counts below include them as crawled.",
+      "Census pages = 42 URLs (research.thoughtworks.com counted under its final URL); page records = 43.",
+      "heroImage rect is null: page records carry natural image size only (media.imgs[].w/h), no layout rect; the winner is the only first-viewport photographic <img> of the home hero (vision check: abstract hero art beside the H1).",
+      "spacing.containerMaxWidth left null: the cap-probe (extensions.breakpoints) has not run yet."
+    ]
+  },
+  "site": {
+    "name": "Thoughtworks",
+    "tagline": "We’re a global technology consultancy delivering extraordinary impact through industry-leading practices, blending design, engineering and AI expertise",
+    "taglineSource": "pages/index.json#og.description",
+    "originUrl": "https://www.thoughtworks.com"
+  },
+  "origins": [
+    {
+      "origin": "https://www.thoughtworks.com",
+      "role": "primary",
+      "pagesCaptured": 42,
+      "contributedSignals": []
+    },
+    {
+      "origin": "https://research.thoughtworks.com",
+      "role": "primary",
+      "pagesCaptured": 1,
+      "contributedSignals": [],
+      "note": "reached by redirect from /en-us/clients/engineering-research (AI Labs); same organisation, different design — excluded from role assignment and system components"
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": "header.cmp-header .cmp-header__logo img#tw-logo",
+    "sourceUrl": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/thoughtworks-logo.svg",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsicWidth": 408.81,
+    "intrinsicHeight": 65.49,
+    "renderedWidth": 136,
+    "renderedHeight": 24,
+    "renderedRectSource": "_computed-styles.json pages[/][1440].logoCandidates[0].rect",
+    "fills": {
+      "#f2617a": "slash mark (.cls-1)",
+      "#003d4f": "wordmark (.cls-2)"
+    },
+    "alt": "Thoughtworks",
+    "synthesized": false,
+    "synthesizedBasis": null,
+    "variantsCaptured": [
+      "header SVG (two-colour, flamingo slash + dark-teal wordmark)"
+    ],
+    "variantsNotCaptured": [
+      "monochrome / reversed-white logo (none found in the AEM chrome)",
+      "AI/works and AI Labs sub-brand marks (other chromes)"
+    ]
+  },
+  "favicon": {
+    "localPath": "stardust/current/assets/favicon.ico",
+    "format": "ico",
+    "sizes": [
+      16,
+      24,
+      32,
+      48,
+      48
+    ],
+    "sourceUrl": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/favicon.ico",
+    "sourceSelector": "head link[rel=\"icon\"].favicon-image",
+    "alternates": [
+      {
+        "localPath": "stardust/current/assets/favicon-32x32.png",
+        "size": "32x32",
+        "sourceUrl": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/favicon32x32.png"
+      },
+      {
+        "localPath": "stardust/current/assets/apple-touch-icon.png",
+        "size": "180x180",
+        "sourceUrl": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/touch-icon-iphone.png",
+        "rel": "apple-touch-icon"
+      }
+    ],
+    "declaredNotCaptured": [
+      "favicon16x16.png",
+      "android-chrome-192x192.png",
+      "android-chrome-512x512.png",
+      "touch-icon-ipad.png (72)",
+      "touch-icon-iphone-retina.png (114)",
+      "touch-icon-ipad-retina.png (144)"
+    ]
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 3415,
+      "bgArea": 709813889,
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ],
+      "sourceSelectors": [
+        "body",
+        "header",
+        "#page-31c0fef04d"
+      ],
+      "sources": [
+        "en-us-engineering",
+        "en-us-clients",
+        "index"
+      ],
+      "cite": "_computed-styles.json aggregate.colors[#ffffff]"
+    },
+    {
+      "role": "text-primary",
+      "value": "#000000",
+      "occurrences": 11403,
+      "bgArea": 10043489,
+      "usedAs": [
+        "text",
+        "border",
+        "background"
+      ],
+      "sourceSelectors": [
+        "#langNavToggleHeader > span",
+        "nav > div > div > ul > li > a",
+        "p"
+      ],
+      "sources": [
+        "en-us-radar",
+        "en-us-engineering",
+        "en-us-what-we-do-software-engineering"
+      ],
+      "cite": "_computed-styles.json aggregate.colors[#000000]"
+    },
+    {
+      "role": "surface",
+      "value": "#edf1f3",
+      "name": "mist",
+      "occurrences": 2370,
+      "bgArea": 203937506,
+      "usedAs": [
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        ".cmp-image-text-50-50 (home hero band, inline style background:#edf1f3)",
+        "#panel-0 > div:nth-of-type(2)",
+        "filter chips (button-background 102)"
+      ],
+      "sources": [
+        "en-us-engineering",
+        "en-us-what-we-do-software-engineering",
+        "en-us-what-we-do-data-modernization"
+      ],
+      "cite": "_computed-styles.json aggregate.colors[#edf1f3]; clientlib-site.css ._main-section--mist{background-color:#edf1f3}"
+    },
+    {
+      "role": "primary",
+      "value": "#bd4257",
+      "name": "Thoughtworks red",
+      "occurrences": 1449,
+      "bgArea": 2713542,
+      "usedAs": [
+        "border",
+        "background",
+        "text"
+      ],
+      "sourceSelectors": [
+        "a.cmp__link-btn--default",
+        ".cta-banner__cta__button",
+        "link underline/arrow spans"
+      ],
+      "sources": [
+        "en-us-insights",
+        "insights",
+        "radar-faq"
+      ],
+      "cite": "_computed-styles.json aggregate.colors[#bd4257]; clientlib-site.css .cmp__link-btn--default{background-color:#bd4257}"
+    },
+    {
+      "role": "secondary",
+      "value": "#163c4d",
+      "name": "navy",
+      "occurrences": 865,
+      "bgArea": 42880859,
+      "usedAs": [
+        "border",
+        "background",
+        "text"
+      ],
+      "sourceSelectors": [
+        "div.cta-banner[style*=\"#163C4D\"] (36 bands)",
+        "#tab-0 (active tab border)",
+        "filter checkbox input"
+      ],
+      "sources": [
+        "en-us-engineering",
+        "en-us-clients",
+        "en-us-what-we-do-software-engineering"
+      ],
+      "cite": "_computed-styles.json aggregate.colors[#163c4d]; pages/*.html inline style background-color:#163C4D on .cta-banner"
+    },
+    {
+      "role": "border",
+      "value": "#d5d9db",
+      "occurrences": 251,
+      "bgArea": 380390,
+      "usedAs": [
+        "border",
+        "background"
+      ],
+      "sourceSelectors": [
+        "contact form fields",
+        "#coveo-engine facets"
+      ],
+      "sources": [
+        "en-us-contact-us",
+        "en-us-clients",
+        "en-us-engineering"
+      ],
+      "cite": "_computed-styles.json aggregate.colors[#d5d9db]"
+    },
+    {
+      "role": "accent-1",
+      "value": "#003d4f",
+      "name": "wave (dark teal)",
+      "occurrences": 35,
+      "bgArea": 30179978,
+      "usedAs": [
+        "background"
+      ],
+      "sourceSelectors": [
+        "body (AI/works)",
+        "engineering stack band",
+        "logo.svg .cls-2 fill"
+      ],
+      "sources": [
+        "en-us-ai-works",
+        "en-us-engineering",
+        "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast"
+      ],
+      "cite": "_computed-styles.json aggregate.colors[#003d4f]; assets/logo.svg"
+    },
+    {
+      "role": "accent-2",
+      "value": "#f2617a",
+      "name": "flamingo",
+      "occurrences": 29,
+      "bgArea": 48,
+      "usedAs": [
+        "text",
+        "background"
+      ],
+      "sourceSelectors": [
+        "home h3 > span (\"AI that works\")",
+        "header > h2 > span (AI/works)",
+        ".cmp__link-btn--default:active",
+        "logo.svg .cls-1 fill"
+      ],
+      "sources": [
+        "index",
+        "en-us-ai-works"
+      ],
+      "cite": "_computed-styles.json aggregate.colors[#f2617a]; clientlib-site.css .cmp__link-btn--default:active{background-color:#f2617a}"
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Inter",
+      "stack": "Inter, \"Noto Sans SC\", sans-serif",
+      "weights": [
+        700,
+        630
+      ],
+      "sizes": [
+        "40px",
+        "32px",
+        "24px",
+        "34px",
+        "28px"
+      ],
+      "lineHeights": [
+        "48px (1.2)",
+        "38.4px (1.2)",
+        "28.8px (1.2)",
+        "40.8px (1.2)",
+        "33.6px (1.2)"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "h2 (40/700, 36 pages)",
+        "h3 (32/700, 12 pages; 32/630, 4 pages)",
+        "h4 (24/700, 8 pages)",
+        "h2 eyebrow-size 18px/630 (40 pages)"
+      ],
+      "headingCount": 1068,
+      "cite": "_computed-styles.json aggregate.type.families[Inter].headings=1068; pages[*][1440].headings"
+    },
+    "displayFamily": {
+      "name": "Bitter",
+      "stack": "Bitter, \"Noto Serif SC\", serif",
+      "role": "page-title serif: the H1 on 31 of 42 census pages, plus some section H2s and pull quotes",
+      "weights": [
+        700,
+        400
+      ],
+      "sizes": [
+        "56px",
+        "48px",
+        "40px"
+      ],
+      "lineHeights": [
+        "67.2px (1.2)",
+        "57.6px (1.2)",
+        "48px (1.2)"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "h1 Bitter 56px/700 (11 pages)",
+        "h1 Bitter 48px/700 (home, en-us, how-we-work)",
+        "h1 Bitter 40px/400 (15 pages)",
+        "h2 Bitter 40px/700 (14 pages)"
+      ],
+      "headingCount": 161,
+      "cite": "_computed-styles.json aggregate.type.families[Bitter].headings=161; pages[*][1440].headings"
+    },
+    "bodyFamily": {
+      "name": "Inter",
+      "stack": "Inter, \"Noto Sans SC\", sans-serif",
+      "weights": [
+        360,
+        400
+      ],
+      "sizes": [
+        "18px",
+        "16px",
+        "24px"
+      ],
+      "lineHeights": [
+        "27px (1.5)",
+        "19.2px (1.2, list items)",
+        "36px (1.5, lead)",
+        "32px (1.78, article body)"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "p 18px/360/27px (38 pages)",
+        "li 16px/400/19.2px (32 pages)",
+        "p 18px/400/32px (16 pages, articles)",
+        "p 24px/400/36px (8 pages, lead)"
+      ],
+      "cite": "_computed-styles.json pages[*][1440].text; clientlib-site.css .text-typography p{font-size:1rem;font-weight:360;line-height:1.5}"
+    },
+    "monoFamily": null,
+    "levels": {
+      "h1": {
+        "fontFamily": "Bitter",
+        "fontSize": "56px",
+        "fontWeight": 700,
+        "lineHeight": "67.2px"
+      },
+      "h2": {
+        "fontFamily": "Inter",
+        "fontSize": "40px",
+        "fontWeight": 700,
+        "lineHeight": "48px"
+      },
+      "h3": {
+        "fontFamily": "Inter",
+        "fontSize": "32px",
+        "fontWeight": 630,
+        "lineHeight": "38.4px"
+      },
+      "h4": {
+        "fontFamily": "Inter",
+        "fontSize": "24px",
+        "fontWeight": 700,
+        "lineHeight": "28.8px"
+      },
+      "h6": {
+        "fontFamily": "Inter",
+        "fontSize": "24px",
+        "fontWeight": 360,
+        "lineHeight": "36px"
+      },
+      "cite": "_computed-styles.json aggregate.type.levels (weighted score)"
+    },
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "sizesPx": [
+        56,
+        40,
+        32,
+        24
+      ],
+      "ratios": [
+        1.4,
+        1.25,
+        1.333
+      ],
+      "matchedScale": null,
+      "note": "additional heading sizes 48, 34, 28 and 22px also in use (aggregate.type.sizes)"
+    },
+    "loadStrategy": "swap",
+    "loadStrategyNote": "Inter and Bitter @font-face use font-display:swap; FontAwesome uses fallback. Fonts load via @import from clientlib-site.css → static.thoughtworks.com/fonts/*.css",
+    "files": [
+      {
+        "url": "https://static.thoughtworks.com/fonts/inter/Inter-Light.woff2?v=3.19",
+        "family": "Inter",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/Inter-Light.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Inter'; font-style: normal; font-weight: 300; font-display: swap; src: url(\"Inter-Light.woff2?v=3.19\") format(\"woff2\"), url(\"Inter-Light.woff?v=3.19\") format(\"woff\"); }",
+        "sourceCss": "https://static.thoughtworks.com/fonts/inter/inter-v2.css",
+        "licensingFlag": "open",
+        "licenseNote": "Inter — SIL OFL 1.1 (Google Fonts / rsms); self-hosted v3.19 on static.thoughtworks.com"
+      },
+      {
+        "url": "https://static.thoughtworks.com/fonts/inter/Inter-LightItalic.woff2?v=3.19",
+        "family": "Inter",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/Inter-LightItalic.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Inter'; font-style: italic; font-weight: 300; font-display: swap; src: url(\"Inter-LightItalic.woff2?v=3.19\") format(\"woff2\"), url(\"Inter-LightItalic.woff?v=3.19\") format(\"woff\"); }",
+        "sourceCss": "https://static.thoughtworks.com/fonts/inter/inter-v2.css",
+        "licensingFlag": "open",
+        "licenseNote": "Inter — SIL OFL 1.1 (Google Fonts / rsms); self-hosted v3.19 on static.thoughtworks.com"
+      },
+      {
+        "url": "https://static.thoughtworks.com/fonts/inter/Inter-SemiBold.woff2?v=3.19",
+        "family": "Inter",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/Inter-SemiBold.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(\"Inter-SemiBold.woff2?v=3.19\") format(\"woff2\"), url(\"Inter-SemiBold.woff?v=3.19\") format(\"woff\"); }",
+        "sourceCss": "https://static.thoughtworks.com/fonts/inter/inter-v2.css",
+        "licensingFlag": "open",
+        "licenseNote": "Inter — SIL OFL 1.1 (Google Fonts / rsms); self-hosted v3.19 on static.thoughtworks.com"
+      },
+      {
+        "url": "https://static.thoughtworks.com/fonts/inter/Inter-SemiBoldItalic.woff2?v=3.19",
+        "family": "Inter",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/Inter-SemiBoldItalic.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Inter'; font-style: italic; font-weight: 600; font-display: swap; src: url(\"Inter-SemiBoldItalic.woff2?v=3.19\") format(\"woff2\"), url(\"Inter-SemiBoldItalic.woff?v=3.19\") format(\"woff\"); }",
+        "sourceCss": "https://static.thoughtworks.com/fonts/inter/inter-v2.css",
+        "licensingFlag": "open",
+        "licenseNote": "Inter — SIL OFL 1.1 (Google Fonts / rsms); self-hosted v3.19 on static.thoughtworks.com"
+      },
+      {
+        "url": "https://static.thoughtworks.com/fonts/bitter/raxhHiqOu8IVPmnRc6SY1KXhnF_Y8RHYOLjOW3pzveS5Bw.woff",
+        "family": "Bitter",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "localPath": "stardust/current/assets/fonts/bitter-700-latin.woff",
+        "sourceCssRule": "/* latin */ @font-face { font-family: 'Bitter'; font-style: normal; font-weight: 700; font-display: swap; src: url(\"raxhHiqOu8IVPmnRc6SY1KXhnF_Y8RHYOLjOW3pzveS5Bw.woff\") format('woff'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "sourceCss": "https://static.thoughtworks.com/fonts/bitter/bitter.css",
+        "licensingFlag": "open",
+        "licenseNote": "Bitter — SIL OFL 1.1 (Google Fonts file hash)"
+      },
+      {
+        "url": "https://static.thoughtworks.com/fonts/bitter/raxhHiqOu8IVPmnRc6SY1KXhnF_Y8RHYOLbOW3pzveS5B3Nd.woff",
+        "family": "Bitter",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF",
+        "localPath": "stardust/current/assets/fonts/bitter-700-latin-ext.woff",
+        "sourceCssRule": "/* latin-ext */ @font-face { font-family: 'Bitter'; font-style: normal; font-weight: 700; font-display: swap; src: url(\"raxhHiqOu8IVPmnRc6SY1KXhnF_Y8RHYOLbOW3pzveS5B3Nd.woff\") format('woff'); unicode-range: U+0100-024F, …; }",
+        "sourceCss": "https://static.thoughtworks.com/fonts/bitter/bitter.css",
+        "licensingFlag": "open",
+        "licenseNote": "Bitter — SIL OFL 1.1"
+      },
+      {
+        "url": "https://static.thoughtworks.com/fonts/icons/tw-icons.woff2",
+        "family": "Material Symbols Outlined",
+        "weight": "100 700",
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/tw-icons.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Material Symbols Outlined'; font-style: normal; font-weight: 100 700; src: url(\"tw-icons.woff2\") format('woff2'); }",
+        "sourceCss": "https://static.thoughtworks.com/fonts/icons/material-symbols-outlined-icons-v1.css",
+        "licensingFlag": "open",
+        "licenseNote": "Material Symbols — Apache 2.0 (Google Fonts); 1.4 KB site subset"
+      },
+      {
+        "url": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/fonts/fontawesome-webfont.woff?v=3.1.0",
+        "family": "FontAwesome",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/fontawesome-webfont.woff",
+        "sourceCssRule": "@font-face{font-display:fallback;font-family:FontAwesome;font-style:normal;font-weight:400;src:url(…/fontawesome-webfont.eot);src:…,url(…/fontawesome-webfont.woff?v=3.1.0) format(\"woff\"),…}",
+        "sourceCss": "clientlib-site.min.css",
+        "licensingFlag": "private",
+        "licenseNote": "Font Awesome 3.1.0 is distributed under SIL OFL, but it is not on the known-open list (Google Fonts / Adobe free / fontsource) — verify before redeploying"
+      }
+    ],
+    "filesNotCaptured": [
+      "Bitter 700 cyrillic, cyrillic-ext, vietnamese subsets (declared in bitter.css; not needed for en-us copy)",
+      "Inter *.woff fallbacks (woff2 captured)",
+      "shareaholic-icons, WistiaPlayerInter* (third-party widget fonts)",
+      "AI/works microsite fonts (Next.js /ai/works/_next/static/css/*)"
+    ]
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "scale": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48,
+      60,
+      64
+    ],
+    "sectionPadding": "64px (4rem, .cta-banner) ",
+    "headerPaddingInline": "60px (header padding 0 60px at 1440)",
+    "containerMaxWidth": null,
+    "gridGap": null,
+    "cite": "clientlib-site.css padding/margin/gap value frequency (24px 376, 16px 354, 32px 288, 20px 215, 8px 208, 12px 200, 60px 183, 4px 141, 40px 135, 48px 54, 64px 32); _computed-styles.json pages[*][1440].surfaces header padding",
+    "layoutGrid": "AEM responsive grid (aem-Grid--12, content sections on aem-Grid--large--10); most frequent declared max-width 1800px (14 rules) — not measured"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "0px",
+      "secondary": null,
+      "pill": "50%",
+      "primarySources": [
+        "every measured button on 41 AEM pages (pages[*][1440].buttons borderRadius 0px)",
+        "cards/tiles (no non-zero radius sourced outside AI/works)"
+      ],
+      "occurrences": {
+        "4px": 45,
+        "60px": 20,
+        "24px": 17,
+        "12px": 10,
+        "40px": 10,
+        "50%": 6,
+        "76px": 3,
+        "28px": 1,
+        "32px": 1,
+        "48px": 1
+      },
+      "occurrencesAttribution": "all non-zero radii except 50% are sourced from /en-us/ai/works (AI/works microsite) or /radar/faq video tiles; 50% from /en-us/engineering",
+      "cite": "_computed-styles.json aggregate.motifs.radius"
+    },
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.16) 0px 0px 8px 2px",
+        "count": 176,
+        "uses": "partner / client logo tiles (#partners li > div)",
+        "source": "/en-us/clients/automotive"
+      },
+      {
+        "value": "rgba(34, 29, 31, 0.12) 0px 5px 24px 0px",
+        "count": 112,
+        "uses": "link cards (home #industry stat cards)",
+        "source": "/"
+      },
+      {
+        "value": "rgba(34, 29, 31, 0.12) 0px 5px 56px 0px",
+        "count": 76,
+        "uses": "client-story cards (#clientstories li > a > div)",
+        "source": "/en-us/clients/automotive"
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(106deg, rgb(255, 255, 255) 40%, rgba(0, 0, 0, 0) 66%)",
+        "uses": "white-to-clear scrim over hero photography (reinvent, data-modernization)",
+        "count": 4
+      },
+      {
+        "value": "linear-gradient(89.98deg, rgba(0,0,0,.2), rgba(37,146,178,.2) 50.678%, rgba(0,0,0,.2) 99.916%), linear-gradient(90deg, rgb(0,61,79), rgb(0,61,79))",
+        "uses": "AI/works microsite body ground",
+        "count": 4
+      },
+      {
+        "value": "linear-gradient(90deg, #fff 0, #fff 40%, #edf1f3 0, #edf1f3)",
+        "uses": "article split band (white/mist hard stop)",
+        "count": 1
+      }
+    ],
+    "patterns": [
+      {
+        "name": "hero-with-image",
+        "evidence": "home: 50/50 image-and-text band on #edf1f3 (.cmp-image-text-50-50), Bitter H1 + Inter lead + red button; industry pages: split title/intro over a wide hero image"
+      },
+      {
+        "name": "dark-image-hero",
+        "evidence": "case studies (porsche, sf-express): full-width dark photo, white Bitter H1"
+      },
+      {
+        "name": "social-proof-logos",
+        "evidence": "client logo tile strip under home hero (Bosch, Foxtel, LATAM, PayPal, Porsche…); \"Our trusted partners\" partner strip on 11 pages"
+      },
+      {
+        "name": "stat-row",
+        "evidence": "home \"Results we’ve achieved…\" three stat cards (50% / 90% / 429%) with red \"Read the story\" links"
+      },
+      {
+        "name": "card-grid",
+        "evidence": "client-story grids (industry pages), insight cards, filterable Coveo grids with left filter rail (clients, engineering, service pages)"
+      },
+      {
+        "name": "carousel",
+        "evidence": "\"What's new?\" / \"Featured content\" carousels with arrow controls (5–7 pages)"
+      },
+      {
+        "name": "tabs-left-rail",
+        "evidence": "\"How can we help you?\" tabbed services (8 service pages), industry tabs on clients, careers"
+      },
+      {
+        "name": "cta-band",
+        "evidence": "navy #163C4D .cta-banner.regular above the footer on 36 pages"
+      },
+      {
+        "name": "parallax-cta-band",
+        "evidence": ".cta-banner.large: photo background (CTA_Platform_banner_*.jpg) scaled 1.5 with a white text card translated in on scroll (AI/works promo, 9 pages)"
+      },
+      {
+        "name": "link-with-chevron",
+        "evidence": "text CTAs end in a Material Symbols chevron_right ligature (53 uses, 17 pages)"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "4-column footer: Company / Insights / Site info / Connect with us"
+      },
+      {
+        "name": "nav-mega",
+        "evidence": "two-row fixed header: logo + locale/search/Ask Tai row, then primary nav row"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#bd4257",
+        "color": "#ffffff",
+        "borderRadius": "0px",
+        "padding": "20px 32px",
+        "fontFamily": "Inter",
+        "fontSize": "20px",
+        "fontWeight": 630,
+        "lineHeight": "1.2",
+        "border": "0",
+        "shadow": "none",
+        "hover": {
+          "background": "#9b293c"
+        },
+        "active": {
+          "background": "#f2617a"
+        },
+        "hoverDelta": "darken to #9b293c",
+        "pages": 31,
+        "count": 76,
+        "labels": [
+          "Join Afterworks",
+          "Subscribe now",
+          "Read this client story",
+          "Find out more"
+        ],
+        "cite": "_computed-styles.json pages[*][1440].buttons; aggregate.hover[0]; clientlib-site.css .cmp__link-btn--default"
+      },
+      "primaryBordered": {
+        "background": "#bd4257",
+        "color": "#ffffff",
+        "borderRadius": "0px",
+        "padding": "20px 16px",
+        "border": "2px solid #bd4257",
+        "fontSize": "20px",
+        "fontWeight": 630,
+        "hover": {
+          "background": "#9b293c",
+          "borderColor": "#9b293c"
+        },
+        "pages": 15,
+        "labels": [
+          "See our capabilities",
+          "Search jobs",
+          "How can we help you?",
+          "Our industry expertise"
+        ]
+      },
+      "secondary": {
+        "background": "#ffffff",
+        "color": "#000000",
+        "borderRadius": "0px",
+        "padding": "20px 16px",
+        "border": "2px solid #bd4257",
+        "fontSize": "20px",
+        "fontWeight": 630,
+        "hover": {
+          "background": "#bd4257",
+          "color": "#ffffff"
+        },
+        "pages": 9,
+        "labels": [
+          "Our services",
+          "AI Labs"
+        ],
+        "cite": "aggregate.hover[2] (18)"
+      },
+      "textLink": {
+        "color": "#000000",
+        "decoration": "none",
+        "trailingIcon": "Material Symbols chevron_right",
+        "hover": {
+          "color": "#9b293c"
+        },
+        "labels": [
+          "Read the story",
+          "Learn more",
+          "Explore careers",
+          "View client work"
+        ],
+        "cite": "aggregate.hover[4]; .cta-banner__cta__button.black"
+      },
+      "filterChip": {
+        "background": "#edf1f3",
+        "color": "#163c4d",
+        "borderRadius": "0px",
+        "padding": "0 20px",
+        "fontSize": "16px",
+        "fontWeight": 700,
+        "hover": {
+          "borderColor": "#163c4d"
+        },
+        "selected": {
+          "background": "#163c4d",
+          "color": "#ffffff"
+        },
+        "labels": [
+          "Industry",
+          "Topic",
+          "A-C",
+          "D-F"
+        ],
+        "cite": "pages[*][1440].buttons (10 pages); aggregate.hover[3],[6]"
+      }
+    },
+    "dualCTAPattern": "primary-then-secondary-outlined (industry heroes: \"How can we help you?\" red + \"Our services\" white with red border)",
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": "0px",
+      "padding": null,
+      "shadow": "rgba(34, 29, 31, 0.12) 0px 5px 24px 0px",
+      "border": "none",
+      "variants": [
+        "story card shadow 0 5px 56px",
+        "logo tile shadow 0 0 8px 2px rgba(0,0,0,.16)",
+        "mist (#edf1f3) stat cards"
+      ]
+    },
+    "inputs": {
+      "borderRadius": null,
+      "padding": null,
+      "border": "1px solid #d5d9db (contact form, Coveo facets)",
+      "labelColor": "#333333 (Marketo #LblFirstName)",
+      "errorColor": "#bf0000",
+      "focusRing": null,
+      "note": "forms are Marketo forms2 embeds (info.thoughtworks.com) — radius/padding not measured"
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 42,
+      "headingSequence": [],
+      "ctaLabels": [
+        "What we do",
+        "How we work",
+        "Who we work with",
+        "Insights",
+        "Engineering",
+        "Careers",
+        "About",
+        "Contact",
+        "Search",
+        "Ask Tai",
+        "Worldwide | English"
+      ],
+      "exampleSlug": "index",
+      "exampleSelector": "header.cmp-header.sticky-header",
+      "examplePages": [
+        "en-us-about-us",
+        "en-us-alumni",
+        "en-us-careers",
+        "en-us-clients-automotive",
+        "en-us-clients-cleantech-energy-utilities",
+        "en-us-clients-engineering-research"
+      ],
+      "absentOn": [
+        "en-us-ai-works"
+      ],
+      "style": {
+        "background": "#ffffff",
+        "color": "#000000",
+        "height": "120px fixed (shrinks to 96px: .cmp-header.shrink-header)",
+        "paddingInline": "60px",
+        "logo": "136×24 SVG",
+        "navFont": "Inter 16px"
+      },
+      "exampleBlock": "<header class=\"cmp-header sticky-header\"><div class=\"cmp-header__logo-section\"><a class=\"cmp-header__logo\" href=\"https://www.thoughtworks.com/\"><img id=\"tw-logo\" src=\"/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/thoughtworks-logo.svg\" alt=\"Thoughtworks\"></a></div><div class=\"cmp-header__icon\"><a id=\"cmp-header__icon__button--open\" role=\"button\">Menu<span class=\"hamburger-menu-icon\"></span></a></div><div class=\"cmp-header__language-section\">…language list…</div> … primary nav, search (Coveo), Ask Tai …</header>",
+      "exampleBlockNote": "excerpt; full block at pages/index.html <header> (119 568 chars raw)",
+      "cite": "pages/*.html header.cmp-header (42/43); _computed-styles.json pages[*][1440].surfaces[header] (38 pages h120 fixed white)"
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 42,
+      "headingSequence": [
+        "Company",
+        "Insights",
+        "Site info",
+        "Connect with us"
+      ],
+      "ctaLabels": [
+        "About us",
+        "What we do",
+        "Partnerships",
+        "Who we work with",
+        "AI/works™",
+        "Agent/works™",
+        "AI Labs",
+        "News",
+        "Diversity, Equity and Inclusion",
+        "Careers",
+        "Contact us",
+        "Preference center",
+        "Articles",
+        "Blogs",
+        "Books",
+        "Podcasts",
+        "Privacy policy and cookie settings",
+        "Accessibility statement",
+        "Modern slavery statement",
+        "Code of conduct",
+        "Integrity helpline",
+        "Sustainable procurement policy",
+        "Speak up policy",
+        "Anti-bribery and anti-corruption policy",
+        "Fraud advisory note",
+        "Security and trust"
+      ],
+      "legal": "© 2026 Thoughtworks, Inc.",
+      "exampleSlug": "index",
+      "exampleSelector": "footer.footer__container",
+      "examplePages": [
+        "en-us-about-us",
+        "en-us-alumni",
+        "en-us-careers",
+        "en-us-clients-automotive",
+        "en-us-clients-cleantech-energy-utilities",
+        "en-us-clients-engineering-research"
+      ],
+      "absentOn": [
+        "en-us-ai-works"
+      ],
+      "style": {
+        "background": "transparent on #ffffff",
+        "height": "635px at 1440",
+        "padding": "16px 0 24px",
+        "headings": "h2 Inter"
+      },
+      "cite": "pages/*.html footer.footer__container (42/43); html-slice footer --text"
+    },
+    {
+      "name": "navy-cta-band",
+      "kind": "cta-band",
+      "occurrences": 36,
+      "headingSequence": [
+        "Bring us a problem. Let's work out what solving it is worth.",
+        "Let's talk about your next project",
+        "How can we help you achieve faster growth?"
+      ],
+      "ctaLabels": [
+        "Get in touch (24)",
+        "Contact us (2)",
+        "Sign up (2)",
+        "Go to archive (2)",
+        "Explore careers",
+        "Join Afterworks",
+        "Search jobs"
+      ],
+      "exampleSlug": "index",
+      "exampleSelector": "div.ctabanner > div.cta-banner.regular[style*=\"background-color: #163C4D\"]",
+      "examplePages": [
+        "index",
+        "en-us-about-us",
+        "en-us-clients-automotive",
+        "en-us-what-we-do-enterprise-ai",
+        "insights-articles-building-what-matters-with-marty-cagan",
+        "radar-faq"
+      ],
+      "absentOn": [
+        "en-us-ai-works",
+        "en-us-clients-engineering-research",
+        "en-us-contact-us",
+        "en-us-engineering",
+        "en-us-perspectives",
+        "en-us-reinvent",
+        "profiles-service-line-leads-joe-murray"
+      ],
+      "style": {
+        "background": "#163c4d (inline, all 36 instances)",
+        "titleColor": "#ffffff",
+        "titleColumns": "7 of 10 (aem-GridColumn--large--7)",
+        "ctaColumns": "3 of 10",
+        "padding": "4rem 0",
+        "button": ".cmp__link-btn--default red #bd4257, 20px 32px, square"
+      },
+      "variantNote": "perspectives uses a magenta band instead (vision check); some bands carry a link-type CTA (cta-type-link 18) rather than the red button (cta-type-button 3) in the measured sample",
+      "exampleBlock": "<div class=\"aem-Grid cta-banner lazyload regular\" style=\"background-color: #163C4D\"> <div class=\"aem-Grid aem-Grid--large--10 cta-banner-text-container aem-responsive-grid\" style=\"background-color: transparent\"> <h2 class=\"cta-banner__title aem-GridColumn aem-GridColumn--large--7 \" style=\"color: #ffffff\">Bring us a problem. Let's work out what solving it is worth.</h2> <div class=\"cta-banner__cta aem-GridColumn aem-GridColumn--large--3 cta-type-button\"> <a class=\"cta-banner__cta__button ce-module-tracking cmp__link-btn--default\" href=\"https://www.thoughtworks.com/contact-us\" role=\"link\" style=\"color: \"> <span class=\"cta-banner__cta__text\">Get in touch</span> </a>",
+      "exampleBlockOffset": 398769,
+      "cite": "pages/*.html inline style background-color:#163C4D on .cta-banner (36 pages); clientlib-site.css .cta-banner{padding:4rem 0}"
+    },
+    {
+      "name": "back-navigation",
+      "kind": "breadcrumb",
+      "occurrences": 30,
+      "headingSequence": [],
+      "ctaLabels": [
+        "Back {parent section}"
+      ],
+      "exampleSlug": "en-us-clients-automotive",
+      "exampleSelector": ".back-navigation",
+      "examplePages": [
+        "en-us-clients-automotive",
+        "en-us-what-we-do-enterprise-ai",
+        "en-us-clients-porsche",
+        "insights-articles-building-what-matters-with-marty-cagan",
+        "radar-faq",
+        "profiles-service-line-leads-joe-murray"
+      ],
+      "variants": {
+        "no-sub-nav": 25,
+        "with sub-nav (event/radar pages)": 5
+      },
+      "exampleBlock": "<div class=\"back-navigation aem-Grid aem-responsive-grid no-sub-nav\"> … Who we work with … Back …</div>",
+      "cite": "pages/*.html class=\"back-navigation\" (30 pages)"
+    },
+    {
+      "name": "ai-works-promo",
+      "kind": "cross-promo",
+      "occurrences": 9,
+      "headingSequence": [
+        "AI/works™. The breakthrough in how we deliver."
+      ],
+      "ctaLabels": [
+        "Learn more"
+      ],
+      "exampleSlug": "en-us-what-we-do-software-engineering",
+      "exampleSelector": "div.ctabanner > div.cta-banner.large",
+      "examplePages": [
+        "en-us-clients",
+        "en-us-what-we-do-customer-experience",
+        "en-us-what-we-do-legacy-modernization",
+        "en-us-what-we-do-managed-services",
+        "en-us-what-we-do-product-development",
+        "en-us-what-we-do-software-engineering",
+        "en-us-what-we-do-technology-advisory-services",
+        "en-us-what-we-do",
+        "insights-topic-machine-learning-and-ai"
+      ],
+      "style": {
+        "background": "photo (CTA_Platform_banner_*.jpg) over #163c4d, scaled 1.5 parallax",
+        "card": "white text card, black H2 + description, black text link with chevron_right"
+      },
+      "cite": "pages/*.json headings; pages/en-us-what-we-do-software-engineering.html .cta-banner.large"
+    },
+    {
+      "name": "partner-logo-strip",
+      "kind": "other",
+      "occurrences": 11,
+      "headingSequence": [
+        "Our trusted partners"
+      ],
+      "ctaLabels": [
+        "See all our partners"
+      ],
+      "exampleSlug": "en-us-about-us",
+      "exampleSelector": "#partners",
+      "examplePages": [
+        "en-us-about-us",
+        "en-us-clients-cleantech-energy-utilities",
+        "en-us-clients-financial-services",
+        "en-us-clients-media-publishing",
+        "en-us-clients-not-for-profit",
+        "en-us-clients-public-sector",
+        "en-us-clients-retail-ecommerce",
+        "en-us-clients-travel-transport",
+        "en-us-what-we-do-enterprise-ai",
+        "en-us-what-we-do-legacy-modernization",
+        "en-us-what-we-do-product-development"
+      ],
+      "style": {
+        "tileShadow": "rgba(0,0,0,0.16) 0 0 8px 2px"
+      },
+      "cite": "pages/*.json headings; aggregate.motifs.shadows[0]"
+    },
+    {
+      "name": "services-tabs",
+      "kind": "other",
+      "occurrences": 8,
+      "headingSequence": [
+        "How can we help you?"
+      ],
+      "ctaLabels": [],
+      "exampleSlug": "en-us-what-we-do-enterprise-ai",
+      "exampleSelector": "h2:contains(\"How can we help you?\") + tabs",
+      "examplePages": [
+        "en-us-what-we-do-customer-experience",
+        "en-us-what-we-do-data-modernization",
+        "en-us-what-we-do-enterprise-ai",
+        "en-us-what-we-do-legacy-modernization",
+        "en-us-what-we-do-managed-services",
+        "en-us-what-we-do-product-development",
+        "en-us-what-we-do-software-engineering",
+        "en-us-what-we-do-technology-advisory-services"
+      ],
+      "cite": "pages/*.json headings (service template)"
+    },
+    {
+      "name": "bg-CTA_Platform_banner_4 stock",
+      "kind": "background-motif",
+      "occurrences": 5,
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/parallax/what-we-do/CTA_Platform_banner_4%20stock.jpg",
+      "examplePages": [
+        "en-us-clients",
+        "en-us-what-we-do-customer-experience",
+        "en-us-what-we-do-legacy-modernization",
+        "en-us-what-we-do",
+        "insights-topic-machine-learning-and-ai"
+      ],
+      "exampleBlock": {
+        "domPath": ".ctabanner > div.cta-banner.large > div.background-image-wrapper",
+        "backgroundSize": "cover (.cta-banner background-size:cover; wrapper transform scale(1.5))",
+        "boundingClientRect": null
+      }
+    },
+    {
+      "name": "bg-hp_cta_banner_large_careers (2)",
+      "kind": "background-motif",
+      "occurrences": 3,
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/cta-banner/homepage/hp_cta_banner_large_careers%20(2).jpg",
+      "examplePages": [
+        "en-us-how-we-work",
+        "en-us",
+        "index"
+      ],
+      "exampleBlock": {
+        "domPath": ".ctabanner > div.cta-banner.large > div.background-image-wrapper",
+        "backgroundSize": "cover (.cta-banner background-size:cover; wrapper transform scale(1.5))",
+        "boundingClientRect": null
+      }
+    },
+    {
+      "name": "bg-CTA_Platform_banner_1",
+      "kind": "background-motif",
+      "occurrences": 2,
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/parallax/what-we-do/CTA_Platform_banner_1.jpg",
+      "examplePages": [
+        "en-us-what-we-do-data-modernization",
+        "en-us-what-we-do-enterprise-ai"
+      ],
+      "exampleBlock": {
+        "domPath": ".ctabanner > div.cta-banner.large > div.background-image-wrapper",
+        "backgroundSize": "cover (.cta-banner background-size:cover; wrapper transform scale(1.5))",
+        "boundingClientRect": null
+      }
+    },
+    {
+      "name": "bg-CTA_Platform_banner_3",
+      "kind": "background-motif",
+      "occurrences": 3,
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/parallax/what-we-do/CTA_Platform_banner_3.jpg",
+      "examplePages": [
+        "en-us-what-we-do-managed-services",
+        "en-us-what-we-do-product-development",
+        "en-us-what-we-do-software-engineering"
+      ],
+      "exampleBlock": {
+        "domPath": ".ctabanner > div.cta-banner.large > div.background-image-wrapper",
+        "backgroundSize": "cover (.cta-banner background-size:cover; wrapper transform scale(1.5))",
+        "boundingClientRect": null
+      }
+    }
+  ],
+  "iconFont": {
+    "family": "Material Symbols Outlined",
+    "localPath": "stardust/current/assets/fonts/tw-icons.woff2",
+    "sourceCss": "@font-face { font-family: 'Material Symbols Outlined'; font-style: normal; font-weight: 100 700; src: url(\"tw-icons.woff2\") format('woff2'); } .material-symbols-outlined { font-size: 24px; line-height: 1; -webkit-font-feature-settings: 'liga'; }",
+    "mechanism": "ligature (text content names the glyph)",
+    "glyphCount": 1,
+    "glyphs": [
+      {
+        "class": "material-symbols-outlined",
+        "ligature": "chevron_right",
+        "codepoint": null,
+        "name": "chevron-right",
+        "uses": 53,
+        "pages": 17
+      }
+    ],
+    "additional": [
+      {
+        "family": "FontAwesome",
+        "version": "3.1.0",
+        "localPath": "stardust/current/assets/fonts/fontawesome-webfont.woff",
+        "glyphs": [
+          {
+            "class": "hamburger-menu-icon",
+            "pseudo": "::after",
+            "codepoint": "\\F0C9",
+            "name": "bars (mobile menu)",
+            "uses": 80
+          }
+        ]
+      },
+      {
+        "family": "shareaholic-icons",
+        "localPath": null,
+        "thirdParty": true,
+        "glyphs": [
+          "copy_link U+F176",
+          "email_this U+F16C",
+          "facebook U+F169",
+          "linkedin U+F14D",
+          "mastodon U+F149",
+          "twitter U+F112",
+          "whatsapp U+F10A"
+        ],
+        "note": "Shareaholic share-bar widget (20 uses) — third-party, not captured"
+      }
+    ],
+    "cite": "_computed-styles.json aggregate.iconFont; pages/*.html span.material-symbols-outlined text"
+  },
+  "voice": {
+    "heroHeadline": "Change the economics of how your business runs and grows",
+    "heroSubcopy": "Thoughtworks is a global technology consultancy that helps enterprises find where technology will pay off, then build it. We modernize core systems, redesign workflows around AI agents and launch new products. We bring decades of engineering, our own AI platforms and the freedom to use yours.",
+    "heroEyebrow": "AI that works (h3, flamingo span)",
+    "heroImage": {
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/50-50-homepage/hp_50-50_card_hero_desktop.jpg",
+      "mobileUrl": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/50-50-homepage/hp_50-50_card_hero_mobile.jpg",
+      "alt": "",
+      "source": "img",
+      "domPath": "main .cmp-image-text-50-50 .image-and-text-5050__image-container__wrapper-desktop > img.desktop-image",
+      "localPath": null,
+      "naturalSize": {
+        "width": 1707,
+        "height": 1173
+      },
+      "rect": null
+    },
+    "heroMedium": {
+      "kind": "canvas",
+      "mechanism": "canvas image effect (driver script not identified)",
+      "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/50-50-homepage/hp_50-50_card_hero_desktop.jpg",
+      "domPath": "main .image-and-text-5050__image-container__wrapper-desktop .play-pause-container[data-autoplay=\"true\"] > canvas",
+      "loader": null,
+      "rect": null,
+      "controls": "pause/play buttons (pause-icon.svg / play-icon.svg)",
+      "observedState": "the play-pause-container carried class \"hide\" in the rendered DOM; the static <img> is what the screenshot shows",
+      "note": "23 <canvas> elements on the home page; play/pause controls imply an autoplaying animated treatment of the hero art — verify motion on the live page before prototyping"
+    },
+    "primaryCTALabel": "Bring us your challenge",
+    "ctaSamples": [
+      "Bring us your challenge",
+      "View client work",
+      "Read the story",
+      "Get in touch"
+    ],
+    "navItems": [
+      "What we do",
+      "How we work",
+      "Who we work with",
+      "Insights",
+      "Engineering",
+      "Careers",
+      "About",
+      "Contact",
+      "Search",
+      "Ask Tai"
+    ],
+    "footerHeadings": [
+      "Company",
+      "Insights",
+      "Site info",
+      "Connect with us"
+    ],
+    "firstParagraph": "Thoughtworks is a global technology consultancy that helps enterprises find where technology will pay off, then build it. We modernize core systems, redesign workflows around AI agents and launch new products. We bring decades of engineering, our own AI platforms and the freedom to use yours.",
+    "representativeLinks": [
+      "View client work",
+      "Read the story",
+      "Explore technology services",
+      "Legacy modernization",
+      "Enterprise AI",
+      "Product development",
+      "Explore our technology partners"
+    ],
+    "tone": {
+      "guess": "bold-direct",
+      "evidence": "imperative, outcome-framed headlines (\"Change the economics…\", \"Rebuild core systems\", \"Rewire for agents\", \"Bring us a problem. Let's work out what solving it is worth.\"), second-person address, quantified proof (\"50% faster\", \"90% cost savings\", \"429% projected ROI\"), sentence-case headings (1% uppercase)",
+      "provenance": "inferred"
+    },
+    "cite": "pages/index.json headings, body[0], ctas; _vision-check.json[index]"
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "Contact us",
+        "total": 45,
+        "pageCount": 41,
+        "pages": [
+          "en-us-about-us",
+          "en-us-alumni",
+          "en-us-careers",
+          "en-us-clients-automotive",
+          "en-us-clients-cleantech-energy-utilities",
+          "en-us-clients-financial-services",
+          "en-us-clients-media-publishing",
+          "en-us-clients-not-for-profit",
+          "en-us-clients-porsche",
+          "en-us-clients-public-sector",
+          "en-us-clients-retail-ecommerce",
+          "en-us-clients-sf-express",
+          "en-us-clients-travel-transport",
+          "en-us-clients",
+          "en-us-contact-us",
+          "en-us-engineering",
+          "en-us-how-we-work",
+          "en-us-insights",
+          "en-us-paradigmshift",
+          "en-us-perspectives",
+          "en-us-radar",
+          "en-us-reinvent",
+          "en-us-what-we-do-customer-experience",
+          "en-us-what-we-do-data-modernization",
+          "en-us-what-we-do-enterprise-ai",
+          "en-us-what-we-do-legacy-modernization",
+          "en-us-what-we-do-managed-services",
+          "en-us-what-we-do-product-development",
+          "en-us-what-we-do-software-defined-vehicles",
+          "en-us-what-we-do-software-engineering",
+          "en-us-what-we-do-technology-advisory-services",
+          "en-us-what-we-do",
+          "en-us",
+          "index",
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "insights-topic-machine-learning-and-ai",
+          "insights",
+          "profiles-service-line-leads-joe-murray",
+          "radar-faq"
+        ]
+      },
+      {
+        "label": "Contact",
+        "total": 42,
+        "pageCount": 42,
+        "pages": [
+          "en-us-about-us",
+          "en-us-alumni",
+          "en-us-careers",
+          "en-us-clients-automotive",
+          "en-us-clients-cleantech-energy-utilities",
+          "en-us-clients-engineering-research",
+          "en-us-clients-financial-services",
+          "en-us-clients-media-publishing",
+          "en-us-clients-not-for-profit",
+          "en-us-clients-porsche",
+          "en-us-clients-public-sector",
+          "en-us-clients-retail-ecommerce",
+          "en-us-clients-sf-express",
+          "en-us-clients-travel-transport",
+          "en-us-clients",
+          "en-us-contact-us",
+          "en-us-engineering",
+          "en-us-how-we-work",
+          "en-us-insights",
+          "en-us-paradigmshift",
+          "en-us-perspectives",
+          "en-us-radar",
+          "en-us-reinvent",
+          "en-us-what-we-do-customer-experience",
+          "en-us-what-we-do-data-modernization",
+          "en-us-what-we-do-enterprise-ai",
+          "en-us-what-we-do-legacy-modernization",
+          "en-us-what-we-do-managed-services",
+          "en-us-what-we-do-product-development",
+          "en-us-what-we-do-software-defined-vehicles",
+          "en-us-what-we-do-software-engineering",
+          "en-us-what-we-do-technology-advisory-services",
+          "en-us-what-we-do",
+          "en-us",
+          "index",
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "insights-topic-machine-learning-and-ai",
+          "insights",
+          "profiles-service-line-leads-joe-murray",
+          "radar-faq"
+        ]
+      },
+      {
+        "label": "Get in touch",
+        "total": 26,
+        "pageCount": 26,
+        "pages": [
+          "en-us-clients-automotive",
+          "en-us-clients-cleantech-energy-utilities",
+          "en-us-clients-financial-services",
+          "en-us-clients-media-publishing",
+          "en-us-clients-not-for-profit",
+          "en-us-clients-porsche",
+          "en-us-clients-public-sector",
+          "en-us-clients-retail-ecommerce",
+          "en-us-clients-sf-express",
+          "en-us-clients-travel-transport",
+          "en-us-clients",
+          "en-us-how-we-work",
+          "en-us-insights",
+          "en-us-what-we-do-customer-experience",
+          "en-us-what-we-do-data-modernization",
+          "en-us-what-we-do-enterprise-ai",
+          "en-us-what-we-do-legacy-modernization",
+          "en-us-what-we-do-managed-services",
+          "en-us-what-we-do-product-development",
+          "en-us-what-we-do-software-defined-vehicles",
+          "en-us-what-we-do-software-engineering",
+          "en-us-what-we-do-technology-advisory-services",
+          "en-us-what-we-do",
+          "en-us",
+          "index",
+          "insights"
+        ]
+      },
+      {
+        "label": "Subscribe",
+        "total": 5,
+        "pageCount": 3,
+        "pages": [
+          "en-us-perspectives",
+          "en-us-radar",
+          "radar-faq"
+        ]
+      },
+      {
+        "label": "View more",
+        "total": 4,
+        "pageCount": 4,
+        "pages": [
+          "en-us-ai-works",
+          "en-us-clients-automotive",
+          "en-us-clients-financial-services",
+          "en-us-perspectives"
+        ]
+      },
+      {
+        "label": "Learn more",
+        "total": 4,
+        "pageCount": 4,
+        "pages": [
+          "en-us-clients-automotive",
+          "en-us-engineering",
+          "en-us-what-we-do-legacy-modernization",
+          "en-us-what-we-do-software-engineering"
+        ]
+      },
+      {
+        "label": "Submit",
+        "total": 3,
+        "pageCount": 3,
+        "pages": [
+          "en-us-ai-works",
+          "en-us-contact-us",
+          "en-us-reinvent"
+        ]
+      },
+      {
+        "label": "Read more",
+        "total": 2,
+        "pageCount": 2,
+        "pages": [
+          "en-us-clients-engineering-research",
+          "en-us-what-we-do-software-defined-vehicles"
+        ]
+      }
+    ],
+    "headingFrequency": [
+      {
+        "text": "Company",
+        "total": 41,
+        "pageCount": 41,
+        "level": 2
+      },
+      {
+        "text": "Insights",
+        "total": 41,
+        "pageCount": 41,
+        "level": 2
+      },
+      {
+        "text": "Site info",
+        "total": 41,
+        "pageCount": 41,
+        "level": 2
+      },
+      {
+        "text": "Connect with us",
+        "total": 41,
+        "pageCount": 41,
+        "level": 2
+      },
+      {
+        "text": "Our trusted partners",
+        "total": 11,
+        "pageCount": 11,
+        "level": 2
+      },
+      {
+        "text": "Latest insights",
+        "total": 9,
+        "pageCount": 9,
+        "level": 2
+      },
+      {
+        "text": "AI/works™. The breakthrough in how we deliver.",
+        "total": 9,
+        "pageCount": 9,
+        "level": 2
+      },
+      {
+        "text": "Explore our client stories",
+        "total": 9,
+        "pageCount": 9,
+        "level": 2
+      },
+      {
+        "text": "How can we help you?",
+        "total": 9,
+        "pageCount": 8,
+        "level": 2
+      },
+      {
+        "text": "Featured content",
+        "total": 7,
+        "pageCount": 7,
+        "level": 2
+      },
+      {
+        "text": "Awards and news",
+        "total": 6,
+        "pageCount": 6,
+        "level": 2
+      },
+      {
+        "text": "Recommended insights",
+        "total": 5,
+        "pageCount": 5,
+        "level": 2
+      },
+      {
+        "text": "What's new?",
+        "total": 5,
+        "pageCount": 5,
+        "level": 2
+      },
+      {
+        "text": "Our partnerships",
+        "total": 5,
+        "pageCount": 5,
+        "level": 2
+      },
+      {
+        "text": "AI that works",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3
+      },
+      {
+        "text": "Let's talk about your next project",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Our clients include",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Change the economics of how your business runs and grows",
+        "total": 3,
+        "pageCount": 3,
+        "level": 1
+      },
+      {
+        "text": "Results we’ve achieved for banks, airlines,",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "manufacturers and more",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Microsoft partner of the year finalist",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Thoughtworks connects the value to the build",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Three ways to change the business equation",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Rebuild core systems",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Rewire for agents",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Reimagine for growth",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Decades of engineering IP and a whole new way of delivering",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Built around your stack",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Together let’s be extraordinary",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      },
+      {
+        "text": "Bring us a problem. Let's work out what solving it is worth.",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      }
+    ],
+    "toneMetrics": {
+      "headingsTotal": 644,
+      "headingsUppercasePercent": 1,
+      "distinctHeadings": 358,
+      "distinctCtaLabels": 709
+    }
+  },
+  "crossPromo": {
+    "detected": true,
+    "anchorHeading": "Company",
+    "cluster": [
+      {
+        "text": "Company",
+        "total": 41,
+        "pageCount": 41,
+        "overlap": 41
+      },
+      {
+        "text": "Insights",
+        "total": 41,
+        "pageCount": 41,
+        "overlap": 41
+      },
+      {
+        "text": "Site info",
+        "total": 41,
+        "pageCount": 41,
+        "overlap": 41
+      },
+      {
+        "text": "Connect with us",
+        "total": 41,
+        "pageCount": 41,
+        "overlap": 41
+      }
+    ],
+    "pages": "all pages except en-us-ai-works and en-us-clients-engineering-research",
+    "pageCount": 41,
+    "totalPages": 43,
+    "note": "The mechanical detector resolves to the site footer’s four column headings — the same block as systemComponents[site-footer]. The content cross-promo blocks are the navy CTA band (36 pages) and the AI/works promo (9 pages), recorded under systemComponents."
+  },
+  "register": "brand",
+  "registerEvidence": "marketing hero with value-proposition copy and a contact CTA above the fold, client-logo social proof, case-study stats, no authentication; listings use Coveo filters but remain content marketing"
+}

@@ -1,0 +1,133 @@
+{
+  "stat-card": {
+    "origin": ".cmp-service-cards__card",
+    "build": ".stat-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index",
+      "insights"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "media-card": {
+    "origin": ".cmp-collection-of-media__card",
+    "build": ".media-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "footer-list": {
+    "origin": ".footer__list",
+    "build": ".site-footer__list, .site-footer-list",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "logo-tile": {
+    "origin": ".cmp-image-tile-carousel .cmp-image-tile-item",
+    "build": ".logo-rail__track li, .logo-rail-track li",
+    "n": 3,
+    "required": false,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "news-slide": {
+    "origin": ".cmp-content-carousel__slides__list-item",
+    "build": ".news-slide",
+    "n": 1,
+    "required": false,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "story-card": {
+    "origin": ".cmp-related-client-stories__card",
+    "build": ".story-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "en-us-clients-retail-ecommerce",
+      "en-us-clients-automotive",
+      "en-us-clients-cleantech-energy-utilities",
+      "en-us-clients-media-publishing",
+      "en-us-clients-not-for-profit",
+      "en-us-clients-travel-transport"
+    ]
+  },
+  "content-card": {
+    "origin": ".cmp-content-cards .cmp-content-card",
+    "build": ".content-card",
+    "n": 1,
+    "required": true,
+    "pages": [
+      "en-us-clients-retail-ecommerce",
+      "en-us-clients-automotive",
+      "en-us-clients-cleantech-energy-utilities",
+      "en-us-clients-financial-services",
+      "en-us-clients-media-publishing",
+      "en-us-clients-not-for-profit",
+      "en-us-clients-public-sector",
+      "en-us-clients-travel-transport",
+      "en-us-what-we-do-software-defined-vehicles",
+      "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+      "en-us-about-us"
+    ]
+  },
+  "outcome-card": {
+    "origin": ".cmp-outcome-cards-container__card",
+    "build": ".outcome-card",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "en-us-clients-retail-ecommerce"
+    ]
+  },
+  "partner-tile": {
+    "origin": ".default-image-tiles .cmp-image-tile-item",
+    "build": ".image-tiles__grid li, .image-tiles-grid li",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "en-us-clients-retail-ecommerce",
+      "en-us-clients-automotive",
+      "en-us-clients-cleantech-energy-utilities",
+      "en-us-clients-financial-services",
+      "en-us-clients-media-publishing",
+      "en-us-clients-not-for-profit",
+      "en-us-clients-public-sector",
+      "en-us-clients-travel-transport",
+      "en-us-what-we-do-software-defined-vehicles"
+    ]
+  },
+  "topic-link": {
+    "origin": ".cmp-tagList__tab-panel.active .cmp-tagList__tags-list__item",
+    "build": ".topic-index__panel.is-active .topic-index__item, .topic-index-panel.is-active li",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "insights",
+      "en-us-insights",
+      "insights-topic-machine-learning-and-ai"
+    ]
+  }
+}

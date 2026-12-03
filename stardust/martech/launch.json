@@ -1,0 +1,3555 @@
+{
+ "url": "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/launch-05a268c45e15.min.js",
+ "pages": 7,
+ "build": "buildInfo:{minified:!0,buildDate:\"2026-11-24T11:24:10Z\",turbineBuildDate:\"2026-06-04T21:23:22Z\",turbineVersion:\"29.1.0\"}",
+ "orgId": "683449005F23A4AE0A495FF7@AdobeOrg",
+ "extensions": [
+  "Core",
+  "Adobe Analytics",
+  "Demandbase",
+  "Common Analytics Plugins",
+  "Google Global Site Tag (gtag)",
+  "Adobe Client Data Layer",
+  "LinkedIn Insight Tag",
+  "Data Layer Manager",
+  "Experience Cloud ID Service",
+  "OneTrust Consent Management for Cookies",
+  "Adobe Target v2"
+ ],
+ "webSdk": null,
+ "target": {
+  "atjs": "adobe-target-v2",
+  "renderRules": [],
+  "prehiding": false
+ },
+ "dataElements": [
+  {
+   "name": "search: matchingResults",
+   "type": "datalayerComputedState",
+   "source": "search.num_results",
+   "selectors": []
+  },
+  {
+   "name": "form: keyword",
+   "type": "datalayerComputedState",
+   "source": "formDetails.keyword",
+   "selectors": []
+  },
+  {
+   "name": "lookingGlassDetails: prevalence",
+   "type": "datalayerComputedState",
+   "source": "lookingGlassDetails.prevalence",
+   "selectors": []
+  },
+  {
+   "name": "Demandbase var1",
+   "type": "demandbasedataelement1",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "socialMedia: actionType",
+   "type": "datalayerComputedState",
+   "source": "socialMedia.actionType",
+   "selectors": []
+  },
+  {
+   "name": "content: persona",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.persona",
+   "selectors": []
+  },
+  {
+   "name": "error404",
+   "type": "datalayerComputedState",
+   "source": "page.errorDetails.error404",
+   "selectors": []
+  },
+  {
+   "name": "Demandbase var2",
+   "type": "demandbasedataelement2",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "video: duration",
+   "type": "datalayerComputedState",
+   "source": "videoDetails.videoDuration",
+   "selectors": []
+  },
+  {
+   "name": "link action",
+   "type": "datalayerComputedState",
+   "source": "eventAction",
+   "selectors": []
+  },
+  {
+   "name": "Ashby jobId",
+   "type": "queryStringParameter",
+   "source": "ashby_jid",
+   "selectors": []
+  },
+  {
+   "name": "GH jobId",
+   "type": "queryStringParameter",
+   "source": "gh_jid",
+   "selectors": []
+  },
+  {
+   "name": "PDFDownloadFormIDs",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "GH source",
+   "type": "queryStringParameter",
+   "source": "gh_src",
+   "selectors": []
+  },
+  {
+   "name": "search: resultName",
+   "type": "datalayerComputedState",
+   "source": "search.resultName",
+   "selectors": []
+  },
+  {
+   "name": "content: title",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.title",
+   "selectors": []
+  },
+  {
+   "name": "DFM : fluencyLevel",
+   "type": "datalayerComputedState",
+   "source": "dfmDetails.fluencyLevel",
+   "selectors": []
+  },
+  {
+   "name": "search: filterCity",
+   "type": "datalayerComputedState",
+   "source": "search.filterCity",
+   "selectors": []
+  },
+  {
+   "name": "blipPublishedDate",
+   "type": "datalayerComputedState",
+   "source": "blipDetail.blipPublishedDate",
+   "selectors": []
+  },
+  {
+   "name": "external campaign: utm_term",
+   "type": "queryStringParameter",
+   "source": "utm_term",
+   "selectors": []
+  },
+  {
+   "name": "siteError",
+   "type": "context_aware_data_element",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "radar: blipTopic",
+   "type": "datalayerComputedState",
+   "source": "radarDetails.blipTopic",
+   "selectors": []
+  },
+  {
+   "name": "external campaign: utm_campaign",
+   "type": "queryStringParameter",
+   "source": "utm_campaign",
+   "selectors": []
+  },
+  {
+   "name": "pageTemplateType",
+   "type": "datalayerComputedState",
+   "source": "page.category.pageTemplateType",
+   "selectors": []
+  },
+  {
+   "name": "external campaign: utm_content",
+   "type": "queryStringParameter",
+   "source": "utm_content",
+   "selectors": []
+  },
+  {
+   "name": "search: term",
+   "type": "datalayerComputedState",
+   "source": "search.term",
+   "selectors": []
+  },
+  {
+   "name": "country",
+   "type": "datalayerComputedState",
+   "source": "page.pageInfo.country",
+   "selectors": []
+  },
+  {
+   "name": "form: contactUsTeam",
+   "type": "datalayerComputedState",
+   "source": "formDetails.formTeamField",
+   "selectors": []
+  },
+  {
+   "name": "form: contactUsLocation",
+   "type": "datalayerComputedState",
+   "source": "formDetails.formLocationField",
+   "selectors": []
+  },
+  {
+   "name": "external campaign: utm_source",
+   "type": "queryStringParameter",
+   "source": "utm_source",
+   "selectors": []
+  },
+  {
+   "name": "link: eventAction",
+   "type": "datalayerComputedState",
+   "source": "content.eventAction",
+   "selectors": []
+  },
+  {
+   "name": "interactionType",
+   "type": "datalayerComputedState",
+   "source": "content.interactionType",
+   "selectors": []
+  },
+  {
+   "name": "search: filterRole",
+   "type": "datalayerComputedState",
+   "source": "search.filterRole",
+   "selectors": []
+  },
+  {
+   "name": "content: primaryTopic",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.primaryTopic",
+   "selectors": []
+  },
+  {
+   "name": "DFM : stepNumber",
+   "type": "datalayerComputedState",
+   "source": "dfmDetails.stepNumber",
+   "selectors": []
+  },
+  {
+   "name": "blipRing",
+   "type": "datalayerComputedState",
+   "source": "blipDetail.blipRing",
+   "selectors": []
+  },
+  {
+   "name": "search: resultType",
+   "type": "datalayerComputedState",
+   "source": "search.resultType",
+   "selectors": []
+  },
+  {
+   "name": "sitesection3",
+   "type": "datalayerComputedState",
+   "source": "page.category.sitesection3",
+   "selectors": []
+  },
+  {
+   "name": "radar: quadrant",
+   "type": "datalayerComputedState",
+   "source": "radarDetails.quadrant",
+   "selectors": []
+  },
+  {
+   "name": "content: journeyStage",
+   "type": "datalayerComputedState",
+   "source": "content.journeyStage",
+   "selectors": []
+  },
+  {
+   "name": "form: formErrorFields",
+   "type": "datalayerComputedState",
+   "source": "formDetails.formErrorFields",
+   "selectors": []
+  },
+  {
+   "name": "search: type",
+   "type": "datalayerComputedState",
+   "source": "search.type",
+   "selectors": []
+  },
+  {
+   "name": "search: filterCountry",
+   "type": "datalayerComputedState",
+   "source": "search.filterCountry",
+   "selectors": []
+  },
+  {
+   "name": "content: publishDate",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.publishDate",
+   "selectors": []
+  },
+  {
+   "name": "errorCode",
+   "type": "datalayerComputedState",
+   "source": "page.errorDetails.errorCode",
+   "selectors": []
+  },
+  {
+   "name": "Demandbase API load status",
+   "type": "javascriptVariable",
+   "source": "demandbaseAPILoaded",
+   "selectors": []
+  },
+  {
+   "name": "link: eventDestination",
+   "type": "datalayerComputedState",
+   "source": "content.eventDestination",
+   "selectors": []
+  },
+  {
+   "name": "lookingGlassDetails: volume",
+   "type": "datalayerComputedState",
+   "source": "lookingGlassDetails.volume",
+   "selectors": []
+  },
+  {
+   "name": "officeDetails: region",
+   "type": "datalayerComputedState",
+   "source": "officeDetails.locationRegion",
+   "selectors": []
+  },
+  {
+   "name": "search: filterName",
+   "type": "datalayerComputedState",
+   "source": "search.filterName",
+   "selectors": []
+  },
+  {
+   "name": "lookingGlassDetails: trendName",
+   "type": "datalayerComputedState",
+   "source": "lookingGlassDetails.trendName",
+   "selectors": []
+  },
+  {
+   "name": "Ashby source",
+   "type": "queryStringParameter",
+   "source": "ashby_src",
+   "selectors": []
+  },
+  {
+   "name": "search: otherResults",
+   "type": "datalayerComputedState",
+   "source": "search.resultNumOther",
+   "selectors": []
+  },
+  {
+   "name": "video: name",
+   "type": "datalayerComputedState",
+   "source": "videoDetails.videoName",
+   "selectors": []
+  },
+  {
+   "name": "server",
+   "type": "datalayerComputedState",
+   "source": "page.pageInfo.server",
+   "selectors": []
+  },
+  {
+   "name": "video: type",
+   "type": "datalayerComputedState",
+   "source": "videoDetails.videoType",
+   "selectors": []
+  },
+  {
+   "name": "DFM : stepName",
+   "type": "datalayerComputedState",
+   "source": "dfmDetails.stepName",
+   "selectors": []
+  },
+  {
+   "name": "DFM : Report",
+   "type": "datalayerComputedState",
+   "source": "dfmDetails.dfmReport",
+   "selectors": []
+  },
+  {
+   "name": "link destination",
+   "type": "datalayerComputedState",
+   "source": "eventDestination",
+   "selectors": []
+  },
+  {
+   "name": "content: industry",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.industry",
+   "selectors": []
+  },
+  {
+   "name": "link append",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "sitesection1",
+   "type": "datalayerComputedState",
+   "source": "page.category.sitesection1",
+   "selectors": []
+  },
+  {
+   "name": "UTM_parameters",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "form: type",
+   "type": "datalayerComputedState",
+   "source": "formDetails.formType",
+   "selectors": []
+  },
+  {
+   "name": "search: totalResults",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "link label",
+   "type": "datalayerComputedState",
+   "source": "eventLabel",
+   "selectors": []
+  },
+  {
+   "name": "blipUpdatedDate",
+   "type": "datalayerComputedState",
+   "source": "blipDetail.blipUpdatedDate",
+   "selectors": []
+  },
+  {
+   "name": "lookingGlassDetails: strategicResponse",
+   "type": "datalayerComputedState",
+   "source": "lookingGlassDetails.strategicResponse",
+   "selectors": []
+  },
+  {
+   "name": "radar: contentDate",
+   "type": "datalayerComputedState",
+   "source": "radarDetails.contentDate",
+   "selectors": []
+  },
+  {
+   "name": "isChina dataLayer",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ECID",
+   "type": "ecid",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "content: secondaryTopic",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.secondaryTopic",
+   "selectors": []
+  },
+  {
+   "name": "radar: interactionType",
+   "type": "datalayerComputedState",
+   "source": "radarDetails.interactionType",
+   "selectors": []
+  },
+  {
+   "name": "pageServiceLine",
+   "type": "datalayerComputedState",
+   "source": "page.category.serviceLine",
+   "selectors": []
+  },
+  {
+   "name": "search: resultLink",
+   "type": "datalayerComputedState",
+   "source": "search.resultLink",
+   "selectors": []
+  },
+  {
+   "name": "search:term global",
+   "type": "datalayerComputedState",
+   "source": "search.searchText",
+   "selectors": []
+  },
+  {
+   "name": "sitesection2",
+   "type": "datalayerComputedState",
+   "source": "page.category.sitesection2",
+   "selectors": []
+  },
+  {
+   "name": "pageName",
+   "type": "datalayerComputedState",
+   "source": "page.pageInfo.pageName",
+   "selectors": []
+  },
+  {
+   "name": "search: filterValue",
+   "type": "datalayerComputedState",
+   "source": "search.filterValue",
+   "selectors": []
+  },
+  {
+   "name": "errorName",
+   "type": "datalayerComputedState",
+   "source": "page.errorDetails.errorName",
+   "selectors": []
+  },
+  {
+   "name": "link: eventCategory",
+   "type": "datalayerComputedState",
+   "source": "content.eventCategory",
+   "selectors": []
+  },
+  {
+   "name": "pageSubServiceLine",
+   "type": "datalayerComputedState",
+   "source": "page.category.subServiceLine",
+   "selectors": []
+  },
+  {
+   "name": "socialMedia: platformName",
+   "type": "datalayerComputedState",
+   "source": "socialMedia.platformName",
+   "selectors": []
+  },
+  {
+   "name": "search: numOfResults",
+   "type": "datalayerComputedState",
+   "source": "search.numOfResults",
+   "selectors": []
+  },
+  {
+   "name": "blipName",
+   "type": "datalayerComputedState",
+   "source": "blipDetail.blipName",
+   "selectors": []
+  },
+  {
+   "name": "pageURL",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "radar: ring",
+   "type": "datalayerComputedState",
+   "source": "radarDetails.ring",
+   "selectors": []
+  },
+  {
+   "name": "officeDetails: type",
+   "type": "datalayerComputedState",
+   "source": "officeDetails.locationType",
+   "selectors": []
+  },
+  {
+   "name": "Referrer",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "lookingGlassDetails: lensName",
+   "type": "datalayerComputedState",
+   "source": "lookingGlassDetails.lensName",
+   "selectors": []
+  },
+  {
+   "name": "language",
+   "type": "datalayerComputedState",
+   "source": "page.pageInfo.language",
+   "selectors": []
+  },
+  {
+   "name": "content: contentFreshness",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.contentFreshness",
+   "selectors": []
+  },
+  {
+   "name": "blipQuadrant",
+   "type": "datalayerComputedState",
+   "source": "blipDetail.blipQuadrant",
+   "selectors": []
+  },
+  {
+   "name": "content: authorName",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.authorName",
+   "selectors": []
+  },
+  {
+   "name": "radar: parentBlipTopic",
+   "type": "datalayerComputedState",
+   "source": "radarDetails.parentBlipTopic",
+   "selectors": []
+  },
+  {
+   "name": "link destination rule",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "lookingGlassDetails: interactionType",
+   "type": "datalayerComputedState",
+   "source": "lookingGlassDetails.interactionType",
+   "selectors": []
+  },
+  {
+   "name": "UTM channel_id",
+   "type": "queryStringParameter",
+   "source": "channel_id",
+   "selectors": []
+  },
+  {
+   "name": "search: resultPosition",
+   "type": "datalayerComputedState",
+   "source": "search.resultPosition",
+   "selectors": []
+  },
+  {
+   "name": "search: nullSearch",
+   "type": "datalayerComputedState",
+   "source": "search.nullResult",
+   "selectors": []
+  },
+  {
+   "name": "link category",
+   "type": "datalayerComputedState",
+   "source": "eventCategory",
+   "selectors": []
+  },
+  {
+   "name": "link: eventLabel",
+   "type": "datalayerComputedState",
+   "source": "content.eventLabel",
+   "selectors": []
+  },
+  {
+   "name": "content: region",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.region",
+   "selectors": []
+  },
+  {
+   "name": "content: contentType",
+   "type": "datalayerComputedState",
+   "source": "contentDetails.contentType",
+   "selectors": []
+  },
+  {
+   "name": "pagePath",
+   "type": "javascriptVariable",
+   "source": "window.location.pathname",
+   "selectors": []
+  },
+  {
+   "name": "external campaign: utm_medium",
+   "type": "queryStringParameter",
+   "source": "utm_medium",
+   "selectors": []
+  },
+  {
+   "name": "OneTrust",
+   "type": "javascriptVariable",
+   "source": "OptanonActiveGroups",
+   "selectors": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "RL03e1ad3666d94324a8d8fe3ecb583a9f",
+   "name": "Third Party|Custom Code|Facebook lead code|Career Access form fill",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC6f6a5e3f130e4efca82511fc7fafbdf7-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL042c35a7cf604a67b2aa74376a1d5cec",
+   "name": "Third Party|Custom Code|Vatic AI Video 60s pixel",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "video 60 seconds"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCecadb3794f9c4cac9af79dd6303c1f99-source.min.js"
+   ],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL063bba9b804f4328999b1b2a441bf050",
+   "name": "Third Party|Custom Code| Vatic AI Google Adwords | All Pdfs View",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "link click"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC7cf168cb67ca464aadbf7cacab7f5864-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0811fa84153f4399a0ef534b08579317",
+   "name": "Rule: Third Party|Custom Code|Google Adwords Conversion DE - Submit a Contact Us Form Test 3",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC3888bef9525c497b901d6593208c72fc-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0aade6d6d12e4a49b0c9395a6cef8258",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Event Sign Up",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "targetingcookiesactive",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCd4fcbf25dab640f79e6effee290bc88b-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0ae98763f4054f78bb257b72a54c0376",
+   "name": "Third Party|Custom Code| Vatic AI PDF download form submit pixel",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC210d82d937c7400c9a4d2384f02739f9-source.min.js"
+   ],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0b3730b6fd6940e6ab41182961336e39",
+   "name": "Third Party| Custom Code| Facebook Jobs Submit Application - Thailand",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCd54f572e8c864b0faa59449640a2bf3a-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0e294d316e994f69a51f9d0d3de881e1",
+   "name": "Third Party|Custom Code|Google Adwords Conversion PT - Submit Lead Form - Ebooks",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC2be240855d214e5b8a2daca11383f3dc-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0eb5c743a6cc4179a9168fcf3015d359",
+   "name": "AA|ACDL|Animation Interaction",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "animation interaction"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0ff0219fba814126b68b8f0d3f0d94e1",
+   "name": "Third Party|Custom Code|DW - GAds - Xconf Singapore Clicks _update",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [
+    "#aboutxconf > div > div > div.cmp-image-and-text__container__text > div.cta.aem-GridColumn.aem-GridColumn--medium--3 > a > span"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCf5953494018d412a9b0307320205aa2e-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "www.eventbrite.sg"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL104d31dfa0dc46ecb0b0fcb737ea2999",
+   "name": "Third Party | Custom Code | Matomo Reverse Ads Base Code",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL14dbc04c2e1e4532b82f24c44ed6fb77",
+   "name": "Third Party|Custom Code|Google Adwords Conversion PT - Event Sign Up",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "targetingcookiesactive",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC80c2aa17be6149268faf46ab9a79fed8-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL166b50207f764c9baec083be3598f452",
+   "name": "Third Party| Custom Code| Hey Sid | LinkedIn Base Pixel Code",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL19d04619cd6047d6b1135c9b14d70469",
+   "name": "AA|ACDL|Social Media Interactions",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "social media click"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1a5cae63fcd744f5ad369215f778082c",
+   "name": "Third Party|Custom Code|Linkedin|Radar PDF Download ",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC13e9d17f9ae24b35af7e60bfd01fc2f3-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1b0f9acaa9e048ea83b7d734cb87e6fd",
+   "name": "Google adwords conversion linker_test - nivedini",
+   "events": [
+    "pageBottom",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "targetingcookiesactive",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1b42be3eb8354654a63a640c5d748c9e",
+   "name": "AA|ACDL|Search Results",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "search results"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1b8de079323040b0a53f159112bdd327",
+   "name": "AA|ACDL|Office Location",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "office location view"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2006daa1ab29402ba00f66f2340dcc32",
+   "name": "Third Party|Custom Code|Zoom Info|",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2213759ca6bc47f4a2cc339ab789986e",
+   "name": "Third Party|Custom Code|Google Adwords Conversion PT - Subscribe - Access Thoughtworks",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCae72cfd80d6a41dd88fa697f145d0f45-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL22eaf44cca7148adb37343ab8607e166",
+   "name": "Rule: Third Party|Custom Code|Google Adwords Conversion ZH - Submit a Contact Us Form",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC0a7f359d4248498a9260abb95bc20cd4-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL269a53404d594af5966450c8e58af5d2",
+   "name": "Rule: Third Party|Custom Code|Google Adwords Conversion ES - Submit a Contact Us Form",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC6228d8009a6d4c458d3809f6c9d0dc82-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2b2d664ade764fb8bba461c3e44adf6d",
+   "name": "AA|ACDL|Radar Interactions",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "radar interaction"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2bfff557f02340b998c20a194f7449d5",
+   "name": "Third Party|Custom Code|Linkedin|Xandr|Twitter|FormFills(except jobs/access)",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC418faf437b7d4bd692018691f8660452-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCebc9aca778084cd9a4b7e1d3683ec684-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC9479650594284ad8beb15a25c05138ef-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "secure.adnxs.com",
+    "static.ads-twitter.com",
+    "analytics.twitter.com",
+    "t.co"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2ec377ad43b8455c9ac73b3ac6596157",
+   "name": "Third Party|Custom Code| Vatic AI Google Ads Conversion DV 360  Jul 25 - subscribe podcast",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "link click"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCd00c3df312ea49258b31ab1a78dba40a-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC6e05f5bdecdb4082920b9500e71e1016-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3449dcc7e8164c78af2deac5344f3fc9",
+   "name": "AA|ACDL|Form Submit",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCc782e7c4c50d4cf29ab7d0c2708b72de-source.min.js"
+   ],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3477721f9c10421aa27bcf4bc2bcfcfa",
+   "name": "Third Party|Custom Code|Facebook|DW - FB - Contact ",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "customCode",
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCd8bafb0e56234d4681ab0914cb0a9b71-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL34789b6683e34072987b6c9dcf38f542",
+   "name": "Third Party| Custom Code| Google Jobs Submit Application",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC115fde89a6c94ef89e51bb790a2579e0-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3678590f51674dd6839e62527e91cc36",
+   "name": "AA|ACDL|DFM Step",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "dfm step"
+   ],
+   "conditions": [
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL391d5d9f362242338537f693e991b186",
+   "name": "Rule: Third Party|Custom Code|Google Adwords Conversion India - XConf India 2024 Form",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC37f66e11494d43e095bd8ae072820fd9-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL39bdef4d2b004390941d3a3bed453677",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Subscribe - Access Thoughtworks",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC58720e64e5ab43baa22682131afdcff8-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3a190c4240b74a8abcb7f24fb9cfcef9",
+   "name": "Third Party|Custom Code|Facebook|DW - FB - Subscribe",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC95f1dbbb17e74874b4ea6fd3a96115b4-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3b64701f89754e7399a1e2572f17b2be",
+   "name": "Third Party|Custom Code|Facebook lead code|Career form submit",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCc01d1a908a6d4fa2b2211b6c8cca9d4f-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3c55c98cb4944aebae49435ffc878128",
+   "name": "AA|Plugins|Initialize",
+   "events": [
+    "libraryLoaded",
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "initializePlugins"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3e059a27e5dd4722b4a833e49c8fb263",
+   "name": "Third Party|Custom Code|Google Adwords Conversion PT - Submit Lead Form - Reports",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC7034c0d5e0c64ecebee63829f688daac-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL427c608d0b4a4fbe891db64c808d5296",
+   "name": "AA|ACDL|Looking Glass Interactions",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "looking glass interaction"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL44fffe08f2f143dd8bd8f068e1e06520",
+   "name": "AA|ACDL|Video 25",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "video 25"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL456be02932714e79b5b93184c8515fbe",
+   "name": "Third Party|Custom Code|LinkedIn Insight Tag ",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4581d7ba1ad5439b92f89ad8e86efd27",
+   "name": "Third Party| Custom Code| Facebook Base Pixel Code| Twitter Universal Website Tag  | Demandbase Base Code ",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL46385ac1a47a4c07bf007b4e13ac0370",
+   "name": "Third Party|Custom Code| Vatic AI Google Ads Conversion Jul 25 - Order Book (Amazon)",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "link click"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC45da06a882874a71a8c88d3bed044cc3-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4f080ae7953d483faac0996b9c1f7513",
+   "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format | All Pdfs View",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "link click"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC508fafa6dd324daf9bc895a12540ed0c-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL53328e8499b346a6a23e19d2129eccc1",
+   "name": "Third Party| Custom Code| LinkedIn Jobs Submit Application - Brazil | Facebook Jobs Submit Application - Brazil",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC4cf2e48022834c8e83606d432769918d-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCa9e4493821d34e1bb7bc254d22642286-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL58349045854d4df5aaa83966cc44baa3",
+   "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format Conversion video view or start ",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "video start"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC311f0e8bd0d44259a285aa74a6ff016b-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5b43a1fcb5a94b70a79f7492fb953230",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit Lead Form - Ebooks",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC68729e66c2924de2936bc45bc04a9f0f-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5c56b2656b6f4266a775cc726bbec29a",
+   "name": "Splash|linkclick",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [
+    ".button-link.custom-button"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCe6526ec59ef94e11bb07dd7ff91c4f4e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5cf0a98e7ef14471b4eb5f86433755d1",
+   "name": "Third Party| Custom Code| LinkedIn Jobs Submit Application - India",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC71270223695e473793802de02d5b713f-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5f825d35f7dd4202998db6aeb8d37ba7",
+   "name": "Third Party|Custom Code|Google Adwords Conversion ES - Subscribe - Technology Radar",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCfa596ebd72284ac3aac31b50cff69c8d-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL61b7d176c88f4dbdac5da2a4668e346c",
+   "name": "AA|ACDL|Navigation Interaction",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "navigation interaction"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL61dac66b26e54d4087cf48da3d1bcfe3",
+   "name": "Third Party|Custom Code|Facebook|DW - FB - FormFill ",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "customCode",
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCee4862af1112434ba2e64bd42a459391-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL61f16ead2a47479cb04857e8d183fc6b",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Subscribe - XConf Newsletter",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC1a029e0bdcdb4c4ea0e949b7f05c89eb-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6254c2811edc41b8b4621ee11f1b9f24",
+   "name": "Third Party| Custom Code| Vatic AI DV360 Activity Format Base Pixel Code",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL64d8031824ed447a9a31d1bfc58a91b8",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit a Contact Us Form Test 3",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC99e535dfeb9345c68c11cd1057de9d81-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL65507db4a9e94ed68d61479a5815be9f",
+   "name": "Third Party| Custom Code| LinkedIn Base Pixel Code",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL66f335aed704404292a6cbaeb092eeda",
+   "name": "Third Party | Custom Code | Factors AI Base Code",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL68c747913f704717a57734adf2a137b9",
+   "name": "Third Party | Custom Code | Clay Base Code",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6989604842634844845da6bfd1ec4831",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Tech Horizon 2024 Individual Registration",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC93568fd069a6435fa2369f2367f314aa-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6afad022c31a4a8b9b44f2b0e7ceb5dd",
+   "name": "AA|ACDL|Popular Search Results",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "popular search results"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6d425ca1e8fd44a8beb6be0181492ecb",
+   "name": "AA|ACDL|Content View",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "content view"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL74608f8876c3432fa28fd46dd0174bee",
+   "name": "Third Party|Custom Code|Microsoft Universal Tags",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL76975f15373e49f48fe912306f2c40ef",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit Lead Form - Interactive Tool - Digital Fluency",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC354b12303d1f455dbda0d95006856f3f-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL76d2ffd8bdb24f518c2efa39e3bce88f",
+   "name": "Third Party|Custom Code|GH tracking ",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL76e09a17cb0f44dbbf69f96b53ab264c",
+   "name": "AA|ACDL|Search Selection",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "global organic result",
+    "search selection"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL78f98e5ca23a4a5fa6c0adb1716c19b0",
+   "name": "Third Party|Custom Code|Google Adwords Conversion PT - Subscribe - Perspectives",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC920c6bed668c444aafaf2f2328e65946-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7c78c78626e44b0099a724f2466d9d70",
+   "name": "AA|ACDL|Video 75",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "video 75"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7e83096ab08240539580196066d4c564",
+   "name": "Third Party|Custom Code|DW - LinkedIn - FormFill-2|",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC860b98fb9d494a5b9aacab92b796cc23-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL801c8963cacc43d888ecbfe896b74e8b",
+   "name": "Page Load: Fire Demandbase",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0003"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8099d3db1edf40708ad6f323984d7141",
+   "name": "Third Party|Custom Code|DW - LinkedIn - Vapasi BA",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC6b338796508b4eeeaa8cb71cfc0d5f2e-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL80ea3a48c0014422aa541e9173945bff",
+   "name": "AA|ACDL|DFM Start",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "dfm start"
+   ],
+   "conditions": [
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL82a495cdf6d9464fb59a474e9afca016",
+   "name": "Prefill marketo fields",
+   "events": [
+    "entersViewport"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [
+    "form",
+    "form"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC82c8260f1cfd4dd1b72cb8de153d9460-source.min.js"
+   ],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL84dbb097b2b7449e94bb483f18a92196",
+   "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format Conversion Page Load",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL852d578bb95e41128447dda7260fa913",
+   "name": "Third Party|Custom Code|MS Clarity",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL87b3099631504c8a822a92c79de8a210",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Subscribe - Perspectives",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC489c7127bf7d436d83c6dd52321a8366-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8d0af6f240644dec965552115c4f59a2",
+   "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format Time on Page (120 secs)",
+   "events": [
+    "timeOnPage"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC714b2d28f73e4dfc8c4ea969e7323e32-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC394bcd271412494ab8d201c6bf48f99c-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8f4ab043cb6e4241bd6efa7d8e9280b7",
+   "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format Conversion Jul 25 - Order Book (Amazon)",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "link click"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC5000edb46786415da4377ecb8bc5501b-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8fa9da49e1044463b95e904e128a1731",
+   "name": "AA|ACDL|Form Start",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form start"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8ff1081509f941f396708c6c73a31846",
+   "name": "AA|ACDL|Video Complete",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "video complete"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL91f6c517ed434df3ad9724605c9ebcf6",
+   "name": "AA|ACDL|Video Start",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "video start"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9509f3986a5d45798a316fe1fb5249ff",
+   "name": "AA|ACDL|Most Searched Results",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "most searched results"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9b349cf3ab9d4d60acb5f5408517133c",
+   "name": "Third Party|Custom Code|Google Adwords Conversion DE - Subscribe - Perspectives",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC2e00b05d41d541edae0085db0da7294d-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9bc879938f9048e5b66cb59ef689ed46",
+   "name": "AA|ACDL|DFM Complete",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "dfm complete"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9c1e50fbbb5d4a44a32f020e237924f7",
+   "name": "Rule: Third Party|Custom Code|Google Adwords Conversion India - google-cloud next us 2025Form",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCa15bedfca69d4ce08d60fb3b53b858b4-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9cc5766b392f41f7bc0bbbd560b9e3ac",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Subscribe - Technology Radar",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCe5a6fbd5d76542d49e013f7a72632cae-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa013b71284524f0d8b43092d9ff2e2bb",
+   "name": "Third Party|Custom Code|DW - LinkedIn - XConf India Lead|DW - GAds - XConf India Lead",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC033c9d7da3824291b1c9e45e9e76a12e-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCe6e202bba6214521895d5fd3a640157c-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa22ba0bd0f0145ce82bb737d52a76031",
+   "name": "Splash|page view",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "performancecookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC5b5ee35b25ff47528e38ea3299316644-source.min.js"
+   ],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa2e1ab256dbf4434a0e725d548a24c53",
+   "name": "AA|Scroll 75%",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa46b345ed72f4b008845d659d34a759f",
+   "name": "AA|ACDL|Page View",
+   "events": [
+    "datalayerPushListener",
+    "dataElementChange"
+   ],
+   "pushEvents": [
+    "page view"
+   ],
+   "conditions": [
+    "customCode",
+    "maxFrequency"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002",
+    "C0003"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa877ea9591bb48a1a688cc447a469658",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit Lead Form - Reports",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC5369a1cdef754aa2a7f4cc4c2aa57e13-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa934e85996fa471ea13bde11607c572e",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit Lead Form - Whitepapers",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCf5194cd3c62b4fadb46218af7868a44f-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLac642ccbf29541679df5c782dafc88a8",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Event Sign Up (with dietary restrictions)",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "targetingcookiesactive",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCb7b80e27e0044a47abae20a0519971ad-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb1d7408cd6834fc78e816a7127018388",
+   "name": "Third Party|Custom Code| Vatic AI Google Adwords Conversion video view or start",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "video start"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC3b7d2df32c3d4d59b09100882dd84d36-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb43804ca2699428886c852317cc98178",
+   "name": "Third Party| Custom Code| Linkedin Jobs Submit Application",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCcfb0a95281884de9b967134fb0637a1c-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb5118fd34eef4dd483bdb49c81f3903b",
+   "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format Submit a Contact Us Form",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC124433ba837b43249893146c589924ec-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb603f7b190a347fca96dba53e775511b",
+   "name": "AA|Scroll 25%",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb63120a5867b48d68eb77b807a35ae1d",
+   "name": "Third Party|Custom Code|Forrester Webinar Google Conversions|Forrester Webinar LinkedIn Conversion",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC7986b33882fb452a8ae7034e375478d8-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC8eeb0bbd9e394b4ea0ef4914de250265-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "px.ads.linkedin.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb790f2121c47422289b8dea446a4d1b0",
+   "name": "Third Party|Custom Code|Google Adwords Conversion PT - Submit Lead Form - Whitepapers",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCd896dff0329b40e78bfcf304fc3a34d8-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb7c33b5a09ef479b80f0bc130b1c3026",
+   "name": "Third Party|Custom Code|Facebook|DW - FB - Submit Application",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC5ae4c9e58e634565bdc9c1f455cf5681-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbf8aa78744e4481b85cd209e2062ca64",
+   "name": "AA|ACDL|Form Error",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form error"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc032c70433054ec8a1b0b23608221915",
+   "name": "Third Party|Custom Code|Google Adwords Conversion PT - Subscribe - XConf Newsletter",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC78dfb3c730ae4b088e13784010e82685-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc243e32cbc1a41f58d6165132814fbb4",
+   "name": "Third Party|Custom Code| Vatic AI Google Adwords Conversion Submit a Contact Us Form",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "customCode",
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC80fda3bef0d9483b852d7fc09c72f85e-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc29033f7d2594e98892a9d0c99d335e8",
+   "name": "Third Party| Custom Code| Vatic AI Google Ads Base Pixel Code",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc2af14f564194fb2915d70094ad764c4",
+   "name": "Third Party|Custom Code|Google Adwords Conversion - Career Access (En & ES)",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC1502dd5828ec440c8e991ffb72d3bade-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc31e65b0942f454f85efd1acf89c000c",
+   "name": "Third Party|Custom Code|Google Adwords Conversion PT - Subscribe - Technology Radar",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC759a7079383b472283829b85ac6f7a5e-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc61042f1710348cab32ae6f9d1b185d4",
+   "name": "Third Party | Custom Code | Meta Data Base Code",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLca7aa02bb3094ebeb431cea62d10efdd",
+   "name": "Third Party|Custom Code|Google Adwords Conversion EN - Signup Form",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCaa6e533a34ce4dbaa3f410c8779b1c43-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcb3290930d6f4f128c35defb79c5e236",
+   "name": "Third Party|Custom Code| Vatic AI Google Adwords Conversion Page Load",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcc99191e8e3841abaafae2e52a38cfb4",
+   "name": "Third Party| Custom Code| Hey Sid | Meta Base Pixel Code",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcd29b8a1b7df49218e4c797e26cad66b",
+   "name": "Third Party|Custom Code|Google Adwords Conversion PT - Submit a Contact Us Form",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCcb9c4bee2a8a472291ff7d04a2ff9bb2-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLce6b24a84e494bfb91991bd4a0e5b984",
+   "name": "UTM tracking",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "performancecookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd0596f0330194aad9437afd4d48eacb3",
+   "name": "Rule: Third Party|Custom Code|Meta Data Conversion - Form",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd2661d743b4b4a34a7c43be83d7bce98",
+   "name": "Third Party| Custom Code| Digital Zone Base Pixel Code |",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd67095f36bcb41b68e6bdf6d19cd8fb7",
+   "name": "AA|ACDL|Slider Interaction",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "slider interaction"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdd79ad58c8514e62883c8181255c646d",
+   "name": "AA|ACDL|Video 50",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "video 50"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLddcc1dbaf27d4682b9be926c0a2b2549",
+   "name": "Third Party|Custom Code|Ashby tracking ",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe0d12997be2f4c4eb056e41e4e4c3132",
+   "name": "Third Party|Custom Code|Facebook|DW - FB - Vapasi (Register Your Interest)",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC84e6409a00ce4693a945c8b5523e97f3-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe17fbd0982cf404183a007e130f78226",
+   "name": "AA|Scroll 50%",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe222730eff9d497a8586b71b1da1b234",
+   "name": "Third Party|Custom Code|LinkedIn Conversion - Career Access (En & ES)|Facebook lead code (Career Access Form Fills)|Twitter Conversion - Career Access (En & ES)",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCd506c8f2447943ce94390addbabc059a-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe53eb6fc0c7b43ed8fe20a669ca4cd47",
+   "name": "Referrer Url tracking",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "landingPage",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe5f2086013014adf9d451c7fc3455375",
+   "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format | Google Ads Conversion | Time on Page (60 secs)",
+   "events": [
+    "timeOnPage"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC2d8ae5dc52ee4e94876a2869629f301c-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC29468fd169f042b6b0e5c96b9ddc5882-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLea3134a875224414a948d6a141d9b466",
+   "name": "AA|Scroll 100%",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf08f893ebf0d4510927bfa575565508a",
+   "name": "Third Party|Custom Code|DW - FB - Xconf Singapore|DW - Linkedin - Xconf Singapore|DW - GAds - Xconf Singapore Clicks copy",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [
+    "#aboutxconf > div > div > div.cmp-image-and-text__container__text > div.cta.aem-GridColumn.aem-GridColumn--medium--3 > a > span"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC48d30140d81b465e98c9e843162da9f2-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC78801c583e2342a99aa118bfe8f12b07-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC71fe0a58f58c4b6ab5297b2a52fa5d7a-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf30130254c384a2b8c085268829a5a6a",
+   "name": "AA|ACDL|Click Tracking",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "link click"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf62a4b91235940d68a612017f96f3f08",
+   "name": "Third Party|Custom Code|DW - LinkedIn - FormFill",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "customCode",
+    "targetingcookiesactive",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC35dc59b74c2a444cb564d8cad62847e3-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf7b3f03174a749c3aba7e16dbcee7279",
+   "name": "AA|ACDL|Search Filter",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "global search by filter",
+    "search filter"
+   ],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf8b1d7aeae1348858e589dc6e47f9429",
+   "name": "Third Party|Custom Code| Google Adwords | All Pdfs",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "link click"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCab7903511b1f4b00a713f69c9cf08248-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf8db5b30612b411fbc7605d301656489",
+   "name": "Third Party|Custom Code|DW - LinkedIn - XConf Thailand Lead|DW - GAds - XConf Thailand Lead",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "form submit"
+   ],
+   "conditions": [
+    "valueComparison",
+    "targetingcookiesactive"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC87e4ec1d5ab04c8bbdf67d5921bc70ea-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC65c8a99259294984bf4099d60af346f0-source.min.js",
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RC17b17e18eb5c4056a81ef7550dfccd79-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [
+    "secure.adnxs.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfd8b7c01b6e24810ad9a24d92fa6767a",
+   "name": "Demandbase - API Call Complete",
+   "events": [
+    "apiCallFinishedSuccessFailOrTimeout"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/a339c9fd2303/RCa58e49bca6094b538909d3beaf12cbe7-source.min.js"
+   ],
+   "consentGroups": [
+    "C0003"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  }
+ ]
+}

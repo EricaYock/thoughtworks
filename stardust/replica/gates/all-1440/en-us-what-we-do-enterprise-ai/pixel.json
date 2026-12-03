@@ -1,0 +1,453 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-us-what-we-do-enterprise-ai/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-us-what-we-do-enterprise-ai/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7508,
+    "mode": "overlap"
+  },
+  "heightDelta": 146,
+  "differingPixels": 1401795,
+  "pct": 13.73,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/en-us-what-we-do-enterprise-ai/diff.png",
+  "masks": [
+    {
+      "yA": 6352,
+      "h": 416,
+      "yB": 6352
+    }
+  ],
+  "maskedRows": 416,
+  "textPct": 13.11,
+  "textBoxes": 240,
+  "textPixels": 1078253,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 25.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 14.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 15.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 8.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 31.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 7.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 7.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 29.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 33.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 5.2
+    },
+    {
+      "y0": 7500,
+      "y1": 7508,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.86,
+    "differingPixels": 501168,
+    "compared": {
+      "width": 1440,
+      "height": 7165,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2178,
+        "shift": -38,
+        "cumulative": -38
+      },
+      {
+        "y": 4494,
+        "shift": -36,
+        "cumulative": -74
+      },
+      {
+        "y": 4638,
+        "shift": -1,
+        "cumulative": -75
+      },
+      {
+        "y": 5333,
+        "shift": 1,
+        "cumulative": -74
+      },
+      {
+        "y": 6842,
+        "shift": -71,
+        "cumulative": -145
+      },
+      {
+        "y": 7653,
+        "shift": -1,
+        "cumulative": -146
+      }
+    ],
+    "maxOffset": 146,
+    "totalShift": 148,
+    "insertedRows": 1,
+    "deletedRows": 147,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 11,
+        "unaligned": 11
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 14.8,
+        "unaligned": 25.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 14.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 15.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.5,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 6.3,
+        "unaligned": 31.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 5.9,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 19.7,
+        "unaligned": 29.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 44.9,
+        "unaligned": 33.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.5,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 7500,
+        "y1": 7654,
+        "pct": 0.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/en-us-what-we-do-enterprise-ai/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 77,
+    "totalShift": 148,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 148px total — −38px at y=2178, −36px at y=4494, −1px at y=4638, +1px at y=5333, −71px at y=6842, −1px at y=7653 (bound 77px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.21%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/enterprise-ai",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/enterprise-ai",
+      "source": "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "3e0b154a3c28a5ae",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "42eeefdd43df01d8",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "75f5f3881439f1c7",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block banner-carousel": "45ea20e4f415c903",
+      "block client-stories": "3ca2243f23c45a6f",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block hero-video": "f30b83ae1e82d0f6",
+      "block icon-list": "1ce808d125df5e0d",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block insight-cards": "9c63c1e8a2f6c77e",
+      "block metrics": "946fb354c7fa9fbc",
+      "block promo-banner": "41d3072507552efc",
+      "block text-cta": "81483b98abf9c6bf",
+      "block vtabs": "0a3167a560427d08"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 3,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 4,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 12,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 7,
+          "horizontal": 11,
+          "offPage": 46,
+          "textNodes": 212,
+          "controls": 111,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 7,
+            "clipper": "ul#facet-1-1",
+            "path": "ul#facet-1-1 > li > label.facet-option > span",
+            "text": "iot",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "blog agentic ai at work: real use cases, real results",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+            "text": "agentic ai at work: real use cases, real results",
+            "cutMin": 0,
+            "cutMax": 309
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+            "text": "white paper",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card.clone > a.insight-card-link",
+            "text": "blog renting the frontier, owning the core ip",
+            "cutMin": 338,
+            "cutMax": 338
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+            "text": "renting the frontier, owning the core ip",
+            "cutMin": 282,
+            "cutMax": 282
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#the-proven-impact",
+            "text": "the proven impact",
+            "cutMin": 77,
+            "cutMax": 77
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+            "text": "see how pioneers like bayer and siemens are achieving real-w",
+            "cutMin": 557,
+            "cutMax": 557
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+            "text": "learn more",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+            "text": "thoughtworks awarded a 2025 aws partner award",
+            "cutMin": 154,
+            "cutMax": 154
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 2,
+          "controlHidden": 1,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 7,
+          "horizontal": 13,
+          "offPage": 51,
+          "textNodes": 216,
+          "controls": 116,
+          "total": 3
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T09:42:21.417Z"
+  }
+}

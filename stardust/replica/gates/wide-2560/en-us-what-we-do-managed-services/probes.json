@@ -1,0 +1,104 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T10:44:48.185Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 9,
+   "offPage": 36,
+   "textNodes": 181,
+   "controls": 100,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+    "text": "article the ai-powered workforce",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.banner-carousel-track",
+    "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#the-cost-of-project-based-modernization",
+    "text": "the cost of project-based modernization",
+    "cutMin": 54,
+    "cutMax": 54
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.banner-carousel-track",
+    "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+    "text": "nine in ten organizations rely on project-based modernizatio",
+    "cutMin": 375,
+    "cutMax": 375
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+    "text": "article",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+    "text": "how ai is reshaping it operations",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card.clone > a.insight-card-link",
+    "text": "blog the shifted operation model and msps in the ai age",
+    "cutMin": 637,
+    "cutMax": 637
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+    "text": "blog",
+    "cutMin": 9,
+    "cutMax": 9
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+    "text": "the shifted operation model and msps in the ai age",
+    "cutMin": 573,
+    "cutMax": 573
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

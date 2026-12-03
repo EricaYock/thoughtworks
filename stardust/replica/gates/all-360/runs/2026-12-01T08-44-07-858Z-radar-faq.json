@@ -1,0 +1,318 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-01T08:44:07.857Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.thoughtworks.com",
+    "eds": "https://main--16f1e0b7--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "radar-faq",
+      "en-us-paradigmshift"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 2,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 2,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "en-us-paradigmshift",
+      "path": "/en-us/paradigmshift",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 27.35,
+      "textPct": 17.84,
+      "heightDelta": 80,
+      "originH": 8156,
+      "edsH": 8076,
+      "alignedPct": 2.46,
+      "alignedUsed": true,
+      "totalShift": 120,
+      "steps": [
+        {
+          "y": 922,
+          "shift": -48,
+          "cumulative": -48
+        },
+        {
+          "y": 2986,
+          "shift": -1,
+          "cumulative": -49
+        },
+        {
+          "y": 3848,
+          "shift": 3,
+          "cumulative": -46
+        },
+        {
+          "y": 4480,
+          "shift": 1,
+          "cumulative": -45
+        },
+        {
+          "y": 4950,
+          "shift": 1,
+          "cumulative": -44
+        },
+        {
+          "y": 5044,
+          "shift": 2,
+          "cumulative": -42
+        },
+        {
+          "y": 5212,
+          "shift": -1,
+          "cumulative": -43
+        },
+        {
+          "y": 5338,
+          "shift": 1,
+          "cumulative": -42
+        },
+        {
+          "y": 5724,
+          "shift": 5,
+          "cumulative": -37
+        },
+        {
+          "y": 5830,
+          "shift": 2,
+          "cumulative": -35
+        },
+        {
+          "y": 5948,
+          "shift": 2,
+          "cumulative": -33
+        },
+        {
+          "y": 6484,
+          "shift": 2,
+          "cumulative": -31
+        }
+      ],
+      "offsetBound": 82,
+      "offsetTolerance": 407,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 120px total, largest step 48px (strict bound 82px, tolerance 407px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/en-us-paradigmshift",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:32.6%",
+        "1500-2000:26%",
+        "2000-2500:40.8%",
+        "2500-3000:47.1%",
+        "3000-3500:35.3%",
+        "4000-4500:40.2%",
+        "4500-5000:33.3%",
+        "5000-5500:43.5%",
+        "6000-6500:35.9%",
+        "6500-7000:42.5%",
+        "7000-7500:25.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "radar-faq",
+      "path": "/radar/faq",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.5,
+      "textPct": 14.58,
+      "heightDelta": -26,
+      "originH": 5940,
+      "edsH": 5966,
+      "alignedPct": 3.47,
+      "alignedUsed": true,
+      "totalShift": 102,
+      "steps": [
+        {
+          "y": 1188,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 1518,
+          "shift": 16,
+          "cumulative": 32
+        },
+        {
+          "y": 1788,
+          "shift": 16,
+          "cumulative": 48
+        },
+        {
+          "y": 2059,
+          "shift": 15,
+          "cumulative": 63
+        },
+        {
+          "y": 4501,
+          "shift": -12,
+          "cumulative": 51
+        },
+        {
+          "y": 4675,
+          "shift": -11,
+          "cumulative": 40
+        },
+        {
+          "y": 4820,
+          "shift": -5,
+          "cumulative": 35
+        },
+        {
+          "y": 5618,
+          "shift": -10,
+          "cumulative": 25
+        },
+        {
+          "y": 5885,
+          "shift": 1,
+          "cumulative": 26
+        }
+      ],
+      "offsetBound": 59,
+      "offsetTolerance": 297,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 102px total, largest step 16px (strict bound 59px, tolerance 297px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/radar-faq",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:30.8%",
+        "2000-2500:18.8%",
+        "4500-5000:15.1%"
+      ],
+      "error": null
+    }
+  ]
+}

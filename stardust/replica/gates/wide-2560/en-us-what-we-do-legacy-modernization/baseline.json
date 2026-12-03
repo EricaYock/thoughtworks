@@ -1,0 +1,79 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-01T10:49:11.648Z",
+  "url": "https://www.thoughtworks.com/en-us/what-we-do/legacy-modernization",
+  "width": 2560,
+  "vh": 900,
+  "height": 7595,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 40,
+    "intervals": 14,
+    "chains": 26,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      10000,
+      19998,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7595,
+    "pct": 0.78,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7595,
+    7595
+  ],
+  "noiseFloor": 0.77,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 6292,
+      "h": 416,
+      "pct": 35.5
+    }
+  ],
+  "variableShare": 5.48,
+  "maskArg": "6292:416",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-01T10:50:07.887Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

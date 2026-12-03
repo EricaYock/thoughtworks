@@ -1,0 +1,458 @@
+{
+  "a": "stardust/replica/gates/all-360/en-us-what-we-do-product-development/origin.png",
+  "b": "stardust/replica/gates/all-360/en-us-what-we-do-product-development/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 10598,
+    "mode": "overlap"
+  },
+  "heightDelta": 8,
+  "differingPixels": 125751,
+  "pct": 3.39,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-us-what-we-do-product-development/diff.png",
+  "masks": [
+    {
+      "yA": 9212,
+      "h": 296,
+      "yB": 9212
+    }
+  ],
+  "maskedRows": 296,
+  "textPct": 5.2,
+  "textBoxes": 169,
+  "textPixels": 592404,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 13.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 1.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 17.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 2.9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 1.7
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 1.6
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 3.2
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 9.1
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 2.9
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 3.3
+    },
+    {
+      "y0": 10500,
+      "y1": 10598,
+      "pct": 3.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.31,
+    "differingPixels": 85934,
+    "compared": {
+      "width": 360,
+      "height": 10312,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3816,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 9563,
+        "shift": 3,
+        "cumulative": 2
+      },
+      {
+        "y": 10284,
+        "shift": -9,
+        "cumulative": -7
+      },
+      {
+        "y": 10549,
+        "shift": -1,
+        "cumulative": -8
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 14,
+    "insertedRows": 3,
+    "deletedRows": 11,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 13.8,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 16.4,
+        "unaligned": 17.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.6,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.1,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 20.8,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 2,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 3.5,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 10500,
+        "y1": 10606,
+        "pct": 1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-us-what-we-do-product-development/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 106,
+    "totalShift": 14,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.21%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/product-development",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/product-development",
+      "source": "https://www.thoughtworks.com/en-us/what-we-do/product-development",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "67cfa067a904668e",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0018740e653cf032",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "49ca290ece301a5e",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block client-stories": "3ca2243f23c45a6f",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block hero-video": "f30b83ae1e82d0f6",
+      "block icon-list": "1ce808d125df5e0d",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block insight-cards": "9c63c1e8a2f6c77e",
+      "block metrics": "946fb354c7fa9fbc",
+      "block promo-banner": "41d3072507552efc",
+      "block text-cta": "81483b98abf9c6bf",
+      "block vtabs": "0a3167a560427d08"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 5,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 45,
+          "textNodes": 135,
+          "controls": 70,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "white paper investing in innovation: how digital products ar",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "webinar product engineering: navigating the intersection of ",
+            "cutMin": 278,
+            "cutMax": 278
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+            "text": "read more",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+            "text": "thoughtworks named in the innovation consulting services lan",
+            "cutMin": 258,
+            "cutMax": 258
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "div.icon-list-wrap > div.icon-list-cta > p > span.icon-list-cta-name",
+            "text": "read more",
+            "cutMin": 85,
+            "cutMax": 85
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 2,
+          "controlHidden": 1,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 45,
+          "textNodes": 141,
+          "controls": 71,
+          "total": 4
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T10:06:52.536Z"
+  }
+}

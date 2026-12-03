@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "stages": {
+    "published": {
+      "rounds": [
+        {
+          "label": "compare-1",
+          "at": "2026-12-01T11:44:15.033Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "compare-2",
+          "at": "2026-12-01T12:40:15.849Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "compare-3",
+          "at": "2026-12-01T14:41:19.065Z",
+          "verdict": "pass",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

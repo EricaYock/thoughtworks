@@ -1,0 +1,4 @@
+clip-probe http://localhost:8792/en-us-about-us-proposed.html @ 1440px — docH 7192, 129 text nodes, 91 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×2     in div.content-card__title  a.content-card__link > div.content-card__text > div.content-card__body > div.content-card__title  "agent/works™ by thoughtworks: control plane to govern, obser"  cut 28px
+Clipped: 2 (text clipped 2, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 5)
+json → stardust/replica/gates/en-us-about-us-1440/clip-iter1.json

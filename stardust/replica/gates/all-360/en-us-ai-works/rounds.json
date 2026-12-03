@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "360 pixel 14.51% aligned (bar 10%) after 2 rounds; clip 0, content 0/0, Δh -282 (tol 284). Residual = (1) microsite chrome: source dark 64 px header + 441 px dark footer vs the frozen site header/footer (white), ~3.7% of compared rows; (2) the AI/works landing sets body copy in Inter 400/700, the frozen font foundation ships Inter 300/600 only, so every text run renders lighter/narrower and wraps differently (text-box diff 26.8%, pixel.json bands 12-25% in text rows, background rows 0%). Not fixable without editing frozen fonts/chrome. Evidence: pixel.json, diff-aligned.png in this dir.",
+          "at": "2026-12-01T09:27:01.621Z",
+          "counted": 0
+        }
+      ]
+    }
+  }
+}

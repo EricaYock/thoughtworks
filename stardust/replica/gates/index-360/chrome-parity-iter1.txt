@@ -1,0 +1,27 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.thoughtworks.com/ (live side from cache stardust/replica/gates/index-360/chrome-live.json, probed 2026-11-30T20:40:37.072Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 1/1 icons
+  region live:  header.cmp-header.sticky-header — outermost <header>, box 0,0 360×54; selector body > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div > div > div > div > header
+  region build: header.site-header — outermost <header>, box 0,0 360×54; selector body > header
+
+■ footer: 14 delta(s) — 16 paired of 16/16 texts, 6/6 icons
+  region live:  footer.footer__container — outermost <footer>, box 0,7735 360×808; selector body > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > div > div > footer
+  region build: footer.site-footer — outermost <footer>, box 0,7735 360×808; selector body > footer
+  MISSING      "Read Thoughtworks company news on Linked"  live title "Read Thoughtworks company news on LinkedIn" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  MISSING      "Visit Thoughtworks on Facebook"  live title "Visit Thoughtworks on Facebook" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  MISSING      "Follow @thoughtworks on twitter"  live title "Follow @thoughtworks on twitter" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  MISSING      "Thoughtworks China WeChat subscription a"  live title "Thoughtworks China WeChat subscription account Q" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  MISSING      "Watch Thoughtworks videos on YouTube"  live title "Watch Thoughtworks videos on YouTube" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  MISSING      "Follow Thoughtworks on Instagram"  live title "Follow Thoughtworks on Instagram" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  EXTRA        "LinkedIn"  build aria-label "LinkedIn" on <a> has no live source in any channel
+  EXTRA        "Facebook"  build aria-label "Facebook" on <a> has no live source in any channel
+  EXTRA        "X"  build aria-label "X" on <a> has no live source in any channel
+  EXTRA        "WeChat"  build aria-label "WeChat" on <a> has no live source in any channel
+  EXTRA        "YouTube"  build aria-label "YouTube" on <a> has no live source in any channel
+  EXTRA        "Instagram"  build aria-label "Instagram" on <a> has no live source in any channel
+  ICON         ".st0 { fill: #bd4257; }"  icon #4 near ".st0 { fill: #bd4257; }": signature "viewBox=0 0 24.048 20.182 paths=1" → "social-youtube.svg"
+  ICON         icon #5: signature "viewBox=0 0 24.048 23 paths=2" → "social-instagram.svg"
+
+✗ 14 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

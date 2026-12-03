@@ -1,0 +1,4330 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T09:31:51.226Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/alumni",
+  "at": "2026-12-01T09:31:51.068Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4050,
+  "root": "main.compensate-header-height--long",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__logo-section > a.cmp-header__logo",
+    "x": 60,
+    "y": 0,
+    "w": 136,
+    "h": 44,
+    "text": "thoughtworks",
+    "href": "/en-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo-section > a.cmp-header__logo > img#tw-logo",
+    "x": 60,
+    "y": 20,
+    "w": 136,
+    "h": 24,
+    "text": "thoughtworks",
+    "file": "thoughtworks-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-language-navigation.cmp-language-navigation--default > div.cmp-language-navigation__toggle.aem-responsive-grid > button#langNavToggleHeader",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 20,
+    "text": "united states | english"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-language-navigation.cmp-language-navigation--default > div.cmp-language-navigation__toggle.aem-responsive-grid > button#langNavToggleHeader",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 20,
+    "label": "language navigation dropdown, united states, english selected",
+    "value": "united states | english",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-language-navigation__toggle.aem-responsive-grid > button#langNavToggleHeader > img.flag-image.ls-is-cached",
+    "x": 1170,
+    "y": 22,
+    "w": 24,
+    "h": 16,
+    "text": "",
+    "file": "us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20,
+    "text": "how we work",
+    "href": "/en-us/how-we-work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "insights",
+    "href": "/en-us/insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20,
+    "text": "engineering",
+    "href": "/en-us/engineering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20,
+    "text": "about",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "contact",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.search-form > div.search-btn > button#search-submit-btn",
+    "x": 1198,
+    "y": 72,
+    "w": 78,
+    "h": 20,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__right-section.aem-responsive-grid > div.tai-search > a#tai-search-btn",
+    "x": 1296,
+    "y": 65,
+    "w": 84,
+    "h": 32,
+    "text": "ask tai",
+    "href": "/en-us/tai"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__image.hero-banner__image--desktop-only > picture > img.lazyloaded",
+    "x": 0,
+    "y": 120,
+    "w": 1440,
+    "h": 450,
+    "text": "once a thoughtworker, always a thoughtworker",
+    "file": "tw_alumni_banners_2550%20x%204602:1440"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__overlay__container.aem-Grid > div.hero-banner__headline-wrapper.aem-GridColumn > span",
+    "x": 144,
+    "y": 210,
+    "w": 182,
+    "h": 29,
+    "text": "Alumni network"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__overlay__container.aem-Grid > div.aem-GridColumn.aem-GridColumn--12 > h1.hero-banner__overlay__container__title",
+    "x": 144,
+    "y": 264,
+    "w": 806,
+    "h": 134,
+    "level": 1,
+    "text": "once a thoughtworker, always a thoughtworker"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-GridColumn.aem-GridColumn--12 > h1.hero-banner__overlay__container__title > span",
+    "x": 144,
+    "y": 331,
+    "w": 650,
+    "h": 67,
+    "text": "always a Thoughtworker"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__overlay.aem-responsive-grid > div.hero-banner__overlay__container.aem-Grid > a.hero-banner__overlay__container__cta.cmp__link-btn--default",
+    "x": 144,
+    "y": 415,
+    "w": 218,
+    "h": 64,
+    "text": "join afterworks",
+    "href": "/login/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 144,
+    "y": 630,
+    "w": 898,
+    "h": 48,
+    "level": 2,
+    "text": "afterworks: where our story continues."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 144,
+    "y": 726,
+    "w": 898,
+    "h": 54,
+    "text": "The Thoughtworks alumni network, Afterworks, isn’t just a platform. It is a shar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 144,
+    "y": 807,
+    "w": 898,
+    "h": 54,
+    "text": "Here, you will find familiar faces and new ideas. You will reconnect with people"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 144,
+    "y": 888,
+    "w": 898,
+    "h": 54,
+    "text": "Afterworks is an extension of the Thoughtworks culture. It is a reminder that th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 144,
+    "y": 969,
+    "w": 898,
+    "h": 27,
+    "text": "Once a Thoughtworker, always a Thoughtworker."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-container.cmp-text-wcta__cta > div.cta-container > a.ce-module-tracking.cmp-text-wcta__link",
+    "x": 1066,
+    "y": 630,
+    "w": 230,
+    "h": 100,
+    "text": "sign in to access afterworks",
+    "href": "/login/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.inline-image__link__desktop > div.inline-image__link__desktop__image__play-pause.play-pause-show-hide > img.inline-image__image.ls-is-cached",
+    "x": 0,
+    "y": 1116,
+    "w": 1440,
+    "h": 230,
+    "text": "thoughtworkers and alumni collaborating",
+    "file": "tw_18211559332_alumni_Website_3000%20x%2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-service-cards.aem-Grid > div.aem-responsive-grid > h2.cmp-service-cards__header",
+    "x": 144,
+    "y": 1406,
+    "w": 1152,
+    "h": 96,
+    "level": 2,
+    "text": "afterworks resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking",
+    "x": 143,
+    "y": 1502,
+    "w": 269,
+    "h": 325,
+    "text": "profile update your details, share your experience and showcase your expertise. ",
+    "href": "/user/profile"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking",
+    "x": 436,
+    "y": 1502,
+    "w": 269,
+    "h": 325,
+    "text": "directory search and connect with thoughtworkers and alumni around the world. le",
+    "href": "/member/search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking",
+    "x": 730,
+    "y": 1502,
+    "w": 269,
+    "h": 325,
+    "text": "groups join communities based on location, interests, expertise, or projects. le",
+    "href": "/group/search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking",
+    "x": 1023,
+    "y": 1502,
+    "w": 269,
+    "h": 325,
+    "text": "jobs explore our latest career opportunities at thoughtworks. sometimes the best",
+    "href": "/modeman/instance/main/name/jobs/list"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking",
+    "x": 143,
+    "y": 1860,
+    "w": 269,
+    "h": 325,
+    "text": "career support access career resources, post opportunities and guidance to advan",
+    "href": "/modeman/instance/main/name/marketplace_jobs/list"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking",
+    "x": 436,
+    "y": 1860,
+    "w": 269,
+    "h": 325,
+    "text": "afterworks articles explore insights, stories and thought leadership from the af",
+    "href": "/group/feed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking",
+    "x": 730,
+    "y": 1860,
+    "w": 269,
+    "h": 325,
+    "text": "events discover and participate in alumni events, gathers and webinars. learn mo",
+    "href": "/page/events"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking",
+    "x": 1023,
+    "y": 1860,
+    "w": 269,
+    "h": 325,
+    "text": "exchange hub share and seek ideas, knowledge and opportunities with the global c",
+    "href": "/modeman/instance/main/name/listings/list"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid.new_grid > div.grid__cell.grid__cell--no-padding > h2.new-heading__section.left-align",
+    "x": 144,
+    "y": 2277,
+    "w": 1152,
+    "h": 48,
+    "level": 2,
+    "text": "faqs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2357,
+    "w": 924,
+    "h": 41,
+    "text": "what is afterworks?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2357,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "what is afterworks?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2423,
+    "w": 924,
+    "h": 41,
+    "text": "who can join afterworks?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2423,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "who can join afterworks?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2489,
+    "w": 924,
+    "h": 41,
+    "text": "what can i do on the alumni platform?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2489,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "what can i do on the alumni platform?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2555,
+    "w": 924,
+    "h": 41,
+    "text": "how do i register or access the alumni platform?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2555,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "how do i register or access the alumni platform?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2620,
+    "w": 924,
+    "h": 70,
+    "text": "i’ve requested access to the portal. how long does it usually take to process my"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2620,
+    "w": 924,
+    "h": 70,
+    "label": "trigger",
+    "value": "i’ve requested access to the portal. how long does it usuall",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2715,
+    "w": 924,
+    "h": 41,
+    "text": "how can i stay informed about alumni news and events?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2715,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "how can i stay informed about alumni news and events?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2781,
+    "w": 924,
+    "h": 41,
+    "text": "are current employees part of the network?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2781,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "are current employees part of the network?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2847,
+    "w": 924,
+    "h": 41,
+    "text": "who do i go to for technical support?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 268,
+    "y": 2847,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "who do i go to for technical support?",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.inline-image__link__desktop > div.inline-image__link__desktop__image__play-pause.play-pause-show-hide > img.inline-image__image.lazyloaded",
+    "x": 0,
+    "y": 2960,
+    "w": 1440,
+    "h": 230,
+    "text": "",
+    "file": "inline_banner_alumni_website"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10 > h2.cta-banner__title.aem-GridColumn",
+    "x": 144,
+    "y": 3255,
+    "w": 806,
+    "h": 96,
+    "level": 2,
+    "text": "once a thoughtworker, always a thoughtworker"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--large--10 > div.cta-banner__cta.aem-GridColumn > a.cta-banner__cta__button.ce-module-tracking",
+    "x": 1078,
+    "y": 3255,
+    "w": 218,
+    "h": 64,
+    "text": "join afterworks",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 374,
+    "y": 3464,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3521,
+    "w": 75,
+    "h": 21,
+    "text": "about us",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3551,
+    "w": 100,
+    "h": 21,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3582,
+    "w": 106,
+    "h": 21,
+    "text": "partnerships",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3613,
+    "w": 154,
+    "h": 21,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3643,
+    "w": 83,
+    "h": 21,
+    "text": "ai/works™",
+    "href": "/en-us/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3674,
+    "w": 117,
+    "h": 21,
+    "text": "agent/works™",
+    "href": "/en-us/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3704,
+    "w": 62,
+    "h": 21,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3735,
+    "w": 48,
+    "h": 21,
+    "text": "news",
+    "href": "/en-us/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3765,
+    "w": 171,
+    "h": 43,
+    "text": "diversity, equity and inclusion",
+    "href": "/en-us/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3818,
+    "w": 66,
+    "h": 21,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 3848,
+    "w": 92,
+    "h": 21,
+    "text": "contact us",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 605,
+    "y": 3464,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 3521,
+    "w": 151,
+    "h": 21,
+    "text": "preference center",
+    "href": "/en-us/insights/preference-center"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 3551,
+    "w": 63,
+    "h": 21,
+    "text": "articles",
+    "href": "/en-us/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 3582,
+    "w": 46,
+    "h": 21,
+    "text": "blogs",
+    "href": "/en-us/insights/blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 3613,
+    "w": 52,
+    "h": 21,
+    "text": "books",
+    "href": "/en-us/insights/books"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 3643,
+    "w": 78,
+    "h": 21,
+    "text": "podcasts",
+    "href": "/en-us/insights/podcasts"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 835,
+    "y": 3464,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3521,
+    "w": 213,
+    "h": 43,
+    "text": "privacy policy and cookie settings",
+    "href": "/en-us/about-us/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3573,
+    "w": 195,
+    "h": 21,
+    "text": "accessibility statement",
+    "href": "/en-us/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3604,
+    "w": 220,
+    "h": 21,
+    "text": "modern slavery statement",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3634,
+    "w": 141,
+    "h": 21,
+    "text": "code of conduct",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3665,
+    "w": 167,
+    "h": 21,
+    "text": "integrity helpline",
+    "href": "/domain/media/en/gui/115699/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3695,
+    "w": 210,
+    "h": 43,
+    "text": "sustainable procurement policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3747,
+    "w": 133,
+    "h": 21,
+    "text": "speak up policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3778,
+    "w": 182,
+    "h": 43,
+    "text": "anti-bribery and anti-corruption policy",
+    "href": "/en-us/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3830,
+    "w": 168,
+    "h": 21,
+    "text": "fraud advisory note",
+    "href": "/about-us/fraud-advisory-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 3861,
+    "w": 150,
+    "h": 21,
+    "text": "security and trust",
+    "href": "/about-us/compliance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > h2.footer__connect-with-us",
+    "x": 0,
+    "y": 3907,
+    "w": 1440,
+    "h": 27,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#linkedin-link",
+    "x": 617,
+    "y": 3960,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#facebook-link",
+    "x": 654,
+    "y": 3960,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#twitter-link",
+    "x": 679,
+    "y": 3960,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#wechat-link",
+    "x": 717,
+    "y": 3960,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#youtube-link",
+    "x": 759,
+    "y": 3961,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#instagram-link",
+    "x": 799,
+    "y": 3961,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > div.footer__copyright",
+    "x": 0,
+    "y": 3992,
+    "w": 1440,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 88,
+    "controls": 63,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/alumni",
+  "at": "2026-12-01T09:31:50.202Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4050,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a.site-header-logo",
+    "x": 60,
+    "y": 0,
+    "w": 136,
+    "h": 44,
+    "text": "thoughtworks",
+    "href": "/en-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-header-logo > picture > img",
+    "x": 60,
+    "y": 20,
+    "w": 136,
+    "h": 24,
+    "text": "thoughtworks",
+    "file": "media_1f9e7a6f48da36daf529922db036050137"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-locale > div.locale > div.locale-toggle",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 24,
+    "text": "united states | english"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-locale > div.locale > div.locale-toggle",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 24,
+    "label": "language navigation dropdown, united states , english selected",
+    "value": "united states | english",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p.locale-label > span.icon.icon-flag-us > img",
+    "x": 1170,
+    "y": 20,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "file": "flag-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20,
+    "text": "how we work",
+    "href": "/en-us/how-we-work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "insights",
+    "href": "/en-us/insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item > a.primary-nav-link",
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20,
+    "text": "engineering",
+    "href": "/en-us/engineering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20,
+    "text": "about",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item > a.primary-nav-link",
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "contact",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#site-nav > div.site-header-actions > a.site-header-search-toggle",
+    "x": 1198,
+    "y": 72,
+    "w": 78,
+    "h": 20,
+    "text": "search",
+    "href": "/en-us/search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#site-nav > div.site-header-actions > a.site-header-tai",
+    "x": 1296,
+    "y": 65,
+    "w": 84,
+    "h": 32,
+    "text": "ask tai",
+    "href": "/en-us/tai"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-media > picture > img",
+    "x": 0,
+    "y": 120,
+    "w": 1440,
+    "h": 450,
+    "text": "once a thoughtworker, always a thoughtworker",
+    "file": "media_1d843c9d54b982b90362e39351870f8170"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-overlay > div.story-banner-inner > p",
+    "x": 144,
+    "y": 211,
+    "w": 806,
+    "h": 29,
+    "text": "Alumni network"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-overlay > div.story-banner-inner > h1#once-a-thoughtworker-always-a-thoughtworker",
+    "x": 144,
+    "y": 264,
+    "w": 806,
+    "h": 134,
+    "level": 1,
+    "text": "once a thoughtworker, always a thoughtworker"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-inner > h1#once-a-thoughtworker-always-a-thoughtworker > em",
+    "x": 144,
+    "y": 331,
+    "w": 650,
+    "h": 67,
+    "text": "always a Thoughtworker"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-inner > p.button-wrapper > a.button.primary",
+    "x": 144,
+    "y": 415,
+    "w": 218,
+    "h": 64,
+    "text": "join afterworks",
+    "href": "/login/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-cta-inner > div.text-cta-body > h2#afterworks-where-our-story-continues",
+    "x": 144,
+    "y": 630,
+    "w": 898,
+    "h": 48,
+    "level": 2,
+    "text": "afterworks: where our story continues."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-cta-inner > div.text-cta-body > h2#-1",
+    "x": 144,
+    "y": 678,
+    "w": 898,
+    "h": 48,
+    "level": 2,
+    "text": "​"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-cta-inner > div.text-cta-body > p",
+    "x": 144,
+    "y": 726,
+    "w": 898,
+    "h": 54,
+    "text": "The Thoughtworks alumni network, Afterworks, isn’t just a platform. It is a shar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-cta-inner > div.text-cta-body > p",
+    "x": 144,
+    "y": 807,
+    "w": 898,
+    "h": 54,
+    "text": "Here, you will find familiar faces and new ideas. You will reconnect with people"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-cta-inner > div.text-cta-body > p",
+    "x": 144,
+    "y": 888,
+    "w": 898,
+    "h": 54,
+    "text": "Afterworks is an extension of the Thoughtworks culture. It is a reminder that th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-cta-inner > div.text-cta-body > p",
+    "x": 144,
+    "y": 969,
+    "w": 898,
+    "h": 27,
+    "text": "Once a Thoughtworker, always a Thoughtworker."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-cta-cta > p.button-wrapper > a.button.primary",
+    "x": 1066,
+    "y": 630,
+    "w": 230,
+    "h": 100,
+    "text": "sign in to access afterworks",
+    "href": "/login/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inline-media-frame > picture > img",
+    "x": 0,
+    "y": 1116,
+    "w": 1440,
+    "h": 230,
+    "text": "thoughtworkers and alumni collaborating",
+    "file": "media_1102a9d51c9c53e2512bcd26b8af0450ed"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stat-cards.headed > div.stat-cards-head > h2#afterworks-resources",
+    "x": 144,
+    "y": 1406,
+    "w": 1152,
+    "h": 96,
+    "level": 2,
+    "text": "afterworks resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stat-cards.headed > div.stat-cards-grid > a.stat-card",
+    "x": 143,
+    "y": 1502,
+    "w": 269,
+    "h": 333,
+    "text": "profile update your details, share your experience and showcase your expertise. ",
+    "href": "/user/profile"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stat-cards.headed > div.stat-cards-grid > a.stat-card",
+    "x": 436,
+    "y": 1502,
+    "w": 269,
+    "h": 333,
+    "text": "directory search and connect with thoughtworkers and alumni around the world. le",
+    "href": "/member/search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stat-cards.headed > div.stat-cards-grid > a.stat-card",
+    "x": 730,
+    "y": 1502,
+    "w": 269,
+    "h": 333,
+    "text": "groups join communities based on location, interests, expertise, or projects. le",
+    "href": "/group/search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stat-cards.headed > div.stat-cards-grid > a.stat-card",
+    "x": 1023,
+    "y": 1502,
+    "w": 269,
+    "h": 333,
+    "text": "jobs explore our latest career opportunities at thoughtworks. sometimes the best",
+    "href": "/modeman/instance/main/name/jobs/list"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stat-cards.headed > div.stat-cards-grid > a.stat-card",
+    "x": 143,
+    "y": 1868,
+    "w": 269,
+    "h": 318,
+    "text": "career support access career resources, post opportunities and guidance to advan",
+    "href": "/modeman/instance/main/name/marketplace_jobs/list"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stat-cards.headed > div.stat-cards-grid > a.stat-card",
+    "x": 436,
+    "y": 1868,
+    "w": 269,
+    "h": 318,
+    "text": "afterworks articles explore insights, stories and thought leadership from the af",
+    "href": "/group/feed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stat-cards.headed > div.stat-cards-grid > a.stat-card",
+    "x": 730,
+    "y": 1868,
+    "w": 269,
+    "h": 318,
+    "text": "events discover and participate in alumni events, gathers and webinars. learn mo",
+    "href": "/page/events"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stat-cards.headed > div.stat-cards-grid > a.stat-card",
+    "x": 1023,
+    "y": 1868,
+    "w": 269,
+    "h": 318,
+    "text": "exchange hub share and seek ideas, knowledge and opportunities with the global c",
+    "href": "/modeman/instance/main/name/listings/list"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-inner > div.faq-heading > h2#faqs",
+    "x": 144,
+    "y": 2278,
+    "w": 1152,
+    "h": 48,
+    "level": 2,
+    "text": "faqs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2358,
+    "w": 924,
+    "h": 41,
+    "text": "what is afterworks?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2358,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "what is afterworks?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2423,
+    "w": 924,
+    "h": 41,
+    "text": "who can join afterworks?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2423,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "who can join afterworks?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2489,
+    "w": 924,
+    "h": 41,
+    "text": "what can i do on the alumni platform?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2489,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "what can i do on the alumni platform?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2555,
+    "w": 924,
+    "h": 41,
+    "text": "how do i register or access the alumni platform?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2555,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "how do i register or access the alumni platform?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2621,
+    "w": 924,
+    "h": 70,
+    "text": "i’ve requested access to the portal. how long does it usually take to process my"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2621,
+    "w": 924,
+    "h": 70,
+    "label": "trigger",
+    "value": "i’ve requested access to the portal. how long does it usuall",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2715,
+    "w": 924,
+    "h": 41,
+    "text": "how can i stay informed about alumni news and events?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2715,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "how can i stay informed about alumni news and events?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2781,
+    "w": 924,
+    "h": 41,
+    "text": "are current employees part of the network?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2781,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "are current employees part of the network?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2847,
+    "w": 924,
+    "h": 41,
+    "text": "who do i go to for technical support?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 268,
+    "y": 2847,
+    "w": 924,
+    "h": 41,
+    "label": "trigger",
+    "value": "who do i go to for technical support?",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inline-media-frame > picture > img",
+    "x": 0,
+    "y": 2961,
+    "w": 1440,
+    "h": 230,
+    "text": "",
+    "file": "media_1c486eee5fc8a1596c30d3885117efd62c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-inner > div.cta-band-title > h2#once-a-thoughtworker-always-a-thoughtworker-1",
+    "x": 144,
+    "y": 3255,
+    "w": 806,
+    "h": 96,
+    "level": 2,
+    "text": "once a thoughtworker, always a thoughtworker"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-cta > p.button-wrapper > a.button.primary",
+    "x": 1078,
+    "y": 3255,
+    "w": 218,
+    "h": 64,
+    "text": "join afterworks",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list.is-open > h2#company",
+    "x": 374,
+    "y": 3464,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3521,
+    "w": 75,
+    "h": 21,
+    "text": "about us",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3552,
+    "w": 100,
+    "h": 21,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3582,
+    "w": 106,
+    "h": 21,
+    "text": "partnerships",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3613,
+    "w": 154,
+    "h": 21,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3644,
+    "w": 83,
+    "h": 21,
+    "text": "ai/works™",
+    "href": "/en-us/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3674,
+    "w": 117,
+    "h": 21,
+    "text": "agent/works™",
+    "href": "/en-us/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3705,
+    "w": 62,
+    "h": 21,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3735,
+    "w": 48,
+    "h": 21,
+    "text": "news",
+    "href": "/en-us/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3766,
+    "w": 171,
+    "h": 43,
+    "text": "diversity, equity and inclusion",
+    "href": "/en-us/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3818,
+    "w": 66,
+    "h": 21,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 3849,
+    "w": 92,
+    "h": 21,
+    "text": "contact us",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#insights",
+    "x": 605,
+    "y": 3464,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 3521,
+    "w": 151,
+    "h": 21,
+    "text": "preference center",
+    "href": "/en-us/insights/preference-center"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 3552,
+    "w": 63,
+    "h": 21,
+    "text": "articles",
+    "href": "/en-us/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 3582,
+    "w": 46,
+    "h": 21,
+    "text": "blogs",
+    "href": "/en-us/insights/blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 3613,
+    "w": 52,
+    "h": 21,
+    "text": "books",
+    "href": "/en-us/insights/books"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 3644,
+    "w": 78,
+    "h": 21,
+    "text": "podcasts",
+    "href": "/en-us/insights/podcasts"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#site-info",
+    "x": 835,
+    "y": 3464,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 3521,
+    "w": 213,
+    "h": 43,
+    "text": "privacy policy and cookie settings",
+    "href": "/en-us/about-us/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 3573,
+    "w": 195,
+    "h": 21,
+    "text": "accessibility statement",
+    "href": "/en-us/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 3604,
+    "w": 220,
+    "h": 21,
+    "text": "modern slavery statement",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 3635,
+    "w": 141,
+    "h": 21,
+    "text": "code of conduct",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.is-external",
+    "x": 835,
+    "y": 3665,
+    "w": 167,
+    "h": 21,
+    "text": "integrity helpline",
+    "href": "/domain/media/en/gui/115699/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 3696,
+    "w": 210,
+    "h": 43,
+    "text": "sustainable procurement policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 3748,
+    "w": 133,
+    "h": 21,
+    "text": "speak up policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 3778,
+    "w": 182,
+    "h": 43,
+    "text": "anti-bribery and anti-corruption policy",
+    "href": "/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 3831,
+    "w": 168,
+    "h": 21,
+    "text": "fraud advisory note",
+    "href": "/about-us/fraud-advisory-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 3861,
+    "w": 150,
+    "h": 21,
+    "text": "security and trust",
+    "href": "/about-us/compliance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer > h2#connect-with-us",
+    "x": 0,
+    "y": 3908,
+    "w": 1440,
+    "h": 27,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 617,
+    "y": 3960,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-linkedin > img",
+    "x": 617,
+    "y": 3951,
+    "w": 21,
+    "h": 21,
+    "text": "",
+    "file": "social-linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 654,
+    "y": 3961,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 679,
+    "y": 3961,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-twitter > img",
+    "x": 679,
+    "y": 3951,
+    "w": 22,
+    "h": 22,
+    "text": "",
+    "file": "social-twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a.js-wechat",
+    "x": 717,
+    "y": 3961,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": "/en-us/alumni"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.js-wechat > span.icon.icon-social-wechat > img",
+    "x": 717,
+    "y": 3951,
+    "w": 26,
+    "h": 22,
+    "text": "",
+    "file": "social-wechat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 759,
+    "y": 3961,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-youtube > img",
+    "x": 759,
+    "y": 3951,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 799,
+    "y": 3961,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-instagram > img",
+    "x": 799,
+    "y": 3951,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-instagram"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.site-footer-copyright > p",
+    "x": 0,
+    "y": 3992,
+    "w": 1440,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 88,
+    "controls": 63,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "once a thoughtworker, always a thoughtworker",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "afterworks: where our story continues.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "afterworks resources",
+   "variable": false,
+   "origin": {
+    "link": 8,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 8,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "faqs",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 8,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 8,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "once a thoughtworker, always a thoughtworker",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"​\" (y 678) has no origin heading",
+   "text": "​"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 1,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1202,
+    "y": 21,
+    "w": 153,
+    "h": 17
+   },
+   {
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 1222,
+    "y": 72,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 1324,
+    "y": 71,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 210,
+    "w": 182,
+    "h": 29
+   },
+   {
+    "x": 144,
+    "y": 264,
+    "w": 617,
+    "h": 67
+   },
+   {
+    "x": 144,
+    "y": 331,
+    "w": 650,
+    "h": 67
+   },
+   {
+    "x": 176,
+    "y": 435,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 629,
+    "w": 757,
+    "h": 49
+   },
+   {
+    "x": 144,
+    "y": 729,
+    "w": 865,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 756,
+    "w": 856,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 810,
+    "w": 881,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 837,
+    "w": 760,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 891,
+    "w": 872,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 918,
+    "w": 471,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 972,
+    "w": 410,
+    "h": 21
+   },
+   {
+    "x": 1099,
+    "y": 653,
+    "w": 163,
+    "h": 24
+   },
+   {
+    "x": 1127,
+    "y": 683,
+    "w": 108,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 1405,
+    "w": 419,
+    "h": 49
+   },
+   {
+    "x": 159,
+    "y": 1541,
+    "w": 100,
+    "h": 39
+   },
+   {
+    "x": 159,
+    "y": 1600,
+    "w": 221,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1627,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1654,
+    "w": 214,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1756,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1541,
+    "w": 144,
+    "h": 39
+   },
+   {
+    "x": 452,
+    "y": 1600,
+    "w": 209,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1627,
+    "w": 233,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1654,
+    "w": 148,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1756,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1541,
+    "w": 113,
+    "h": 39
+   },
+   {
+    "x": 746,
+    "y": 1600,
+    "w": 230,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1627,
+    "w": 154,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1654,
+    "w": 183,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1756,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1541,
+    "w": 75,
+    "h": 39
+   },
+   {
+    "x": 1039,
+    "y": 1600,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1627,
+    "w": 133,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1654,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1681,
+    "w": 187,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1708,
+    "w": 102,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1756,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1899,
+    "w": 235,
+    "h": 39
+   },
+   {
+    "x": 159,
+    "y": 1957,
+    "w": 212,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1984,
+    "w": 190,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 2011,
+    "w": 218,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 2038,
+    "w": 66,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 2113,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1899,
+    "w": 173,
+    "h": 39
+   },
+   {
+    "x": 452,
+    "y": 1937,
+    "w": 116,
+    "h": 39
+   },
+   {
+    "x": 452,
+    "y": 1996,
+    "w": 235,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 2023,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 2050,
+    "w": 193,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 2113,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1899,
+    "w": 105,
+    "h": 39
+   },
+   {
+    "x": 746,
+    "y": 1957,
+    "w": 225,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1984,
+    "w": 226,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 2011,
+    "w": 81,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 2113,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1899,
+    "w": 219,
+    "h": 39
+   },
+   {
+    "x": 1039,
+    "y": 1957,
+    "w": 184,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1984,
+    "w": 128,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 2011,
+    "w": 185,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 2038,
+    "w": 153,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 2113,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 2276,
+    "w": 100,
+    "h": 49
+   },
+   {
+    "x": 268,
+    "y": 2368,
+    "w": 236,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2434,
+    "w": 298,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2500,
+    "w": 438,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2566,
+    "w": 560,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2631,
+    "w": 781,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2660,
+    "w": 541,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2726,
+    "w": 650,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2792,
+    "w": 506,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2858,
+    "w": 429,
+    "h": 29
+   },
+   {
+    "x": 144,
+    "y": 3254,
+    "w": 629,
+    "h": 49
+   },
+   {
+    "x": 144,
+    "y": 3302,
+    "w": 299,
+    "h": 49
+   },
+   {
+    "x": 1110,
+    "y": 3275,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 374,
+    "y": 3467,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3521,
+    "w": 75,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3551,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3582,
+    "w": 106,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3613,
+    "w": 154,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3643,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3674,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3704,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3735,
+    "w": 48,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3765,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3787,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3818,
+    "w": 66,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3848,
+    "w": 92,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3467,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3521,
+    "w": 151,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3551,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3582,
+    "w": 46,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3613,
+    "w": 52,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3643,
+    "w": 78,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3467,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3521,
+    "w": 213,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3542,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3573,
+    "w": 195,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3604,
+    "w": 220,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3634,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3665,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3695,
+    "w": 210,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3717,
+    "w": 50,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3747,
+    "w": 133,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3778,
+    "w": 182,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3800,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3830,
+    "w": 168,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3861,
+    "w": 150,
+    "h": 21
+   },
+   {
+    "x": 649,
+    "y": 3910,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 643,
+    "y": 3993,
+    "w": 154,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 1202,
+    "y": 23,
+    "w": 153,
+    "h": 17
+   },
+   {
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 1222,
+    "y": 72,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 1324,
+    "y": 70,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 210,
+    "w": 182,
+    "h": 29
+   },
+   {
+    "x": 144,
+    "y": 264,
+    "w": 617,
+    "h": 67
+   },
+   {
+    "x": 144,
+    "y": 331,
+    "w": 650,
+    "h": 67
+   },
+   {
+    "x": 176,
+    "y": 435,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 629,
+    "w": 757,
+    "h": 49
+   },
+   {
+    "x": 144,
+    "y": 729,
+    "w": 865,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 756,
+    "w": 856,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 810,
+    "w": 881,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 837,
+    "w": 760,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 891,
+    "w": 872,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 918,
+    "w": 465,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 972,
+    "w": 410,
+    "h": 21
+   },
+   {
+    "x": 1099,
+    "y": 653,
+    "w": 163,
+    "h": 24
+   },
+   {
+    "x": 1127,
+    "y": 683,
+    "w": 108,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 1405,
+    "w": 419,
+    "h": 49
+   },
+   {
+    "x": 159,
+    "y": 1541,
+    "w": 100,
+    "h": 39
+   },
+   {
+    "x": 159,
+    "y": 1600,
+    "w": 221,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1627,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1654,
+    "w": 214,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1764,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1541,
+    "w": 144,
+    "h": 39
+   },
+   {
+    "x": 452,
+    "y": 1600,
+    "w": 209,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1627,
+    "w": 233,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1654,
+    "w": 148,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1764,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1541,
+    "w": 113,
+    "h": 39
+   },
+   {
+    "x": 746,
+    "y": 1600,
+    "w": 230,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1627,
+    "w": 154,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1654,
+    "w": 183,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1764,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1541,
+    "w": 75,
+    "h": 39
+   },
+   {
+    "x": 1039,
+    "y": 1600,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1627,
+    "w": 133,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1654,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1681,
+    "w": 187,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1708,
+    "w": 102,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1764,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1907,
+    "w": 235,
+    "h": 39
+   },
+   {
+    "x": 159,
+    "y": 1965,
+    "w": 212,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 1992,
+    "w": 190,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 2019,
+    "w": 218,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 2046,
+    "w": 66,
+    "h": 21
+   },
+   {
+    "x": 159,
+    "y": 2114,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 1907,
+    "w": 173,
+    "h": 39
+   },
+   {
+    "x": 452,
+    "y": 1945,
+    "w": 116,
+    "h": 39
+   },
+   {
+    "x": 452,
+    "y": 2004,
+    "w": 235,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 2031,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 2058,
+    "w": 193,
+    "h": 21
+   },
+   {
+    "x": 452,
+    "y": 2114,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1907,
+    "w": 105,
+    "h": 39
+   },
+   {
+    "x": 746,
+    "y": 1965,
+    "w": 225,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 1992,
+    "w": 226,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 2019,
+    "w": 81,
+    "h": 21
+   },
+   {
+    "x": 746,
+    "y": 2114,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1907,
+    "w": 219,
+    "h": 39
+   },
+   {
+    "x": 1039,
+    "y": 1965,
+    "w": 184,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 1992,
+    "w": 128,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 2019,
+    "w": 185,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 2046,
+    "w": 153,
+    "h": 21
+   },
+   {
+    "x": 1039,
+    "y": 2114,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 2277,
+    "w": 100,
+    "h": 49
+   },
+   {
+    "x": 268,
+    "y": 2369,
+    "w": 236,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2434,
+    "w": 298,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2500,
+    "w": 438,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2566,
+    "w": 560,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2632,
+    "w": 781,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2661,
+    "w": 541,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2726,
+    "w": 650,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2792,
+    "w": 506,
+    "h": 29
+   },
+   {
+    "x": 268,
+    "y": 2858,
+    "w": 429,
+    "h": 29
+   },
+   {
+    "x": 144,
+    "y": 3254,
+    "w": 629,
+    "h": 49
+   },
+   {
+    "x": 144,
+    "y": 3302,
+    "w": 299,
+    "h": 49
+   },
+   {
+    "x": 1110,
+    "y": 3275,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 374,
+    "y": 3467,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3521,
+    "w": 75,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3552,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3582,
+    "w": 106,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3613,
+    "w": 154,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3644,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3674,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3705,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3735,
+    "w": 48,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3766,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3787,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3818,
+    "w": 66,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 3849,
+    "w": 92,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3467,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3521,
+    "w": 151,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3552,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3582,
+    "w": 46,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3613,
+    "w": 52,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 3644,
+    "w": 78,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3467,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3521,
+    "w": 213,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3543,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3573,
+    "w": 195,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3604,
+    "w": 220,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3635,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3665,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3696,
+    "w": 210,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3717,
+    "w": 50,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3748,
+    "w": 133,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3778,
+    "w": 182,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3800,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3831,
+    "w": 168,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 3861,
+    "w": 150,
+    "h": 21
+   },
+   {
+    "x": 649,
+    "y": 3911,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 643,
+    "y": 3993,
+    "w": 154,
+    "h": 15
+   }
+  ]
+ }
+}

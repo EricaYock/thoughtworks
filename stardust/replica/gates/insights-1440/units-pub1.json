@@ -1,0 +1,451 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T04:16:56.606Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/insights",
+  "at": "2026-12-01T04:05:56.864Z",
+  "docH": 4120
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.page/insights",
+  "at": "2026-12-01T04:16:56.516Z",
+  "docH": 4121
+ },
+ "results": [
+  {
+   "sel": ".cmp-service-cards__card=.stat-card",
+   "family": "stat-card",
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking"
+     },
+     "eds": {
+      "path": "div.stat-cards.titles > div.stat-cards-grid > a.stat-card"
+     },
+     "rows": [
+      {
+       "key": "text:ai research",
+       "role": "text",
+       "text": "ai research",
+       "edsText": "ai research",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 40,
+        "w": 237,
+        "h": 38
+       },
+       "eds": {
+        "x": 16,
+        "y": 40,
+        "w": 237,
+        "h": 38,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/38/700",
+        "eds": "32/38/700"
+       }
+      },
+      {
+       "key": "text:explore now",
+       "role": "text",
+       "text": "explore now",
+       "edsText": "explore now",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 118,
+        "w": 107,
+        "h": 21
+       },
+       "eds": {
+        "x": 16,
+        "y": 118,
+        "w": 107,
+        "h": 21,
+        "sel": "span.stat-card-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 133,
+        "y": 124,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 133,
+        "y": 124,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 143,
+       "y": 2848,
+       "w": 269,
+       "h": 190
+      },
+      "eds": {
+       "x": 143,
+       "y": 2849,
+       "w": 269,
+       "h": 190
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking"
+     },
+     "eds": {
+      "path": "div.stat-cards.titles > div.stat-cards-grid > a.stat-card"
+     },
+     "rows": [
+      {
+       "key": "text:articles",
+       "role": "text",
+       "text": "articles",
+       "edsText": "articles",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 40,
+        "w": 237,
+        "h": 38
+       },
+       "eds": {
+        "x": 16,
+        "y": 40,
+        "w": 237,
+        "h": 38,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/38/700",
+        "eds": "32/38/700"
+       }
+      },
+      {
+       "key": "text:explore all articles",
+       "role": "text",
+       "text": "explore all articles",
+       "edsText": "explore all articles",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 118,
+        "w": 159,
+        "h": 21
+       },
+       "eds": {
+        "x": 16,
+        "y": 118,
+        "w": 159,
+        "h": 21,
+        "sel": "span.stat-card-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 124,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 186,
+        "y": 124,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 436,
+       "y": 2848,
+       "w": 269,
+       "h": 190
+      },
+      "eds": {
+       "x": 436,
+       "y": 2849,
+       "w": 269,
+       "h": 190
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-8 > a.cmp-service-cards__card.ce-module-tracking"
+     },
+     "eds": {
+      "path": "div.stat-cards.titles > div.stat-cards-grid > a.stat-card"
+     },
+     "rows": [
+      {
+       "key": "text:blogs",
+       "role": "text",
+       "text": "blogs",
+       "edsText": "blogs",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 40,
+        "w": 237,
+        "h": 38
+       },
+       "eds": {
+        "x": 16,
+        "y": 40,
+        "w": 237,
+        "h": 38,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/38/700",
+        "eds": "32/38/700"
+       }
+      },
+      {
+       "key": "text:explore all blogs",
+       "role": "text",
+       "text": "explore all blogs",
+       "edsText": "explore all blogs",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 118,
+        "w": 142,
+        "h": 21
+       },
+       "eds": {
+        "x": 16,
+        "y": 118,
+        "w": 142,
+        "h": 21,
+        "sel": "span.stat-card-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 169,
+        "y": 124,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 169,
+        "y": 124,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2848,
+       "w": 269,
+       "h": 190
+      },
+      "eds": {
+       "x": 730,
+       "y": 2849,
+       "w": 269,
+       "h": 190
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-tagList__tab-panel.active .cmp-tagList__tags-list__item=.topic-index__panel.is-active .topic-index__item",
+   "family": "topic-link",
+   "required": true,
+   "originMatches": 13,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (13 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 9,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

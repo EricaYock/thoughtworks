@@ -1,0 +1,2040 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T09:34:48.744Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/clients/cleantech-energy-utilities",
+  "at": "2026-12-01T01:19:46.432Z",
+  "docH": 5864
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/cleantech-energy-utilities",
+  "at": "2026-12-01T09:34:48.659Z",
+  "docH": 5858
+ },
+ "results": [
+  {
+   "sel": ".cmp-related-client-stories__card=.story-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:data strategy bosch: building a lean, ev",
+       "role": "link",
+       "text": "data strategy bosch: building a lean, evolutionary data plat",
+       "edsText": "data strategy bosch: building a lean, evolutionary data plat",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444,
+        "sel": "a.story-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:data strategy",
+       "role": "text",
+       "text": "data strategy",
+       "edsText": "data strategy",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 140,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 140,
+        "h": 33,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:bosch: building a lean, evolutionary dat",
+       "role": "text",
+       "text": "bosch: building a lean, evolutionary data platform and pipel",
+       "edsText": "bosch: building a lean, evolutionary data platform and pipel",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 173
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 173,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card-cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 2027,
+       "w": 384,
+       "h": 444
+      },
+      "eds": {
+       "x": 144,
+       "y": 2027,
+       "w": 384,
+       "h": 444
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:blockchain vakt: building the world's fi",
+       "role": "link",
+       "text": "blockchain vakt: building the world's first enterprise-level",
+       "edsText": "blockchain vakt: building the world's first enterprise-level",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444,
+        "sel": "a.story-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:blockchain",
+       "role": "text",
+       "text": "blockchain",
+       "edsText": "blockchain",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 122,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 122,
+        "h": 33,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:vakt: building the world's first enterpr",
+       "role": "text",
+       "text": "vakt: building the world's first enterprise-level blockchain",
+       "edsText": "vakt: building the world's first enterprise-level blockchain",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 128
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 128,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card-cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 528,
+       "y": 2027,
+       "w": 384,
+       "h": 444
+      },
+      "eds": {
+       "x": 528,
+       "y": 2027,
+       "w": 384,
+       "h": 444
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:platforms tradewater: building one of th",
+       "role": "link",
+       "text": "platforms tradewater: building one of the world’s first frac",
+       "edsText": "platforms tradewater: building one of the world’s first frac",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444,
+        "sel": "a.story-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:platforms",
+       "role": "text",
+       "text": "platforms",
+       "edsText": "platforms",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 113,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 113,
+        "h": 33,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:tradewater: building one of the world’s ",
+       "role": "text",
+       "text": "tradewater: building one of the world’s first fractionalized",
+       "edsText": "tradewater: building one of the world’s first fractionalized",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card-cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 912,
+       "y": 2027,
+       "w": 384,
+       "h": 444
+      },
+      "eds": {
+       "x": 912,
+       "y": 2027,
+       "w": 384,
+       "h": 444
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-content-cards .cmp-content-card=.content-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card"
+     },
+     "rows": [
+      {
+       "key": "link:blog why data and ai are supercharging t",
+       "role": "link",
+       "text": "blog why data and ai are supercharging the ev revolution",
+       "edsText": "blog why data and ai are supercharging the ev revolution",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 448
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 447,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:why data and ai are supercharging the ev",
+       "role": "image",
+       "text": "why data and ai are supercharging the ev revolution",
+       "edsText": "why data and ai are supercharging the ev revolution",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:blog",
+       "role": "text",
+       "text": "blog",
+       "edsText": "blog",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 37,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 37,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 216,
+       "w": 365,
+       "h": 20,
+       "absY": 3431,
+       "hidden": false,
+       "fs": 16,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 3216,
+       "w": 365,
+       "h": 448
+      },
+      "eds": {
+       "x": 144,
+       "y": 3215,
+       "w": 365,
+       "h": 447
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card.extra"
+     },
+     "rows": [
+      {
+       "key": "link:article towards net zero: technology as ",
+       "role": "link",
+       "text": "article towards net zero: technology as a sustainability ena",
+       "edsText": "article towards net zero: technology as a sustainability ena",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 448
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 447,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 216,
+       "dw": 0,
+       "dh": -212,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:article",
+       "role": "text",
+       "text": "article",
+       "edsText": "article",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 54,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 54,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:towards net zero: technology as a sustai",
+       "role": "text",
+       "text": "towards net zero: technology as a sustainability enabler",
+       "edsText": "towards net zero: technology as a sustainability enabler",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 365,
+       "h": 232,
+       "absY": 3215,
+       "hidden": false,
+       "fs": 16,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 537,
+       "y": 3216,
+       "w": 365,
+       "h": 448
+      },
+      "eds": {
+       "x": 537,
+       "y": 3215,
+       "w": 365,
+       "h": 447
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 6,
+      "within": 5,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card.extra"
+     },
+     "rows": [
+      {
+       "key": "link:article how to deliver more business val",
+       "role": "link",
+       "text": "article how to deliver more business value while reducing cl",
+       "edsText": "article how to deliver more business value while reducing cl",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 448
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 447,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 216,
+       "dw": 0,
+       "dh": -212,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:article",
+       "role": "text",
+       "text": "article",
+       "edsText": "article",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 54,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 54,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:how to deliver more business value while",
+       "role": "text",
+       "text": "how to deliver more business value while reducing cloud emis",
+       "edsText": "how to deliver more business value while reducing cloud emis",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 365,
+       "h": 232,
+       "absY": 3215,
+       "hidden": false,
+       "fs": 16,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 931,
+       "y": 3216,
+       "w": 365,
+       "h": 448
+      },
+      "eds": {
+       "x": 931,
+       "y": 3215,
+       "w": 365,
+       "h": 447
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 6,
+      "within": 5,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".default-image-tiles .cmp-image-tile-item=.image-tiles__grid li, .image-tiles-grid li",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:aws partner badge",
+       "role": "image",
+       "text": "aws partner badge",
+       "edsText": "aws partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 3836,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 144,
+       "y": 3838,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:microsoft solution partner badge",
+       "role": "image",
+       "text": "microsoft solution partner badge",
+       "edsText": "microsoft solution partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 340,
+       "y": 3836,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 340,
+       "y": 3838,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:google cloud partner badge",
+       "role": "image",
+       "text": "google cloud partner badge",
+       "edsText": "google cloud partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 536,
+       "y": 3836,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 536,
+       "y": 3838,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 48,
+  "off": 2,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 2
+ }
+}

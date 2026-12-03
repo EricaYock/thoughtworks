@@ -1,0 +1,14 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.thoughtworks.com/en-us/clients/retail-ecommerce (live side from cache stardust/replica/gates/en-us-clients-retail-ecommerce-1440/chrome-live.json, probed 2026-11-30T21:32:10.357Z — delete the file to re-probe)
+  build: http://localhost:8793/en-us-clients-retail-ecommerce-proposed.html
+
+■ header: ✓ parity — 11 paired of 11/11 texts, 2/2 icons
+  region live:  header.cmp-header.sticky-header — outermost <header>, box 0,0 1440×120; selector body > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div > div > div > div > header
+  region build: header.site-header — outermost <header>, box 0,0 1440×120; selector body > header
+
+■ footer: ✓ parity — 31 paired of 31/31 texts, 6/6 icons
+  region live:  footer.footer__container — outermost <footer>, box 0,5513 1440×635; selector body > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > div > div > footer
+  region build: footer.site-footer — outermost <footer>, box 0,5515 1440×635; selector body > footer
+  advisory     REGION OFFSET: page Δy +2px (5513→5515) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

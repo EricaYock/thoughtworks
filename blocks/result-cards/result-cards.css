@@ -1,0 +1,215 @@
+/* result-cards — source smart content cards (topic page "More insights on …"):
+   mist cards with a 12 px colour bar cycling by position, tag pill, Inter title, arrow CTA */
+.result-cards {
+  padding: 0 24px;
+}
+
+.result-cards.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.result-cards.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.result-cards .result-cards-inner {
+  margin-bottom: 140px;
+}
+
+.result-cards .result-cards-heading :is(h1, h2, h3) {
+  margin: 0 0 22px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.result-cards .result-cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.result-cards .result-card {
+  width: 100%;
+  margin: 0 0 32px;
+  border-bottom: 12px solid var(--c-card-bar);
+  background-color: var(--c-mist);
+  box-shadow: 0 5px 10px 0 rgb(0 0 0 / 25%);
+}
+
+.result-cards .result-card:nth-child(6n + 1) {
+  border-bottom-color: #634f7d;
+}
+
+.result-cards .result-card:nth-child(6n + 2) {
+  border-bottom-color: #cc850a;
+}
+
+.result-cards .result-card:nth-child(6n + 3) {
+  border-bottom-color: #47a1ad;
+}
+
+.result-cards .result-card:nth-child(6n + 4) {
+  border-bottom-color: #e16a7c;
+}
+
+.result-cards .result-card:nth-child(6n + 5) {
+  border-bottom-color: #6b9e78;
+}
+
+.result-cards .result-card:nth-child(6n) {
+  border-bottom-color: var(--c-navy);
+}
+
+.result-cards .result-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px;
+  color: var(--c-ink);
+  text-decoration: none;
+}
+
+.result-cards .result-card-link p {
+  margin: 0;
+}
+
+.result-cards .result-card-header {
+  display: flex;
+  min-height: 44px;
+}
+
+.result-cards .result-card-header em {
+  align-self: flex-start;
+  padding: 4px 8px;
+  background-color: var(--c-ink);
+  color: var(--c-paper);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: var(--fw-bold);
+  line-height: 28px;
+}
+
+.result-cards .result-card-title {
+  margin: 24px 0;
+  font-size: 18px;
+  font-weight: var(--fw-bold);
+  line-height: 27px;
+}
+
+.result-cards .result-card-title strong {
+  font-weight: inherit;
+}
+
+.result-cards .result-card-cta {
+  font-size: 16px;
+  font-weight: var(--fw-bold);
+  line-height: 28px;
+}
+
+.result-cards .result-card-cta .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px 12px;
+  border-top: 2px solid var(--c-flamingo);
+  border-right: 2px solid var(--c-flamingo);
+  transform: rotate(45deg);
+}
+
+.result-cards .result-card-link:hover .result-card-title {
+  text-decoration: underline;
+}
+
+.result-cards .result-cards-more {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 0 0;
+}
+
+.result-cards .result-cards-more p {
+  margin: 0;
+  padding: 12px 12px 0;
+  font-size: 16px;
+  font-weight: var(--fw-bold);
+  line-height: 18.4px;
+  text-align: center;
+}
+
+.result-cards .result-cards-more-icon {
+  display: block;
+  width: 12px;
+  height: 12px;
+  margin: 4px 0 13px;
+  border-top: 2px solid var(--c-flamingo);
+  border-right: 2px solid var(--c-flamingo);
+  transform: rotate(135deg);
+}
+
+@media (width >= 768px) {
+  .result-cards {
+    padding-right: var(--gutter);
+    padding-left: var(--gutter);
+  }
+
+  .result-cards .result-card {
+    width: calc((100% - 32px) / 2);
+    margin: 0 32px 32px 0;
+  }
+
+  .result-cards .result-card:nth-child(2n) {
+    margin-right: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .result-cards .result-cards-heading :is(h1, h2, h3) {
+    font-size: 32px;
+  }
+
+  .result-cards .result-card,
+  .result-cards .result-card:nth-child(2n) {
+    width: calc((100% - 64px) / 3);
+    margin: 0 32px 32px 0;
+  }
+
+  .result-cards .result-card:nth-child(3n) {
+    margin-right: 0;
+  }
+
+  .result-cards .result-card-header {
+    min-height: 52px;
+  }
+
+  .result-cards .result-card-title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@media (width >= 1200px) {
+  .result-cards .result-cards-inner {
+    margin-bottom: 64px;
+  }
+
+  .result-cards .result-cards-heading :is(h1, h2, h3) {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .result-cards .result-card-title {
+    font-size: 24px;
+  }
+}
+
+/* the source grid: 10 % gutters from 1200 px */
+@media (width >= 1200px) {
+  .result-cards {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+}

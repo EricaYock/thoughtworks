@@ -1,0 +1,58 @@
+
+Content diff @ 1440px (profile "generic", roots: .compensate-header-height--long, header, footer)
+root ".compensate-header-height--long"
+  source: 34 text nodes — 2 headings, 0 eyebrows, 5 CTAs, 27 body; 5 img
+  build: 34 text nodes — 2 headings, 0 eyebrows, 12 CTAs, 20 body; 5 img
+  editable texts (outermost h*/p/ul/ol): source 13 / build 14
+  attributes (placeholder/aria-label/title): source 18 / build 9; icons: source 11 / build 4
+root "header"
+  source: 171 text nodes — 8 headings, 0 eyebrows, 111 CTAs, 52 body; 31 img
+  build: 170 text nodes — 8 headings, 0 eyebrows, 111 CTAs, 51 body; 31 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 195 / build 195; icons: source 62 / build 66
+root "footer"
+  source: 33 text nodes — 4 headings, 0 eyebrows, 27 CTAs, 2 body; 1 img
+  build: 33 text nodes — 4 headings, 0 eyebrows, 27 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 8 / build 7
+  attributes (placeholder/aria-label/title): source 9 / build 9; icons: source 7 / build 7
+
+Findings: 38 (7 structural 🔴)
+Tiers: looks-same 🔴 7 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 31
+  🔴 MISSING ICON [.compensate-header-height--long]: source icon-font glyph U+F14D (shareaholic-icons, 0×0) at "share to linkedin" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source icon-font glyph U+F112 (shareaholic-icons, 0×0) at "post to x (twitter)" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source icon-font glyph U+F10A (shareaholic-icons, 0×0) at "share to whatsapp" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source icon-font glyph U+F169 (shareaholic-icons, 0×0) at "share to facebook" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source icon-font glyph U+F149 (shareaholic-icons, 0×0) at "toot to mastodon" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source icon-font glyph U+F16C (shareaholic-icons, 0×0) at "mail to email this" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source icon-font glyph U+F176 (shareaholic-icons, 0×0) at "copy to copy link" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "in" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "X" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "wa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "f" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "m" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "@" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "⧉" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Share"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Post"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Share"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Share"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Toot"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Mail"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Copy"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Porsche | Thoughtworks" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Social share" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <li> title="LinkedIn" has no build <li> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <li> title="X (Twitter)" has no build <li> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <li> title="WhatsApp" has no build <li> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <li> title="Facebook" has no build <li> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <li> title="Mastodon" has no build <li> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <li> title="Email This" has no build <li> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <li> title="Copy Link" has no build <li> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING BODY [header]: source body "Search"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon bg:popout-icon-black.svg (0×0) at "ask tai, the thoughtworks ai assistant". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F00D (FontAwesome, 0×0) at "close" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image global.svg (24×24) at "worldwide" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build css icon bg:popout-icon-black.svg (0×0) at "ask tai, the thoughtworks ai assistant" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image global.svg (24×24) at "worldwide" has no source source. Build-only icon — confirm it is intended.
+  🟡 EDITABLE COUNT [footer]: build has 7 outermost editable element(s) vs 8 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 ICON KIND [footer]: source empty icon box (27×21) vs build css icon bg:popout-icon-black.svg (16×16) at "integrity helpline. this is an external ". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.

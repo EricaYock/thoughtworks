@@ -1,0 +1,1860 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-30T21:27:06.998Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-01T11:39:19.776Z",
+  "pages": [
+    {
+      "slug": "en-us",
+      "path": "/en-us",
+      "title": "Thoughtworks: A leading technology consultancy | Thoughtworks United States",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ccf1ca1c852e2f7b58048feac20285e8f40baaec4d200759420855e9ab9e34af",
+        "currentStatePath": "stardust/current/pages/en-us.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us",
+        "deployedAt": "2026-11-30T22:32:33.825Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.42,
+          "heightDelta": -10,
+          "clipped": 0,
+          "content": {
+            "missing": 5,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 5 / HIDDEN 0",
+            "units off 6 hidden 2 missing 1"
+          ],
+          "override": "accepted (capture-state)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-about-us",
+      "path": "/en-us/about-us",
+      "title": "About us | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:94279b64636166b83f9cab9400048bcace4387e491e076e25edde4fb020784ec",
+        "currentStatePath": "stardust/current/pages/en-us-about-us.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/about-us"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us",
+        "deployedAt": "2026-12-01T06:56:08.289Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.48,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 8,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "accepted (capture-state) — owner review",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-ai-works",
+      "path": "/en-us/ai/works",
+      "title": "Agentic Development Platform | AI/works™| Thoughtworks",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:eef5b388333848a36ba59f0b627a3883eaae58696ea2035211573e2dd1281535",
+        "currentStatePath": "stardust/current/pages/en-us-ai-works.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/ai/works"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works",
+        "deployedAt": "2026-12-01T08:06:17.630Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.13,
+          "heightDelta": 296,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 14.73% (unaligned 20.13%) > 10%",
+            "Δh 296px > 5% of 5690"
+          ],
+          "override": "accepted (frozen-foundation residual) — owner review",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-alumni",
+      "path": "/en-us/alumni",
+      "title": "Afterworks: The Thoughtworks alumni network | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c274f34e262bc58039e315e89808966012184671af2acf3437a3b4ec45b060a1",
+        "currentStatePath": "stardust/current/pages/en-us-alumni.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/alumni"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/alumni",
+        "deployedAt": "2026-12-01T07:20:32.862Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.65,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-careers",
+      "path": "/en-us/careers",
+      "title": "Careers | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:756cfabc885903c72017fbb8a4f257b9a0595cbbc090a7ce197e7d03ab10e5ce",
+        "currentStatePath": "stardust/current/pages/en-us-careers.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/careers"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/careers",
+        "deployedAt": "2026-12-01T07:20:32.788Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.83,
+          "heightDelta": 3,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 8,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "accepted (capture-state) — owner review",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients",
+      "path": "/en-us/clients",
+      "title": "Who we work with | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e6dfedf153be4509efb372615cbef8b07951ba4c0589454b61965532f4125bf1",
+        "currentStatePath": "stardust/current/pages/en-us-clients.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients",
+        "deployedAt": "2026-12-01T07:16:42.340Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.68,
+          "heightDelta": -13,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 17,
+            "hiddenButtons": 0,
+            "findings": 21,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-automotive",
+      "path": "/en-us/clients/automotive",
+      "title": "Automotive | Thoughtworks United States",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3f9f0995535f76804b5b012b06c86ae2f3b76ff04d78248472054fb5c7373110",
+        "currentStatePath": "stardust/current/pages/en-us-clients-automotive.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/automotive"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive",
+        "deployedAt": "2026-12-01T01:01:14.502Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.43,
+          "heightDelta": -24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-cleantech-energy-utilities",
+      "path": "/en-us/clients/cleantech-energy-utilities",
+      "title": "Energy | Thoughtworks United States",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b5bd1dfc26e03e5d4fca87979ac0980c40b42806b653a29ef5555cb80e8018da",
+        "currentStatePath": "stardust/current/pages/en-us-clients-cleantech-energy-utilities.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/cleantech-energy-utilities"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities",
+        "deployedAt": "2026-12-01T01:01:14.606Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.51,
+          "heightDelta": -50,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-engineering-research",
+      "path": "/en-us/clients/engineering-research",
+      "title": "Thoughtworks AI Labs | Research for reliable AI in critical systems at scale",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6c17d49ae6a8dbe45d31dd9977e1622805820fd695e2b6a047c0da039a332d14",
+        "currentStatePath": "stardust/current/pages/en-us-clients-engineering-research.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/engineering-research"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/engineering-research",
+        "deployedAt": "2026-12-01T08:06:17.555Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.92,
+          "heightDelta": 139,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-financial-services",
+      "path": "/en-us/clients/financial-services",
+      "title": "Financial Services | Thoughtworks United States",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3bf4d7bfb9861058f93684514253393025be59ce2e17cf2e7be695150c9881f6",
+        "currentStatePath": "stardust/current/pages/en-us-clients-financial-services.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/financial-services"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services",
+        "deployedAt": "2026-12-01T01:01:14.715Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.09,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-media-publishing",
+      "path": "/en-us/clients/media-publishing",
+      "title": "Media and Publishing | Thoughtworks United States",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b7dd0bc3b732a29bb6a9513b8bba524eed53a1f95204b40f0059285c9784b86b",
+        "currentStatePath": "stardust/current/pages/en-us-clients-media-publishing.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/media-publishing"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing",
+        "deployedAt": "2026-12-01T01:01:14.820Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.4,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-not-for-profit",
+      "path": "/en-us/clients/not-for-profit",
+      "title": "Not-for-profit | Thoughtworks United States",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:54c81e174c700819f735856742b8e8ea609fee4a76f3a6ef03ab4cc146c3c97c",
+        "currentStatePath": "stardust/current/pages/en-us-clients-not-for-profit.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/not-for-profit"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit",
+        "deployedAt": "2026-12-01T01:01:14.952Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.84,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "units off 2 hidden 0 missing 0"
+          ],
+          "override": "accepted (probe normalization) — owner review",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-porsche",
+      "path": "/en-us/clients/porsche",
+      "title": "Porsche | Thoughtworks | Thoughtworks United States",
+      "templateId": "case-study",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:caef29f7d5c80ae5f8e5738abfd2af5b4bd3df2049fa32bae33a305db9a8bbe3",
+        "currentStatePath": "stardust/current/pages/en-us-clients-porsche.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/porsche"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche",
+        "deployedAt": "2026-12-01T01:02:27.317Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.35,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-public-sector",
+      "path": "/en-us/clients/public-sector",
+      "title": "Public Sector | Thoughtworks United States",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e6b85e735b89ceef347c0423ae75f22892013a90e8b9c4e792ff794e0e342fb8",
+        "currentStatePath": "stardust/current/pages/en-us-clients-public-sector.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/public-sector"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector",
+        "deployedAt": "2026-12-01T01:01:15.064Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.54,
+          "heightDelta": 16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-retail-ecommerce",
+      "path": "/en-us/clients/retail-ecommerce",
+      "title": "Retail and E-commerce | Thoughtworks United States",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3d8bd54c4324c30faf6ef3de3eaf48f234c7b043ead87bb9d2ca82f2c15fd4ff",
+        "currentStatePath": "stardust/current/pages/en-us-clients-retail-ecommerce.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/retail-ecommerce"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce",
+        "deployedAt": "2026-11-30T23:56:30.582Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.59,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-sf-express",
+      "path": "/en-us/clients/sf-express",
+      "title": "SF Express | Transforming Logistics | Thoughtworks United States",
+      "templateId": "case-study",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1dfe0c854ce3c043ee49458f32ec758138d5c004a56613af622490dd0904b73b",
+        "currentStatePath": "stardust/current/pages/en-us-clients-sf-express.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/sf-express"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/sf-express",
+        "deployedAt": "2026-12-01T09:51:50.607Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.4,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-clients-travel-transport",
+      "path": "/en-us/clients/travel-transport",
+      "title": "Travel and Transport | Thoughtworks United States",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d6f13a88365b9ef595fcb54773e2947120c1fad155967494cad1e689b53e47b1",
+        "currentStatePath": "stardust/current/pages/en-us-clients-travel-transport.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/clients/travel-transport"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport",
+        "deployedAt": "2026-12-01T01:01:15.165Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.15,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "accepted (probe normalization) — owner review",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-contact-us",
+      "path": "/en-us/contact-us",
+      "title": "Contact us | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f925c587244b0a5e4777aee3fccfe64920eb4ed04c4fa18072db96f3b418cafa",
+        "currentStatePath": "stardust/current/pages/en-us-contact-us.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/contact-us"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/contact-us",
+        "deployedAt": "2026-12-01T07:20:32.935Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.07,
+          "heightDelta": 5,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-engineering",
+      "path": "/en-us/engineering",
+      "title": "Engineering | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7442bf7a02f12240413ddec0e3ef7fac0d7b306aeb3a6503228349e556642c6d",
+        "currentStatePath": "stardust/current/pages/en-us-engineering.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/engineering"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering",
+        "deployedAt": "2026-12-01T07:49:05.886Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.52,
+          "heightDelta": 19,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "accepted (capture-state) — owner review",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-how-we-work",
+      "path": "/en-us/how-we-work",
+      "title": "Thoughtworks: A leading technology consultancy | Thoughtworks United States",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e3bc862beae7d3fa8cfaaed70108dcf267824fdfbedfdcc9fa6584d398fb1882",
+        "currentStatePath": "stardust/current/pages/en-us-how-we-work.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/how-we-work"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work",
+        "deployedAt": "2026-11-30T22:32:33.911Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.56,
+          "heightDelta": -10,
+          "clipped": 0,
+          "content": {
+            "missing": 5,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 5 / HIDDEN 0",
+            "units off 6 hidden 2 missing 1"
+          ],
+          "override": "accepted (capture-state)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-insights",
+      "path": "/en-us/insights",
+      "title": "Insights | Thoughtworks United States",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:250e0d39b82b45acf1731211cf3ef70379657c2aa1c86131c19baa5eb99e7d25",
+        "currentStatePath": "stardust/current/pages/en-us-insights.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/insights"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/insights",
+        "deployedAt": "2026-12-01T05:47:49.512Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "accepted (capture-state) — owner review",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-paradigmshift",
+      "path": "/en-us/paradigmshift",
+      "title": "ParadigmShift | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fda040a64b734413a2de616fe882c62717f727d710542e023ea05452a2cecb6b",
+        "currentStatePath": "stardust/current/pages/en-us-paradigmshift.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/paradigmshift"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift",
+        "deployedAt": "2026-12-01T07:26:34.293Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 27.35,
+          "heightDelta": 80,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-perspectives",
+      "path": "/en-us/perspectives",
+      "title": "Perspectives | Thoughtworks United States",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8ee4f92d7b224465866c324faff228da2e93633c718ff050b91ab0ff6dd33fc4",
+        "currentStatePath": "stardust/current/pages/en-us-perspectives.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/perspectives"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives",
+        "deployedAt": "2026-12-01T05:47:49.584Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.76,
+          "heightDelta": -33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-radar",
+      "path": "/en-us/radar",
+      "title": "Technology Radar | Guide to technology landscape | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:676442332dff1fe2f941d68d4466011f54df1783556ead86b7329081fddfe04a",
+        "currentStatePath": "stardust/current/pages/en-us-radar.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/radar"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/radar",
+        "deployedAt": "2026-12-01T07:26:34.028Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.97,
+          "heightDelta": -104,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-reinvent",
+      "path": "/en-us/reinvent",
+      "title": "re:Invent | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:787aa235d7d895318d81c4596c8ed7ad685e8b84c806925451d6d429f3fba449",
+        "currentStatePath": "stardust/current/pages/en-us-reinvent.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/reinvent"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent",
+        "deployedAt": "2026-12-01T07:26:34.185Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 27.59,
+          "heightDelta": 113,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do",
+      "path": "/en-us/what-we-do",
+      "title": "What we do | Thoughtworks United States",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d27e554a55bbc881ec74ac5edb8035cee9f2fdef87385ad3bf1db97436f9e112",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do",
+        "deployedAt": "2026-12-01T07:16:42.270Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.99,
+          "heightDelta": 7,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do-customer-experience",
+      "path": "/en-us/what-we-do/customer-experience",
+      "title": "Customer Experience Services | Thoughtworks United States",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0b540b38830e572beec6b5a34fdd5a64246cdc1c0eea2d70ed38f09dbd854ca9",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do-customer-experience.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do/customer-experience"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience",
+        "deployedAt": "2026-11-30T23:30:12.576Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.14,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do-data-modernization",
+      "path": "/en-us/what-we-do/data-modernization",
+      "title": "Data Modernization Services | Thoughtworks United States",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1db3e8afbc125b2e28323da42b9b598c80fc1312081fc8852e2230560fb68fa6",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do-data-modernization.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do/data-modernization"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization",
+        "deployedAt": "2026-11-30T23:30:12.661Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.08,
+          "heightDelta": 10,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 6,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do-enterprise-ai",
+      "path": "/en-us/what-we-do/enterprise-ai",
+      "title": "Enterprise AI Services | Thoughtworks United States",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:273db8ce74711712cb1e1c642f677b7e7e09ff9321946a4efc43dc1403232e38",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do-enterprise-ai.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai",
+        "deployedAt": "2026-11-30T23:30:12.742Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.98,
+          "heightDelta": 162,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do-legacy-modernization",
+      "path": "/en-us/what-we-do/legacy-modernization",
+      "title": "Legacy Modernization Services | Thoughtworks United States",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3f3d08afb75642ad90d799af9c6da62a7605c3dc74703ccba5ba7536324f1939",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do-legacy-modernization.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do/legacy-modernization"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization",
+        "deployedAt": "2026-11-30T23:30:12.822Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.25,
+          "heightDelta": 67,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do-managed-services",
+      "path": "/en-us/what-we-do/managed-services",
+      "title": "Managed Services | Thoughtworks United States",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0ebed40f9e07c6023f39453fbdd9466ffd340cbcdfcb86af137163e58cf8025e",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do-managed-services.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do/managed-services"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services",
+        "deployedAt": "2026-11-30T23:30:12.907Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.33,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do-product-development",
+      "path": "/en-us/what-we-do/product-development",
+      "title": "Product Development Services | Thoughtworks United States",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:92a80f0cb6edb49c877acfea5043813c06405c143c0b7e205bdbf5e786518560",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do-product-development.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do/product-development"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development",
+        "deployedAt": "2026-11-30T23:30:13.020Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.39,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do-software-defined-vehicles",
+      "path": "/en-us/what-we-do/software-defined-vehicles",
+      "title": "Software-defined Vehicles | Thoughtworks United States",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c7292594fa7c7f025e6e0cd596293d8791d78725d0d6e2363c2d1d80a50e9dac",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do-software-defined-vehicles.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do/software-defined-vehicles"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles",
+        "deployedAt": "2026-12-01T01:01:15.243Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.87,
+          "heightDelta": 9,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do-software-engineering",
+      "path": "/en-us/what-we-do/software-engineering",
+      "title": "Software Engineering Services | Thoughtworks United States",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:329e4b384d72755895e050d8b2fded3cff00b3055740b12ae07e83fffdff8fc0",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do-software-engineering.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do/software-engineering"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering",
+        "deployedAt": "2026-11-30T23:08:45.256Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.81,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "en-us-what-we-do-technology-advisory-services",
+      "path": "/en-us/what-we-do/technology-advisory-services",
+      "title": "Technology Advisory Services | Thoughtworks United States",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:78114dc59505f8879551e4e10bd8f38c273232291cd53f650748bea5892b87a9",
+        "currentStatePath": "stardust/current/pages/en-us-what-we-do-technology-advisory-services.json",
+        "sourceUrl": "https://www.thoughtworks.com/en-us/what-we-do/technology-advisory-services"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services",
+        "deployedAt": "2026-11-30T23:30:13.109Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.43,
+          "heightDelta": 52,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "accepted (capture-state) — owner review",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Thoughtworks: A leading technology consultancy | Thoughtworks",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:37561c67f86e2ec2489b939ba8516deb3eb8b21988528e4f94eab4589c375d47",
+        "sourceUrl": "https://www.thoughtworks.com/"
+      },
+      "blocks": [
+        "split",
+        "logo-rail",
+        "text-cta",
+        "stat-cards",
+        "news-carousel",
+        "media-cards",
+        "promo-banner",
+        "cta-band"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/",
+        "deployedAt": "2026-11-30T22:02:40.247Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.51,
+          "heightDelta": -10,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 2,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              ".cmp-image-tile-carousel=.logo-rail",
+              ".cmp-content-carousel=.news-carousel"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 2",
+            "units off 6 hidden 2 missing 1"
+          ],
+          "override": "accepted (capture-state)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "insights",
+      "path": "/insights",
+      "title": "Insights | Thoughtworks",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:01ce62537f656a9f31d6abd21b069ca8ad971cf380c74151600d9af875112cc6",
+        "currentStatePath": "stardust/current/pages/insights.json",
+        "sourceUrl": "https://www.thoughtworks.com/insights"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/insights",
+        "deployedAt": "2026-12-01T04:19:47.719Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "accepted (capture-state) — owner review",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "insights-articles-building-what-matters-with-marty-cagan",
+      "path": "/insights/articles/building-what-matters-with-marty-cagan",
+      "title": "Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:58e4b048ddb1a30e611414273eb2d7807a6d89e407dfbc7b42e48bf5bd18d8c3",
+        "currentStatePath": "stardust/current/pages/insights-articles-building-what-matters-with-marty-cagan.json",
+        "sourceUrl": "https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan",
+        "deployedAt": "2026-12-01T03:11:04.785Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.8,
+          "heightDelta": 22,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+      "path": "/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+      "title": "Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:139a3baa569d479a0d9c65f4dd9506bdc9ce9334c961780f334b064293a515aa",
+        "currentStatePath": "stardust/current/pages/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.json",
+        "sourceUrl": "https://www.thoughtworks.com/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+        "deployedAt": "2026-12-01T02:45:12.670Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.63,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      },
+      "sourcePath": "/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control"
+    },
+    {
+      "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+      "path": "/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+      "title": "How we cut AI forecast costs by 72% with Crusoe | Thoughtworks",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:efb0bb8ca500cfce850c3b7b6ff89b262c91508b046f271c0e464aa48c2fdddc",
+        "currentStatePath": "stardust/current/pages/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast.json",
+        "sourceUrl": "https://www.thoughtworks.com/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+        "deployedAt": "2026-12-01T03:11:04.871Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.62,
+          "heightDelta": -39,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      },
+      "sourcePath": "/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast"
+    },
+    {
+      "slug": "insights-topic-machine-learning-and-ai",
+      "path": "/insights/topic/machine-learning-and-ai",
+      "title": "Artificial Intelligence | Thoughtworks",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:828de8fa1f12a24deeb78ec4ad04b882d184705259314db2ee8d898b6b45bc09",
+        "currentStatePath": "stardust/current/pages/insights-topic-machine-learning-and-ai.json",
+        "sourceUrl": "https://www.thoughtworks.com/insights/topic/machine-learning-and-ai"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai",
+        "deployedAt": "2026-12-01T05:47:49.654Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.07,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 6,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "profiles-service-line-leads-joe-murray",
+      "path": "/profiles/service-line-leads/joe-murray",
+      "title": "Joe Murray | Thoughtworks",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:85756f107605fd47d437172a9ec1a78c3177b89965ca9dc611e0cd2ee5060aa1",
+        "currentStatePath": "stardust/current/pages/profiles-service-line-leads-joe-murray.json",
+        "sourceUrl": "https://www.thoughtworks.com/profiles/service-line-leads/joe-murray"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/profiles/service-line-leads/joe-murray",
+        "deployedAt": "2026-12-01T07:20:33.015Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.69,
+          "heightDelta": 10,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    },
+    {
+      "slug": "radar-faq",
+      "path": "/radar/faq",
+      "title": "FAQ | Thoughtworks",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bafd35bd306b5dd69946da98607549aeba710104129ad4d0f41ad7a88fa4ff76",
+        "currentStatePath": "stardust/current/pages/radar-faq.json",
+        "sourceUrl": "https://www.thoughtworks.com/radar/faq"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--16f1e0b7--aemcoder.aem.page/radar/faq",
+        "deployedAt": "2026-12-01T07:26:34.107Z",
+        "verifiedAt": "2026-12-01T11:39:19.776Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.5,
+          "heightDelta": -26,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T11:20:58.720Z"
+        }
+      }
+    }
+  ]
+}

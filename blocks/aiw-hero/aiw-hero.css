@@ -1,0 +1,104 @@
+/* aiw-hero — source .hero-content (/en-us/ai/works). Values measured on the live source:
+   1440 → padding 80px 0, 600 px logo column + 24 px gap + 576 px text column, h1 56/68 bold;
+   360 → column, logo 90 px tall, gap 48 px, h1 32/40. */
+
+/* the landing page's dark teal surface (.landing-page background) on the page main */
+main:has(.aiw-hero) {
+  background-color: rgb(0 61 79);
+  background-image: linear-gradient(89.98deg, rgb(0 0 0 / 20%), rgb(37 146 178 / 20%) 50.678%, rgb(0 0 0 / 20%) 99.916%);
+  color: #fff;
+}
+
+.aiw-hero {
+  box-sizing: border-box;
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 0 16px;
+  color: #fff;
+  font-family: var(--font-sans);
+}
+
+.aiw-hero > div {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding: 20px 0;
+}
+
+.aiw-hero .aiw-hero-logo {
+  padding-top: 24px;
+}
+
+.aiw-hero .aiw-hero-logo img {
+  display: block;
+  width: auto;
+  height: 90px;
+}
+
+.aiw-hero .aiw-hero-logo p {
+  margin: 0;
+}
+
+.aiw-hero h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+}
+
+.aiw-hero .aiw-hero-cta {
+  margin: 16px 0 0;
+}
+
+.aiw-hero .aiw-hero-cta a:any-link {
+  display: inline-flex;
+  align-items: center;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 20px;
+  text-decoration: none;
+}
+
+.aiw-hero .aiw-hero-icon {
+  margin-left: 4px;
+  font-family: var(--font-icons);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+@media (width >= 1200px) {
+  .aiw-hero > div {
+    flex-direction: row;
+    gap: 24px;
+    padding: 80px 0;
+  }
+
+  .aiw-hero .aiw-hero-logo {
+    display: flex;
+    flex: 0 0 600px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .aiw-hero .aiw-hero-logo img {
+    width: 386px;
+    height: 146px;
+    object-fit: contain;
+  }
+
+  .aiw-hero .aiw-hero-text {
+    flex: 0 0 576px;
+  }
+
+  .aiw-hero h1 {
+    font-size: 56px;
+    line-height: 68px;
+  }
+
+  .aiw-hero .aiw-hero-cta {
+    margin-top: 24px;
+  }
+}

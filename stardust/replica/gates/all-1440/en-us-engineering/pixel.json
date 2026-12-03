@@ -1,0 +1,354 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-us-engineering/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-us-engineering/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6882,
+    "mode": "overlap"
+  },
+  "heightDelta": 108,
+  "differingPixels": 1164947,
+  "pct": 11.76,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/en-us-engineering/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.39,
+  "textBoxes": 206,
+  "textPixels": 1023386,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 26.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 48.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 12.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 37.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 8.6
+    },
+    {
+      "y0": 6500,
+      "y1": 6882,
+      "pct": 1.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.37,
+    "differingPixels": 439937,
+    "compared": {
+      "width": 1440,
+      "height": 6990,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1253,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 1824,
+        "shift": -12,
+        "cumulative": -14
+      },
+      {
+        "y": 2768,
+        "shift": -33,
+        "cumulative": -47
+      },
+      {
+        "y": 5423,
+        "shift": -30,
+        "cumulative": -77
+      },
+      {
+        "y": 6292,
+        "shift": -31,
+        "cumulative": -108
+      }
+    ],
+    "maxOffset": 108,
+    "totalShift": 108,
+    "insertedRows": 0,
+    "deletedRows": 108,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.8,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.1,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 7.5,
+        "unaligned": 12.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 8,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.9,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.3,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.7,
+        "unaligned": 26.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.3,
+        "unaligned": 48.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 8.8,
+        "unaligned": 12.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 12.5,
+        "unaligned": 37.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 11.5,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 6500,
+        "y1": 6990,
+        "pct": 0.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/en-us-engineering/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 70,
+    "totalShift": 108,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 108px total — −2px at y=1253, −12px at y=1824, −33px at y=2768, −30px at y=5423, −31px at y=6292 (bound 70px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering",
+      "source": "https://www.thoughtworks.com/en-us/engineering",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "70abffd2f5272972",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "3c7605545cdbc13a",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "f00b30999dddd6d8",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "fbf6bb6773ffa7ed",
+      "shared code": "454f3c4645a2bec0",
+      "block client-stories": "3ca2243f23c45a6f",
+      "block featured-card": "4435fd2684071223",
+      "block image-grid": "f4ad21875bc55100",
+      "block magazine": "8a301d619e5a0d84",
+      "block news-carousel": "d6eabf1af939e2da",
+      "block side-intro": "a21f8e564c2a85f1",
+      "block tab-cards": "0837ef49850afb87"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 2,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 6,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 11,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 121,
+          "horizontal": 2,
+          "offPage": 14,
+          "textNodes": 295,
+          "controls": 103,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 92,
+            "clipper": "ul#facet-1-1",
+            "path": "ul#facet-1-1 > li > label.facet-option > span",
+            "text": "birgitta böckeler",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 29,
+            "clipper": "ul#facet-1-0",
+            "path": "ul#facet-1-0 > li > label.facet-option > span",
+            "text": "customer experience",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.news-carousel-viewport",
+            "path": "li.news-slide > div.news-slide-text > div.news-slide-desc > p",
+            "text": "on this episode of the thoughtworks technology podcast, cat ",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.tab-cards.pad-t",
+            "path": "div.tab-cards-row > div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card",
+            "text": "blogai evals for mcp in aiops",
+            "cutMin": 135,
+            "cutMax": 135
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 1,
+          "scrollHidden": 121,
+          "horizontal": 4,
+          "offPage": 63,
+          "textNodes": 325,
+          "controls": 122,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T09:38:15.236Z"
+  }
+}

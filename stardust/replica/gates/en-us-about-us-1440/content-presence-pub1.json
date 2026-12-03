@@ -1,0 +1,7219 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T06:57:58.869Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/about-us",
+  "at": "2026-12-01T06:57:58.721Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 7193,
+  "root": "main.compensate-header-height--long",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__logo-section > a.cmp-header__logo",
+    "x": 60,
+    "y": 0,
+    "w": 136,
+    "h": 44,
+    "text": "thoughtworks",
+    "href": "/en-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo-section > a.cmp-header__logo > img#tw-logo",
+    "x": 60,
+    "y": 20,
+    "w": 136,
+    "h": 24,
+    "text": "thoughtworks",
+    "file": "thoughtworks-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-language-navigation.cmp-language-navigation--default > div.cmp-language-navigation__toggle.aem-responsive-grid > button#langNavToggleHeader",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 20,
+    "text": "united states | english"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-language-navigation.cmp-language-navigation--default > div.cmp-language-navigation__toggle.aem-responsive-grid > button#langNavToggleHeader",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 20,
+    "label": "language navigation dropdown, united states, english selected",
+    "value": "united states | english",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-language-navigation__toggle.aem-responsive-grid > button#langNavToggleHeader > img.flag-image.lazyloaded",
+    "x": 1170,
+    "y": 22,
+    "w": 24,
+    "h": 16,
+    "text": "",
+    "file": "us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20,
+    "text": "how we work",
+    "href": "/en-us/how-we-work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "insights",
+    "href": "/en-us/insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20,
+    "text": "engineering",
+    "href": "/en-us/engineering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20,
+    "text": "about",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "contact",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.search-form > div.search-btn > button#search-submit-btn",
+    "x": 1198,
+    "y": 72,
+    "w": 78,
+    "h": 20,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__right-section.aem-responsive-grid > div.tai-search > a#tai-search-btn",
+    "x": 1296,
+    "y": 65,
+    "w": 84,
+    "h": 32,
+    "text": "ask tai",
+    "href": "/en-us/tai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid.cmp-sidebyside-text-wcta-desktop > div.cmp-sidebyside-text-wct-title-cta-container > h1.cmp-sidebyside-text-wcta-title",
+    "x": 144,
+    "y": 180,
+    "w": 566,
+    "h": 48,
+    "level": 1,
+    "text": "about us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-container > div > a.cmp__link-btn--default.ce-module-tracking",
+    "x": 144,
+    "y": 304,
+    "w": 226,
+    "h": 68,
+    "text": "see our capabilities",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > b",
+    "x": 730,
+    "y": 183,
+    "w": 524,
+    "h": 75,
+    "text": "We’re a leading global technology consultancy that delivers extraordinary impact"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-wcta-description__container.text-typography > div > p",
+    "x": 730,
+    "y": 291,
+    "w": 536,
+    "h": 77,
+    "text": "For over three decades, we've led in technology innovation, and today we’re at t"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.inline-image__link__desktop > div.inline-image__link__desktop__image__play-pause.play-pause-show-hide > img.inline-image__image.lazyloaded",
+    "x": 144,
+    "y": 432,
+    "w": 1152,
+    "h": 256,
+    "text": "",
+    "file": "ab_banner_about_us_overview_desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-sidebyside-text-with-metrics__container > h2.cmp-sidebyside-text-with-metrics__container-title",
+    "x": 144,
+    "y": 780,
+    "w": 1152,
+    "h": 81,
+    "level": 2,
+    "text": "design. engineering. ai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-with-metrics-text-description.text-typography > p > b",
+    "x": 144,
+    "y": 864,
+    "w": 623,
+    "h": 48,
+    "text": "For more than 30 years, Thoughtworks has helped shape how the world builds techn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-with-metrics-text > div.cmp-sidebyside-text-with-metrics-text-description.text-typography > p",
+    "x": 144,
+    "y": 942,
+    "w": 629,
+    "h": 81,
+    "text": "Today, by harnessing AI to scale what is possible, guided by human judgment and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-with-metrics-text > div.cmp-sidebyside-text-with-metrics-text-description.text-typography > p",
+    "x": 144,
+    "y": 1050,
+    "w": 629,
+    "h": 54,
+    "text": "We combine our engineering and design expertise with AI to modernize systems, un"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-with-metrics-text > div.cmp-sidebyside-text-with-metrics-text-description.text-typography > p",
+    "x": 144,
+    "y": 1131,
+    "w": 629,
+    "h": 135,
+    "text": "is our agentic development platform and is our enterprise platform for governing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-with-metrics-text-description.text-typography > p > a",
+    "x": 144,
+    "y": 1134,
+    "w": 83,
+    "h": 22,
+    "text": "ai/works™",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-with-metrics-text-description.text-typography > p > a",
+    "x": 577,
+    "y": 1134,
+    "w": 117,
+    "h": 22,
+    "text": "agent/works™",
+    "href": "/agent/works"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-title.metric-title > span",
+    "x": 835,
+    "y": 863,
+    "w": 80,
+    "h": 49,
+    "text": "30+"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-description.metric-desc",
+    "x": 1058,
+    "y": 861,
+    "w": 238,
+    "h": 79,
+    "text": "years of technology consulting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-title.metric-title > span",
+    "x": 835,
+    "y": 966,
+    "w": 162,
+    "h": 49,
+    "text": "10,000+"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-description.metric-desc",
+    "x": 1058,
+    "y": 939,
+    "w": 238,
+    "h": 103,
+    "text": "talented Thoughtworkers around the globe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-description.metric-desc",
+    "x": 1058,
+    "y": 1042,
+    "w": 238,
+    "h": 97,
+    "text": "offices in 22 countries"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-description.metric-desc",
+    "x": 1058,
+    "y": 1139,
+    "w": 238,
+    "h": 79,
+    "text": "Countries certified as a Great Place to Work®"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-horizontal-tabs.aem-Grid > div.aem-responsive-grid > h2.cmp-horizontal-tabs__main-heading",
+    "x": 144,
+    "y": 1379,
+    "w": 1152,
+    "h": 50,
+    "level": 2,
+    "text": "who we are"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-horizontal-tabs-accordion-group > div.cmp-horizontal-tabs-accordion-wrapper > button#button-0",
+    "x": 144,
+    "y": 1461,
+    "w": 128,
+    "h": 48,
+    "text": "our history"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-horizontal-tabs-accordion-group > div.cmp-horizontal-tabs-accordion-wrapper > button#button-1",
+    "x": 296,
+    "y": 1461,
+    "w": 128,
+    "h": 48,
+    "text": "our purpose"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-horizontal-tabs-accordion-group > div.cmp-horizontal-tabs-accordion-wrapper > button#button-2",
+    "x": 448,
+    "y": 1461,
+    "w": 152,
+    "h": 48,
+    "text": "our community"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-horizontal-tabs-accordion__list--description.text-typography > p > b",
+    "x": 144,
+    "y": 1552,
+    "w": 574,
+    "h": 102,
+    "text": "Thoughtworks was founded in Chicago in 1993. A lot has changed since then, but o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#Panel-0 > div.cmp-horizontal-tabs-accordion__list--description.text-typography > p",
+    "x": 144,
+    "y": 1684,
+    "w": 576,
+    "h": 108,
+    "text": "We apply hands-on experience to help our clients better navigate change, create "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-horizontal-tabs-accordion__list--cta > div.cta-container > a.ctaDefaultLink.cmp__link-with-arrow",
+    "x": 144,
+    "y": 1872,
+    "w": 169,
+    "h": 21,
+    "text": "see our history",
+    "href": "/en-us/about-us/history"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#Panel-0 > div.cmp-horizontal-tabs-accordion__list--image-container > img.cmp-horizontal-tabs-accordion__list--image-container--image",
+    "x": 835,
+    "y": 1549,
+    "w": 461,
+    "h": 317,
+    "text": "",
+    "file": "ab_horizontal_tab_our_history"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quotecarousel.aem-GridColumn > div.cmp-quote-carousel-container.aem-Grid > h2.cmp-quote-carousel-container__heading",
+    "x": 144,
+    "y": 1963,
+    "w": 1296,
+    "h": 34,
+    "level": 2,
+    "text": "our leaders vision"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-quote-carousel__slide__container > div.cmp-quote-carousel__slide__image.play-pause-show-hide > img.cmp-quote-carousel__slide__image__img",
+    "x": 144,
+    "y": 2037,
+    "w": 368,
+    "h": 368,
+    "text": "mike sutcliff",
+    "file": "pro_mike_sutcliff"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-quote-carousel__slide__container > div.cmp-quote-carousel__slide__image.play-pause-show-hide > img.cmp-quote-carousel__slide__image__img",
+    "x": 1359,
+    "y": 2037,
+    "w": 368,
+    "h": 368,
+    "text": "rachel laycock",
+    "file": "pro_rachel_laycock"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-quote-carousel-container__cta-container > div.cta-container > a.ctaDefaultLink.cmp__link-with-arrow",
+    "x": 144,
+    "y": 2458,
+    "w": 214,
+    "h": 20,
+    "text": "meet all our leaders chevron_right",
+    "href": "/en-us/about-us/leaders"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-carousel-controls__navigation > div.cmp-carousel-controls__nav-buttons > button.cmp-carousel-controls__control.cmp-carousel-controls__control--prev",
+    "x": 1191,
+    "y": 2445,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-carousel-controls__navigation > div.cmp-carousel-controls__nav-buttons > button.cmp-carousel-controls__control.cmp-carousel-controls__control--next",
+    "x": 1251,
+    "y": 2445,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-vertical-tabs.aem-Grid > div.aem-responsive-grid > h2.cmp-vertical-tabs__main-heading",
+    "x": 144,
+    "y": 2593,
+    "w": 1152,
+    "h": 50,
+    "level": 2,
+    "text": "our impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-vertical-tabs-accordion-group > div.cmp-vertical-tabs-accordion-wrapper > button#btn-0",
+    "x": 144,
+    "y": 2675,
+    "w": 380,
+    "h": 75,
+    "text": "what we do"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-vertical-tabs-accordion-group > div.cmp-vertical-tabs-accordion-wrapper > button#btn-1",
+    "x": 144,
+    "y": 2750,
+    "w": 380,
+    "h": 73,
+    "text": "who we work with"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-vertical-tabs-accordion-group > div.cmp-vertical-tabs-accordion-wrapper > button#btn-2",
+    "x": 144,
+    "y": 2825,
+    "w": 380,
+    "h": 73,
+    "text": "diversity, equity and inclusion"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-vertical-tabs-accordion-group > div.cmp-vertical-tabs-accordion-wrapper > button#btn-3",
+    "x": 144,
+    "y": 2900,
+    "w": 380,
+    "h": 73,
+    "text": "sustainability"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-vertical-tabs-accordion-group > div.cmp-vertical-tabs-accordion-wrapper > button#btn-4",
+    "x": 144,
+    "y": 2975,
+    "w": 380,
+    "h": 73,
+    "text": "social change"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#panel-0 > div.cmp-vertical-tabs-accordion__list--description > p",
+    "x": 622,
+    "y": 2693,
+    "w": 674,
+    "h": 160,
+    "text": "Our commitment to design-led thinking, engineering excellence and innovation mea"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-vertical-tabs-accordion__list--cta > div.cta-container > a.ctaDefaultLink.cmp__link-with-arrow",
+    "x": 622,
+    "y": 2903,
+    "w": 225,
+    "h": 20,
+    "text": "explore our capabilities",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#panel-0 > div.cmp-vertical-tabs-accordion__list--image-container > img.cmp-vertical-tabs-accordion__list--image-container--image",
+    "x": 622,
+    "y": 2953,
+    "w": 674,
+    "h": 293,
+    "text": "",
+    "file": "cs_vertical_tab_saxo_bank"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid > div.cmp-sidebyside-text-with-metrics__container > h2.cmp-sidebyside-text-with-metrics__container-title",
+    "x": 144,
+    "y": 3402,
+    "w": 1152,
+    "h": 81,
+    "level": 2,
+    "text": "our trusted partners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-with-metrics-text > div.cmp-sidebyside-text-with-metrics-text-description.text-typography > p",
+    "x": 144,
+    "y": 3483,
+    "w": 629,
+    "h": 108,
+    "text": "We work with a carefully curated network of industry leaders and tech visionarie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-with-metrics-cta-desktop > div > a.cmp__link-btn--default.ce-module-tracking",
+    "x": 144,
+    "y": 3666,
+    "w": 237,
+    "h": 60,
+    "text": "see all our partners",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-title.metric-title > span",
+    "x": 835,
+    "y": 3485,
+    "w": 85,
+    "h": 49,
+    "text": "95%"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-description.metric-desc",
+    "x": 998,
+    "y": 3483,
+    "w": 298,
+    "h": 79,
+    "text": "rate their experience with Thoughtworks 8/10 or above*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-title.metric-title > span",
+    "x": 835,
+    "y": 3588,
+    "w": 103,
+    "h": 49,
+    "text": "700+"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr.cmp-sidebyside-text-with-metrics-metricscontent-item > td.cmp-sidebyside-text-with-metrics-metricscontent-item-description.metric-desc",
+    "x": 998,
+    "y": 3561,
+    "w": 298,
+    "h": 79,
+    "text": "certifications across partner solutions and services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-sidebyside-text-with-metrics-metricscontent > div.cmp-sidebyside-text-with-metrics-metricscontent-caption > div",
+    "x": 835,
+    "y": 3680,
+    "w": 461,
+    "h": 48,
+    "text": "This stat refers to the experience of working with Thoughtworks and a partner"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+    "x": -3,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "google cloud partner badge",
+    "href": "/en-us/about-us/partnerships/cloud/google-cloud"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking > img.image.lazyloaded",
+    "x": -3,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "google cloud partner badge",
+    "file": "hp_image_tile_googlecloud"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+    "x": 192,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "stripe",
+    "href": "/en-us/about-us/partnerships/technology/stripe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking > img.image.lazyloaded",
+    "x": 192,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "stripe",
+    "file": "hp_image_tile_stripe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+    "x": 387,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "spotify",
+    "href": "/en-us/about-us/partnerships/technology/backstage-by-spotify"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking > img.image.lazyloaded",
+    "x": 387,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "spotify",
+    "file": "hp_image_tile_spotifi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+    "x": 583,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "databricks logo",
+    "href": "/en-us/about-us/partnerships/technology/databricks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking > img.image.lazyloaded",
+    "x": 583,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "databricks logo",
+    "file": "hp_image_tile_databricks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+    "x": 778,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "cast",
+    "href": "/en-us/insights/blog/legacy-modernization/from-black-box-to-blueprint-how-we-performed-rapid-assessment-of-legacy-system"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking > img.image.lazyloaded",
+    "x": 778,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "cast",
+    "file": "hp_image_tile_cast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+    "x": 973,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "dx",
+    "href": "/en-us/about-us/partnerships/technology/dx"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking > img.image.lazyloaded",
+    "x": 973,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "dx",
+    "file": "hp_image_tile_dx"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+    "x": 1169,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "cyn",
+    "href": "/en-us/about-us/news/2024/thoughtworks-and-cyn-launch-ai-powered-mngd-srvs"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking > img.image.lazyloaded",
+    "x": 1169,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "cyn",
+    "file": "hp_image_tile_cyn"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+    "x": 1364,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "mechanical orchard",
+    "href": "/en-us/about-us/partnerships/technology/mechanical-orchard"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking > img.image.lazyloaded",
+    "x": 1364,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "mechanical orchard",
+    "file": "hp_image_tile_mechanical_orchard"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid.cmp-image-tile > div.cmp-image-tile-buttons-group.animation-buttons > button.cmp-carousel-controls__control.cmp-carousel-controls__control--pause",
+    "x": 144,
+    "y": 3906,
+    "w": 44,
+    "h": 44,
+    "text": "pause carousel"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-carousel-controls__navigation > div.cmp-carousel-controls__nav-buttons > button.cmp-carousel-controls__control.cmp-carousel-controls__control--prev",
+    "x": 1192,
+    "y": 3906,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-carousel-controls__navigation > div.cmp-carousel-controls__nav-buttons > button.cmp-carousel-controls__control.cmp-carousel-controls__control--next",
+    "x": 1252,
+    "y": 3906,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10 > h2.cta-banner__title.aem-GridColumn",
+    "x": 180,
+    "y": 4610,
+    "w": 361,
+    "h": 144,
+    "level": 2,
+    "text": "we write the books that shape the tech industry"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--large--10 > div.cta-banner__cta.aem-GridColumn > a.cta-banner__cta__button.ce-module-tracking",
+    "x": 180,
+    "y": 4933,
+    "w": 251,
+    "h": 29,
+    "text": "explore our library chevron_right",
+    "href": "/en-us/insights/books"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.cmp-icon-list-with-cta > div.aem-responsive-grid.cmp-icon-list-with-cta__collection > h2.cmp-icon-list-with-cta__heading",
+    "x": 144,
+    "y": 4662,
+    "w": 1152,
+    "h": 41,
+    "level": 2,
+    "text": "awards and recognitions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > a.cmp-icon-list-with-cta__card__link",
+    "x": 146,
+    "y": 4745,
+    "w": 364,
+    "h": 275,
+    "text": "learn more",
+    "href": "/en-us/about-us/news/2026/thoughtworks-shortlisted-constellation-research-q1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > img.cmp-icon-list-with-cta__card__image",
+    "x": 146,
+    "y": 4745,
+    "w": 74,
+    "h": 74,
+    "text": "",
+    "file": "ab_icon_list_awards_saphhire"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > div.cmp-icon-list-with-cta__card__title",
+    "x": 146,
+    "y": 4837,
+    "w": 316,
+    "h": 115,
+    "text": "Thoughtworks named to Constellation ShortList™ for software and engineering serv"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > a.cmp-icon-list-with-cta__card__link",
+    "x": 530,
+    "y": 4745,
+    "w": 364,
+    "h": 275,
+    "text": "learn more",
+    "href": "/en-us/about-us/news/2026/recognized-as-ai-first-consulting-firm-by-constellation-research"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > img.cmp-icon-list-with-cta__card__image",
+    "x": 530,
+    "y": 4745,
+    "w": 74,
+    "h": 74,
+    "text": "",
+    "file": "ab_icon_list_awards_turmeric"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > div.cmp-icon-list-with-cta__card__title",
+    "x": 530,
+    "y": 4837,
+    "w": 316,
+    "h": 115,
+    "text": "Thoughtworks recognized as an AI-first consulting firm by Constellation Research"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > a.cmp-icon-list-with-cta__card__link",
+    "x": 914,
+    "y": 4745,
+    "w": 364,
+    "h": 275,
+    "text": "learn more",
+    "href": "/en-us/about-us/news/2025/aws-agentic-ai-specialization"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > img.cmp-icon-list-with-cta__card__image",
+    "x": 914,
+    "y": 4745,
+    "w": 74,
+    "h": 74,
+    "text": "",
+    "file": "ab_icon_list_awards_wave"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > div.cmp-icon-list-with-cta__card__title",
+    "x": 914,
+    "y": 4837,
+    "w": 316,
+    "h": 115,
+    "text": "Achieved AWS agentic AI specialization to accelerate autonomous enterprise innov"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > a.cmp-icon-list-with-cta__card__link",
+    "x": 1298,
+    "y": 4745,
+    "w": 364,
+    "h": 275,
+    "text": "learn more",
+    "href": "/en-us/about-us/news/2025/thoughtworks-2025-aws-partner-award"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > img.cmp-icon-list-with-cta__card__image",
+    "x": 1298,
+    "y": 4745,
+    "w": 74,
+    "h": 74,
+    "text": "",
+    "file": "ab_icon_list_awards_amethyst"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > div.cmp-icon-list-with-cta__card__title",
+    "x": 1298,
+    "y": 4837,
+    "w": 316,
+    "h": 86,
+    "text": "Thoughtworks awarded AWS Global Partner of the Year for data and analytics"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-carousel-controls__navigation > div.cmp-carousel-controls__nav-buttons > button.cmp-carousel-controls__control.cmp-carousel-controls__control--prev",
+    "x": 1190,
+    "y": 5046,
+    "w": 45,
+    "h": 45,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-carousel-controls__navigation > div.cmp-carousel-controls__nav-buttons > button.cmp-carousel-controls__control.cmp-carousel-controls__control--next",
+    "x": 1251,
+    "y": 5046,
+    "w": 45,
+    "h": 45,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-content-cards.backgroundWhite > div.cmp-content-cards__container.aem-responsive-grid > h2.cmp-content-cards__heading",
+    "x": 144,
+    "y": 5236,
+    "w": 1152,
+    "h": 48,
+    "level": 2,
+    "text": "latest news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 144,
+    "y": 5332,
+    "w": 365,
+    "h": 305,
+    "text": "news and stories thoughtworks joins anthropic’s claude network as a select-tier ",
+    "href": "/en-us/about-us/news/2026/thoughtworks-joins-anthropic-claude-network"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 537,
+    "y": 5332,
+    "w": 365,
+    "h": 305,
+    "text": "news and stories nestlé brazil modernizes its digital ecosystem in partnership w",
+    "href": "/en-us/about-us/news/2026/nestle-brazil-modernizes-digital-ecosystem"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 931,
+    "y": 5332,
+    "w": 365,
+    "h": 305,
+    "text": "news and stories thoughtworks recognized in cx strategy consulting landscape, q2",
+    "href": "/en-us/about-us/news/2026/thoughtworks-recognized-in-forrester-cx-strategy-report"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-content-cards.backgroundWhite > div.cmp-content-cards__container.aem-responsive-grid > h2.cmp-content-cards__heading",
+    "x": 144,
+    "y": 5761,
+    "w": 1152,
+    "h": 48,
+    "level": 2,
+    "text": "recommended insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 144,
+    "y": 5857,
+    "w": 365,
+    "h": 477,
+    "text": "platforms agent/works™ by thoughtworks: control plane to govern, observe and cos",
+    "href": "/agent/works"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.cmp-content-card__cta.ce-module-tracking > div.cmp-content-card__image > img.lazyloaded",
+    "x": 144,
+    "y": 5857,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "agent_works_50_50"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 537,
+    "y": 5857,
+    "w": 365,
+    "h": 477,
+    "text": "client story a global agricultural manufacturer rebuilds a mainframe warranty sy",
+    "href": "/en-us/clients/mainframe-modernization-ai/leading-manufacturing-company"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-content-card__image > picture > img.lazyloaded",
+    "x": 537,
+    "y": 5857,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "cs_content_card_accelerating_mainframe_m"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 931,
+    "y": 5857,
+    "w": 365,
+    "h": 477,
+    "text": "platforms ai/works™: thoughtworks' agentic development platform",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.cmp-content-card__cta.ce-module-tracking > div.cmp-content-card__image > img.lazyloaded",
+    "x": 931,
+    "y": 5857,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "ai_works_50_50"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10 > h2.cta-banner__title.aem-GridColumn",
+    "x": 144,
+    "y": 6430,
+    "w": 806,
+    "h": 48,
+    "level": 2,
+    "text": "together, let’s be extraordinary"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--large--10 > div.cta-banner__cta.aem-GridColumn > a.cta-banner__cta__button.ce-module-tracking",
+    "x": 1081,
+    "y": 6430,
+    "w": 215,
+    "h": 64,
+    "text": "explore careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 374,
+    "y": 6607,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6664,
+    "w": 75,
+    "h": 21,
+    "text": "about us",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6695,
+    "w": 100,
+    "h": 21,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6725,
+    "w": 106,
+    "h": 21,
+    "text": "partnerships",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6756,
+    "w": 154,
+    "h": 21,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6786,
+    "w": 83,
+    "h": 21,
+    "text": "ai/works™",
+    "href": "/en-us/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6817,
+    "w": 117,
+    "h": 21,
+    "text": "agent/works™",
+    "href": "/en-us/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6848,
+    "w": 62,
+    "h": 21,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6878,
+    "w": 48,
+    "h": 21,
+    "text": "news",
+    "href": "/en-us/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6909,
+    "w": 171,
+    "h": 43,
+    "text": "diversity, equity and inclusion",
+    "href": "/en-us/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6961,
+    "w": 66,
+    "h": 21,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 6992,
+    "w": 92,
+    "h": 21,
+    "text": "contact us",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 605,
+    "y": 6607,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 6664,
+    "w": 151,
+    "h": 21,
+    "text": "preference center",
+    "href": "/en-us/insights/preference-center"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 6695,
+    "w": 63,
+    "h": 21,
+    "text": "articles",
+    "href": "/en-us/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 6725,
+    "w": 46,
+    "h": 21,
+    "text": "blogs",
+    "href": "/en-us/insights/blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 6756,
+    "w": 52,
+    "h": 21,
+    "text": "books",
+    "href": "/en-us/insights/books"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 6786,
+    "w": 78,
+    "h": 21,
+    "text": "podcasts",
+    "href": "/en-us/insights/podcasts"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 835,
+    "y": 6607,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 6664,
+    "w": 213,
+    "h": 43,
+    "text": "privacy policy and cookie settings",
+    "href": "/en-us/about-us/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 6716,
+    "w": 195,
+    "h": 21,
+    "text": "accessibility statement",
+    "href": "/en-us/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 6747,
+    "w": 220,
+    "h": 21,
+    "text": "modern slavery statement",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 6777,
+    "w": 141,
+    "h": 21,
+    "text": "code of conduct",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 6808,
+    "w": 167,
+    "h": 21,
+    "text": "integrity helpline",
+    "href": "/domain/media/en/gui/115699/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 6839,
+    "w": 210,
+    "h": 43,
+    "text": "sustainable procurement policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 6891,
+    "w": 133,
+    "h": 21,
+    "text": "speak up policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 6921,
+    "w": 182,
+    "h": 43,
+    "text": "anti-bribery and anti-corruption policy",
+    "href": "/en-us/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 6974,
+    "w": 168,
+    "h": 21,
+    "text": "fraud advisory note",
+    "href": "/about-us/fraud-advisory-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 7004,
+    "w": 150,
+    "h": 21,
+    "text": "security and trust",
+    "href": "/about-us/compliance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > h2.footer__connect-with-us",
+    "x": 0,
+    "y": 7051,
+    "w": 1440,
+    "h": 27,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#linkedin-link",
+    "x": 617,
+    "y": 7103,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#facebook-link",
+    "x": 654,
+    "y": 7104,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#twitter-link",
+    "x": 679,
+    "y": 7104,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#wechat-link",
+    "x": 717,
+    "y": 7104,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#youtube-link",
+    "x": 759,
+    "y": 7104,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#instagram-link",
+    "x": 799,
+    "y": 7104,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > div.footer__copyright",
+    "x": 0,
+    "y": 7135,
+    "w": 1440,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 2,
+    "textHidden": 1,
+    "controlHidden": 1,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 8,
+    "offPage": 49,
+    "textNodes": 150,
+    "controls": 113,
+    "total": 4
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 2,
+     "clipper": "div.cmp-content-card__text__para-text",
+     "path": "div.cmp-content-card__text.card-bg-white > div.cmp-content-card__text-content.card-bg-white > div.cmp-content-card__text__para > div.cmp-content-card__text__para-text",
+     "text": "agent/works™ by thoughtworks: control plane to govern, obser",
+     "cutMin": 28,
+     "cutMax": 28
+    },
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.aem-Grid.cta-banner",
+     "path": "div.ctabanner.aem-GridColumn > div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10 > h2.cta-banner__title.aem-GridColumn",
+     "text": "we write the books that shape the tech industry",
+     "cutMin": 48,
+     "cutMax": 48
+    },
+    {
+     "kind": "CONTROL HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.aem-Grid.cta-banner",
+     "path": "div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10 > div.cta-banner__cta.aem-GridColumn > a.cta-banner__cta__button.ce-module-tracking",
+     "text": "explore our library chevron_right",
+     "cutMin": 29,
+     "cutMax": 29
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.cmp-image-tile-carousel",
+     "path": "ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+     "text": "<img src='/content/dam/thoughtworks/images/photography/image",
+     "cutMin": 46,
+     "cutMax": 149
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-quote-carousel__slides",
+     "path": "div.cmp-quote-carousel > div.cmp-quote-carousel__slides > ul.cmp-quote-carousel__slides__list > li.cmp-quote-carousel__slides__list-item",
+     "text": "<img src='/content/dam/thoughtworks/images/photography/thoug",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-quote-carousel__slides",
+     "path": "div.cmp-quote-carousel__slide__container > div.cmp-quote-carousel__slide__content > blockquote.cmp-quote-carousel__slide__quote > q",
+     "text": "our purpose is to create an extraordinary impact on the worl",
+     "cutMin": 0,
+     "cutMax": 0
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-quote-carousel__slides",
+     "path": "div.cmp-quote-carousel > div.cmp-quote-carousel__slides > ul.cmp-quote-carousel__slides__list > li.cmp-quote-carousel__slides__list-item",
+     "text": "<img src='/content/dam/thoughtworks/images/photography/thoug",
+     "cutMin": 1070,
+     "cutMax": 1070
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-image-tile-carousel",
+     "path": "ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item > div.cmp-image-tile__wrapper.link > a.cmp-image-tile__wrapper__image.ce-module-tracking",
+     "text": "<img src='/content/dam/thoughtworks/images/photography/image",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-icon-list-with-cta__viewport",
+     "path": "ul.cards.aem-Grid--small--12 > li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > a.cmp-icon-list-with-cta__card__link",
+     "text": "learn more",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-icon-list-with-cta__viewport",
+     "path": "ul.cards.aem-Grid--small--12 > li.cmp-icon-list-with-cta__card > div.cmp-icon-list-with-cta__card__content-wrapper > div.cmp-icon-list-with-cta__card__title",
+     "text": "thoughtworks awarded aws global partner of the year for data",
+     "cutMin": 167,
+     "cutMax": 167
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us",
+  "at": "2026-12-01T06:57:50.523Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7192,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a.site-header-logo",
+    "x": 60,
+    "y": 0,
+    "w": 136,
+    "h": 44,
+    "text": "thoughtworks",
+    "href": "/en-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-header-logo > picture > img",
+    "x": 60,
+    "y": 20,
+    "w": 136,
+    "h": 24,
+    "text": "thoughtworks",
+    "file": "media_1f9e7a6f48da36daf529922db036050137"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-locale > div.locale > div.locale-toggle",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 24,
+    "text": "united states | english"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-locale > div.locale > div.locale-toggle",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 24,
+    "label": "language navigation dropdown, united states , english selected",
+    "value": "united states | english",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p.locale-label > span.icon.icon-flag-us > img",
+    "x": 1170,
+    "y": 20,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "file": "flag-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20,
+    "text": "how we work",
+    "href": "/en-us/how-we-work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "insights",
+    "href": "/en-us/insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item > a.primary-nav-link",
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20,
+    "text": "engineering",
+    "href": "/en-us/engineering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20,
+    "text": "about",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item > a.primary-nav-link",
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "contact",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#site-nav > div.site-header-actions > a.site-header-search-toggle",
+    "x": 1198,
+    "y": 72,
+    "w": 78,
+    "h": 20,
+    "text": "search",
+    "href": "/en-us/search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#site-nav > div.site-header-actions > a.site-header-tai",
+    "x": 1296,
+    "y": 65,
+    "w": 84,
+    "h": 32,
+    "text": "ask tai",
+    "href": "/en-us/tai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-inner > div.side-intro-title > h1#about-us",
+    "x": 144,
+    "y": 180,
+    "w": 566,
+    "h": 48,
+    "level": 1,
+    "text": "about us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-desc > p > strong",
+    "x": 730,
+    "y": 183,
+    "w": 524,
+    "h": 75,
+    "text": "We’re a leading global technology consultancy that delivers extraordinary impact"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-inner > div.side-intro-desc > p",
+    "x": 730,
+    "y": 291,
+    "w": 536,
+    "h": 77,
+    "text": "For over three decades, we've led in technology innovation, and today we’re at t"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.side-intro-ctas > p.button-wrapper > a.button.primary",
+    "x": 144,
+    "y": 304,
+    "w": 226,
+    "h": 68,
+    "text": "see our capabilities",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inline-media-frame > picture > img",
+    "x": 144,
+    "y": 432,
+    "w": 1152,
+    "h": 256,
+    "text": "",
+    "file": "media_1c5886e7a9bd963d8d37c0cb532400e717"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-inner > div.metrics-title > h2#design-engineering-ai",
+    "x": 144,
+    "y": 780,
+    "w": 1152,
+    "h": 41,
+    "level": 2,
+    "text": "design. engineering. ai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-text > p > strong",
+    "x": 144,
+    "y": 864,
+    "w": 623,
+    "h": 48,
+    "text": "For more than 30 years, Thoughtworks has helped shape how the world builds techn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-wrap > div.metrics-text > p",
+    "x": 144,
+    "y": 942,
+    "w": 629,
+    "h": 81,
+    "text": "Today, by harnessing AI to scale what is possible, guided by human judgment and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-wrap > div.metrics-text > p",
+    "x": 144,
+    "y": 1050,
+    "w": 629,
+    "h": 54,
+    "text": "We combine our engineering and design expertise with AI to modernize systems, un"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-wrap > div.metrics-text > p",
+    "x": 144,
+    "y": 1131,
+    "w": 629,
+    "h": 135,
+    "text": "is our agentic development platform and is our enterprise platform for governing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-text > p > a",
+    "x": 144,
+    "y": 1134,
+    "w": 83,
+    "h": 21,
+    "text": "ai/works™",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-text > p > a",
+    "x": 577,
+    "y": 1134,
+    "w": 117,
+    "h": 21,
+    "text": "agent/works™",
+    "href": "/agent/works"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-value > p",
+    "x": 835,
+    "y": 861,
+    "w": 162,
+    "h": 48,
+    "text": "30+"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-desc > p",
+    "x": 1058,
+    "y": 861,
+    "w": 238,
+    "h": 54,
+    "text": "years of technology consulting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-value > p",
+    "x": 835,
+    "y": 964,
+    "w": 162,
+    "h": 48,
+    "text": "10,000+"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-desc > p",
+    "x": 1058,
+    "y": 964,
+    "w": 238,
+    "h": 54,
+    "text": "talented Thoughtworkers around the globe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-desc > p",
+    "x": 1058,
+    "y": 1067,
+    "w": 238,
+    "h": 27,
+    "text": "offices in 22 countries"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-desc > p",
+    "x": 1058,
+    "y": 1164,
+    "w": 238,
+    "h": 54,
+    "text": "Countries certified as a Great Place to Work®"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rgrid > div.htabs-heading > h2#who-we-are",
+    "x": 144,
+    "y": 1379,
+    "w": 1152,
+    "h": 50,
+    "level": 2,
+    "text": "who we are"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rgrid > div.htabs-group > div#htab-1-0",
+    "x": 144,
+    "y": 1461,
+    "w": 128,
+    "h": 48,
+    "label": "tab selected",
+    "value": "our history",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.htabs-desc > p > strong",
+    "x": 144,
+    "y": 1552,
+    "w": 574,
+    "h": 102,
+    "text": "Thoughtworks was founded in Chicago in 1993. A lot has changed since then, but o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#hpanel-1-0 > div.htabs-desc > p",
+    "x": 144,
+    "y": 1684,
+    "w": 576,
+    "h": 108,
+    "text": "We apply hands-on experience to help our clients better navigate change, create "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.htabs-cta > p.button-wrapper > a.button.secondary",
+    "x": 144,
+    "y": 1870,
+    "w": 168,
+    "h": 24,
+    "text": "see our history",
+    "href": "/en-us/about-us/history"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.htabs-media > picture > img",
+    "x": 835,
+    "y": 1549,
+    "w": 461,
+    "h": 317,
+    "text": "",
+    "file": "media_15e2cd1ab0cffcc3f39c0bbd8aa2e24408"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-carousel.block > div.quote-carousel-heading > h2#our-leaders-vision",
+    "x": 144,
+    "y": 1963,
+    "w": 1296,
+    "h": 34,
+    "level": 2,
+    "text": "our leaders vision"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-slide-image > picture > img",
+    "x": 144,
+    "y": 2037,
+    "w": 368,
+    "h": 368,
+    "text": "mike sutcliff",
+    "file": "media_19a46cca77920fe725e33a55480c550ac2"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-slide-content > div.quote-slide-quote > p",
+    "x": 576,
+    "y": 2076,
+    "w": 719,
+    "h": 180,
+    "text": "Our focus is on delivering extraordinary client impact by creating and modernizi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-slide-name > p > strong",
+    "x": 576,
+    "y": 2303,
+    "w": 145,
+    "h": 29,
+    "text": "Mike Sutcliff"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-slide-leader > div.quote-slide-position > p",
+    "x": 576,
+    "y": 2343,
+    "w": 719,
+    "h": 27,
+    "text": "Chief Executive Officer and Director"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-slide-image > picture > img",
+    "x": 1359,
+    "y": 2037,
+    "w": 368,
+    "h": 368,
+    "text": "rachel laycock",
+    "file": "media_159f53c562e03b9bc65b6f5622518bbe0f"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-carousel-cta > p > a",
+    "x": 144,
+    "y": 2455,
+    "w": 214,
+    "h": 24,
+    "text": "meet all our leaders chevron_right",
+    "href": "/en-us/about-us/leaders"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-controls-nav > div.carousel-controls-buttons > button.carousel-controls-btn",
+    "x": 1191,
+    "y": 2445,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-controls-nav > div.carousel-controls-buttons > button.carousel-controls-btn",
+    "x": 1251,
+    "y": 2445,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rgrid > div.vtabs-heading > h2#our-impact",
+    "x": 144,
+    "y": 2593,
+    "w": 1152,
+    "h": 50,
+    "level": 2,
+    "text": "our impact"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rgrid > div.vtabs-grid > div#vtab-1-0",
+    "x": 144,
+    "y": 2675,
+    "w": 380,
+    "h": 75,
+    "label": "tab selected",
+    "value": "what we do",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#vpanel-1-0 > div.vtabs-desc > p",
+    "x": 622,
+    "y": 2693,
+    "w": 674,
+    "h": 160,
+    "text": "Our commitment to design-led thinking, engineering excellence and innovation mea"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.vtabs-cta > p.button-wrapper > a.button.secondary",
+    "x": 622,
+    "y": 2902,
+    "w": 225,
+    "h": 21,
+    "text": "explore our capabilities",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.vtabs-media > picture > img",
+    "x": 622,
+    "y": 2953,
+    "w": 674,
+    "h": 293,
+    "text": "",
+    "file": "media_1ffe3475edc7a652545ccd2457985d4d13"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-inner > div.metrics-title > h2#our-trusted-partners",
+    "x": 144,
+    "y": 3402,
+    "w": 1152,
+    "h": 41,
+    "level": 2,
+    "text": "our trusted partners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-wrap > div.metrics-text > p",
+    "x": 144,
+    "y": 3483,
+    "w": 629,
+    "h": 108,
+    "text": "We work with a carefully curated network of industry leaders and tech visionarie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-cta.desktop > p.button-wrapper > a.button.primary",
+    "x": 144,
+    "y": 3666,
+    "w": 237,
+    "h": 60,
+    "text": "see all our partners",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-value > p",
+    "x": 835,
+    "y": 3483,
+    "w": 103,
+    "h": 48,
+    "text": "95%"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-desc > p",
+    "x": 998,
+    "y": 3483,
+    "w": 298,
+    "h": 54,
+    "text": "rate their experience with Thoughtworks 8/10 or above*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-value > p",
+    "x": 835,
+    "y": 3586,
+    "w": 103,
+    "h": 48,
+    "text": "700+"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-item > div.metrics-desc > p",
+    "x": 998,
+    "y": 3586,
+    "w": 298,
+    "h": 54,
+    "text": "certifications across partner solutions and services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.metrics-aside > div.metrics-caption > p",
+    "x": 835,
+    "y": 3680,
+    "w": 461,
+    "h": 48,
+    "text": "This stat refers to the experience of working with Thoughtworks and a partner"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.logo-rail-track > li > a",
+    "x": -148,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "google cloud partner badge",
+    "href": "/en-us/about-us/partnerships/cloud/google-cloud"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": -148,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "google cloud partner badge",
+    "file": "media_1a1bae76b8bdb380df47b0e48da4689e0d"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.logo-rail-track > li > a",
+    "x": 47,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "stripe",
+    "href": "/en-us/about-us/partnerships/technology/stripe"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 47,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "stripe",
+    "file": "media_1d28d4ea8c46a64bc5136381377de30d46"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.logo-rail-track > li > a",
+    "x": 243,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "spotify",
+    "href": "/en-us/about-us/partnerships/technology/backstage-by-spotify"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 243,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "spotify",
+    "file": "media_10c1d689f3687d2a93bb918dc2bbeb1116"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.logo-rail-track > li > a",
+    "x": 438,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "databricks logo",
+    "href": "/en-us/about-us/partnerships/technology/databricks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 438,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "databricks logo",
+    "file": "media_189b6d0cd1df5697cf21d0eaf0871e7b37"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.logo-rail-track > li > a",
+    "x": 633,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "cast",
+    "href": "/en-us/insights/blog/legacy-modernization/from-black-box-to-blueprint-how-we-performed-rapid-assessment-of-legacy-system"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 633,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "cast",
+    "file": "media_14c43b2aaf8feaaa312e8d02e0b5fbee73"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.logo-rail-track > li > a",
+    "x": 829,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "dx",
+    "href": "/en-us/about-us/partnerships/technology/dx"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 829,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "dx",
+    "file": "media_1099ee35b6692cb538e46c42e269b796f2"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.logo-rail-track > li > a",
+    "x": 1024,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "cyn",
+    "href": "/en-us/about-us/news/2024/thoughtworks-and-cyn-launch-ai-powered-mngd-srvs"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 1024,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "cyn",
+    "file": "media_1cab9a69c2cf9b670e818a97b1f6cdd5ec"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.logo-rail-track > li > a",
+    "x": 1219,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "mechanical orchard",
+    "href": "/en-us/about-us/partnerships/technology/mechanical-orchard"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 1219,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "mechanical orchard",
+    "file": "media_17f52bc24f3b81ffcf055f7c4cad896897"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.logo-rail-track > li > a",
+    "x": 1415,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "snowflake",
+    "href": "/en-us/about-us/partnerships/technology/snowflake"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 1415,
+    "y": 3792,
+    "w": 175,
+    "h": 70,
+    "text": "snowflake",
+    "file": "media_1dff65bf36a5e03b17876ac6a03f19864c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.logo-rail.inset > div.carousel-controls > button.carousel-controls-btn",
+    "x": 144,
+    "y": 3906,
+    "w": 44,
+    "h": 44,
+    "text": "pause carousel"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-controls > div.carousel-controls-nav > button.carousel-controls-btn",
+    "x": 1192,
+    "y": 3906,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-controls > div.carousel-controls-nav > button.carousel-controls-btn",
+    "x": 1252,
+    "y": 3906,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-banner-bg > picture > img",
+    "x": -360,
+    "y": 3870,
+    "w": 2160,
+    "h": 840,
+    "text": "",
+    "file": "media_1565f5576da747bcfd4bc55e2e3e839fa0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rgrid > div.icon-list-heading > h2#awards-and-recognitions",
+    "x": 144,
+    "y": 4662,
+    "w": 1152,
+    "h": 41,
+    "level": 2,
+    "text": "awards and recognitions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+    "x": 146,
+    "y": 4745,
+    "w": 364,
+    "h": 275,
+    "text": "learn more",
+    "href": "/en-us/about-us/news/2026/thoughtworks-shortlisted-constellation-research-q1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.icon-list-image > picture > img",
+    "x": 146,
+    "y": 4745,
+    "w": 74,
+    "h": 74,
+    "text": "",
+    "file": "media_15d7d926fc643a5a3d770d63e308c12efb"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.icon-list-wrap > div.icon-list-title > p",
+    "x": 146,
+    "y": 4837,
+    "w": 316,
+    "h": 115,
+    "text": "Thoughtworks named to Constellation ShortList™ for software and engineering serv"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+    "x": 530,
+    "y": 4745,
+    "w": 364,
+    "h": 275,
+    "text": "learn more",
+    "href": "/en-us/about-us/news/2026/recognized-as-ai-first-consulting-firm-by-constellation-research"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.icon-list-image > picture > img",
+    "x": 530,
+    "y": 4745,
+    "w": 74,
+    "h": 74,
+    "text": "",
+    "file": "media_12fc0ef8c9b97f349a440db5c0a9d7d4c1"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.icon-list-wrap > div.icon-list-title > p",
+    "x": 530,
+    "y": 4837,
+    "w": 316,
+    "h": 115,
+    "text": "Thoughtworks recognized as an AI-first consulting firm by Constellation Research"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+    "x": 914,
+    "y": 4745,
+    "w": 364,
+    "h": 275,
+    "text": "learn more",
+    "href": "/en-us/about-us/news/2025/aws-agentic-ai-specialization"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.icon-list-image > picture > img",
+    "x": 914,
+    "y": 4745,
+    "w": 74,
+    "h": 74,
+    "text": "",
+    "file": "media_1d36046f6ed57d8da7d7519d5b1cf7bdc8"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.icon-list-wrap > div.icon-list-title > p",
+    "x": 914,
+    "y": 4837,
+    "w": 316,
+    "h": 115,
+    "text": "Achieved AWS agentic AI specialization to accelerate autonomous enterprise innov"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+    "x": 1298,
+    "y": 4745,
+    "w": 364,
+    "h": 275,
+    "text": "learn more",
+    "href": "/en-us/about-us/news/2025/thoughtworks-2025-aws-partner-award"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.icon-list-image > picture > img",
+    "x": 1298,
+    "y": 4745,
+    "w": 74,
+    "h": 74,
+    "text": "",
+    "file": "media_1f9c0bc2b7efd50dd2cfa76f6cdd10f9e3"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.icon-list-wrap > div.icon-list-title > p",
+    "x": 1298,
+    "y": 4837,
+    "w": 316,
+    "h": 86,
+    "text": "Thoughtworks awarded AWS Global Partner of the Year for data and analytics"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-controls-nav > div.carousel-controls-buttons > button.carousel-controls-btn",
+    "x": 1190,
+    "y": 5046,
+    "w": 45,
+    "h": 45,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-controls-nav > div.carousel-controls-buttons > button.carousel-controls-btn",
+    "x": 1251,
+    "y": 5046,
+    "w": 45,
+    "h": 45,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-cards-inner > div.content-cards-heading > h2#latest-news",
+    "x": 144,
+    "y": 5236,
+    "w": 1152,
+    "h": 48,
+    "level": 2,
+    "text": "latest news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card > a.content-card-link",
+    "x": 144,
+    "y": 5332,
+    "w": 365,
+    "h": 305,
+    "text": "news and stories thoughtworks joins anthropic’s claude network as a select-tier ",
+    "href": "/en-us/about-us/news/2026/thoughtworks-joins-anthropic-claude-network"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card.extra > a.content-card-link",
+    "x": 537,
+    "y": 5332,
+    "w": 365,
+    "h": 305,
+    "text": "news and stories nestlé brazil modernizes its digital ecosystem in partnership w",
+    "href": "/en-us/about-us/news/2026/nestle-brazil-modernizes-digital-ecosystem"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card.extra > a.content-card-link",
+    "x": 931,
+    "y": 5332,
+    "w": 365,
+    "h": 305,
+    "text": "news and stories thoughtworks recognized in cx strategy consulting landscape, q2",
+    "href": "/en-us/about-us/news/2026/thoughtworks-recognized-in-forrester-cx-strategy-report"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-cards-inner > div.content-cards-heading > h2#recommended-insights",
+    "x": 144,
+    "y": 5761,
+    "w": 1152,
+    "h": 48,
+    "level": 2,
+    "text": "recommended insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card > a.content-card-link",
+    "x": 144,
+    "y": 5857,
+    "w": 365,
+    "h": 476,
+    "text": "platforms agent/works™ by thoughtworks: control plane to govern, observe and cos",
+    "href": "/agent/works"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-card-media > picture > img",
+    "x": 144,
+    "y": 5857,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "media_1941aca8c00f71e2da95edc97991e824c1"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card.extra > a.content-card-link",
+    "x": 537,
+    "y": 5857,
+    "w": 365,
+    "h": 476,
+    "text": "client story a global agricultural manufacturer rebuilds a mainframe warranty sy",
+    "href": "/en-us/clients/mainframe-modernization-ai/leading-manufacturing-company"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-card-media > picture > img",
+    "x": 537,
+    "y": 5857,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "media_1c795cb829ed74b8731a4624c25ac9fb8c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card.extra > a.content-card-link",
+    "x": 931,
+    "y": 5857,
+    "w": 365,
+    "h": 476,
+    "text": "platforms ai/works™: thoughtworks' agentic development platform",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-card-media > picture > img",
+    "x": 931,
+    "y": 5857,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "media_1e830077798cade52a017ca7468ee51f8b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-inner > div.cta-band-title > h2#together-lets-be-extraordinary",
+    "x": 144,
+    "y": 6429,
+    "w": 806,
+    "h": 48,
+    "level": 2,
+    "text": "together, let’s be extraordinary"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-cta > p.button-wrapper > a.button.primary",
+    "x": 1081,
+    "y": 6429,
+    "w": 215,
+    "h": 64,
+    "text": "explore careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list.is-open > h2#company",
+    "x": 374,
+    "y": 6606,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6663,
+    "w": 75,
+    "h": 21,
+    "text": "about us",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6694,
+    "w": 100,
+    "h": 21,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6724,
+    "w": 106,
+    "h": 21,
+    "text": "partnerships",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6755,
+    "w": 154,
+    "h": 21,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6785,
+    "w": 83,
+    "h": 21,
+    "text": "ai/works™",
+    "href": "/en-us/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6816,
+    "w": 117,
+    "h": 21,
+    "text": "agent/works™",
+    "href": "/en-us/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6847,
+    "w": 62,
+    "h": 21,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6877,
+    "w": 48,
+    "h": 21,
+    "text": "news",
+    "href": "/en-us/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6908,
+    "w": 171,
+    "h": 43,
+    "text": "diversity, equity and inclusion",
+    "href": "/en-us/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6960,
+    "w": 66,
+    "h": 21,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 6991,
+    "w": 92,
+    "h": 21,
+    "text": "contact us",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#insights",
+    "x": 605,
+    "y": 6606,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 6663,
+    "w": 151,
+    "h": 21,
+    "text": "preference center",
+    "href": "/en-us/insights/preference-center"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 6694,
+    "w": 63,
+    "h": 21,
+    "text": "articles",
+    "href": "/en-us/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 6724,
+    "w": 46,
+    "h": 21,
+    "text": "blogs",
+    "href": "/en-us/insights/blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 6755,
+    "w": 52,
+    "h": 21,
+    "text": "books",
+    "href": "/en-us/insights/books"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 6785,
+    "w": 78,
+    "h": 21,
+    "text": "podcasts",
+    "href": "/en-us/insights/podcasts"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#site-info",
+    "x": 835,
+    "y": 6606,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 6663,
+    "w": 213,
+    "h": 43,
+    "text": "privacy policy and cookie settings",
+    "href": "/en-us/about-us/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 6715,
+    "w": 195,
+    "h": 21,
+    "text": "accessibility statement",
+    "href": "/en-us/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 6746,
+    "w": 220,
+    "h": 21,
+    "text": "modern slavery statement",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 6776,
+    "w": 141,
+    "h": 21,
+    "text": "code of conduct",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.is-external",
+    "x": 835,
+    "y": 6807,
+    "w": 167,
+    "h": 21,
+    "text": "integrity helpline",
+    "href": "/domain/media/en/gui/115699/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 6838,
+    "w": 210,
+    "h": 43,
+    "text": "sustainable procurement policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 6890,
+    "w": 133,
+    "h": 21,
+    "text": "speak up policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 6920,
+    "w": 182,
+    "h": 43,
+    "text": "anti-bribery and anti-corruption policy",
+    "href": "/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 6973,
+    "w": 168,
+    "h": 21,
+    "text": "fraud advisory note",
+    "href": "/about-us/fraud-advisory-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 7003,
+    "w": 150,
+    "h": 21,
+    "text": "security and trust",
+    "href": "/about-us/compliance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer > h2#connect-with-us",
+    "x": 0,
+    "y": 7050,
+    "w": 1440,
+    "h": 27,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 617,
+    "y": 7102,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-linkedin > img",
+    "x": 617,
+    "y": 7093,
+    "w": 21,
+    "h": 21,
+    "text": "",
+    "file": "social-linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 654,
+    "y": 7103,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 679,
+    "y": 7103,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-twitter > img",
+    "x": 679,
+    "y": 7093,
+    "w": 22,
+    "h": 22,
+    "text": "",
+    "file": "social-twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a.js-wechat",
+    "x": 717,
+    "y": 7103,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.js-wechat > span.icon.icon-social-wechat > img",
+    "x": 717,
+    "y": 7093,
+    "w": 26,
+    "h": 22,
+    "text": "",
+    "file": "social-wechat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 759,
+    "y": 7103,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-youtube > img",
+    "x": 759,
+    "y": 7093,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 799,
+    "y": 7103,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-instagram > img",
+    "x": 799,
+    "y": 7093,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-instagram"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.site-footer-copyright > p",
+    "x": 0,
+    "y": 7134,
+    "w": 1440,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 2,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 6,
+    "offPage": 25,
+    "textNodes": 129,
+    "controls": 103,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.logo-rail-viewport",
+     "path": "div.logo-rail-viewport > ul.logo-rail-track > li > a",
+     "text": "",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.logo-rail-viewport",
+     "path": "div.logo-rail-viewport > ul.logo-rail-track > li > a",
+     "text": "",
+     "cutMin": 97,
+     "cutMax": 98
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 2,
+     "clipper": "strong",
+     "path": "p > div.content-card-body > div.content-card-title > strong",
+     "text": "agent/works™ by thoughtworks: control plane to govern, obser",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.icon-list-viewport",
+     "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+     "text": "learn more",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.icon-list-viewport",
+     "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+     "text": "thoughtworks awarded aws global partner of the year for data",
+     "cutMin": 167,
+     "cutMax": 167
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "path": "div.logo-rail-viewport > ul.logo-rail-track > li > a",
+     "text": "",
+     "clipper": "div.logo-rail-viewport",
+     "rect": {
+      "l": -149,
+      "t": 3792,
+      "r": 26,
+      "b": 3862,
+      "w": 175,
+      "h": 70
+     },
+     "clip": {
+      "l": 144,
+      "t": 3760,
+      "r": 1296,
+      "b": 3878,
+      "w": 1152,
+      "h": 118
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 98,
+     "path": "div.logo-rail-viewport > ul.logo-rail-track > li > a",
+     "text": "",
+     "clipper": "div.logo-rail-viewport",
+     "rect": {
+      "l": 46,
+      "t": 3792,
+      "r": 221,
+      "b": 3862,
+      "w": 175,
+      "h": 70
+     },
+     "clip": {
+      "l": 144,
+      "t": 3760,
+      "r": 1296,
+      "b": 3878,
+      "w": 1152,
+      "h": 118
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 97,
+     "path": "div.logo-rail-viewport > ul.logo-rail-track > li > a",
+     "text": "",
+     "clipper": "div.logo-rail-viewport",
+     "rect": {
+      "l": 1218,
+      "t": 3792,
+      "r": 1393,
+      "b": 3862,
+      "w": 175,
+      "h": 70
+     },
+     "clip": {
+      "l": 144,
+      "t": 3760,
+      "r": 1296,
+      "b": 3878,
+      "w": 1152,
+      "h": 118
+     }
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "path": "div.logo-rail-viewport > ul.logo-rail-track > li > a",
+     "text": "",
+     "clipper": "div.logo-rail-viewport",
+     "rect": {
+      "l": 1413,
+      "t": 3792,
+      "r": 1589,
+      "b": 3862,
+      "w": 175,
+      "h": 70
+     },
+     "clip": {
+      "l": 144,
+      "t": 3760,
+      "r": 1296,
+      "b": 3878,
+      "w": 1152,
+      "h": 118
+     }
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+     "text": "learn more",
+     "clipper": "div.icon-list-viewport",
+     "rect": {
+      "l": 1298,
+      "t": 4745,
+      "r": 1662,
+      "b": 5020,
+      "w": 364,
+      "h": 275
+     },
+     "clip": {
+      "l": 144,
+      "t": 4743,
+      "r": 1296,
+      "b": 5024,
+      "w": 1152,
+      "h": 281
+     }
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 167,
+     "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+     "text": "thoughtworks awarded aws global partner of the year for data",
+     "clipper": "div.icon-list-viewport",
+     "rect": {
+      "l": 1298,
+      "t": 4836,
+      "r": 1574,
+      "b": 4865,
+      "w": 276,
+      "h": 29
+     },
+     "clip": {
+      "l": 144,
+      "t": 4743,
+      "r": 1296,
+      "b": 5024,
+      "w": 1152,
+      "h": 281
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "p > div.content-card-body > div.content-card-title > strong",
+     "text": "agent/works™ by thoughtworks: control plane to govern, obser",
+     "clipper": "strong",
+     "rect": {
+      "l": 170,
+      "t": 6148,
+      "r": 369,
+      "b": 6177,
+      "w": 199,
+      "h": 29
+     },
+     "clip": {
+      "l": 170,
+      "t": 6149,
+      "r": 477,
+      "b": 6263,
+      "w": 307,
+      "h": 114
+     },
+     "lines": 5
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "p > div.content-card-body > div.content-card-title > strong",
+     "text": "a global agricultural manufacturer rebuilds a mainframe warr",
+     "clipper": "strong",
+     "rect": {
+      "l": 563,
+      "t": 6148,
+      "r": 796,
+      "b": 6177,
+      "w": 233,
+      "h": 29
+     },
+     "clip": {
+      "l": 563,
+      "t": 6149,
+      "r": 870,
+      "b": 6263,
+      "w": 307,
+      "h": 114
+     },
+     "lines": 5
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "about us",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "design. engineering. ai",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 10,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 10,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "who we are",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 3,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "our leaders vision",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 2,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "our impact",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 5,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 6,
+   "heading": "our trusted partners",
+   "variable": false,
+   "origin": {
+    "link": 7,
+    "button": 3,
+    "text": 6,
+    "image": 6
+   },
+   "eds": {
+    "link": 6,
+    "linkHidden": 4,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 5
+   },
+   "findings": [
+    "HIDDEN LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 7,
+   "heading": "awards and recognitions",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 2,
+    "text": 3,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 1,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 1,
+    "image": 3,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "latest news",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "recommended insights",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "together, let’s be extraordinary",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🔴",
+   "kind": "HIDDEN LINK",
+   "msg": "\"stripe\" in band \"our trusted partners\" — in the served DOM but clipped away (ul.logo-rail-track > li > a)",
+   "band": 6,
+   "n": 1,
+   "text": "stripe",
+   "href": "/en-us/about-us/partnerships/technology/stripe"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"our history\" in band \"who we are\" (origin y 1461) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "our history"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"our purpose\" in band \"who we are\" (origin y 1461) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "our purpose"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"our community\" in band \"who we are\" (origin y 1461) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "our community"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"what we do\" in band \"our impact\" (origin y 2675) not on the served page",
+   "band": 5,
+   "n": 1,
+   "text": "what we do"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"who we work with\" in band \"our impact\" (origin y 2750) not on the served page",
+   "band": 5,
+   "n": 1,
+   "text": "who we work with"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"diversity, equity and inclusion\" in band \"our impact\" (origin y 2825) not on the served page",
+   "band": 5,
+   "n": 1,
+   "text": "diversity, equity and inclusion"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"sustainability\" in band \"our impact\" (origin y 2900) not on the served page",
+   "band": 5,
+   "n": 1,
+   "text": "sustainability"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"social change\" in band \"our impact\" (origin y 2975) not on the served page",
+   "band": 5,
+   "n": 1,
+   "text": "social change"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"our trusted partners\": 6 origin → 5 served visible (+5 clipped away)",
+   "band": 6,
+   "origin": 6,
+   "eds": 5,
+   "hidden": 5
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 1,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 8,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 10,
+  "structural": 1,
+  "missing": 0,
+  "hidden": 1
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1202,
+    "y": 21,
+    "w": 153,
+    "h": 17
+   },
+   {
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 1222,
+    "y": 72,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 1324,
+    "y": 71,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 180,
+    "w": 168,
+    "h": 48
+   },
+   {
+    "x": 162,
+    "y": 326,
+    "w": 190,
+    "h": 24
+   },
+   {
+    "x": 730,
+    "y": 183,
+    "w": 517,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 210,
+    "w": 524,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 237,
+    "w": 88,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 291,
+    "w": 536,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 319,
+    "w": 512,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 347,
+    "w": 104,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 779,
+    "w": 380,
+    "h": 41
+   },
+   {
+    "x": 144,
+    "y": 864,
+    "w": 623,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 891,
+    "w": 160,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 945,
+    "w": 565,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 972,
+    "w": 617,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 999,
+    "w": 358,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1053,
+    "w": 599,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1080,
+    "w": 460,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1134,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 227,
+    "y": 1134,
+    "w": 349,
+    "h": 21
+   },
+   {
+    "x": 577,
+    "y": 1134,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 694,
+    "y": 1134,
+    "w": 51,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1161,
+    "w": 579,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1188,
+    "w": 621,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1215,
+    "w": 585,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1242,
+    "w": 104,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 863,
+    "w": 80,
+    "h": 49
+   },
+   {
+    "x": 1058,
+    "y": 862,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 1058,
+    "y": 889,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 966,
+    "w": 162,
+    "h": 49
+   },
+   {
+    "x": 1058,
+    "y": 965,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 1058,
+    "y": 992,
+    "w": 159,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 1066,
+    "w": 52,
+    "h": 49
+   },
+   {
+    "x": 1058,
+    "y": 1078,
+    "w": 208,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 1166,
+    "w": 44,
+    "h": 49
+   },
+   {
+    "x": 1058,
+    "y": 1165,
+    "w": 218,
+    "h": 24
+   },
+   {
+    "x": 1058,
+    "y": 1192,
+    "w": 199,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 1379,
+    "w": 227,
+    "h": 49
+   },
+   {
+    "x": 156,
+    "y": 1474,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 308,
+    "y": 1474,
+    "w": 104,
+    "h": 21
+   },
+   {
+    "x": 460,
+    "y": 1474,
+    "w": 128,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1552,
+    "w": 574,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1579,
+    "w": 514,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1606,
+    "w": 535,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1633,
+    "w": 407,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1687,
+    "w": 549,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1714,
+    "w": 481,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1741,
+    "w": 565,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1768,
+    "w": 485,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1870,
+    "w": 152,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 1959,
+    "w": 297,
+    "h": 41
+   },
+   {
+    "x": -629,
+    "y": 2041,
+    "w": 674,
+    "h": 34
+   },
+   {
+    "x": -639,
+    "y": 2113,
+    "w": 703,
+    "h": 34
+   },
+   {
+    "x": -639,
+    "y": 2149,
+    "w": 676,
+    "h": 34
+   },
+   {
+    "x": -639,
+    "y": 2185,
+    "w": 687,
+    "h": 34
+   },
+   {
+    "x": 586,
+    "y": 2077,
+    "w": 688,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2113,
+    "w": 664,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2149,
+    "w": 692,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2185,
+    "w": 664,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2221,
+    "w": 220,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2303,
+    "w": 145,
+    "h": 29
+   },
+   {
+    "x": 576,
+    "y": 2346,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 2455,
+    "w": 190,
+    "h": 24
+   },
+   {
+    "x": 334,
+    "y": 2456,
+    "w": 24,
+    "h": 28
+   },
+   {
+    "x": 1147,
+    "y": 2456,
+    "w": 8,
+    "h": 21
+   },
+   {
+    "x": 1155,
+    "y": 2456,
+    "w": 6,
+    "h": 21
+   },
+   {
+    "x": 1162,
+    "y": 2456,
+    "w": 11,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 2593,
+    "w": 214,
+    "h": 49
+   },
+   {
+    "x": 144,
+    "y": 2699,
+    "w": 114,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 2774,
+    "w": 171,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 2849,
+    "w": 277,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 2924,
+    "w": 124,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 2999,
+    "w": 131,
+    "h": 24
+   },
+   {
+    "x": 622,
+    "y": 2698,
+    "w": 661,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2730,
+    "w": 655,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2762,
+    "w": 649,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2794,
+    "w": 628,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2826,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2902,
+    "w": 203,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 3401,
+    "w": 339,
+    "h": 41
+   },
+   {
+    "x": 144,
+    "y": 3486,
+    "w": 588,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 3513,
+    "w": 592,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 3540,
+    "w": 606,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 3567,
+    "w": 422,
+    "h": 21
+   },
+   {
+    "x": 168,
+    "y": 3684,
+    "w": 189,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 3485,
+    "w": 85,
+    "h": 49
+   },
+   {
+    "x": 998,
+    "y": 3484,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 998,
+    "y": 3511,
+    "w": 277,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 3588,
+    "w": 103,
+    "h": 49
+   },
+   {
+    "x": 998,
+    "y": 3587,
+    "w": 263,
+    "h": 24
+   },
+   {
+    "x": 998,
+    "y": 3614,
+    "w": 208,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 3682,
+    "w": 367,
+    "h": 20
+   },
+   {
+    "x": 835,
+    "y": 3706,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 4661,
+    "w": 408,
+    "h": 41
+   },
+   {
+    "x": 146,
+    "y": 4836,
+    "w": 284,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 4865,
+    "w": 282,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 4893,
+    "w": 191,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 4922,
+    "w": 243,
+    "h": 29
+   },
+   {
+    "x": 530,
+    "y": 4836,
+    "w": 305,
+    "h": 29
+   },
+   {
+    "x": 530,
+    "y": 4865,
+    "w": 278,
+    "h": 29
+   },
+   {
+    "x": 530,
+    "y": 4893,
+    "w": 241,
+    "h": 29
+   },
+   {
+    "x": 530,
+    "y": 4922,
+    "w": 108,
+    "h": 29
+   },
+   {
+    "x": 914,
+    "y": 4836,
+    "w": 292,
+    "h": 29
+   },
+   {
+    "x": 914,
+    "y": 4865,
+    "w": 190,
+    "h": 29
+   },
+   {
+    "x": 914,
+    "y": 4893,
+    "w": 274,
+    "h": 29
+   },
+   {
+    "x": 914,
+    "y": 4922,
+    "w": 247,
+    "h": 29
+   },
+   {
+    "x": 1298,
+    "y": 4836,
+    "w": 276,
+    "h": 29
+   },
+   {
+    "x": 1298,
+    "y": 4865,
+    "w": 302,
+    "h": 29
+   },
+   {
+    "x": 1298,
+    "y": 4893,
+    "w": 309,
+    "h": 29
+   },
+   {
+    "x": 1143,
+    "y": 5058,
+    "w": 11,
+    "h": 21
+   },
+   {
+    "x": 1155,
+    "y": 5058,
+    "w": 6,
+    "h": 21
+   },
+   {
+    "x": 1161,
+    "y": 5058,
+    "w": 11,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 5235,
+    "w": 235,
+    "h": 49
+   },
+   {
+    "x": 170,
+    "y": 5358,
+    "w": 146,
+    "h": 21
+   },
+   {
+    "x": 170,
+    "y": 5390,
+    "w": 230,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 5419,
+    "w": 219,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 5448,
+    "w": 275,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 5477,
+    "w": 191,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 5547,
+    "w": 137,
+    "h": 21
+   },
+   {
+    "x": 563,
+    "y": 5358,
+    "w": 146,
+    "h": 21
+   },
+   {
+    "x": 563,
+    "y": 5390,
+    "w": 288,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 5419,
+    "w": 267,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 5448,
+    "w": 192,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 5477,
+    "w": 169,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 5547,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 957,
+    "y": 5358,
+    "w": 146,
+    "h": 21
+   },
+   {
+    "x": 957,
+    "y": 5390,
+    "w": 305,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 5419,
+    "w": 299,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 5448,
+    "w": 241,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 5547,
+    "w": 116,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 5760,
+    "w": 454,
+    "h": 49
+   },
+   {
+    "x": 170,
+    "y": 6115,
+    "w": 80,
+    "h": 21
+   },
+   {
+    "x": 170,
+    "y": 6148,
+    "w": 199,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 6177,
+    "w": 268,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 6205,
+    "w": 287,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 6234,
+    "w": 234,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 6263,
+    "w": 80,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 6115,
+    "w": 97,
+    "h": 21
+   },
+   {
+    "x": 563,
+    "y": 6148,
+    "w": 233,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 6177,
+    "w": 277,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 6205,
+    "w": 234,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 6234,
+    "w": 257,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 6263,
+    "w": 88,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 6115,
+    "w": 80,
+    "h": 21
+   },
+   {
+    "x": 957,
+    "y": 6148,
+    "w": 306,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 6177,
+    "w": 250,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 6205,
+    "w": 99,
+    "h": 29
+   },
+   {
+    "x": 144,
+    "y": 6429,
+    "w": 602,
+    "h": 49
+   },
+   {
+    "x": 1113,
+    "y": 6450,
+    "w": 151,
+    "h": 24
+   },
+   {
+    "x": 374,
+    "y": 6610,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6664,
+    "w": 75,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6695,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6725,
+    "w": 106,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6756,
+    "w": 154,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6786,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6817,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6848,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6878,
+    "w": 48,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6909,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6930,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6961,
+    "w": 66,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6992,
+    "w": 92,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6610,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6664,
+    "w": 151,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6695,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6725,
+    "w": 46,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6756,
+    "w": 52,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6786,
+    "w": 78,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6610,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6664,
+    "w": 213,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6686,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6716,
+    "w": 195,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6747,
+    "w": 220,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6777,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6808,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6839,
+    "w": 210,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6860,
+    "w": 50,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6891,
+    "w": 133,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6921,
+    "w": 182,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6943,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6974,
+    "w": 168,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 7004,
+    "w": 150,
+    "h": 21
+   },
+   {
+    "x": 649,
+    "y": 7054,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 643,
+    "y": 7136,
+    "w": 154,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 1202,
+    "y": 23,
+    "w": 153,
+    "h": 17
+   },
+   {
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 1222,
+    "y": 72,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 1324,
+    "y": 70,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 180,
+    "w": 168,
+    "h": 48
+   },
+   {
+    "x": 730,
+    "y": 183,
+    "w": 517,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 210,
+    "w": 524,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 237,
+    "w": 88,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 291,
+    "w": 536,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 319,
+    "w": 512,
+    "h": 21
+   },
+   {
+    "x": 730,
+    "y": 347,
+    "w": 104,
+    "h": 21
+   },
+   {
+    "x": 162,
+    "y": 326,
+    "w": 190,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 779,
+    "w": 380,
+    "h": 41
+   },
+   {
+    "x": 144,
+    "y": 864,
+    "w": 623,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 891,
+    "w": 160,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 945,
+    "w": 565,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 972,
+    "w": 617,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 999,
+    "w": 358,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1053,
+    "w": 599,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1080,
+    "w": 460,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1134,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 227,
+    "y": 1134,
+    "w": 349,
+    "h": 21
+   },
+   {
+    "x": 577,
+    "y": 1134,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 694,
+    "y": 1134,
+    "w": 51,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1161,
+    "w": 579,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1188,
+    "w": 621,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1215,
+    "w": 585,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1242,
+    "w": 104,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 860,
+    "w": 80,
+    "h": 49
+   },
+   {
+    "x": 1058,
+    "y": 862,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 1058,
+    "y": 889,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 963,
+    "w": 162,
+    "h": 49
+   },
+   {
+    "x": 1058,
+    "y": 965,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 1058,
+    "y": 992,
+    "w": 159,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 1066,
+    "w": 52,
+    "h": 49
+   },
+   {
+    "x": 1058,
+    "y": 1068,
+    "w": 208,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 1163,
+    "w": 44,
+    "h": 49
+   },
+   {
+    "x": 1058,
+    "y": 1165,
+    "w": 218,
+    "h": 24
+   },
+   {
+    "x": 1058,
+    "y": 1192,
+    "w": 199,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 1379,
+    "w": 227,
+    "h": 49
+   },
+   {
+    "x": 159,
+    "y": 1474,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 308,
+    "y": 1474,
+    "w": 104,
+    "h": 21
+   },
+   {
+    "x": 460,
+    "y": 1474,
+    "w": 128,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1552,
+    "w": 574,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1579,
+    "w": 514,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1606,
+    "w": 535,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1633,
+    "w": 403,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1687,
+    "w": 549,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1714,
+    "w": 481,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1741,
+    "w": 565,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1768,
+    "w": 485,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 1870,
+    "w": 147,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 1959,
+    "w": 297,
+    "h": 41
+   },
+   {
+    "x": 586,
+    "y": 2077,
+    "w": 688,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2113,
+    "w": 664,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2149,
+    "w": 692,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2185,
+    "w": 664,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2221,
+    "w": 220,
+    "h": 34
+   },
+   {
+    "x": 576,
+    "y": 2303,
+    "w": 145,
+    "h": 29
+   },
+   {
+    "x": 576,
+    "y": 2346,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 2455,
+    "w": 190,
+    "h": 24
+   },
+   {
+    "x": 334,
+    "y": 2456,
+    "w": 24,
+    "h": 28
+   },
+   {
+    "x": 1147,
+    "y": 2456,
+    "w": 8,
+    "h": 21
+   },
+   {
+    "x": 1155,
+    "y": 2456,
+    "w": 6,
+    "h": 21
+   },
+   {
+    "x": 1162,
+    "y": 2456,
+    "w": 11,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 2593,
+    "w": 214,
+    "h": 49
+   },
+   {
+    "x": 144,
+    "y": 2699,
+    "w": 114,
+    "h": 24
+   },
+   {
+    "x": 622,
+    "y": 2698,
+    "w": 661,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2730,
+    "w": 655,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2762,
+    "w": 649,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2794,
+    "w": 628,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2826,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 622,
+    "y": 2902,
+    "w": 203,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 2774,
+    "w": 171,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 2849,
+    "w": 277,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 2924,
+    "w": 124,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 2999,
+    "w": 131,
+    "h": 24
+   },
+   {
+    "x": 144,
+    "y": 3401,
+    "w": 339,
+    "h": 41
+   },
+   {
+    "x": 144,
+    "y": 3486,
+    "w": 588,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 3513,
+    "w": 592,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 3540,
+    "w": 606,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 3567,
+    "w": 422,
+    "h": 21
+   },
+   {
+    "x": 168,
+    "y": 3684,
+    "w": 189,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 3482,
+    "w": 85,
+    "h": 49
+   },
+   {
+    "x": 998,
+    "y": 3484,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 998,
+    "y": 3511,
+    "w": 277,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 3585,
+    "w": 103,
+    "h": 49
+   },
+   {
+    "x": 998,
+    "y": 3587,
+    "w": 263,
+    "h": 24
+   },
+   {
+    "x": 998,
+    "y": 3614,
+    "w": 208,
+    "h": 24
+   },
+   {
+    "x": 835,
+    "y": 3682,
+    "w": 367,
+    "h": 20
+   },
+   {
+    "x": 835,
+    "y": 3706,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 4661,
+    "w": 408,
+    "h": 41
+   },
+   {
+    "x": 146,
+    "y": 4836,
+    "w": 284,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 4865,
+    "w": 282,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 4893,
+    "w": 191,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 4922,
+    "w": 243,
+    "h": 29
+   },
+   {
+    "x": 530,
+    "y": 4836,
+    "w": 305,
+    "h": 29
+   },
+   {
+    "x": 530,
+    "y": 4865,
+    "w": 278,
+    "h": 29
+   },
+   {
+    "x": 530,
+    "y": 4893,
+    "w": 241,
+    "h": 29
+   },
+   {
+    "x": 530,
+    "y": 4922,
+    "w": 108,
+    "h": 29
+   },
+   {
+    "x": 914,
+    "y": 4836,
+    "w": 292,
+    "h": 29
+   },
+   {
+    "x": 914,
+    "y": 4865,
+    "w": 190,
+    "h": 29
+   },
+   {
+    "x": 914,
+    "y": 4893,
+    "w": 274,
+    "h": 29
+   },
+   {
+    "x": 914,
+    "y": 4922,
+    "w": 247,
+    "h": 29
+   },
+   {
+    "x": 1298,
+    "y": 4836,
+    "w": 276,
+    "h": 29
+   },
+   {
+    "x": 1298,
+    "y": 4865,
+    "w": 302,
+    "h": 29
+   },
+   {
+    "x": 1298,
+    "y": 4893,
+    "w": 309,
+    "h": 29
+   },
+   {
+    "x": 1143,
+    "y": 5058,
+    "w": 11,
+    "h": 21
+   },
+   {
+    "x": 1155,
+    "y": 5058,
+    "w": 6,
+    "h": 21
+   },
+   {
+    "x": 1161,
+    "y": 5058,
+    "w": 11,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 5235,
+    "w": 235,
+    "h": 49
+   },
+   {
+    "x": 170,
+    "y": 5358,
+    "w": 146,
+    "h": 21
+   },
+   {
+    "x": 170,
+    "y": 5390,
+    "w": 230,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 5419,
+    "w": 219,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 5448,
+    "w": 275,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 5477,
+    "w": 191,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 5547,
+    "w": 137,
+    "h": 21
+   },
+   {
+    "x": 563,
+    "y": 5358,
+    "w": 146,
+    "h": 21
+   },
+   {
+    "x": 563,
+    "y": 5390,
+    "w": 288,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 5419,
+    "w": 267,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 5448,
+    "w": 192,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 5477,
+    "w": 169,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 5547,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 957,
+    "y": 5358,
+    "w": 146,
+    "h": 21
+   },
+   {
+    "x": 957,
+    "y": 5390,
+    "w": 305,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 5419,
+    "w": 299,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 5448,
+    "w": 241,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 5547,
+    "w": 116,
+    "h": 21
+   },
+   {
+    "x": 144,
+    "y": 5760,
+    "w": 454,
+    "h": 49
+   },
+   {
+    "x": 170,
+    "y": 6115,
+    "w": 80,
+    "h": 21
+   },
+   {
+    "x": 170,
+    "y": 6148,
+    "w": 199,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 6177,
+    "w": 268,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 6205,
+    "w": 287,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 6234,
+    "w": 234,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 6115,
+    "w": 97,
+    "h": 21
+   },
+   {
+    "x": 563,
+    "y": 6148,
+    "w": 233,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 6177,
+    "w": 277,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 6205,
+    "w": 234,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 6234,
+    "w": 257,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 6115,
+    "w": 80,
+    "h": 21
+   },
+   {
+    "x": 957,
+    "y": 6148,
+    "w": 306,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 6177,
+    "w": 250,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 6205,
+    "w": 99,
+    "h": 29
+   },
+   {
+    "x": 144,
+    "y": 6428,
+    "w": 602,
+    "h": 49
+   },
+   {
+    "x": 1113,
+    "y": 6449,
+    "w": 151,
+    "h": 24
+   },
+   {
+    "x": 374,
+    "y": 6609,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6663,
+    "w": 75,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6694,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6724,
+    "w": 106,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6755,
+    "w": 154,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6785,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6816,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6847,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6877,
+    "w": 48,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6908,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6929,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6960,
+    "w": 66,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 6991,
+    "w": 92,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6609,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6663,
+    "w": 151,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6694,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6724,
+    "w": 46,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6755,
+    "w": 52,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 6785,
+    "w": 78,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6609,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6663,
+    "w": 213,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6685,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6715,
+    "w": 195,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6746,
+    "w": 220,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6776,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6807,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6838,
+    "w": 210,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6859,
+    "w": 50,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6890,
+    "w": 133,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6920,
+    "w": 182,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6942,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 6973,
+    "w": 168,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 7003,
+    "w": 150,
+    "h": 21
+   },
+   {
+    "x": 649,
+    "y": 7053,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 643,
+    "y": 7135,
+    "w": 154,
+    "h": 15
+   }
+  ]
+ }
+}

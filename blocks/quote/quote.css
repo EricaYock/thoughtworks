@@ -1,0 +1,206 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Quote without image (prototype en-us-clients-retail-ecommerce.css) ---------- */
+.quote {
+  background: var(--c-paper);
+}
+
+.quote.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.quote .quote-inner {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.quote .quote-grid {
+  padding: 0 16px;
+}
+
+.quote .quote-quote {
+  margin: 0 0 24px;
+  padding: 0 0 0 20px;
+  border-left: 3px solid var(--c-card-bar);
+  overflow-wrap: break-word;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.quote .quote-quote :is(p, blockquote) {
+  margin: 0;
+}
+
+.quote .quote-quote p::before {
+  content: open-quote;
+}
+
+.quote .quote-quote p::after {
+  content: close-quote;
+}
+
+.quote .quote-author {
+  padding-left: 24px;
+}
+
+.quote .quote-name {
+  font-size: 18px;
+  font-weight: 630;
+  line-height: 1.5;
+}
+
+.quote .quote-role {
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.quote .quote-cta {
+  margin-top: 24px;
+  padding-left: 24px;
+}
+
+@media (width >= 576px) {
+  .quote .quote-text {
+    width: 80%;
+    margin: 0 auto;
+  }
+}
+
+@media (width >= 992px) {
+  .quote .quote-inner {
+    width: 80%;
+  }
+
+  .quote .quote-quote {
+    font-size: 24px;
+  }
+
+  .quote .quote-name {
+    font-size: 20px;
+  }
+
+  .quote .quote-role {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1200px) {
+  .quote .quote-grid {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+  }
+
+  .quote .quote-quote {
+    font-size: 28px;
+  }
+
+  .quote .quote-name {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1440px) {
+  .quote .quote-quote {
+    font-size: 32px;
+  }
+}
+
+/* ---------- industry siblings (cluster-industry): `pad-t`, `rule-t` ---------- */
+.quote.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.quote.rule-t::before {
+  content: "";
+  display: block;
+  box-sizing: content-box;
+  height: 1px;
+  padding: 16px 24px;
+  background: linear-gradient(var(--c-rule), var(--c-rule)) content-box, var(--c-paper);
+}
+
+@media (width >= 576px) {
+  .quote.rule-t::before {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .quote.rule-t::before {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .quote.rule-t::before {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding: 40px 0;
+  }
+}
+
+/* ---------- variant `image` (cluster-article siblings, source quote with image): headshot
+   beside the quote from 992 px — 80 % band, 64 px top/bottom, two equal columns, the image
+   528 px tall (cover), the text 32 / 48 px in from its column edges, no rule; below 992 px the
+   source's without-image quote (the base styles) ---------- */
+.quote.image .quote-media {
+  display: none;
+}
+
+@media (width >= 992px) {
+  .quote.image .quote-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 64px 0;
+  }
+
+  .quote.image .quote-media {
+    display: block;
+    height: 528px;
+  }
+
+  .quote.image .quote-media :is(p, picture) {
+    display: block;
+    height: 100%;
+    margin: 0;
+  }
+
+  .quote.image .quote-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .quote.image .quote-text {
+    width: auto;
+    margin: 0;
+    padding: 0 32px;
+  }
+
+  .quote.image .quote-quote {
+    margin: 0 0 24px;
+    padding: 48px 0 24px;
+    border-left: 0;
+  }
+
+  .quote.image .quote-author {
+    padding: 0 24px 48px 0;
+  }
+}
+
+@media (width >= 1440px) {
+  .quote.image .quote-text {
+    padding: 0 48px;
+  }
+}

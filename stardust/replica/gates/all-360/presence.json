@@ -1,0 +1,6 @@
+{
+  "index": {
+    "variable": [".cmp-image-tile-carousel=.logo-rail", ".cmp-content-carousel=.news-carousel"],
+    "reason": "capture-state: the logo marquees (rAF 0.5 px/frame) and the news carousel (6 s auto-advance) start on the 70% viewport line on both origin and build; which tiles/slide sit in view at probe time depends on elapsed time on each side (replica progress.json types.index captureState). Counts only inside these regions; HIDDEN still counts."
+  }
+}

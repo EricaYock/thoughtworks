@@ -1,0 +1,479 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-11-30T21:27:12.061Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-30T21:27:12.061Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "en-us-about-us",
+    "en-us-ai-works",
+    "en-us-alumni",
+    "en-us-careers",
+    "en-us-clients",
+    "en-us-clients-engineering-research",
+    "en-us-contact-us",
+    "en-us-engineering",
+    "en-us-paradigmshift",
+    "en-us-radar",
+    "en-us-reinvent",
+    "en-us-what-we-do",
+    "profiles-service-line-leads-joe-murray",
+    "radar-faq",
+    "en-us-clients-automotive",
+    "en-us-clients-cleantech-energy-utilities",
+    "en-us-clients-financial-services",
+    "en-us-clients-media-publishing",
+    "en-us-clients-not-for-profit",
+    "en-us-clients-public-sector",
+    "en-us-clients-retail-ecommerce",
+    "en-us-clients-travel-transport",
+    "en-us-what-we-do-software-defined-vehicles",
+    "en-us-what-we-do-customer-experience",
+    "en-us-what-we-do-data-modernization",
+    "en-us-what-we-do-enterprise-ai",
+    "en-us-what-we-do-legacy-modernization",
+    "en-us-what-we-do-managed-services",
+    "en-us-what-we-do-product-development",
+    "en-us-what-we-do-software-engineering",
+    "en-us-what-we-do-technology-advisory-services",
+    "en-us-insights",
+    "en-us-perspectives",
+    "insights",
+    "insights-topic-machine-learning-and-ai",
+    "insights-articles-building-what-matters-with-marty-cagan",
+    "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+    "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+    "en-us-clients-porsche",
+    "en-us-clients-sf-express",
+    "en-us",
+    "en-us-how-we-work",
+    "index"
+  ],
+  "steps": [
+    {
+      "slug": "en-us-about-us",
+      "path": "/en-us/about-us",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-ai-works",
+      "path": "/en-us/ai/works",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-alumni",
+      "path": "/en-us/alumni",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-careers",
+      "path": "/en-us/careers",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients",
+      "path": "/en-us/clients",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-engineering-research",
+      "path": "/en-us/clients/engineering-research",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-contact-us",
+      "path": "/en-us/contact-us",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-engineering",
+      "path": "/en-us/engineering",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-paradigmshift",
+      "path": "/en-us/paradigmshift",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-radar",
+      "path": "/en-us/radar",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-reinvent",
+      "path": "/en-us/reinvent",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do",
+      "path": "/en-us/what-we-do",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "profiles-service-line-leads-joe-murray",
+      "path": "/profiles/service-line-leads/joe-murray",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "radar-faq",
+      "path": "/radar/faq",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-automotive",
+      "path": "/en-us/clients/automotive",
+      "templateId": "industry",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-cleantech-energy-utilities",
+      "path": "/en-us/clients/cleantech-energy-utilities",
+      "templateId": "industry",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-financial-services",
+      "path": "/en-us/clients/financial-services",
+      "templateId": "industry",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-media-publishing",
+      "path": "/en-us/clients/media-publishing",
+      "templateId": "industry",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-not-for-profit",
+      "path": "/en-us/clients/not-for-profit",
+      "templateId": "industry",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-public-sector",
+      "path": "/en-us/clients/public-sector",
+      "templateId": "industry",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-retail-ecommerce",
+      "path": "/en-us/clients/retail-ecommerce",
+      "templateId": "industry",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-travel-transport",
+      "path": "/en-us/clients/travel-transport",
+      "templateId": "industry",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do-software-defined-vehicles",
+      "path": "/en-us/what-we-do/software-defined-vehicles",
+      "templateId": "industry",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do-customer-experience",
+      "path": "/en-us/what-we-do/customer-experience",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do-data-modernization",
+      "path": "/en-us/what-we-do/data-modernization",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do-enterprise-ai",
+      "path": "/en-us/what-we-do/enterprise-ai",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do-legacy-modernization",
+      "path": "/en-us/what-we-do/legacy-modernization",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do-managed-services",
+      "path": "/en-us/what-we-do/managed-services",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do-product-development",
+      "path": "/en-us/what-we-do/product-development",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do-software-engineering",
+      "path": "/en-us/what-we-do/software-engineering",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-what-we-do-technology-advisory-services",
+      "path": "/en-us/what-we-do/technology-advisory-services",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-insights",
+      "path": "/en-us/insights",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-perspectives",
+      "path": "/en-us/perspectives",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "insights",
+      "path": "/insights",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "insights-topic-machine-learning-and-ai",
+      "path": "/insights/topic/machine-learning-and-ai",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "insights-articles-building-what-matters-with-marty-cagan",
+      "path": "/insights/articles/building-what-matters-with-marty-cagan",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+      "path": "/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+      "path": "/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-porsche",
+      "path": "/en-us/clients/porsche",
+      "templateId": "case-study",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-clients-sf-express",
+      "path": "/en-us/clients/sf-express",
+      "templateId": "case-study",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us",
+      "path": "/en-us",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-us-how-we-work",
+      "path": "/en-us/how-we-work",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "templateId": "index",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "split",
+          "edsBlockName": "split"
+        },
+        {
+          "id": "logo-rail",
+          "edsBlockName": "logo-rail"
+        },
+        {
+          "id": "text-cta",
+          "edsBlockName": "text-cta"
+        },
+        {
+          "id": "stat-cards",
+          "edsBlockName": "stat-cards"
+        },
+        {
+          "id": "news-carousel",
+          "edsBlockName": "news-carousel"
+        },
+        {
+          "id": "media-cards",
+          "edsBlockName": "media-cards"
+        },
+        {
+          "id": "promo-banner",
+          "edsBlockName": "promo-banner"
+        },
+        {
+          "id": "cta-band",
+          "edsBlockName": "cta-band"
+        }
+      ],
+      "reuse": []
+    }
+  ]
+}

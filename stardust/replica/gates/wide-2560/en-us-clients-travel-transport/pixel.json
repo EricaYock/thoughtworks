@@ -1,0 +1,234 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-clients-travel-transport/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-clients-travel-transport/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7109,
+    "mode": "overlap"
+  },
+  "heightDelta": 67,
+  "differingPixels": 1926882,
+  "pct": 10.59,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-clients-travel-transport/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 20.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 21
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 16.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 31.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 18.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 12.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7109,
+      "pct": 0.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 9.3,
+    "differingPixels": 1710181,
+    "compared": {
+      "width": 2560,
+      "height": 7183,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1801,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 5317,
+        "shift": -60,
+        "cumulative": -64
+      },
+      {
+        "y": 6129,
+        "shift": 7,
+        "cumulative": -57
+      },
+      {
+        "y": 7020,
+        "shift": -10,
+        "cumulative": -67
+      }
+    ],
+    "maxOffset": 67,
+    "totalShift": 81,
+    "insertedRows": 7,
+    "deletedRows": 74,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 6.7,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 20.1,
+        "unaligned": 20.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 20.7,
+        "unaligned": 21
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.7,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 15.8,
+        "unaligned": 16.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 31.6,
+        "unaligned": 31.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 21.1,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.4,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4.5,
+        "unaligned": 18.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1,
+        "unaligned": 12.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7176,
+        "pct": 5.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-clients-travel-transport/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 72,
+    "totalShift": 81,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 81px total — −4px at y=1801, −60px at y=5317, +7px at y=6129, −10px at y=7020 (bound 72px)"
+}

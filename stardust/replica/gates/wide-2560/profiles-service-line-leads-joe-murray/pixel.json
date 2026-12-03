@@ -1,0 +1,142 @@
+{
+  "a": "stardust/replica/gates/wide-2560/profiles-service-line-leads-joe-murray/origin.png",
+  "b": "stardust/replica/gates/wide-2560/profiles-service-line-leads-joe-murray/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1629,
+    "mode": "overlap"
+  },
+  "heightDelta": -31,
+  "differingPixels": 181361,
+  "pct": 4.35,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/profiles-service-line-leads-joe-murray/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.1
+    },
+    {
+      "y0": 1500,
+      "y1": 1629,
+      "pct": 0.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 4.35,
+    "differingPixels": 181361,
+    "compared": {
+      "width": 2560,
+      "height": 1629,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.8,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 1500,
+        "y1": 1629,
+        "pct": 0.7,
+        "unaligned": 0.7
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 6.08,
+      "steps": 1,
+      "totalShift": 31
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/profiles/service-line-leads/joe-murray",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/profiles/service-line-leads/joe-murray",
+      "source": "https://www.thoughtworks.com/profiles/service-line-leads/joe-murray",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "74e6407a660e3942",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "4646fb58707bb7c5",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "a9e4fc97c71069a3",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block media-text": "49464cad24e959ac"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 46,
+          "controls": 45,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T11:02:22.160Z"
+  }
+}

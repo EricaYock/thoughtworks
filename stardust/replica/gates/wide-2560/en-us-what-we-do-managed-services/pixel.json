@@ -1,0 +1,377 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-what-we-do-managed-services/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-what-we-do-managed-services/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7178,
+    "mode": "overlap"
+  },
+  "heightDelta": 201,
+  "differingPixels": 3854013,
+  "pct": 21.56,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-what-we-do-managed-services/diff.png",
+  "masks": [
+    {
+      "yA": 6292,
+      "h": 196,
+      "yB": 6292
+    }
+  ],
+  "maskedRows": 196,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 33.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 42.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 26.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 32.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 35
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 19.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 33.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 18.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 44.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7178,
+      "pct": 0.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 9.18,
+    "differingPixels": 1642703,
+    "compared": {
+      "width": 2560,
+      "height": 6991,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1982,
+        "shift": -162,
+        "cumulative": -162
+      },
+      {
+        "y": 5332,
+        "shift": -29,
+        "cumulative": -191
+      },
+      {
+        "y": 5710,
+        "shift": -1,
+        "cumulative": -192
+      },
+      {
+        "y": 7225,
+        "shift": -9,
+        "cumulative": -201
+      }
+    ],
+    "maxOffset": 201,
+    "totalShift": 201,
+    "insertedRows": 0,
+    "deletedRows": 201,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2,
+        "unaligned": 2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 14.3,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 29.6,
+        "unaligned": 33.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.5,
+        "unaligned": 42.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 19.8,
+        "unaligned": 26.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 13.1,
+        "unaligned": 32.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 16.8,
+        "unaligned": 35
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 18.7,
+        "unaligned": 19.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 7.7,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 33.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 18.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1.8,
+        "unaligned": 44.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7379,
+        "pct": 3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-what-we-do-managed-services/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 201,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 201px total — −162px at y=1982, −29px at y=5332, −1px at y=5710, −9px at y=7225 (bound 74px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.14%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/managed-services",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/managed-services",
+      "source": "https://www.thoughtworks.com/en-us/what-we-do/managed-services",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "8f178a297978e001",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b65478d6b9a4de6d",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "19f5e5f138d454b0",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block banner-carousel": "45ea20e4f415c903",
+      "block client-stories": "3ca2243f23c45a6f",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block hero-video": "f30b83ae1e82d0f6",
+      "block icon-list": "1ce808d125df5e0d",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block insight-cards": "9c63c1e8a2f6c77e",
+      "block metrics": "946fb354c7fa9fbc",
+      "block promo-banner": "41d3072507552efc",
+      "block text-cta": "81483b98abf9c6bf",
+      "block vtabs": "0a3167a560427d08"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 9,
+          "offPage": 36,
+          "textNodes": 181,
+          "controls": 100,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "article the ai-powered workforce",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#the-cost-of-project-based-modernization",
+            "text": "the cost of project-based modernization",
+            "cutMin": 54,
+            "cutMax": 54
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+            "text": "nine in ten organizations rely on project-based modernizatio",
+            "cutMin": 375,
+            "cutMax": 375
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+            "text": "article",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+            "text": "how ai is reshaping it operations",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card.clone > a.insight-card-link",
+            "text": "blog the shifted operation model and msps in the ai age",
+            "cutMin": 637,
+            "cutMax": 637
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+            "text": "blog",
+            "cutMin": 9,
+            "cutMax": 9
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+            "text": "the shifted operation model and msps in the ai age",
+            "cutMin": 573,
+            "cutMax": 573
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T10:50:48.331Z"
+  }
+}

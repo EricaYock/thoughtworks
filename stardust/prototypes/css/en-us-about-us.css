@@ -1,0 +1,220 @@
+/* Static archetype layer (en-us-about-us). Imports canon.css, the industry layer (side-intro, inline-media,
+   hr.rule, content-cards, cta-band, industry chrome), the home layer (logo-rail marquee), the program layer
+   (rgrid, metrics table cells, vtabs, icon-list, promo-banner) and the listing layer (vtabs--media) first.
+   Values lifted from the live clientlib-site stylesheet (css-rules.mjs) and the source-spec captures
+   stardust/replica/spec/en-us-about-us-{1440,360}.json. New here: side-metrics (titled side-by-side text with
+   metrics, plain variant with CTA + caption), htabs (horizontal tabs), quote-carousel, icon-list--carousel
+   (six cards, controls at every width), content-cards--news (no-image mist cards with accent bars) and
+   content-cards--white, promo-banner--books. */
+
+/* ---------- Separator: the industry hr.rule (the program layer's div.rule padding is not part of the hr) ---------- */
+.about-page hr.rule { padding: 0 var(--wrap-pad); }
+@media (min-width: 1200px) { .about-page hr.rule { padding: 0; } }
+
+/* ---------- Side-by-side text with metrics, titled (cmp-sidebyside-text-with-metrics) ---------- */
+.side-metrics__inner { display: flex; flex-direction: column; padding: 16px 0; }
+.side-metrics__title { padding-bottom: 24px; font-size: 24px; font-weight: 700; line-height: 1.2; }
+.side-metrics__wrap { display: flex; flex-direction: column; }
+.side-metrics__text { font-size: 16px; font-weight: 360; line-height: 24px; }
+.side-metrics__text b { font-weight: 700; }
+.side-metrics__aside { display: flex; flex-direction: column; }
+.side-metrics .metrics__list { width: 100%; }
+.side-metrics .metrics__item:nth-child(4) .metrics__value { color: #634f7d; }
+.side-metrics--plain .metrics__item .metrics__value { color: var(--c-ink); }
+.side-metrics__caption { padding-top: 16px; font-size: 16px; font-style: italic; line-height: 24px; }
+.side-metrics__cta--desktop { display: none; }
+.side-metrics__cta--mobile { display: flex; flex-direction: column; padding-top: 24px; }
+.side-metrics__cta .btn { align-self: flex-start; }
+.side-metrics__cta--mobile .btn { padding: 14px 20px; font-size: 18px; line-height: 27px; }
+@media (min-width: 1024px) {
+  .side-metrics__inner { padding: 20px 0; }
+  .side-metrics__title { padding-bottom: 32px; font-size: 28px; }
+  .side-metrics__wrap { flex-direction: row; gap: 40px; }
+  .side-metrics__text { flex: 1 1 0; font-size: 18px; line-height: 27px; }
+  .side-metrics__aside { flex: 0 0 50%; min-width: 50%; }
+  .side-metrics .metrics__list { display: table; flex: none; width: 100%; }
+  .side-metrics__caption { padding-top: 32px; }
+  .side-metrics__cta--desktop { display: flex; flex-direction: row; padding-top: 40px; }
+  .side-metrics__cta--desktop .btn { padding: 18px 24px; }
+  .side-metrics__cta--mobile { display: none; }
+}
+@media (min-width: 1200px) { .side-metrics__aside { flex-basis: 40%; min-width: 40%; } }
+@media (min-width: 1440px) {
+  .side-metrics__inner { padding: 32px 0; }
+  .side-metrics__title { padding-bottom: 40px; font-size: 34px; }
+  .side-metrics__wrap { gap: 62px; }
+  .side-metrics__caption { padding-top: 40px; }
+  .side-metrics__cta--desktop { padding-top: 48px; }
+}
+@media (min-width: 1800px) { .side-metrics__wrap { gap: 146px; } }
+
+/* ---------- Horizontal tabs (cmp-horizontal-tabs: pill tabs, description + 2.3:1 image from 1024) ---------- */
+.htabs__heading { font-size: 24px; font-weight: 700; line-height: 35px; color: #151314; }
+.htabs__group { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 24px; }
+.htabs__tab { display: flex; align-items: center; justify-content: center; min-width: 128px; padding: 9px; border: 2px solid transparent; background: var(--c-mist); color: #000;
+  font-size: 16px; font-weight: 360; line-height: 1.5; text-align: center; white-space: nowrap; }
+.htabs__tab[aria-selected="true"] { background: var(--c-navy); color: #fff; font-weight: 700; }
+/* source :hover border rule measured dead (motion-observe hover diff: no change) — not authored */
+.htabs__label { display: inline-block; line-height: 24px; }
+.htabs__panel { display: none; }
+.htabs__panel.is-active { display: flex; justify-content: space-between; }
+.htabs__desc { margin-bottom: 32px; font-size: 16px; line-height: 32px; }
+.htabs__desc p { line-height: 24px; }
+.htabs__desc b { font-weight: 700; }
+.htabs__desc p:not(:has(b)) { font-weight: 360; }
+.htabs__cta { margin-top: 24px; }
+.htabs__cta .link-arrow > span:first-child { font-size: 18px; line-height: 24px; }
+.htabs__media { display: none; aspect-ratio: 2.3 / 1; }
+.htabs__media img { width: 100%; object-fit: cover; object-position: center; }
+@media (min-width: 768px) { .htabs__heading { font-size: 28px; } }
+@media (min-width: 992px) { .htabs__tab { font-size: 18px; } }
+@media (min-width: 769px) { .htabs__desc { font-size: 18px; } .htabs__desc p { line-height: 27px; } }
+@media (min-width: 1024px) {
+  .htabs__heading { font-size: 40px; line-height: 50px; }
+  .htabs__group { gap: 24px; margin: 24px 0 40px; }
+  .htabs__tab { padding: 10px; }
+  .htabs__desc { width: 48%; }
+  .htabs__cta { margin-top: 40px; }
+  .htabs__media { display: block; width: 48%; }
+}
+@media (min-width: 1440px) {
+  .htabs__group { margin: 32px 0 40px; }
+  .htabs__desc { width: 50%; }
+  .htabs__cta { margin-top: 48px; }
+  .htabs__media { width: 40%; }
+}
+@media (min-width: 1440px) and (max-width: 1800px) { .htabs__cta .link-arrow > span:first-child { font-size: 20px; } }
+
+/* ---------- Quote carousel (cmp-quote-carousel: portrait + quote slides, peek right) ---------- */
+.quote-carousel { padding: 16px 24px; }
+.quote-carousel__heading { font-size: 24px; font-weight: 700; line-height: 35px; color: #151314; }
+.quote-carousel__viewport { position: relative; overflow: hidden; width: 100%; }
+.quote-carousel__track { display: flex; flex-wrap: nowrap; gap: 0; transition: transform .5s; will-change: transform; } /* observed: transform 0.5s on click next */
+.quote-slide { display: flex; flex-direction: column; flex: 0 0 100%; width: 100%; }
+.quote-slide__image { margin: 24px 0; }
+.quote-slide__image img { display: inline; vertical-align: baseline; width: 148px; height: 148px; aspect-ratio: 1 / 1; object-fit: cover; } /* inline: the source image box keeps its 4 px descender gap */
+.quote-slide__content { position: relative; z-index: 0; display: flex; flex: 1; flex-direction: column; justify-content: center; padding: 24px 0; text-align: left; }
+.quote-slide__content::before { content: "“"; position: absolute; top: -20px; left: 0; z-index: -1; font-family: var(--font-serif); font-size: 150px; letter-spacing: -1.54px; line-height: 1.2; color: var(--c-mist); pointer-events: none; }
+.quote-slide__quote { margin: 0; font-size: 20px; font-weight: 360; line-height: 30px; }
+.quote-slide__quote q { quotes: "“" "”"; }
+.quote-slide__leader { margin-top: 24px; }
+.quote-slide__name { margin-bottom: 10px; font-size: 18px; font-weight: 700; line-height: 27px; }
+.quote-slide__position { font-size: 18px; line-height: 27px; }
+.quote-carousel__nav { display: flex; justify-content: flex-end; }
+.quote-carousel__cta { display: none; }
+.quote-carousel__controls { justify-content: flex-end; margin-left: auto; }
+.quote-carousel .carousel-controls__nav { gap: 6px; }
+.quote-carousel__mobile-cta { display: flex; flex-direction: column; margin-top: 32px; border: 2px solid var(--c-flamingo); }
+.quote-carousel__btn { display: block; padding: 12px 24px; background: var(--c-paper); color: #000; text-align: center; }
+.quote-carousel__link-text { font-size: 20px; font-weight: 700; line-height: 30px; }
+.quote-carousel .material-symbols-outlined { font-family: "Material Symbols Outlined"; font-size: 24px; font-weight: 400; line-height: 1; vertical-align: middle; color: var(--c-flamingo); }
+@media (min-width: 768px) {
+  .quote-carousel { padding: 16px 32px; }
+  .quote-slide__image img { width: 249px; height: 249px; }
+  .quote-slide__quote { font-size: 22px; line-height: 26px; }
+  .quote-slide__position { font-size: 16px; line-height: 24px; }
+  .quote-carousel__mobile-cta { margin-top: 24px; }
+}
+@media (min-width: 992px) { .quote-carousel__heading { font-size: 32px; } }
+@media (min-width: 1024px) {
+  .quote-carousel { padding: 20px 0 20px 32px; }
+  .quote-carousel__heading { font-size: 28px; line-height: 34px; }
+  .quote-carousel__track { gap: 44px; }
+  .quote-slide { flex: 0 0 88.8%; width: 88.8%; flex-direction: row; margin: 32px 0 40px; }
+  .quote-slide__image { margin: 0; }
+  .quote-slide__image img { width: 304px; height: 304px; }
+  .quote-slide__content { gap: 32px; padding: 0 0 0 44px; }
+  .quote-slide__content::before { top: -25px; left: 10px; font-size: 200px; }
+  .quote-slide__quote { font-size: 24px; line-height: 28px; }
+  .quote-slide__leader { margin-top: 0; }
+  .quote-slide__name { margin-bottom: 12px; font-size: 22px; line-height: 26px; }
+  .quote-slide__position { font-size: 18px; line-height: 27px; }
+  .quote-carousel__nav { justify-content: space-between; align-items: center; width: calc(100% - 2rem); transform: translateY(-12px); }
+  .quote-carousel__cta { display: flex; align-items: center; }
+  .quote-carousel__link { color: #000; font-size: 16px; }
+  .quote-carousel__link .material-symbols-outlined { vertical-align: bottom; }
+  .quote-carousel__mobile-cta { display: none; }
+}
+@media (min-width: 1200px) {
+  .quote-carousel { padding: 20px 0 20px max((100% - 1624px) / 2, 10%); }
+  .quote-carousel__heading { font-size: 28px; }
+  .quote-carousel__nav { width: min(88.8%, 1624px); }
+}
+@media (min-width: 1440px) {
+  .quote-carousel { padding: 32px 0 32px max((100% - 1624px) / 2, 10%); }
+  .quote-carousel__heading { font-size: 34px; }
+  .quote-carousel__track { gap: 64px; }
+  .quote-slide { margin: 40px 0 48px; }
+  .quote-slide__image img { width: 368px; height: 368px; }
+  .quote-slide__content { gap: 48px; padding: 0 0 0 64px; }
+  .quote-slide__content::before { top: -40px; left: 15px; font-size: 300px; }
+  .quote-slide__quote { font-size: 28px; line-height: 36px; }
+  .quote-slide__name { font-size: 24px; line-height: 27px; }
+}
+@media (min-width: 1800px) {
+  .quote-carousel__track { gap: 98px; }
+  .quote-slide__image img { width: 464px; height: 464px; }
+  .quote-slide__content { padding-left: 76px; }
+  .quote-slide__content::before { left: 25px; }
+  .quote-slide__quote { line-height: 40px; }
+  .quote-slide__name { line-height: 28px; }
+}
+/* quote CTA :hover underline measured dead on live — not authored */
+
+/* ---------- Partner tiles marquee (home logo-rail) on the 80 % grid, white control buttons ---------- */
+.about-page .logo-rail { padding-left: var(--wrap-pad); padding-right: var(--wrap-pad); }
+@media (min-width: 1200px) { .about-page .logo-rail { padding-left: 10%; padding-right: 10%; } }
+.about-page .logo-rail .carousel-controls__btn { background: var(--c-paper); }
+
+/* ---------- Large CTA banner without description: books background ---------- */
+.promo-banner--books .promo-banner__bg { background-image: url("../assets/media/en-us-about-us/ab_banner_cta_explore_books.jpg"); }
+
+/* ---------- Icon list, six-card carousel: controls at every width, counter shows the last visible card ---------- */
+.about-page .icon-list--carousel { margin: 0; padding-top: calc(var(--section-pad) + 16px); padding-bottom: 16px; }
+.icon-list--carousel .icon-list__viewport { margin-bottom: 22px; padding-bottom: 2px; } /* the 24 px chevron overhangs its line box by 2 px */
+@media (min-width: 1024px) {
+  .icon-list--carousel .icon-list__controls { display: flex; }
+  .about-page .icon-list--carousel { padding-top: calc(var(--section-pad) + 20px); padding-bottom: 20px; }
+}
+@media (min-width: 1440px) { .about-page .icon-list--carousel { padding-top: calc(var(--section-pad) + 32px); padding-bottom: 32px; } }
+
+/* ---------- Content cards on white: news (no image, mist text, accent bar) and image cards ---------- */
+.content-cards--news, .content-cards--white { background: var(--c-paper); }
+.content-cards--news .content-card__text, .content-cards--news .content-card__body { background: var(--c-mist); }
+.content-cards--news .content-card__body { border-bottom-color: var(--c-mist); }
+.content-cards--news .content-card:nth-child(6n+1) .content-card__link { border-bottom: 12px solid #634f7d; }
+.content-cards--news .content-card:nth-child(6n+2) .content-card__link { border-bottom: 12px solid #cc850a; }
+.content-cards--news .content-card:nth-child(6n+3) .content-card__link { border-bottom: 12px solid #47a1ad; }
+.content-cards--news .content-card__title { margin-bottom: 40px; }
+@media (min-width: 1200px) { .content-cards--news .content-card__date { margin-top: auto; } }
+.content-card__date { display: block; margin-bottom: 32px; font-size: 16px; font-weight: 400; }
+@media (min-width: 992px) { .content-card__date { margin-bottom: 48px; font-size: 18px; } }
+@media (min-width: 1024px) { .content-cards--news .content-card__title { margin-bottom: 40px; } }
+.about-page .content-card__title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden; text-overflow: ellipsis; }
+@media (min-width: 1440px) {
+  .about-page .content-card__title { -webkit-line-clamp: 4; }
+  .content-cards--white .content-card__title { max-height: 113.5px; }
+  .content-cards--white .content-card__title { margin-bottom: 61.7px; } /* the 1.7 px the clamp box gives back */ /* 4 × 28.8 less the 1.7 px the glyph boxes overhang the line boxes: the 5th line sits wholly outside the box */
+  .about-page .content-cards__inner { padding-bottom: 0; }
+}
+/* View more / View less: both blocks stay in flow (32 / 24 px margins, collapsing) at every width; only the
+   applicable one shows its link (below 768). */
+.about-page .content-cards__more, .about-page .content-cards__less { display: block; margin: 32px 0 24px; }
+.about-page .content-cards:not(.is-expanded) .content-cards__less > *, .about-page .content-cards.is-expanded .content-cards__more > * { display: none; }
+@media (min-width: 768px) { .about-page .content-cards__more > *, .about-page .content-cards__less > * { display: none; } }
+
+/* ---------- Header locale toggle (US flag) — industry layer values ---------- */
+.about-body { display: flow-root; }
+/* Side-by-side intro: the last description paragraph keeps the 24 px line below 1440 (listing layer value) */
+.about-page .side-intro__desc p:last-of-type { line-height: 24px; }
+@media (min-width: 1440px) { .about-page .side-intro__desc p:last-of-type { line-height: 27px; } }
+
+/* ---------- Motion (observed: stardust/replica/motion/en-us-about-us-live.json) ---------- */
+/* Large CTA banner link: underline on hover (text-decoration-color .3s) */
+.promo-banner--books .promo-banner__cta a span:first-child { text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 2px; text-underline-offset: 2px; transition: text-decoration-color .3s; }
+.promo-banner--books .promo-banner__cta a:hover span:first-child { text-decoration-color: currentColor; }
+/* Latest news card (no-image): text lifts 20 px, title / date margins grow, CTA fades in (>= 1440) */
+@media (min-width: 1440px) {
+  .content-cards--news .content-card__link:hover .content-card__body, .content-cards--news .content-card__link:focus-visible .content-card__body { transform: translateY(-20px); }
+  .content-cards--news .content-card__link:hover .content-card__cta, .content-cards--news .content-card__link:focus-visible .content-card__cta { padding-bottom: 32px; }
+}

@@ -1,0 +1,79 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T09:57:44.720Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 4,
+   "extraLinks": 7,
+   "missingButtons": 4,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 15,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 4,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 74,
+   "controls": 27,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 3,
+    "clipper": "p.rl-cards-desc",
+    "path": "div.rl-cards.block > div.rl-cards-track > div.rl-cards-card.linked > p.rl-cards-desc",
+    "text": "discover hybrid verified decoding, a novel llm technique tha",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.rl-cards-link",
+    "path": "div.rl-cards-track > div.rl-cards-card.linked > h3#calibration-text-for-4-bit-weight-only-quantization-of-nemotron-35-super-vl-checkpoint-bf16-09212026 > a.rl-cards-link",
+    "text": "calibration text for 4-bit weight-only quantization of nemot",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 4,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 73,
+   "controls": 27,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

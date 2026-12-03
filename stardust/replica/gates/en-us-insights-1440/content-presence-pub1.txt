@@ -1,0 +1,28 @@
+content-presence @ 1440px (chrome) — origin https://www.thoughtworks.com/en-us/insights (docH 4120, 106 items, HTTP 200) vs served https://main--16f1e0b7--aemcoder.aem.page/en-us/insights (docH 4121, 104 items, HTTP 200)
+scope: main.compensate-header-height--long vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 1 | unlock expert insights | 1/1 | 0/0 | 1/1 | 1/1 | - |
+| 2 | what's new? | 1/1 | 3/3 | 0/2 | 1/1 | MISSING HEADING, MISSING LINK, EXTRA LINK |
+| 3 | explore all topics | 13/13 | 5/0 | 0/0 | 0/0 | MISSING BUTTON |
+| 4 | explore our publications | 1/1 | 4/0 | 1/1 | 1/1 | MISSING BUTTON |
+| 5 | looking for something specific? | 8/8 | 0/0 | 0/0 | 0/0 | - |
+| 6 | let's talk about your next project | 1/1 | 0/0 | 0/0 | 0/0 | - |
+  🔴 MISSING HEADING: h2 "how thoughtworks combines ai/works™ with aws transform to modernize legacy systems for the ai era" (origin y 964) has no served heading
+  🔴 MISSING LINK: "read more" → /en-us/insights/articles/thoughtworks-combines-ai-works-with-aws-transform-to-modernize-legacy-systems-for-the-ai-era in band "what's new?" (origin y 1222) not on the served page
+  🟠 MISSING BUTTON: "a-c" in band "explore all topics" (origin y 1541) not on the served page
+  🟠 MISSING BUTTON: "d-f" in band "explore all topics" (origin y 1541) not on the served page
+  🟠 MISSING BUTTON: "g-l" in band "explore all topics" (origin y 1541) not on the served page
+  🟠 MISSING BUTTON: "m-q" in band "explore all topics" (origin y 1541) not on the served page
+  🟠 MISSING BUTTON: "r-z" in band "explore all topics" (origin y 1541) not on the served page
+  🟠 MISSING BUTTON: "technology radar" in band "explore our publications" (origin y 2100) not on the served page
+  🟠 MISSING BUTTON: "perspectives" in band "explore our publications" (origin y 2175) not on the served page
+  🟠 MISSING BUTTON: "looking glass report" in band "explore our publications" (origin y 2250) not on the served page
+  🟠 MISSING BUTTON: "decoder" in band "explore our publications" (origin y 2325) not on the served page
+  🟡 EXTRA HEADING: served h2 "who governs enterprise ai?" (y 964) has no origin heading
+  🟡 EXTRA LINK: "read the survey" served in band "what's new?", no origin link or button
+Content: MISSING 2 (headings 1, links 1) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 9 hidden 0 / moved 0 extra 1 / count deltas 0
+Findings: 13 (2 structural 🔴)
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/en-us-insights-1440/content-presence-pub1.json

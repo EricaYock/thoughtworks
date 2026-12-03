@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-01T09-16-21-793Z",
+          "at": "2026-12-01T09:18:56.183Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-01T09-21-25-958Z",
+          "at": "2026-12-01T09:22:19.838Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-01T09-28-23-519Z",
+          "at": "2026-12-01T09:28:48.207Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-01T09-52-30-088Z",
+          "at": "2026-12-01T10:11:06.433Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-01T11-10-46-305Z",
+          "at": "2026-12-01T11:14:52.239Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-01T11-15-34-448Z",
+          "at": "2026-12-01T11:16:27.373Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-01T11-16-55-357Z",
+          "at": "2026-12-01T11:17:48.304Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "frozen chrome (white site header/footer for the dark microsite chrome) and Inter 400/700 faces absent from the frozen font set; 14.51 % aligned, Δh 282 within bar, content 0/0; override in gates/all-360/overrides.json, foundation request filed",
+          "at": "2026-12-01T09:28:17.607Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

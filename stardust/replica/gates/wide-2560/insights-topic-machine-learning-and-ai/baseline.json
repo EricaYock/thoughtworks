@@ -1,0 +1,78 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-01T11:00:22.884Z",
+  "url": "https://www.thoughtworks.com/insights/topic/machine-learning-and-ai",
+  "width": 2560,
+  "vh": 900,
+  "height": 3893,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 5,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 20,
+    "intervals": 14,
+    "chains": 6,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      19998,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3893,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3893,
+    3893
+  ],
+  "noiseFloor": 0.19,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2712,
+      "h": 296,
+      "pct": 6.1
+    }
+  ],
+  "variableShare": 7.6,
+  "maskArg": "2712:296",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-01T11:01:01.150Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

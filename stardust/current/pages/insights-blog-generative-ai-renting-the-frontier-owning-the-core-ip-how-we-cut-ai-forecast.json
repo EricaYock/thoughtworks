@@ -1,0 +1,1741 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-30T19:53:55.724Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+  "url": "https://www.thoughtworks.com/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-30T19:53:55.724Z",
+  "finalUrl": "https://www.thoughtworks.com/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+  "title": "How we cut AI forecast costs by 72% with Crusoe | Thoughtworks",
+  "description": "Thoughtworks' approach provides leadership with a range they can forecast against, and the confidence to scale AI with the right controls in place.",
+  "og": {
+    "title": "Renting the frontier, owning the core IP | Thoughtworks",
+    "description": "Thoughtworks' approach provides leadership with a range they can forecast against, and the confidence to scale AI with the right controls in place.",
+    "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/meta/insights/renting_the_frontier_owning_the_ip_meta_2.png",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Renting the frontier, owning the core IP"
+    },
+    {
+      "tag": "h3",
+      "text": "TL;DR"
+    },
+    {
+      "tag": "h2",
+      "text": "Where your tokens come from"
+    },
+    {
+      "tag": "h2",
+      "text": "Rent the frontier, own the rest"
+    },
+    {
+      "tag": "h2",
+      "text": "How we built the strategy"
+    },
+    {
+      "tag": "h2",
+      "text": "What the numbers showed"
+    },
+    {
+      "tag": "h2",
+      "text": "Our approach"
+    },
+    {
+      "tag": "h2",
+      "text": "The pattern any enterprise can follow"
+    },
+    {
+      "tag": "h4",
+      "text": "Rent the frontier. Own the rest."
+    },
+    {
+      "tag": "h2",
+      "text": "Meet the author"
+    },
+    {
+      "tag": "h2",
+      "text": "More insights"
+    },
+    {
+      "tag": "h2",
+      "text": "Take control of your AI Future, today."
+    },
+    {
+      "tag": "h2",
+      "text": "Company"
+    },
+    {
+      "tag": "h2",
+      "text": "Insights"
+    },
+    {
+      "tag": "h2",
+      "text": "Site info"
+    },
+    {
+      "tag": "h2",
+      "text": "Connect with us"
+    }
+  ],
+  "body": [
+    "By September 2026, Thoughtworks was spending $450K a month on frontier model APIs for internal use alone, and the bill was growing about 27% a month.",
+    "So, we built a token sourcing strategy: A deliberate choice, workload by workload, of which models we use and where they run, balancing cost, IP protection and regional regulation. Built on our own traffic data, and proven with actual hardware, the strategy was approved and funded to give every Thoughtworker expanded access to AI. Against the \"do-nothing\" forecast, the strategy cuts the worst-case bill by 55% in 2027 and by 72% in 2028. Doing nothing is forecast at $16M in 2028, and up to $40M if growth doesn't slow; the strategy lands between $6.8M and $11M at 70–90% confidence. Our approach provides leadership with a range they can forecast against, and confidence to scale AI with the right controls in place.",
+    "The strategy rents frontier models for the work that needs frontier-level reasoning. It runs open-weight models, on capacity we choose, for the work that carries our IP or runs at a volume where owning the capacity costs less. This article covers the problem most organizations face: Scaling AI while managing cost, IP and regulation in balance, the process we followed, and why we think any enterprise should follow it.",
+    "Every organization now has a token sourcing strategy. Most have not written it down. It reads: buy everything from a handful of AI labs, at their prices, on their terms, and trust them to protect and respect the critical IP you send their way on a daily basis. That was a reasonable default two years ago. It is a questionable one now for two reasons: cost and IP protection.",
+    "Thoughtworks' monthly spend on frontier model APIs grew more than eightfold over the first nine months of 2026, as AI use spread from a handful of early adopters towards everyone in the organization. Without intervention, the annual bill was on course for tens of millions of dollars by 2028.",
+    "Besides spending, there is a second more subtle issue. Every prompt sent to a third-party model provider is something of value: source code, delivery methods. As more of the company's work runs through models owned by someone else, more of its know-how sits outside its control. When we looked, we owned none of the intelligence we depended on.",
+    "Sovereignty used to mean where the data sits. It now means who owns your intelligence. An enterprise that routes all of its work through a handful of AI labs carries a concentration risk it would not accept from any other supplier.",
+    "Each model provider can see how its customers use it, even when it does not train on their data. Microsoft's chief executive, Satya Nadella, wrote in July 2026 that models learn from the prompts, tools and corrections their customers supply, and that \"every correction is distilled into institutional know-how\". The AI labs are now building businesses in the markets their customers serve. None of this requires bad faith. It is what any supplier does with a clear view of demand.",
+    "Both problems, cost and IP protection, have the same cause: all of the intelligence is rented from suppliers the enterprise does not control. The answer is not to stop renting. Frontier models are worth their price for some work. The answer is to decide, workload by workload, which AI you rent and which you own.",
+    "Enterprises are already making that decision. A September 2026 survey by Enterprise Technology Research found that open-weight models now carry 34% of enterprise AI token usage, up from 23% a year earlier, with 41% expected within twelve months, and 69% of production users cited cost savings. There are so many options available to enterprises today, you just need to spend the time to consciously think about your token sourcing strategy. What follows is how we made the decision for ourselves.",
+    "A deliberate token sourcing strategy chooses a model per workload, based on six questions: Domain differentiation (vertical axis):",
+    "How unique is the task to us?",
+    "How unique is the task to us?",
+    "What if a competitor used the same model?",
+    "What if a competitor used the same model?",
+    "How much does a better model change the result?",
+    "How much does a better model change the result?",
+    "Security and sovereignty (horizontal axis):",
+    "Can the data leave our environment?",
+    "Can the data leave our environment?",
+    "Where must it run?",
+    "Where must it run?",
+    "What if the provider changed terms or switched off?",
+    "What if the provider changed terms or switched off?",
+    "Those two sets of questions place a workload on a grid, the heat map of the hybrid AI estate shown below. The vertical axis is how much the model differentiates us: commodity compute for stable, high-volume work; frontier-level reasoning, where the best model wins; or custom tuning, where the model learns from our data. The horizontal axis is how much security and sovereignty the work needs: a vendor-hosted API, our own cloud account in our region, or a governed enclave on infrastructure we run.",
+    "The nine cells run from the cheapest capable API, swapped as prices change, to a fine-tuned open model on our own infrastructure, with full control and full upkeep. For a given workload, the highest score on a given axis determines the right position in the grid. There is no single right place for all workloads. Each organization ends up with its own distribution and mix of workloads across the grid.",
+    "Frontier models earn their price on the third question: high-complexity reasoning, strategy, creative work, anything new. Open-weight models take the rest: the domain-specific, sensitive and high-volume work. Anyone can download their weights and run them on infrastructure they control. Out of the box they are generally not as capable as a frontier model, and that is fine, because they do not have to be. The best benchmark for any model is your business. So by post-training open-weight models on your specific task you can close the performance gaps. The result is a model that does your work well, runs where you choose, and stays yours.",
+    "We have tested this twice as an NVIDIA early access partner. Our results with Nemotron 3.5 Lightning and Nemotron 3.5 Super VL show adapters trained in hours on domain-specific tasks, and models optimized roughly halving GPU cost per output token.",
+    "That is why open-weight models belong in every token sourcing strategy. They are not a replacement for the frontier. They are the only way to run the domain-specific, sensitive and high-volume work at a cost you control, on infrastructure you choose, without handing the work itself to a supplier. A strategy that sources only from frontier labs has decided the cost and ownership questions by default.",
+    "We built the strategy on our own AI usage data, with the methods and tooling our AI Factory team offers clients. It took six steps, each run on measured traffic rather than on assumptions. Any enterprise that routes its AI requests through a gateway can repeat them.",
+    "Start from the gateway logs. Every request already passed through our AI gateway, so the logs told us who used which model, for what kind of work, at what hour and with how much reused context. Eighteen months of logs, covering thousands of users on frontier and open-weight models, gave us the baseline.",
+    "Start from the gateway logs. Every request already passed through our AI gateway, so the logs told us who used which model, for what kind of work, at what hour and with how much reused context. Eighteen months of logs, covering thousands of users on frontier and open-weight models, gave us the baseline.",
+    "Map every workload to the grid. For each workload we asked how much intelligence it needed, where its data was allowed to go, what IP its prompts carried and what it cost at volume. Regional rules set hard limits: EU traffic stays in EU regions under GDPR, and staff in China cannot use the frontier models the rest of the firm uses. The answers placed each workload in a cell of the heat map, and the cell set its sourcing option.",
+    "Map every workload to the grid. For each workload we asked how much intelligence it needed, where its data was allowed to go, what IP its prompts carried and what it cost at volume. Regional rules set hard limits: EU traffic stays in EU regions under GDPR, and staff in China cannot use the frontier models the rest of the firm uses. The answers placed each workload in a cell of the heat map, and the cell set its sourcing option.",
+    "Segment the users and model the demand. We grouped people by how they use AI: a few hundred heavy users who drive most of the spend, the three heaviest AI workloads, which together carried about 27% of the bill, and the long tail of everyone else. Then we modeled what demand looks like as access grows to 10,000 users and our AI products ramp up.",
+    "Segment the users and model the demand. We grouped people by how they use AI: a few hundred heavy users who drive most of the spend, the three heaviest AI workloads, which together carried about 27% of the bill, and the long tail of everyone else. Then we modeled what demand looks like as access grows to 10,000 users and our AI products ramp up.",
+    "Benchmark the real traffic. We replayed our traffic profile against frontier and open-weight models, and across the three hosting methods: serverless, where you pay per token with no capacity reserved; managed inference, dedicated capacity that someone else operates; and infrastructure as a service, rented GPUs which we operate ourselves. Each combination gave us a performance profile: quality on our work, tokens per task, throughput and cost. Crusoe supplied the compute, our AI Factory team made it operable, and Agent/works governed which model served each task.",
+    "Benchmark the real traffic. We replayed our traffic profile against frontier and open-weight models, and across the three hosting methods: serverless, where you pay per token with no capacity reserved; managed inference, dedicated capacity that someone else operates; and infrastructure as a service, rented GPUs which we operate ourselves. Each combination gave us a performance profile: quality on our work, tokens per task, throughput and cost. Crusoe supplied the compute, our AI Factory team made it operable, and Agent/works governed which model served each task.",
+    "Simulate the uncertainty. Nobody knows how much token demand will grow, or what models and GPUs will cost next year. So we ran Monte Carlo simulations: thousands of possible futures, each with its own demand curve and price path, and costed every sourcing option in every one of them. The output for each option is a cost range, from likely to worst case, and the probability of staying within budget.",
+    "Simulate the uncertainty. Nobody knows how much token demand will grow, or what models and GPUs will cost next year. So we ran Monte Carlo simulations: thousands of possible futures, each with its own demand curve and price path, and costed every sourcing option in every one of them. The output for each option is a cost range, from likely to worst case, and the probability of staying within budget.",
+    "Decide the mix. We decided to source tokens from frontier providers for the work that needs frontier models, from serverless providers for access to open-weight models, from dedicated managed inference nodes for workloads that have reached scale, and from rented GPUs where we need better price and performance than the other options give.",
+    "Decide the mix. We decided to source tokens from frontier providers for the work that needs frontier models, from serverless providers for access to open-weight models, from dedicated managed inference nodes for workloads that have reached scale, and from rented GPUs where we need better price and performance than the other options give.",
+    "Three findings from the benchmarks that shaped the mix.",
+    "Utilization, not list price, decides the cost. A dedicated server running flat out beats serverless on cost per token. But interactive demand follows business hours and drops to near zero at weekends. For spiky demand, serverless wins because you're not paying for idle compute.",
+    "Utilization, not list price, decides the cost. A dedicated server running flat out beats serverless on cost per token. But interactive demand follows business hours and drops to near zero at weekends. For spiky demand, serverless wins because you're not paying for idle compute.",
+    "Dedicated capacity earns its place on volume or IP. It pays when a workload's volume will keep a server busy, or when the IP it carries has to stay in-house.",
+    "Dedicated capacity earns its place on volume or IP. It pays when a workload's volume will keep a server busy, or when the IP it carries has to stay in-house.",
+    "Managed or rented is a trade between price and people. Managed inference gives the lower per-token price without a dedicated inference team. Rented GPUs give control over location, architecture and throughput, but need people to run them.",
+    "Managed or rented is a trade between price and people. Managed inference gives the lower per-token price without a dedicated inference team. Rented GPUs give control over location, architecture and throughput, but need people to run them.",
+    "The token source strategy provided leadership with the opportunity to control token spend, control cost and protect IP.",
+    "Do nothing: spend keeps climbing with adoption, and the range of outcomes widens every year. By 2028 the gap between the likely case and the worst case is larger than the entire bill under the strategy.",
+    "Do nothing: spend keeps climbing with adoption, and the range of outcomes widens every year. By 2028 the gap between the likely case and the worst case is larger than the entire bill under the strategy.",
+    "Token sourcing strategy: spend levels off at a fraction of the do-nothing forecast, with every Thoughtworker using AI, and the range stays narrow from one year to the next.",
+    "Token sourcing strategy: spend levels off at a fraction of the do-nothing forecast, with every Thoughtworker using AI, and the range stays narrow from one year to the next.",
+    "The tighter range matters as much as the lower number. A narrow range is something finance, risk, security and technology leadership can approve. A range that spans tens of millions is not acceptable. Running the simulation is what produces the probability ranges, and the frequent model review loop described below is what keeps spend inside it.",
+    "The strategy the C-suite approved gives every Thoughtworker AI access through one platform, sources the tokens behind it from the most cost-effective mix of models and providers, and keeps adjusting that mix as we measure real demand. It has four parts.",
+    "One platform. Agent/works™, the AI gateway and control plane we launched in June 2026, is the one way in: each person and application reaches frontier and open-weight models through the same gateway, with one key. People choose a tier, high, medium or light, not a model or a provider. Approved models and regional constraints are enforced centrally. The gateway decides which model and provider serve each tier, so we can change what sits behind a tier without users changing anything, and move traffic between frontier, serverless and self-hosted capacity. Every request is metered and attributed to a person, a workload and a business unit, with budgets per person and per unit, and spend charged back to the unit that creates it. The same data feeds the forecasts and the model reviews.",
+    "One platform. Agent/works™, the AI gateway and control plane we launched in June 2026, is the one way in: each person and application reaches frontier and open-weight models through the same gateway, with one key. People choose a tier, high, medium or light, not a model or a provider. Approved models and regional constraints are enforced centrally. The gateway decides which model and provider serve each tier, so we can change what sits behind a tier without users changing anything, and move traffic between frontier, serverless and self-hosted capacity. Every request is metered and attributed to a person, a workload and a business unit, with budgets per person and per unit, and spend charged back to the unit that creates it. The same data feeds the forecasts and the model reviews.",
+    "Cost-effective model mix. Three fixed tiers give users a curated list of current models that balance cost and quality. The top tier is a frontier model, for the highest-judgment work: complex agentic coding, strategy and research. The middle tier is a state-of-the-art open-weight model for the bulk of daily use: drafting, summarizing, code assistance and analysis. The light tier is a high-efficiency open-weight model for high-volume, low-complexity work: classification, extraction and routing. To begin with, the mix changes only slightly: the top tier stays on the frontier and the lower tiers move to open-weight alternatives.",
+    "Cost-effective model mix. Three fixed tiers give users a curated list of current models that balance cost and quality. The top tier is a frontier model, for the highest-judgment work: complex agentic coding, strategy and research. The middle tier is a state-of-the-art open-weight model for the bulk of daily use: drafting, summarizing, code assistance and analysis. The light tier is a high-efficiency open-weight model for high-volume, low-complexity work: classification, extraction and routing. To begin with, the mix changes only slightly: the top tier stays on the frontier and the lower tiers move to open-weight alternatives.",
+    "Adjust as we learn. Prices change faster than infrastructure. New models often cost less than the ones they replace, regional rules limit which providers we can use, new hardware changes the economics of self-hosting, and people who are light users today may be heavy users in a year. So the tiers stay fixed and what sits behind them is reviewed regularly: measure actual usage, replay the traffic profile on new models and providers, decide the mix by tier and region, then reconfigure the gateway or run optimized models on GPUs. The review is triggered by changes in workload characteristics, major price changes and model releases. Having three sources, frontier providers, token-as-a-service providers and rented or owned GPUs, is what makes the adjustment possible.",
+    "Adjust as we learn. Prices change faster than infrastructure. New models often cost less than the ones they replace, regional rules limit which providers we can use, new hardware changes the economics of self-hosting, and people who are light users today may be heavy users in a year. So the tiers stay fixed and what sits behind them is reviewed regularly: measure actual usage, replay the traffic profile on new models and providers, decide the mix by tier and region, then reconfigure the gateway or run optimized models on GPUs. The review is triggered by changes in workload characteristics, major price changes and model releases. Having three sources, frontier providers, token-as-a-service providers and rented or owned GPUs, is what makes the adjustment possible.",
+    "Adoption and enablement. Wider access only stays affordable if people understand how their choices drive cost. Before access opens, every Thoughtworker hears what is changing and why, business unit leaders are briefed on what chargeback means before the first bill arrives, and policy sets the rules for key hygiene, client work and data residency. As access opens, cohorts are onboarded at a controlled pace with token-literacy training on how tokens drive cost and how to choose the right tier, and people see their own usage against their budget.",
+    "Adoption and enablement. Wider access only stays affordable if people understand how their choices drive cost. Before access opens, every Thoughtworker hears what is changing and why, business unit leaders are briefed on what chargeback means before the first bill arrives, and policy sets the rules for key hygiene, client work and data residency. As access opens, cohorts are onboarded at a controlled pace with token-literacy training on how tokens drive cost and how to choose the right tier, and people see their own usage against their budget.",
+    "That is what gave leadership the confidence to decide: a purchasing decision backed by measured traffic, a review loop that holds spend within the predicted variance, and a plan to upskill people and manage the change rather than mandate it.",
+    "The pattern is one any enterprise can follow. Start from your gateway logs, because they already hold your usage pattern. Place every workload on the grid, with regional rules, IP, intelligence and cost as the axes. Segment your users and model demand as adoption grows. Benchmark your real traffic, not a spreadsheet, across models and hosting options. Simulate demand and price uncertainty so leadership signs a range, not a single number. Put curated models behind one gateway with fixed tiers, and review what sits behind each tier as prices, models and usage change. Keep the work that carries your IP on models you control.",
+    "Andy Nolan",
+    "Global Vice President, Artificial Intelligence",
+    "Read Andy's bio",
+    "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/in_content_scaling_ai_cubes.jpg\"/> AI and ML Putting NVIDIA Nemotron 3.5 Super VL to the test Read now",
+    "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/homepage/tw_agentic%20AI%20article_web%20assets_content%20card_640%20x%20440.jpg\"/> AI and ML Putting NVIDIA Nemotron 3.5 Lightning to the test Read this blog",
+    "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/blog/blg_content_cards_platform_engineering_9.jpg\"/> AI and ML Navigating today’s AI token crisis Read this blog"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "<img src='/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/global.svg' alt title/> Worldwide | English",
+      "href": null
+    },
+    {
+      "label": "What we do",
+      "href": "https://www.thoughtworks.com/what-we-do"
+    },
+    {
+      "label": "How we work",
+      "href": "https://www.thoughtworks.com/how-we-work"
+    },
+    {
+      "label": "Who we work with",
+      "href": "https://www.thoughtworks.com/clients"
+    },
+    {
+      "label": "Insights",
+      "href": "https://www.thoughtworks.com/insights"
+    },
+    {
+      "label": "Engineering",
+      "href": "https://www.thoughtworks.com/engineering"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.thoughtworks.com/careers"
+    },
+    {
+      "label": "About",
+      "href": "https://www.thoughtworks.com/about-us"
+    },
+    {
+      "label": "Contact",
+      "href": "https://www.thoughtworks.com/contact-us"
+    },
+    {
+      "label": "Search",
+      "href": null
+    },
+    {
+      "label": "Ask Tai",
+      "href": "https://www.thoughtworks.com/tai"
+    },
+    {
+      "label": "Blogs Back",
+      "href": "https://www.thoughtworks.com/insights/blog"
+    },
+    {
+      "label": "<img src='/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/share-fill.svg' alt='Social share button' title='Social share'/>",
+      "href": null
+    },
+    {
+      "label": "Generative AI",
+      "href": "https://www.thoughtworks.com/what-we-do/emerging-technology/genai"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.thoughtworks.com/insights/blog"
+    },
+    {
+      "label": "Andy Nolan",
+      "href": "https://www.thoughtworks.com/profiles/a/andy-nolan"
+    },
+    {
+      "label": "Sovereignty",
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/ai-factory/ai-sovereignty"
+    },
+    {
+      "label": "Satya Nadella, wrote in July 2026",
+      "href": "https://snscratchpad.com/posts/reverse-information-paradox/"
+    },
+    {
+      "label": "September 2026 survey by Enterprise Technology Research",
+      "href": "https://techstrong.ai/articles/open-weight-ai-models-expected-to-capture-41-of-enterprise-token-usage/"
+    },
+    {
+      "label": "token sourcing strategy",
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/ai-factory/token-economics"
+    },
+    {
+      "label": "hybrid AI",
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/ai-factory/hybrid-ai-strategy"
+    },
+    {
+      "label": "security and sovereignty",
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/ai-factory/ai-sovereignty"
+    },
+    {
+      "label": "Nemotron 3.5 Lightning",
+      "href": "https://www.thoughtworks.com/insights/blog/generative-ai/putting-nvidia-nemotron-3-5-lightning-test"
+    },
+    {
+      "label": "Nemotron 3.5 Super VL",
+      "href": "https://research.thoughtworks.com/library/nemotron-3-5-super-vl-test"
+    },
+    {
+      "label": "Crusoe",
+      "href": "https://www.crusoe.ai/"
+    },
+    {
+      "label": "Agent/works™",
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/agent/works"
+    },
+    {
+      "label": "Read Andy's bio",
+      "href": "https://www.thoughtworks.com/profiles/a/andy-nolan"
+    },
+    {
+      "label": "See what he's been working on",
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/ai-factory"
+    },
+    {
+      "label": "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/in_content_scaling_ai_cubes.jpg\"/> AI and ML Putting NVIDIA Nemotron 3.5 Super VL to the test Read now",
+      "href": "https://research.thoughtworks.com/library/nemotron-3-5-super-vl-test"
+    },
+    {
+      "label": "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/homepage/tw_agentic%20AI%20article_web%20assets_content%20card_640%20x%20440.jpg\"/> AI and ML Putting NVIDIA Nemotron 3.5 Lightning to the test Read this blog",
+      "href": "https://www.thoughtworks.com/insights/blog/generative-ai/putting-nvidia-nemotron-3-5-lightning-test"
+    },
+    {
+      "label": "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/blog/blg_content_cards_platform_engineering_9.jpg\"/> AI and ML Navigating today’s AI token crisis Read this blog",
+      "href": "https://www.thoughtworks.com/insights/blog/generative-ai/navigating-ai-token-crisis"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.thoughtworks.com/contact-us"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.thoughtworks.com/about-us"
+    },
+    {
+      "label": "What we do",
+      "href": "https://www.thoughtworks.com/what-we-do"
+    },
+    {
+      "label": "Partnerships",
+      "href": "https://www.thoughtworks.com/about-us/partnerships"
+    },
+    {
+      "label": "Who we work with",
+      "href": "https://www.thoughtworks.com/clients"
+    },
+    {
+      "label": "AI/works™",
+      "href": "https://www.thoughtworks.com/ai/works"
+    },
+    {
+      "label": "Agent/works™",
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/agent/works"
+    },
+    {
+      "label": "AI Labs",
+      "href": "https://research.thoughtworks.com/"
+    },
+    {
+      "label": "News",
+      "href": "https://www.thoughtworks.com/about-us/news"
+    },
+    {
+      "label": "Diversity, Equity and Inclusion",
+      "href": "https://www.thoughtworks.com/about-us/diversity-and-inclusion"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.thoughtworks.com/careers"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.thoughtworks.com/contact-us"
+    },
+    {
+      "label": "Preference center",
+      "href": "https://www.thoughtworks.com/insights/preference-center"
+    },
+    {
+      "label": "Articles",
+      "href": "https://www.thoughtworks.com/insights/articles"
+    },
+    {
+      "label": "Blogs",
+      "href": "https://www.thoughtworks.com/insights/blog"
+    },
+    {
+      "label": "Books",
+      "href": "https://www.thoughtworks.com/insights/books"
+    },
+    {
+      "label": "Podcasts",
+      "href": "https://www.thoughtworks.com/insights/podcasts"
+    },
+    {
+      "label": "Privacy policy and cookie settings",
+      "href": "https://www.thoughtworks.com/about-us/privacy-policy"
+    },
+    {
+      "label": "Accessibility statement",
+      "href": "https://www.thoughtworks.com/about-us/accessibility"
+    },
+    {
+      "label": "Modern slavery statement",
+      "href": "/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"
+    },
+    {
+      "label": "Code of conduct",
+      "href": "/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"
+    },
+    {
+      "label": "Integrity helpline",
+      "href": "https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html"
+    },
+    {
+      "label": "Sustainable procurement policy",
+      "href": "/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"
+    },
+    {
+      "label": "Speak up policy",
+      "href": "/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"
+    },
+    {
+      "label": "Anti-bribery and anti-corruption policy",
+      "href": "content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"
+    },
+    {
+      "label": "Fraud advisory note",
+      "href": "https://www.thoughtworks.com/about-us/fraud-advisory-notice"
+    },
+    {
+      "label": "Security and trust",
+      "href": "https://www.thoughtworks.com/about-us/compliance"
+    },
+    {
+      "label": ".st0 { fill: #bd4257; }",
+      "href": "javascript:"
+    },
+    {
+      "label": ".st0 { fill: #bd4257; }",
+      "href": "https://www.youtube.com/user/thoughtworks"
+    }
+  ],
+  "links": [
+    "https://www.thoughtworks.com/",
+    "https://www.thoughtworks.com/en-au/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/en-br/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/pt-br",
+    "https://www.thoughtworks.com/en-ca/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/en-cl/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/es-cl",
+    "https://www.thoughtworks.com/en-cn/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/zh-cn",
+    "https://www.thoughtworks.com/en-ec/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/es-ec",
+    "https://www.thoughtworks.com/en-de/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/de-de",
+    "https://www.thoughtworks.com/en-in/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/en-sg/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/en-es/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/es-es",
+    "https://www.thoughtworks.com/en-th/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/en-gb/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/en-us/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+    "https://www.thoughtworks.com/tai",
+    "https://www.thoughtworks.com/what-we-do",
+    "https://www.thoughtworks.com/what-we-do/legacy-modernization",
+    "https://www.thoughtworks.com/what-we-do/customer-experience",
+    "https://www.thoughtworks.com/what-we-do/software-engineering",
+    "https://www.thoughtworks.com/what-we-do/data-modernization",
+    "https://www.thoughtworks.com/what-we-do/product-development",
+    "https://www.thoughtworks.com/what-we-do/technology-advisory-services",
+    "https://www.thoughtworks.com/what-we-do/enterprise-ai",
+    "https://www.thoughtworks.com/what-we-do/managed-services",
+    "https://www.thoughtworks.com/how-we-work",
+    "https://www.thoughtworks.com/ai/works",
+    "https://www.thoughtworks.com/what-we-do/enterprise-ai/agent/works",
+    "https://www.thoughtworks.com/clients",
+    "https://www.thoughtworks.com/clients/automotive",
+    "https://www.thoughtworks.com/clients/public-sector",
+    "https://www.thoughtworks.com/clients/cleantech-energy-utilities",
+    "https://www.thoughtworks.com/clients/media-publishing",
+    "https://www.thoughtworks.com/clients/retail-ecommerce",
+    "https://www.thoughtworks.com/clients/financial-services",
+    "https://www.thoughtworks.com/clients/not-for-profit",
+    "https://www.thoughtworks.com/clients/travel-transport",
+    "https://www.thoughtworks.com/clients/power-and-utilities",
+    "https://www.thoughtworks.com/clients/manufacturing-and-engineering",
+    "https://www.thoughtworks.com/clients/life-sciences-and-medtech",
+    "https://www.thoughtworks.com/insights",
+    "https://www.thoughtworks.com/insights/topic/machine-learning-and-ai",
+    "https://www.thoughtworks.com/insights/topic/cloud",
+    "https://www.thoughtworks.com/insights/topic/customer-experience",
+    "https://www.thoughtworks.com/insights/topic/legacy-modernization",
+    "https://www.thoughtworks.com/insights/topic/platforms",
+    "https://www.thoughtworks.com/radar",
+    "https://www.thoughtworks.com/perspectives",
+    "https://www.thoughtworks.com/insights/decoder",
+    "https://www.thoughtworks.com/insights/looking-glass",
+    "https://www.thoughtworks.com/insights/articles",
+    "https://www.thoughtworks.com/insights/blog",
+    "https://www.thoughtworks.com/insights/books",
+    "https://www.thoughtworks.com/insights/podcasts",
+    "https://www.thoughtworks.com/engineering",
+    "https://www.thoughtworks.com/careers",
+    "https://www.thoughtworks.com/careers/our-process",
+    "https://www.thoughtworks.com/careers/graduates",
+    "https://www.thoughtworks.com/careers/jobs",
+    "https://www.thoughtworks.com/careers/access",
+    "https://www.thoughtworks.com/careers/learning-and-development",
+    "https://www.thoughtworks.com/careers/benefits",
+    "https://www.thoughtworks.com/about-us",
+    "https://research.thoughtworks.com/",
+    "https://www.thoughtworks.com/about-us/partnerships",
+    "https://www.thoughtworks.com/about-us/history",
+    "https://www.thoughtworks.com/about-us/our-purpose",
+    "https://www.thoughtworks.com/about-us/leaders",
+    "https://www.thoughtworks.com/about-us/diversity-and-inclusion",
+    "https://www.thoughtworks.com/about-us/social-change",
+    "https://www.thoughtworks.com/about-us/sustainability",
+    "https://www.thoughtworks.com/about-us/news",
+    "https://www.thoughtworks.com/about-us/events",
+    "https://www.thoughtworks.com/about-us/news/media-resources",
+    "https://www.thoughtworks.com/about-us/awards-recognition",
+    "https://www.thoughtworks.com/contact-us",
+    "https://www.thoughtworks.com/#shr-linkedin",
+    "https://www.thoughtworks.com/#shr-twitter",
+    "https://www.thoughtworks.com/#shr-whatsapp",
+    "https://www.thoughtworks.com/#shr-facebook",
+    "https://www.thoughtworks.com/#shr-mastodon",
+    "https://www.thoughtworks.com/#shr-email_this",
+    "https://www.thoughtworks.com/#shr-copy_link",
+    "https://www.thoughtworks.com/what-we-do/emerging-technology/genai",
+    "https://www.thoughtworks.com/profiles/a/andy-nolan",
+    "https://www.thoughtworks.com/what-we-do/enterprise-ai/ai-factory/ai-sovereignty",
+    "https://snscratchpad.com/posts/reverse-information-paradox/",
+    "https://techstrong.ai/articles/open-weight-ai-models-expected-to-capture-41-of-enterprise-token-usage/",
+    "https://www.thoughtworks.com/what-we-do/enterprise-ai/ai-factory/token-economics",
+    "https://www.thoughtworks.com/what-we-do/enterprise-ai/ai-factory/hybrid-ai-strategy",
+    "https://www.thoughtworks.com/insights/blog/generative-ai/putting-nvidia-nemotron-3-5-lightning-test",
+    "https://research.thoughtworks.com/library/nemotron-3-5-super-vl-test",
+    "https://www.crusoe.ai/",
+    "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works/",
+    "https://www.thoughtworks.com/what-we-do/enterprise-ai/ai-factory",
+    "https://www.thoughtworks.com/insights/blog/generative-ai/navigating-ai-token-crisis",
+    "javascript:void(0)",
+    "https://www.thoughtworks.com/insights/preference-center",
+    "https://www.thoughtworks.com/about-us/privacy-policy",
+    "https://www.thoughtworks.com/about-us/accessibility",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf",
+    "https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf",
+    "https://www.thoughtworks.com/insights/blog/generative-ai/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf",
+    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
+    "https://www.thoughtworks.com/about-us/compliance",
+    "https://www.linkedin.com/company/thoughtworks/",
+    "https://www.facebook.com/Thoughtworks",
+    "https://x.com/thoughtworks/",
+    "javascript:",
+    "https://www.youtube.com/user/thoughtworks",
+    "https://www.instagram.com/thoughtworks/",
+    "javascript:void(0);"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/thoughtworks-logo.svg",
+        "alt": "Thoughtworks",
+        "w": 300,
+        "h": 48
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/global.svg",
+        "alt": "",
+        "w": 24,
+        "h": 24
+      },
+      {
+        "src": "https://s7d1.scene7.com/is/image/thoughtworks/in_banner_blogs:1440?wid=1440&hei=300&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+        "alt": "",
+        "w": 1440,
+        "h": 300
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/share-fill.svg",
+        "alt": "Social share button",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/infographic/monthly-growth-chart.png",
+        "alt": "",
+        "w": 2080,
+        "h": 1000
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/blog/machine-learning-and-ai/tw_blog_token_sourcing_image1.png",
+        "alt": "",
+        "w": 994,
+        "h": 676
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/blog/machine-learning-and-ai/tw_blog_token_sourcing_image2.png",
+        "alt": "",
+        "w": 1798,
+        "h": 722
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/blog/machine-learning-and-ai/tw_blog_token_sourcing_image4.png",
+        "alt": "",
+        "w": 1999,
+        "h": 825
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      }
+    ],
+    "allImgCount": 76,
+    "cssBackgrounds": [],
+    "modals": [
+      "× WeChat <img src='/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/wechat_qr_code.jpg' alt='QR code to Thoughtworks China WeChat subscription account' title='Thoughtworks China WeChat QR code'/>"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 16,
+    "mainTextLen": 88096,
+    "realImageCount": 32,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 11378
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/0672e960-ebfc-4d35-9282-95d501a3a4c1/0672e960-ebfc-4d35-9282-95d501a3a4c1.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "geolocation.onetrust.com",
+        "path": "/cookieconsentpub/v1/geo/location",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/0672e960-ebfc-4d35-9282-95d501a3a4c1/019f1759-deff-7876-adff-be9862038218/en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 14196,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/v2/otPcTab.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 3142,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otFlat.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "pixel-config.reddit.com",
+        "path": "/pixels/t2_aa6ajhwh/config",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 65,
+        "hits": 1,
+        "example": "https://pixel-config.reddit.com/pixels/t2_aa6ajhwh/config",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "alb.reddit.com",
+        "path": "/rp",
+        "query": [
+          "event",
+          "id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://alb.reddit.com/rp",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 6,
+        "example": "https://www.google.com/rmkt/collect/1038996722/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "aip",
+          "cd1",
+          "cd2",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 3,
+        "hits": 1,
+        "example": "https://www.google-analytics.com/j/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft",
+          "tid",
+          "tids"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 6,
+        "example": "https://www.google.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.company-target.com",
+        "path": "/api/v3/ip.json",
+        "query": [
+          "page",
+          "page_title",
+          "referrer"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 579,
+        "hits": 2,
+        "example": "https://api.company-target.com/api/v3/ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.shareaholic.net",
+        "path": "/config/6b2351f5b26249ba68dff4ebf816c023.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1373,
+        "hits": 1,
+        "example": "https://www.shareaholic.net/config/6b2351f5b26249ba68dff4ebf816c023.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "tag-logger.demandbase.com",
+        "path": "/bg9s",
+        "query": [
+          "api-version",
+          "x-amz-cf-id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://tag-logger.demandbase.com/bg9s",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "api.claydar.com",
+        "path": "/bp/cxl74zIFBh/settings",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://api.claydar.com/bp/cxl74zIFBh/settings",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/get_info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 428,
+        "hits": 1,
+        "example": "https://api.factors.ai/sdk/get_info",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/user/add_properties",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 49,
+        "hits": 3,
+        "example": "https://api.factors.ai/sdk/user/add_properties",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/event/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 96,
+        "hits": 1,
+        "example": "https://api.factors.ai/sdk/event/track",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.claydar.com",
+        "path": "/tracker/event",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://api.claydar.com/tracker/event",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.googleadservices.com",
+        "path": "/ccm/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "category",
+          "cv",
+          "data",
+          "dma",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcl_ctr",
+          "gtm",
+          "gtm_ee",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "oid",
+          "oidsrc",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 35,
+        "hits": 1,
+        "example": "https://www.googleadservices.com/ccm/conversion/11144737591/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.googleadservices.com",
+        "path": "/pagead/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "category",
+          "cv",
+          "data",
+          "dma",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcl_ctr",
+          "gtm",
+          "gtm_ee",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "oid",
+          "oidsrc",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1197,
+        "hits": 1,
+        "example": "https://www.googleadservices.com/pagead/conversion/11144737591/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "api.ipify.org",
+        "path": "/",
+        "query": [
+          "format"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 23,
+        "hits": 1,
+        "example": "https://api.ipify.org/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.metadata.io",
+        "path": "/pixel/config/4270.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/xml",
+        "status": 403,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.metadata.io/pixel/config/4270.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.metadata.io",
+        "path": "/pixel/config/default.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 284,
+        "hits": 1,
+        "example": "https://cdn.metadata.io/pixel/config/default.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "intentstream.contanuity.com",
+        "path": "/api/site-visitors",
+        "query": [
+          "pageIdentifier"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 131,
+        "hits": 1,
+        "example": "https://intentstream.contanuity.com/api/site-visitors",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "e.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 4,
+        "example": "https://e.clarity.ms/collect",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "idx.liadm.com",
+        "path": "/idex/did-004v/any",
+        "query": [
+          "_fbp",
+          "cd",
+          "did",
+          "duid",
+          "pu",
+          "resolve",
+          "s_ecid"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 166,
+        "hits": 1,
+        "example": "https://idx.liadm.com/idex/did-004v/any",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/rest/navigation/en-global",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 822,
+        "hits": 1,
+        "example": "https://www.thoughtworks.com/rest/navigation/en-global",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/rest/search/config",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.thoughtworks.com/rest/search/config",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "smetrics.thoughtworks.com",
+        "path": "/b/ss/thoughtworks-prod/{n}/JS-2.27.0-LGU4/s27873091367160",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 43,
+        "hits": 1,
+        "example": "https://smetrics.thoughtworks.com/b/ss/thoughtworks-prod/1/JS-2.27.0-LGU4/s27873091367160",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights%2Fblog%2Fgenerative-ai%2Frenting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2,
+        "hits": 1,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights%2Fblog%2Fgenerative-ai%2Frenting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "rp.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "ext_s_ecid",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 302,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://rp.liadm.com/j",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "tracking.contanuity.com",
+        "path": "/tracking",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2,
+        "hits": 1,
+        "example": "https://tracking.contanuity.com/tracking",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "rp4.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "ext_s_ecid",
+          "i6",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 13,
+        "hits": 1,
+        "example": "https://rp4.liadm.com/j",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.allowLinker",
+          "ep.cookieDomain",
+          "frm",
+          "gaf",
+          "gcd",
+          "gtm",
+          "ir",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://analytics.google.com/g/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/event/update_properties",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 58,
+        "hits": 2,
+        "example": "https://api.factors.ai/sdk/event/update_properties",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "www.googletagmanager.com",
+        "count": 6
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "count": 6
+      },
+      {
+        "host": "assets.adobedtm.com",
+        "count": 5
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 3
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "count": 2
+      },
+      {
+        "host": "www.google-analytics.com",
+        "count": 2
+      },
+      {
+        "host": "munchkin.marketo.net",
+        "count": 2
+      },
+      {
+        "host": "cdn.openshareweb.com",
+        "count": 2
+      },
+      {
+        "host": "bat.bing.com",
+        "count": 2
+      },
+      {
+        "host": "www.clarity.ms",
+        "count": 2
+      },
+      {
+        "host": "cdn.metadata.io",
+        "count": 2
+      },
+      {
+        "host": "www.redditstatic.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.shareaholic.net",
+        "count": 1
+      },
+      {
+        "host": "snap.licdn.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.matomo.cloud",
+        "count": 1
+      },
+      {
+        "host": "platform.twitter.com",
+        "count": 1
+      },
+      {
+        "host": "static.ads-twitter.com",
+        "count": 1
+      },
+      {
+        "host": "ws.zoominfo.com",
+        "count": 1
+      },
+      {
+        "host": "tag.demandbase.com",
+        "count": 1
+      },
+      {
+        "host": "pixel.api.blokid.com",
+        "count": 1
+      },
+      {
+        "host": "pixel.vaudit.com",
+        "count": 1
+      },
+      {
+        "host": "static.claydar.com",
+        "count": 1
+      },
+      {
+        "host": "app.factors.ai",
+        "count": 1
+      },
+      {
+        "host": "cdn.claydar.com",
+        "count": 1
+      },
+      {
+        "host": "scripts.clarity.ms",
+        "count": 1
+      },
+      {
+        "host": "id.digitalzoneadops.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 1
+      },
+      {
+        "host": "d-code.liadm.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "page-data",
+        "type": "application/json",
+        "bytes": 588,
+        "topLevelKeys": [
+          "page"
+        ]
+      },
+      {
+        "id": "content-page-data",
+        "type": "application/json",
+        "bytes": 455,
+        "topLevelKeys": [
+          "contentDetails"
+        ]
+      }
+    ],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "marketo-forms",
+      "aem-sites"
+    ],
+    "forms": [],
+    "ariaLiveRegions": 5,
+    "triggers": [
+      {
+        "marker": "js_open_wechat_modal",
+        "href": "javascript:"
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 3,
+      "thirdPartyEndpoints": 35,
+      "thirdPartyScriptHosts": 28,
+      "inlineDataBlobs": 2,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast.png",
+  "renderedHtml": "pages/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast.html",
+  "slots": {
+    "pageType": "article",
+    "headline": {
+      "type": "text",
+      "selector": ".herobanner:has(.small-banner) h1",
+      "value": "Renting the frontier, owning the core IP"
+    },
+    "deck": {
+      "type": "text",
+      "selector": ".hero-banner__overlay__container__subtitle",
+      "value": "How we cut AI forecast costs by 72% with Crusoe"
+    },
+    "byline": {
+      "type": "text",
+      "selector": ".authorAndDate",
+      "value": "By Andy Nolan Published: October 15, 2026"
+    },
+    "meta": {
+      "type": "list<link>",
+      "selector": ".tags",
+      "value": [
+        "Generative AI",
+        "Blog"
+      ]
+    },
+    "lead-image": {
+      "type": "image",
+      "selector": ".herobanner:has(.small-banner)",
+      "value": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/meta/insights/renting_the_frontier_owning_the_ip_meta_2.png"
+    },
+    "body": {
+      "type": "richtext",
+      "selectors": [
+        ".textwithcta",
+        ".textwithcta >> nth=1",
+        ".textwithcta >> nth=2",
+        ".textwithcta >> nth=3",
+        ".textwithcta >> nth=4",
+        ".textwithcta >> nth=5",
+        ".textwithcta >> nth=6",
+        ".textwithcta >> nth=7",
+        ".textwithcta >> nth=8",
+        ".textwithcta >> nth=9",
+        ".textwithcta >> nth=10",
+        ".textwithcta >> nth=11"
+      ],
+      "blocks": 17,
+      "paragraphs": 72
+    },
+    "pullquotes": [],
+    "related": [
+      {
+        "selector": ".sidebysideimageandtext",
+        "module": "candidate-c03f876",
+        "type": "module",
+        "value": "Meet the author Andy Nolan Global Vice President, Artificial Intelligence Read Andy's bio See what he's been working on"
+      },
+      {
+        "selector": ".ctabanner:has(.cta-banner.regular)",
+        "module": "candidate-fdbf706",
+        "type": "module",
+        "value": "Take control of your AI Future, today. Contact us"
+      }
+    ],
+    "_inferred": "stardust extract --prep §4; selectors from rendered DOM component classes, values truncated"
+  }
+}

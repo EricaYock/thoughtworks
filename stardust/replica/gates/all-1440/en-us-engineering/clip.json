@@ -1,0 +1,77 @@
+{
+ "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering",
+ "at": "2026-12-01T09:38:07.718Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 121,
+  "horizontal": 2,
+  "offPage": 14,
+  "textNodes": 295,
+  "controls": 103,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 92,
+   "clipper": "ul#facet-1-1",
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "birgitta böckeler",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 29,
+   "clipper": "ul#facet-1-0",
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "customer experience",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.news-carousel-viewport",
+   "path": "li.news-slide > div.news-slide-text > div.news-slide-desc > p",
+   "text": "on this episode of the thoughtworks technology podcast, cat ",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.tab-cards.pad-t",
+   "path": "div.tab-cards-row > div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card",
+   "text": "blogai evals for mcp in aiops",
+   "cutMin": 135,
+   "cutMax": 135
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 1,
+   "scrollHidden": 121,
+   "horizontal": 4,
+   "offPage": 63,
+   "textNodes": 325,
+   "controls": 122,
+   "total": 0
+  }
+ }
+}

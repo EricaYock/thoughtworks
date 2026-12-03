@@ -1,0 +1,884 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-30T19:53:21.079Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+  "url": "https://www.thoughtworks.com/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-30T19:53:21.079Z",
+  "finalUrl": "https://www.thoughtworks.com/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+  "title": "Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks",
+  "description": "Shangqi Liu talks about sovereign AI for enterprises, based on Thoughtworks Tech Radar vol 35 discussions.",
+  "og": {
+    "title": "Sovereign AI: A practical approach to models, infrastructure and control",
+    "description": "Shangqi Liu talks about sovereign AI for enterprises, based on Thoughtworks Tech Radar vol 35 discussions.",
+    "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/articles/abs_articles_007.jpg",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Sovereign AI: A practical approach to models, infrastructure and control"
+    },
+    {
+      "tag": "h2",
+      "text": "Start with the risk, not the architecture"
+    },
+    {
+      "tag": "h2",
+      "text": "Sovereignty depends on what you’re protecting"
+    },
+    {
+      "tag": "h2",
+      "text": "Decide what you must control, what you should control and what you can rent"
+    },
+    {
+      "tag": "h2",
+      "text": "Think about sovereignty across three layers"
+    },
+    {
+      "tag": "h3",
+      "text": "Start with the context layer"
+    },
+    {
+      "tag": "h3",
+      "text": "Keep your options open at the model layer"
+    },
+    {
+      "tag": "h3",
+      "text": "Invest in the infrastructure layer when necessary"
+    },
+    {
+      "tag": "h2",
+      "text": "How much sovereignty does your organization need?"
+    },
+    {
+      "tag": "h2",
+      "text": "The cost of owning more"
+    },
+    {
+      "tag": "h2",
+      "text": "Making sovereignty a deliberate choice"
+    },
+    {
+      "tag": "h2",
+      "text": "Explore a snapshot of today's tech landscape"
+    },
+    {
+      "tag": "h2",
+      "text": "Company"
+    },
+    {
+      "tag": "h2",
+      "text": "Insights"
+    },
+    {
+      "tag": "h2",
+      "text": "Site info"
+    },
+    {
+      "tag": "h2",
+      "text": "Connect with us"
+    }
+  ],
+  "body": [
+    "Sovereignty is rarely all-or-nothing. The useful question is “Sovereign enough for what?",
+    "What happens to your organization when an AI provider raises its prices, changes its terms or stops serving a region?",
+    "We've been there ourselves. Our developers were using Cursor across several projects, and they liked it. Then its pricing changed, and the new costs no longer worked for us. We had alternatives, including GitHub Copilot and Claude Code, but switching took more than a new subscription. We had workflows to migrate, developers to bring along and disruption to manage across projects.",
+    "That experience raises a question for enterprise leaders. Which parts of your AI capability must remain under your control, and which can you safely leave to a provider?",
+    "Sovereignty is about reducing the risks that matter to your organization: regulatory exposure, supplier dependency, loss of proprietary knowledge, cost volatility or losing a critical service when circumstances change.",
+    "“Sovereign AI” means very different things depending on who’s asking. At a national level, technological sovereignty often means being able to build or control essential technologies, infrastructure, services and data, while relying less on others, including rivals, to supply them.",
+    "For an enterprise, the scope is usually narrower and more practical. A bank typically cares first about controlling sensitive information and managing third-party AI risk. A multinational organization, meanwhile, needs to know which data, models or services it can move between countries or regions.",
+    "A public-sector organization treats continuity of access to compute as a strategic requirement. A retailer may decide that the main risk is cost concentration rather than physical control of infrastructure.",
+    "A system can be portable and still not sovereign enough for a particular workload. You might switch model providers easily and still face unacceptable jurisdictional exposure. Equally, a system can depend heavily on a managed cloud provider and still provide adequate sovereignty if its contractual, technical and operational controls match the risk.",
+    "Sovereignty is rarely all-or-nothing. The useful question is “Sovereign enough for what?”",
+    "We look at each workload rather than write a single sovereignty policy for the whole organization.",
+    "Must control covers anything where losing control would create an unacceptable regulatory, security or continuity risk. That could include highly sensitive data, encryption keys, critical business rules, audit evidence or any workload where provider outage would stop an essential service.",
+    "Should control covers capabilities that set you apart or would be expensive to recreate. Enterprise knowledge, evaluation suites, prompts, agent skills, policies, workflow logic and reusable connectors often belong here. No regulator may require you to hold them, but letting them become inseparable from one provider creates a real strategic dependency.",
+    "Can rent covers capabilities where depending on someone else is acceptable: the market offers sufficient alternatives, switching is manageable and the workload is not materially exposed if the provider changes. For many organizations, general-purpose model inference and cloud compute will land here, at least for some workloads.",
+    "The same technology can fall into different categories for different workloads. A managed frontier model might be fine for summarizing public research, while the same organization may decide that a model handling confidential merger documents requires stronger controls.",
+    "Once you understand the risk, it helps to map sovereignty across three architectural layers: context, models and infrastructure. Governance and operations cut across all three.",
+    "The context layer holds your proprietary knowledge and intellectual property, along with the prompts, evaluations, agent skills, guardrails and policies that make AI useful within your organization. This is often where differentiation lives.",
+    "The model layer is about which models you use, where they run and how easily you can switch between them. This includes choosing between proprietary frontier models and open-weight alternatives.",
+    "The infrastructure layer covers the compute that runs those models, including whether you own your GPUs or rent capacity from cloud providers.",
+    "You can control your most valuable AI assets without owning the models or GPUs underneath them. You can also own your infrastructure and still depend heavily on a particular vendor, toolchain or operating model.",
+    "For many enterprises, the context layer is the most valuable place to establish sovereignty. It holds the proprietary knowledge, business processes, policies, workflows and organizational expertise that make general-purpose AI models useful for your specific needs.",
+    "As AI agents become more capable, their effectiveness increasingly depends on the engineering around the model: how they access knowledge, use tools, follow organizational policies and improve through feedback.",
+    "An enterprise harness brings together reusable agent skills, integrations, guardrails and evaluations. By managing these as shared enterprise capabilities rather than embedding them in individual AI products, organizations can retain control over the knowledge and workflows they've invested in. That also makes it easier to change models or providers without rebuilding everything around them.",
+    "Controlling your enterprise context is one part of sovereignty. The next is ensuring that your AI capabilities don't depend entirely on a single model provider.",
+    "Until recently, enterprises had relatively few alternatives to proprietary frontier models. Open-weight models are changing that, as reflected in Thoughtworks Technology Radar Vol. 35.. As their capabilities grow, organizations get more choice over which models they use, where they run and how much they depend on external providers.",
+    "Take the GLM family of open-weight models. In our internal evaluations, we've found GLM 5.3 can handle many everyday coding tasks at a lower inference cost than some frontier alternatives. It may not match the strongest proprietary models on every task, but it’s a viable option for workloads where its performance is sufficient.",
+    "If a provider raises prices, changes its terms or restricts access, having an alternative helps you keep running and reduces your dependency.",
+    "We're exploring this approach internally through an agentic gateway that routes requests between commercial frontier models and self-hosted open-weight alternatives. Most traffic still goes to commercial providers, but keeping other options gives us greater control over model selection and a stronger negotiating position.",
+    "Infrastructure is often where sovereign AI conversations begin, but for most enterprises, it should be the last layer you consider owning.",
+    "AI infrastructure is turning into programmable platforms that manage models, compute, networking and storage as one integrated capability. Technologies such as KServe, KAITO and llm-d make AI workloads easier to deploy and operate, whether on owned infrastructure or rented cloud capacity.",
+    "For many organizations, managed infrastructure provides sufficient control. Others have specific reasons to invest more directly: regulatory constraints, critical service continuity, predictable high-volume workloads or a need for tighter control over deployment and operations.",
+    "Let requirements drive the decision. Invest in infrastructure control where it creates measurable value, and look outside for whatever the market can provide safely and economically.",
+    "The answer depends on your industry, where you operate and what you're trying to protect. Accountability for third-party AI doesn't mean you have to self-host it. A managed service may provide sufficient control for one workload, while another involving sensitive data or critical operations may justify stronger measures.",
+    "In Singapore, for example, the Monetary Authority of Singapore (MAS) sets expectations for financial institutions around technology risk and governance. For banks using AI, that means auditable AI workloads and tight control over sensitive information. But meeting those requirements doesn't mean owning the models or infrastructure.",
+    "For some government and defense organizations, continuity of access is a bigger concern. Singapore's Home Team Science and Technology Agency (HTX), for example, operates its own GPU infrastructure. In these environments, relying entirely on external compute providers introduces risks they won’t accept.",
+    "Geography also affects the choices available. Our own teams in China can't use OpenAI or Anthropic models, while multinational enterprises serving European markets must consider applicable data protection and residency requirements. A model hosted in an AWS European region can meet some residency needs without building your own infrastructure. But keeping data in a particular region doesn't automatically settle who can access it, which laws apply or what happens if a provider becomes unavailable.",
+    "The starting point is to translate these concerns into specific requirements. Where must your data reside? Who can access it? What audit evidence do you need? How critical is uninterrupted access to compute?",
+    "Those answers should determine whether managed services provide sufficient control or whether a workload justifies regional deployment, sovereign cloud or self-hosting.",
+    "Greater sovereignty isn't free. It often costs more in infrastructure and specialist talent, adds operational complexity and can slow your access to new capabilities.",
+    "Self-hosting takes more than GPUs. You need expertise in model serving, capacity planning, security, observability and ongoing operations. Low utilization can make owned infrastructure considerably more expensive than rented capacity. Conversely, predictable high-volume workloads may benefit from dedicated infrastructure or smaller, optimized models.",
+    "Energy efficiency, latency and access to talent shape the economics too. Organizations that already run AI infrastructure face a different calculation from those building it from scratch.",
+    "That's why we suggest weighing the sovereignty premium at the workload level. What happens if a provider doubles its prices, withdraws service or becomes unacceptable to a regulator? What would it cost to maintain an alternative?",
+    "The goal is sufficient control at a cost the organization can justify.",
+    "For most enterprises, the place to start isn’t which models to build or which GPUs to buy. It’s understanding the dependencies your organization is creating, what would happen if they changed and which capabilities are too important to leave outside your control.",
+    "Start by mapping your AI dependencies and who controls each one. Then test one fallback to confirm it works when circumstances change.",
+    "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_016.jpg\"/> Generative AI Model sovereignty is not about owning the model Learn more",
+    "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_056.jpg\"/> AI and ML The agentic control tower: From supply chain visibility to action Learn more",
+    "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_024.jpg\"/> AI and ML The next chapter: Why quantum is the catalyst AI has been waiting for Learn more"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "<img src='/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/global.svg' alt title/> Worldwide | English",
+      "href": null
+    },
+    {
+      "label": "What we do",
+      "href": "https://www.thoughtworks.com/what-we-do"
+    },
+    {
+      "label": "How we work",
+      "href": "https://www.thoughtworks.com/how-we-work"
+    },
+    {
+      "label": "Who we work with",
+      "href": "https://www.thoughtworks.com/clients"
+    },
+    {
+      "label": "Insights",
+      "href": "https://www.thoughtworks.com/insights"
+    },
+    {
+      "label": "Engineering",
+      "href": "https://www.thoughtworks.com/engineering"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.thoughtworks.com/careers"
+    },
+    {
+      "label": "About",
+      "href": "https://www.thoughtworks.com/about-us"
+    },
+    {
+      "label": "Contact",
+      "href": "https://www.thoughtworks.com/contact-us"
+    },
+    {
+      "label": "Search",
+      "href": null
+    },
+    {
+      "label": "Ask Tai",
+      "href": "https://www.thoughtworks.com/tai"
+    },
+    {
+      "label": "Articles Back",
+      "href": "https://www.thoughtworks.com/insights/articles"
+    },
+    {
+      "label": "Technology strategy",
+      "href": "https://www.thoughtworks.com/insights/topic/technology-strategy"
+    },
+    {
+      "label": "Generative AI",
+      "href": "https://www.thoughtworks.com/what-we-do/emerging-technology/genai"
+    },
+    {
+      "label": "Article",
+      "href": "https://www.thoughtworks.com/insights/articles"
+    },
+    {
+      "label": "Liu Shangqi",
+      "href": "https://www.thoughtworks.com/profiles/l/liu-shangqi"
+    },
+    {
+      "label": "access knowledge",
+      "href": "https://www.thoughtworks.com/radar/techniques/agent-maintained-knowledge-bases"
+    },
+    {
+      "label": "feedback",
+      "href": "https://www.thoughtworks.com/radar/techniques/feedback-flywheel"
+    },
+    {
+      "label": "enterprise harness",
+      "href": "https://www.thoughtworks.com/radar/techniques/enterprise-harness"
+    },
+    {
+      "label": "reusable agent skills",
+      "href": "https://www.thoughtworks.com/radar/techniques/agent-plugin-marketplace"
+    },
+    {
+      "label": "proprietary frontier models",
+      "href": "https://www.thoughtworks.com/radar/techniques/blanket-frontier-model-usage"
+    },
+    {
+      "label": "Open-weight models",
+      "href": "https://www.thoughtworks.com/radar/techniques/open-weight-models"
+    },
+    {
+      "label": "Thoughtworks Technology Radar Vol. 35",
+      "href": "https://www.thoughtworks.com/radar"
+    },
+    {
+      "label": "GLM",
+      "href": "https://www.thoughtworks.com/radar/tools/glm"
+    },
+    {
+      "label": "agentic gateway",
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/agent/works"
+    },
+    {
+      "label": "KServe",
+      "href": "https://www.thoughtworks.com/radar/platforms/kserve"
+    },
+    {
+      "label": "KAITO",
+      "href": "https://www.thoughtworks.com/radar/platforms/kaito"
+    },
+    {
+      "label": "llm-d",
+      "href": "https://www.thoughtworks.com/radar/platforms/llm-d"
+    },
+    {
+      "label": "managed service",
+      "href": "https://www.thoughtworks.com/radar/techniques/managed-agents-runtime"
+    },
+    {
+      "label": "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_016.jpg\"/> Generative AI Model sovereignty is not about owning the model Learn more",
+      "href": "https://www.thoughtworks.com/insights/articles/model-sovereignty-is-not-about-owning-the-model"
+    },
+    {
+      "label": "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_056.jpg\"/> AI and ML The agentic control tower: From supply chain visibility to action Learn more",
+      "href": "https://www.thoughtworks.com/insights/articles/the-agentic-control-tower-supply-chain"
+    },
+    {
+      "label": "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_024.jpg\"/> AI and ML The next chapter: Why quantum is the catalyst AI has been waiting for Learn more",
+      "href": "https://www.thoughtworks.com/insights/articles/why-quantum-is-the-catalyst-ai"
+    },
+    {
+      "label": "Read Tech Radar",
+      "href": "https://www.thoughtworks.com/radar"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.thoughtworks.com/about-us"
+    },
+    {
+      "label": "What we do",
+      "href": "https://www.thoughtworks.com/what-we-do"
+    },
+    {
+      "label": "Partnerships",
+      "href": "https://www.thoughtworks.com/about-us/partnerships"
+    },
+    {
+      "label": "Who we work with",
+      "href": "https://www.thoughtworks.com/clients"
+    },
+    {
+      "label": "AI/works™",
+      "href": "https://www.thoughtworks.com/ai/works"
+    },
+    {
+      "label": "Agent/works™",
+      "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/agent/works"
+    },
+    {
+      "label": "AI Labs",
+      "href": "https://research.thoughtworks.com/"
+    },
+    {
+      "label": "News",
+      "href": "https://www.thoughtworks.com/about-us/news"
+    },
+    {
+      "label": "Diversity, Equity and Inclusion",
+      "href": "https://www.thoughtworks.com/about-us/diversity-and-inclusion"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.thoughtworks.com/careers"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.thoughtworks.com/contact-us"
+    },
+    {
+      "label": "Preference center",
+      "href": "https://www.thoughtworks.com/insights/preference-center"
+    },
+    {
+      "label": "Articles",
+      "href": "https://www.thoughtworks.com/insights/articles"
+    },
+    {
+      "label": "Blogs",
+      "href": "https://www.thoughtworks.com/insights/blog"
+    },
+    {
+      "label": "Books",
+      "href": "https://www.thoughtworks.com/insights/books"
+    },
+    {
+      "label": "Podcasts",
+      "href": "https://www.thoughtworks.com/insights/podcasts"
+    },
+    {
+      "label": "Privacy policy and cookie settings",
+      "href": "https://www.thoughtworks.com/about-us/privacy-policy"
+    },
+    {
+      "label": "Accessibility statement",
+      "href": "https://www.thoughtworks.com/about-us/accessibility"
+    },
+    {
+      "label": "Modern slavery statement",
+      "href": "/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"
+    },
+    {
+      "label": "Code of conduct",
+      "href": "/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"
+    },
+    {
+      "label": "Integrity helpline",
+      "href": "https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html"
+    },
+    {
+      "label": "Sustainable procurement policy",
+      "href": "/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"
+    },
+    {
+      "label": "Speak up policy",
+      "href": "/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"
+    },
+    {
+      "label": "Anti-bribery and anti-corruption policy",
+      "href": "content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"
+    },
+    {
+      "label": "Fraud advisory note",
+      "href": "https://www.thoughtworks.com/about-us/fraud-advisory-notice"
+    },
+    {
+      "label": "Security and trust",
+      "href": "https://www.thoughtworks.com/about-us/compliance"
+    },
+    {
+      "label": ".st0 { fill: #bd4257; }",
+      "href": "javascript:"
+    },
+    {
+      "label": ".st0 { fill: #bd4257; }",
+      "href": "https://www.youtube.com/user/thoughtworks"
+    }
+  ],
+  "links": [
+    "https://www.thoughtworks.com/",
+    "https://www.thoughtworks.com/en-au/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/en-br/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/pt-br",
+    "https://www.thoughtworks.com/en-ca/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/en-cl/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/es-cl",
+    "https://www.thoughtworks.com/en-cn/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/zh-cn",
+    "https://www.thoughtworks.com/en-ec/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/es-ec",
+    "https://www.thoughtworks.com/en-de/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/de-de",
+    "https://www.thoughtworks.com/en-in/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/en-sg/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/en-es/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/es-es",
+    "https://www.thoughtworks.com/en-th/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/en-gb/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/en-us/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+    "https://www.thoughtworks.com/tai",
+    "https://www.thoughtworks.com/what-we-do",
+    "https://www.thoughtworks.com/what-we-do/legacy-modernization",
+    "https://www.thoughtworks.com/what-we-do/customer-experience",
+    "https://www.thoughtworks.com/what-we-do/software-engineering",
+    "https://www.thoughtworks.com/what-we-do/data-modernization",
+    "https://www.thoughtworks.com/what-we-do/product-development",
+    "https://www.thoughtworks.com/what-we-do/technology-advisory-services",
+    "https://www.thoughtworks.com/what-we-do/enterprise-ai",
+    "https://www.thoughtworks.com/what-we-do/managed-services",
+    "https://www.thoughtworks.com/how-we-work",
+    "https://www.thoughtworks.com/ai/works",
+    "https://www.thoughtworks.com/what-we-do/enterprise-ai/agent/works",
+    "https://www.thoughtworks.com/clients",
+    "https://www.thoughtworks.com/clients/automotive",
+    "https://www.thoughtworks.com/clients/public-sector",
+    "https://www.thoughtworks.com/clients/cleantech-energy-utilities",
+    "https://www.thoughtworks.com/clients/media-publishing",
+    "https://www.thoughtworks.com/clients/retail-ecommerce",
+    "https://www.thoughtworks.com/clients/financial-services",
+    "https://www.thoughtworks.com/clients/not-for-profit",
+    "https://www.thoughtworks.com/clients/travel-transport",
+    "https://www.thoughtworks.com/clients/power-and-utilities",
+    "https://www.thoughtworks.com/clients/manufacturing-and-engineering",
+    "https://www.thoughtworks.com/clients/life-sciences-and-medtech",
+    "https://www.thoughtworks.com/insights",
+    "https://www.thoughtworks.com/insights/topic/machine-learning-and-ai",
+    "https://www.thoughtworks.com/insights/topic/cloud",
+    "https://www.thoughtworks.com/insights/topic/customer-experience",
+    "https://www.thoughtworks.com/insights/topic/legacy-modernization",
+    "https://www.thoughtworks.com/insights/topic/platforms",
+    "https://www.thoughtworks.com/radar",
+    "https://www.thoughtworks.com/perspectives",
+    "https://www.thoughtworks.com/insights/decoder",
+    "https://www.thoughtworks.com/insights/looking-glass",
+    "https://www.thoughtworks.com/insights/articles",
+    "https://www.thoughtworks.com/insights/blog",
+    "https://www.thoughtworks.com/insights/books",
+    "https://www.thoughtworks.com/insights/podcasts",
+    "https://www.thoughtworks.com/engineering",
+    "https://www.thoughtworks.com/careers",
+    "https://www.thoughtworks.com/careers/our-process",
+    "https://www.thoughtworks.com/careers/graduates",
+    "https://www.thoughtworks.com/careers/jobs",
+    "https://www.thoughtworks.com/careers/access",
+    "https://www.thoughtworks.com/careers/learning-and-development",
+    "https://www.thoughtworks.com/careers/benefits",
+    "https://www.thoughtworks.com/about-us",
+    "https://research.thoughtworks.com/",
+    "https://www.thoughtworks.com/about-us/partnerships",
+    "https://www.thoughtworks.com/about-us/history",
+    "https://www.thoughtworks.com/about-us/our-purpose",
+    "https://www.thoughtworks.com/about-us/leaders",
+    "https://www.thoughtworks.com/about-us/diversity-and-inclusion",
+    "https://www.thoughtworks.com/about-us/social-change",
+    "https://www.thoughtworks.com/about-us/sustainability",
+    "https://www.thoughtworks.com/about-us/news",
+    "https://www.thoughtworks.com/about-us/events",
+    "https://www.thoughtworks.com/about-us/news/media-resources",
+    "https://www.thoughtworks.com/about-us/awards-recognition",
+    "https://www.thoughtworks.com/contact-us",
+    "https://www.thoughtworks.com/insights/topic/technology-strategy",
+    "https://www.thoughtworks.com/what-we-do/emerging-technology/genai",
+    "https://www.thoughtworks.com/profiles/l/liu-shangqi",
+    "https://www.thoughtworks.com/radar/techniques/agent-maintained-knowledge-bases",
+    "https://www.thoughtworks.com/radar/techniques/feedback-flywheel",
+    "https://www.thoughtworks.com/radar/techniques/enterprise-harness",
+    "https://www.thoughtworks.com/radar/techniques/agent-plugin-marketplace",
+    "https://www.thoughtworks.com/radar/techniques/blanket-frontier-model-usage",
+    "https://www.thoughtworks.com/radar/techniques/open-weight-models",
+    "https://www.thoughtworks.com/radar/tools/glm",
+    "https://www.thoughtworks.com/radar/platforms/kserve",
+    "https://www.thoughtworks.com/radar/platforms/kaito",
+    "https://www.thoughtworks.com/radar/platforms/llm-d",
+    "https://www.thoughtworks.com/radar/techniques/managed-agents-runtime",
+    "https://www.thoughtworks.com/insights/articles/model-sovereignty-is-not-about-owning-the-model",
+    "https://www.thoughtworks.com/insights/articles/the-agentic-control-tower-supply-chain",
+    "https://www.thoughtworks.com/insights/articles/why-quantum-is-the-catalyst-ai",
+    "https://www.thoughtworks.com/insights/preference-center",
+    "https://www.thoughtworks.com/about-us/privacy-policy",
+    "https://www.thoughtworks.com/about-us/accessibility",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf",
+    "https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf",
+    "https://www.thoughtworks.com/insights/articles/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf",
+    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
+    "https://www.thoughtworks.com/about-us/compliance",
+    "https://www.linkedin.com/company/thoughtworks/",
+    "https://www.facebook.com/Thoughtworks",
+    "https://x.com/thoughtworks/",
+    "javascript:",
+    "https://www.youtube.com/user/thoughtworks",
+    "https://www.instagram.com/thoughtworks/",
+    "javascript:void(0);"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/thoughtworks-logo.svg",
+        "alt": "Thoughtworks",
+        "w": 300,
+        "h": 48
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/global.svg",
+        "alt": "",
+        "w": 24,
+        "h": 24
+      },
+      {
+        "src": "https://s7d1.scene7.com/is/image/thoughtworks/in_banner_articles:1440?wid=1440&hei=300&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+        "alt": "",
+        "w": 1440,
+        "h": 300
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/inline-image/insights/articles/ar_inline_sovereign_ai_practical_approach2.png",
+        "alt": "",
+        "w": 1999,
+        "h": 778
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/inline-image/insights/articles/ar_inline_sovereign_ai_practical_approach1.png",
+        "alt": "",
+        "w": 1999,
+        "h": 750
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      }
+    ],
+    "allImgCount": 57,
+    "cssBackgrounds": [],
+    "modals": [
+      "× WeChat <img src='/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/wechat_qr_code.jpg' alt='QR code to Thoughtworks China WeChat subscription account' title='Thoughtworks China WeChat QR code'/>"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 16,
+    "mainTextLen": 13818,
+    "realImageCount": 19,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 8942
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/0672e960-ebfc-4d35-9282-95d501a3a4c1/0672e960-ebfc-4d35-9282-95d501a3a4c1.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "geolocation.onetrust.com",
+        "path": "/cookieconsentpub/v1/geo/location",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/0672e960-ebfc-4d35-9282-95d501a3a4c1/019f1759-deff-7876-adff-be9862038218/en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/rest/navigation/en-global",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 822,
+        "hits": 1,
+        "example": "https://www.thoughtworks.com/rest/navigation/en-global",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/rest/search/config",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.thoughtworks.com/rest/search/config",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 14196,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/v2/otPcTab.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 3142,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otFlat.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "count": 2
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "page-data",
+        "type": "application/json",
+        "bytes": 646,
+        "topLevelKeys": [
+          "page"
+        ]
+      },
+      {
+        "id": "content-page-data",
+        "type": "application/json",
+        "bytes": 495,
+        "topLevelKeys": [
+          "contentDetails"
+        ]
+      }
+    ],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "aem-sites"
+    ],
+    "forms": [],
+    "ariaLiveRegions": 5,
+    "triggers": [
+      {
+        "marker": "js_open_wechat_modal",
+        "href": "javascript:"
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 2,
+      "thirdPartyEndpoints": 7,
+      "thirdPartyScriptHosts": 3,
+      "inlineDataBlobs": 2,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.png",
+  "renderedHtml": "pages/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.html",
+  "slots": {
+    "pageType": "article",
+    "headline": {
+      "type": "text",
+      "selector": ".herobanner:has(.large-banner) h1",
+      "value": "Sovereign AI: A practical approach to models, infrastructure and control"
+    },
+    "deck": {
+      "type": "text",
+      "selector": null,
+      "value": "Shangqi Liu talks about sovereign AI for enterprises, based on Thoughtworks Tech Radar vol 35 discussions.",
+      "fallback": "meta description"
+    },
+    "byline": {
+      "type": "text",
+      "selector": ".authorAndDate",
+      "value": "By Liu Shangqi Published: November 17, 2026"
+    },
+    "meta": {
+      "type": "list<link>",
+      "selector": ".tags",
+      "value": [
+        "Technology strategy",
+        "Generative AI",
+        "Article"
+      ]
+    },
+    "lead-image": {
+      "type": "image",
+      "selector": ".herobanner:has(.large-banner)",
+      "value": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/articles/abs_articles_007.jpg"
+    },
+    "body": {
+      "type": "richtext",
+      "selectors": [
+        ".textwithcta",
+        ".textwithcta >> nth=1",
+        ".textwithcta >> nth=2",
+        ".textwithcta >> nth=3"
+      ],
+      "blocks": 7,
+      "paragraphs": 48
+    },
+    "pullquotes": [
+      {
+        "selector": ".quote",
+        "module": "candidate-f5d98dd",
+        "type": "text",
+        "value": "Sovereignty is rarely all-or-nothing. The useful question is “Sovereign enough for what? Shangqi Liu Tech Principal of Thoughtworks Apac"
+      }
+    ],
+    "related": [
+      {
+        "selector": ".ctabanner:has(.cta-banner.regular)",
+        "module": "candidate-fdbf706",
+        "type": "module",
+        "value": "Explore a snapshot of today's tech landscape Read Tech Radar"
+      }
+    ],
+    "_inferred": "stardust extract --prep §4; selectors from rendered DOM component classes, values truncated"
+  }
+}

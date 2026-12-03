@@ -1,0 +1,202 @@
+/* featured-card — source cmp "featured card" (topic page "Featured content") */
+.featured-card {
+  padding: 0 24px 32px;
+}
+
+.featured-card.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.featured-card .featured-card-heading :is(h1, h2, h3) {
+  margin: 0 0 32px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.featured-card .featured-card-link {
+  display: block;
+  color: var(--c-ink);
+  text-decoration: none;
+}
+
+.featured-card .featured-card-media {
+  width: 94%;
+  aspect-ratio: 1.8;
+}
+
+.featured-card .featured-card-media p {
+  height: 100%;
+  margin: 0;
+}
+
+.featured-card .featured-card-media picture {
+  display: contents;
+}
+
+.featured-card .featured-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-card .featured-card-text {
+  position: relative;
+  width: 94%;
+  margin: -80px 8px 0 calc(3% + 8px);
+  padding: 40px 16px 24px;
+  background: var(--c-paper);
+  box-shadow: 0 5px 56px 0 rgb(34 29 31 / 12%);
+}
+
+.featured-card .featured-card-text p {
+  margin: 0;
+}
+
+.featured-card .featured-card-tag {
+  position: absolute;
+  top: 0;
+  left: 16px;
+  margin: -18px 0 0 -34px;
+}
+
+.featured-card .featured-card-tag em {
+  padding: 8px 24px;
+  background: var(--c-ink);
+  color: var(--c-paper);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: var(--fw-semibold);
+  line-height: 1.5;
+}
+
+.featured-card .featured-card-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.featured-card .featured-card-desc {
+  margin: 0 0 32px;
+  font-size: 18px;
+  line-height: 32px;
+  overflow-wrap: anywhere;
+}
+
+/* the source's CTA box keeps a 1.2 strut: a wrapped arrow sits on a 19.2 px line */
+.featured-card .featured-card-cta {
+  font-size: 16px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+}
+
+.featured-card .featured-card-cta-text {
+  line-height: 1.5;
+}
+
+.featured-card .featured-card-cta .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px 8px;
+  border-top: 2px solid var(--c-flamingo);
+  border-right: 2px solid var(--c-flamingo);
+  transform: rotate(45deg);
+}
+
+.featured-card .featured-card-link:hover .featured-card-title {
+  text-decoration: underline;
+}
+
+@media (width >= 768px) {
+  .featured-card {
+    padding-right: var(--gutter);
+    padding-left: var(--gutter);
+  }
+}
+
+@media (width >= 992px) {
+  .featured-card {
+    padding-bottom: 0;
+  }
+
+  .featured-card .featured-card-heading :is(h1, h2, h3) {
+    font-size: 32px;
+  }
+
+  .featured-card .featured-card-link {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .featured-card .featured-card-media {
+    flex: 0 0 55.5%;
+    aspect-ratio: auto;
+    height: 447px;
+  }
+
+  .featured-card .featured-card-text {
+    flex: 0 0 56%;
+    margin: 63px 0 32px -11.5%;
+    padding: 52px 48px 48px;
+  }
+
+  .featured-card .featured-card-tag {
+    left: 48px;
+    margin: -18px 0 0 -88px;
+  }
+
+  .featured-card .featured-card-title {
+    margin: 19.2px 0 16px;
+    font-size: 24px;
+  }
+
+  .featured-card .featured-card-desc {
+    min-height: 220px;
+  }
+
+  .featured-card .featured-card-cta {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1200px) {
+  .featured-card .featured-card-heading :is(h1, h2, h3) {
+    font-size: 40px;
+  }
+
+  .featured-card .featured-card-title {
+    font-size: 28px;
+  }
+}
+
+@media (width >= 1440px) {
+  .featured-card .featured-card-title {
+    font-size: 32px;
+  }
+}
+
+/* the source grid: 10 % gutters from 1200 px */
+@media (width >= 1200px) {
+  .featured-card {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+}
+
+/* pad-b (cluster-static-hubs, /en-us/engineering podcast card — source cmp__padding-bottom):
+   the section padding under the card at every width */
+.featured-card.pad-b,
+.featured-card.pad-t.pad-b {
+  padding-bottom: calc(32px + var(--section-pad));
+}
+
+@media (width >= 768px) {
+  .featured-card.pad-b,
+  .featured-card.pad-t.pad-b {
+    padding-bottom: var(--section-pad);
+  }
+}

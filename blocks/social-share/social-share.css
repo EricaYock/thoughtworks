@@ -1,0 +1,190 @@
+/* social-share — share button + service panel (prototype en-us-clients-porsche.css, .share;
+   live backNavigation .social-share-container) */
+.social-share-wrapper.docked {
+  display: none;
+}
+
+.back-row:has(> .social-share-dock):not(.sticky) {
+  position: relative;
+}
+
+.social-share-dock {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 60px;
+}
+
+.back-row > .social-share-dock {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.social-share-dock .social-share-btn {
+  display: flex;
+  align-items: center;
+  margin-right: 12px;
+  padding: 0 0 4px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  cursor: pointer;
+}
+
+.social-share-dock .social-share-btn.hide {
+  display: none;
+}
+
+.social-share-dock .social-share-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.social-share-dock .social-share-btn:hover {
+  border-bottom-color: var(--c-ink);
+  filter: brightness(0);
+}
+
+.social-share-dock .social-share-panel {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  padding: 16px;
+  background: var(--c-paper);
+  box-shadow: 0 4px 8px -1px rgb(0 0 0 / 20%);
+}
+
+.social-share-dock .social-share-panel ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-share-dock .social-share-panel li p {
+  margin: 0;
+}
+
+.social-share-dock a.social-share-link:any-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 36px;
+  border-bottom: 2px solid transparent;
+  transition: border-bottom-color 0.2s ease-in-out;
+}
+
+.social-share-dock a.social-share-link::before {
+  content: none;
+}
+
+.social-share-dock a.social-share-link img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.social-share-dock a.social-share-link:hover {
+  border-bottom-color: var(--c-ink);
+}
+
+.social-share-dock a.social-share-link:hover img {
+  filter: brightness(0);
+}
+
+.social-share-dock .social-share-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.social-share-dock .social-share-close {
+  display: flex;
+  padding: 8px;
+  border: 0;
+  background: none;
+  font-weight: var(--fw-semibold);
+  cursor: pointer;
+}
+
+@media (width >= 768px) {
+  .back-row > .social-share-dock {
+    right: 16px;
+  }
+
+  .social-share-dock .social-share-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .social-share-dock .social-share-panel {
+    position: static;
+    flex-direction: row;
+    width: auto;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .social-share-dock .social-share-panel.show {
+    animation: slide-from-right 0.3s ease-in-out;
+  }
+
+  .social-share-dock .social-share-panel.show-hiding-animation {
+    animation: slide-from-left 0.3s ease-in-out;
+  }
+
+  .social-share-dock .social-share-close {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  .back-row > .social-share-dock {
+    right: 24px;
+    width: 330px;
+    height: 100%;
+  }
+}
+
+@media (width >= 1440px) {
+  .back-row > .social-share-dock {
+    right: 58px;
+  }
+}
+
+@keyframes slide-from-right {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes slide-from-left {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}

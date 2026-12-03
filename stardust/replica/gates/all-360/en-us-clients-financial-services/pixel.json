@@ -1,0 +1,375 @@
+{
+  "a": "stardust/replica/gates/all-360/en-us-clients-financial-services/origin.png",
+  "b": "stardust/replica/gates/all-360/en-us-clients-financial-services/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8142,
+    "mode": "overlap"
+  },
+  "heightDelta": 8,
+  "differingPixels": 292324,
+  "pct": 10.09,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-us-clients-financial-services/diff.png",
+  "masks": [
+    {
+      "yA": 4232,
+      "h": 96,
+      "yB": 4232
+    }
+  ],
+  "maskedRows": 96,
+  "textPct": 12.7,
+  "textBoxes": 157,
+  "textPixels": 729125,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 31.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 23.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 23
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 6.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 10
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 8.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 6.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 3
+    },
+    {
+      "y0": 8000,
+      "y1": 8142,
+      "pct": 3.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.8,
+    "differingPixels": 52543,
+    "compared": {
+      "width": 360,
+      "height": 8090,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1297,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 4232,
+        "shift": 24,
+        "cumulative": 0
+      },
+      {
+        "y": 4487,
+        "shift": -19,
+        "cumulative": -19
+      },
+      {
+        "y": 5648,
+        "shift": 2,
+        "cumulative": -17
+      },
+      {
+        "y": 5886,
+        "shift": -1,
+        "cumulative": -18
+      },
+      {
+        "y": 6852,
+        "shift": 10,
+        "cumulative": -8
+      }
+    ],
+    "maxOffset": 24,
+    "totalShift": 80,
+    "insertedRows": 36,
+    "deletedRows": 44,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.8,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 10.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 31.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 23.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 10.6,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.9,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 8.6,
+        "unaligned": 23
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.2,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 10
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 2.5,
+        "unaligned": 8.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.5,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.2,
+        "unaligned": 3
+      },
+      {
+        "y0": 8000,
+        "y1": 8150,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-us-clients-financial-services/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 82,
+    "totalShift": 80,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.07%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/financial-services",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/financial-services",
+      "source": "https://www.thoughtworks.com/en-us/clients/financial-services",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "62bb34a3c70fcb26",
+      "options": "bf5047b0a5c65691",
+      "reference": "a3c638d08e25306b",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "f5270e5274c9166a",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "020ed0d75111f27d",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block content-cards": "cacbebb4fb396d4c",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block inline-media": "6fba5a0dba02340e",
+      "block logo-rail": "e7ded4db433254dc",
+      "block media-text": "49464cad24e959ac",
+      "block quote": "a85c0ad15ebbb700",
+      "block side-intro": "a21f8e564c2a85f1",
+      "block stat-cards": "c19c8b3a0ad7e722",
+      "block statement": "3b39b7f948c5f8ec"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 58,
+          "controls": 39,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 58,
+          "controls": 39,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 4,
+          "within": 18,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-01T09:58:11.719Z"
+  }
+}

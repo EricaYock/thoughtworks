@@ -1,0 +1,23 @@
+[live-session] waiting to pace live navigations to www.thoughtworks.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 875 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.thoughtworks.com/en-us/insights
+  build: https://main--16f1e0b7--aemcoder.aem.page/en-us/insights
+
+■ header: 4 delta(s) — 11 paired of 11/11 texts, 2/2 icons
+  region live:  header.cmp-header.sticky-header — outermost <header>, box 0,0 1440×120; selector body > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div > div > div > div > header
+  region build: header.header-wrapper — outermost <header>, box 0,0 1440×120; selector body > header
+  REGION STYLE position fixed → static (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+  PAIR         "United States | English"  tag <span> → <p>; Δx -32px (1202→1170); Δw +32px (153→185); Δh +4px (20→24); <button> box 220×20 → 185×24
+  PAIR         "Insights"  color rgb(189, 66, 87) → rgb(0, 0, 0)
+  ICON         "Language navigation dropdown, "  icon #1 near "Language navigation dropdown, ": Δh +8px (16→24); signature "us.svg" → "flag-us.svg"
+
+■ footer: 5 delta(s) — 31 paired of 31/31 texts, 6/6 icons
+  region live:  footer.footer__container — outermost <footer>, box 0,3485 1440×635; selector body > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > div > div > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,3485 1440×635; selector body > footer
+  ICON         icon #1: signature "viewBox=0 0 8.585 18 paths=1" → "social-facebook.svg"
+  ICON         icon #2: signature "viewBox=0 0 18.642 17.001 paths=1" → "social-twitter.svg"
+  ICON         ".st0 { fill: #bd4257; }"  icon #3 near ".st0 { fill: #bd4257; }": signature "viewBox=0 0 24 20 paths=1" → "social-wechat.svg"
+  ICON         ".st0 { fill: #bd4257; }"  icon #4 near ".st0 { fill: #bd4257; }": signature "viewBox=0 0 24.048 20.182 paths=1" → "social-youtube.svg"
+  ICON         icon #5: signature "viewBox=0 0 24.048 23 paths=2" → "social-instagram.svg"
+
+✗ 9 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

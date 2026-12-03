@@ -1,0 +1,316 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Side-by-side text with metrics ---------- */
+.metrics .metrics-inner {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+}
+
+.metrics .metrics-text {
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 24px;
+}
+
+.metrics .metrics-list {
+  border-collapse: collapse;
+  display: flex;
+  flex-direction: column;
+}
+
+.metrics .metrics-item {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.metrics .metrics-item:first-child {
+  padding: 32px 0 12px;
+}
+
+.metrics .metrics-item:last-child {
+  padding: 18px 0 16px;
+  border-bottom: none;
+}
+
+.metrics .metrics-value {
+  padding: 1px 1px 12px;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.metrics .metrics-desc {
+  padding: 1px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 27px;
+}
+
+.metrics .metrics-item:first-child > div {
+  padding-top: 0;
+}
+
+.metrics .metrics-item:nth-child(1) .metrics-value {
+  color: #e16a7c;
+}
+
+.metrics .metrics-item:nth-child(2) .metrics-value {
+  color: #cc850a;
+}
+
+.metrics .metrics-item:nth-child(3) .metrics-value {
+  color: #47a1ad;
+}
+
+@media (width >= 1024px) {
+  .metrics .metrics-inner {
+  flex-direction: row;
+  gap: 40px;
+  padding: 20px 0;
+}
+
+.metrics .metrics-text {
+  flex: 1 1 0;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.metrics .metrics-list {
+  display: table;
+  flex: 0 0 50%;
+  width: 50%;
+}
+
+.metrics .metrics-item,
+.metrics .metrics-item:first-child,
+.metrics .metrics-item:last-child {
+  display: table-row;
+  padding: 0;
+}
+
+.metrics .metrics-value {
+  display: table-cell;
+  padding: 24px 52px 24px 0;
+  font-size: 40px;
+  vertical-align: top;
+}
+
+.metrics .metrics-desc {
+  display: table-cell;
+  padding: 24px 0;
+  font-size: 20px;
+  vertical-align: top;
+}
+
+.metrics .metrics-item:first-child > div {
+  padding-top: 0;
+}
+
+.metrics .metrics-item:last-child > div {
+  padding-bottom: 0;
+}
+
+}
+
+@media (width >= 1200px) {
+  .metrics .metrics-list {
+  flex-basis: 40%;
+  width: 40%;
+}
+
+}
+
+@media (width >= 1440px) {
+  .metrics .metrics-inner {
+  gap: 62px;
+  padding: 32px 0;
+}
+
+.metrics .metrics-value {
+  padding-right: 60px;
+}
+
+}
+
+
+
+.metrics .rgrid {
+  padding: 0 24px;
+}
+
+.metrics .metrics-inner :is(p, h2, h3) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+@media (width >= 576px) {
+  .metrics .rgrid {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .metrics .rgrid {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+/* section padding variants (source cmp__padding-top/-bottom = 60px; program siblings) */
+.metrics.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.metrics.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+/* ---------- variant `titled` (+ `plain`): side-by-side text with metrics, titled
+   (static archetype en-us-about-us, prototype css/en-us-about-us.css side-metrics) ---------- */
+.metrics.titled .metrics-title {
+  padding-bottom: 24px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.metrics.titled .metrics-wrap,
+.metrics.titled .metrics-aside {
+  display: flex;
+  flex-direction: column;
+}
+
+.metrics.titled .metrics-text strong {
+  font-weight: 700;
+}
+
+.metrics.titled .metrics-list {
+  width: 100%;
+}
+
+.metrics.titled .metrics-item:nth-child(4) .metrics-value {
+  color: #634f7d;
+}
+
+.metrics.titled.plain .metrics-item .metrics-value {
+  color: var(--c-ink);
+}
+
+.metrics.titled .metrics-caption {
+  padding-top: 16px;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 24px;
+}
+
+.metrics.titled .metrics-cta.desktop {
+  display: none;
+}
+
+.metrics.titled .metrics-cta.mobile {
+  display: flex;
+  flex-direction: column;
+  padding-top: 24px;
+}
+
+.metrics.titled .metrics-cta a.button {
+  align-self: flex-start;
+}
+
+.metrics.titled .metrics-cta.mobile a.button.primary {
+  padding: 14px 20px;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+@media (width >= 1024px) {
+  .metrics.titled .metrics-inner {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .metrics.titled .metrics-title {
+    padding-bottom: 32px;
+    font-size: 28px;
+  }
+
+  .metrics.titled .metrics-wrap {
+    flex-direction: row;
+    gap: 40px;
+  }
+
+  .metrics.titled .metrics-aside {
+    flex: 0 0 50%;
+    min-width: 50%;
+  }
+
+  .metrics.titled .metrics-list {
+    display: table;
+    flex: none;
+    width: 100%;
+  }
+
+  .metrics.titled .metrics-caption {
+    padding-top: 32px;
+  }
+
+  .metrics.titled .metrics-cta.desktop {
+    display: flex;
+    flex-direction: row;
+    padding-top: 40px;
+  }
+
+  .metrics.titled .metrics-cta.desktop a.button.primary {
+    padding: 18px 24px;
+  }
+
+  .metrics.titled .metrics-cta.mobile {
+    display: none;
+  }
+}
+
+@media (width >= 1200px) {
+  .metrics.titled .metrics-aside {
+    flex-basis: 40%;
+    min-width: 40%;
+  }
+
+  .metrics.titled .metrics-list {
+    width: 100%;
+  }
+}
+
+@media (width >= 1440px) {
+  .metrics.titled .metrics-inner {
+    gap: 0;
+  }
+
+  .metrics.titled .metrics-title {
+    padding-bottom: 40px;
+    font-size: 34px;
+  }
+
+  .metrics.titled .metrics-wrap {
+    gap: 62px;
+  }
+
+  .metrics.titled .metrics-caption {
+    padding-top: 40px;
+  }
+
+  .metrics.titled .metrics-cta.desktop {
+    padding-top: 48px;
+  }
+}
+
+@media (width >= 1800px) {
+  .metrics.titled .metrics-wrap {
+    gap: 146px;
+  }
+}

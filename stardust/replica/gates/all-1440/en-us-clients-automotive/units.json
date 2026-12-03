@@ -1,0 +1,2091 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T09:33:47.620Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/clients/automotive",
+  "at": "2026-12-01T01:18:30.472Z",
+  "docH": 7906
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/automotive",
+  "at": "2026-12-01T09:33:47.549Z",
+  "docH": 7949
+ },
+ "results": [
+  {
+   "sel": ".cmp-related-client-stories__card=.story-card",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:ai and ml bmw group: bringing connected ",
+       "role": "link",
+       "text": "ai and ml bmw group: bringing connected ai to life at a lead",
+       "edsText": "ai and ml bmw group: bringing connected ai to life at a lead",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 471
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 471,
+        "sel": "a.story-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:ai and ml",
+       "role": "text",
+       "text": "ai and ml",
+       "edsText": "ai and ml",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 115,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 115,
+        "h": 33,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:bmw group: bringing connected ai to life",
+       "role": "text",
+       "text": "bmw group: bringing connected ai to life at a leading automo",
+       "edsText": "bmw group: bringing connected ai to life at a leading automo",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card-cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 2660,
+       "w": 384,
+       "h": 471
+      },
+      "eds": {
+       "x": 144,
+       "y": 2660,
+       "w": 384,
+       "h": 471
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:legacy modernization leading car manufac",
+       "role": "link",
+       "text": "legacy modernization leading car manufacturer: how ai/works™",
+       "edsText": "legacy modernization leading car manufacturer: how ai/works™",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 471
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 471,
+        "sel": "a.story-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:legacy modernization",
+       "role": "text",
+       "text": "legacy modernization",
+       "edsText": "legacy modernization",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 199,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 199,
+        "h": 33,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:leading car manufacturer: how ai/works™ ",
+       "role": "text",
+       "text": "leading car manufacturer: how ai/works™ accelerated mainfram",
+       "edsText": "leading car manufacturer: how ai/works™ accelerated mainfram",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 202
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 202,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card-cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 528,
+       "y": 2660,
+       "w": 384,
+       "h": 471
+      },
+      "eds": {
+       "x": 528,
+       "y": 2660,
+       "w": 384,
+       "h": 471
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:cloud mercedes-benz ag: building a cloud",
+       "role": "link",
+       "text": "cloud mercedes-benz ag: building a cloud platform for sales ",
+       "edsText": "cloud mercedes-benz ag: building a cloud platform for sales ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 471
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 471,
+        "sel": "a.story-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:cloud",
+       "role": "text",
+       "text": "cloud",
+       "edsText": "cloud",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 88,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 88,
+        "h": 33,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:mercedes-benz ag: building a cloud platf",
+       "role": "text",
+       "text": "mercedes-benz ag: building a cloud platform for sales and bu",
+       "edsText": "mercedes-benz ag: building a cloud platform for sales and bu",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card-cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 912,
+       "y": 2660,
+       "w": 384,
+       "h": 471
+      },
+      "eds": {
+       "x": 912,
+       "y": 2660,
+       "w": 384,
+       "h": 471
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-content-cards .cmp-content-card=.content-card",
+   "family": null,
+   "required": true,
+   "originMatches": 10,
+   "edsMatches": 10,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card"
+     },
+     "rows": [
+      {
+       "key": "link:blog full throttle on data: why the eu d",
+       "role": "link",
+       "text": "blog full throttle on data: why the eu data act is an opport",
+       "edsText": "blog full throttle on data: why the eu data act is an opport",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 448
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 447,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:blog",
+       "role": "text",
+       "text": "blog",
+       "edsText": "blog",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 37,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 37,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:full throttle on data: why the eu data a",
+       "role": "text",
+       "text": "full throttle on data: why the eu data act is an opportunity",
+       "edsText": "full throttle on data: why the eu data act is an opportunity",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 4819,
+       "w": 365,
+       "h": 448
+      },
+      "eds": {
+       "x": 144,
+       "y": 4823,
+       "w": 365,
+       "h": 447
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card.extra"
+     },
+     "rows": [
+      {
+       "key": "link:podcast software-defined vehicles: the f",
+       "role": "link",
+       "text": "podcast software-defined vehicles: the future of the automot",
+       "edsText": "podcast software-defined vehicles: the future of the automot",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 448
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 447,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:podcast",
+       "role": "text",
+       "text": "podcast",
+       "edsText": "podcast",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 69,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 69,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:software-defined vehicles: the future of",
+       "role": "text",
+       "text": "software-defined vehicles: the future of the automotive indu",
+       "edsText": "software-defined vehicles: the future of the automotive indu",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 537,
+       "y": 4819,
+       "w": 365,
+       "h": 448
+      },
+      "eds": {
+       "x": 537,
+       "y": 4823,
+       "w": 365,
+       "h": 447
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card.extra"
+     },
+     "rows": [
+      {
+       "key": "link:data strategy intelligent services at sc",
+       "role": "link",
+       "text": "data strategy intelligent services at scale: data foundation",
+       "edsText": "data strategy intelligent services at scale: data foundation",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 448
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 447,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 216,
+       "dw": 0,
+       "dh": -212,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:data strategy",
+       "role": "text",
+       "text": "data strategy",
+       "edsText": "data strategy",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 114,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 114,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:intelligent services at scale: data foun",
+       "role": "text",
+       "text": "intelligent services at scale: data foundations to deliver o",
+       "edsText": "intelligent services at scale: data foundations to deliver o",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 365,
+       "h": 232,
+       "absY": 4823,
+       "hidden": false,
+       "fs": 16,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 931,
+       "y": 4819,
+       "w": 365,
+       "h": 448
+      },
+      "eds": {
+       "x": 931,
+       "y": 4823,
+       "w": 365,
+       "h": 447
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 6,
+      "within": 5,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".default-image-tiles .cmp-image-tile-item=.image-tiles__grid li, .image-tiles-grid li",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:logo soafee",
+       "role": "image",
+       "text": "logo soafee",
+       "edsText": "logo soafee",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 5570,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 144,
+       "y": 5610,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 40,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:aws automotive services competency partn",
+       "role": "image",
+       "text": "aws automotive services competency partner badge",
+       "edsText": "aws automotive services competency partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 340,
+       "y": 5570,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 340,
+       "y": 5610,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 40,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:logo digital auto",
+       "role": "image",
+       "text": "logo digital auto",
+       "edsText": "logo digital auto",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 536,
+       "y": 5570,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 536,
+       "y": 5610,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 40,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 52,
+  "off": 1,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 1
+ }
+}

@@ -1,0 +1,225 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-what-we-do-customer-experience/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-what-we-do-customer-experience/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6634,
+    "mode": "overlap"
+  },
+  "heightDelta": 114,
+  "differingPixels": 2289721,
+  "pct": 14.71,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-what-we-do-customer-experience/diff.png",
+  "masks": [
+    {
+      "yA": 2532,
+      "h": 76,
+      "yB": 2532
+    },
+    {
+      "yA": 5392,
+      "h": 476,
+      "yB": 5392
+    }
+  ],
+  "maskedRows": 552,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 34.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 16
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 29.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 25.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 21.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 13.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 21.4
+    },
+    {
+      "y0": 6500,
+      "y1": 6634,
+      "pct": 0.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 12.02,
+    "differingPixels": 1873830,
+    "compared": {
+      "width": 2560,
+      "height": 6092,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4550,
+        "shift": -104,
+        "cumulative": -104
+      },
+      {
+        "y": 6592,
+        "shift": -10,
+        "cumulative": -114
+      }
+    ],
+    "maxOffset": 114,
+    "totalShift": 114,
+    "insertedRows": 0,
+    "deletedRows": 114,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 11.7,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 34.7,
+        "unaligned": 34.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 18.9,
+        "unaligned": 16
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 29.1,
+        "unaligned": 29.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 25.4,
+        "unaligned": 25.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 21,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 21.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 3.2,
+        "unaligned": 21.4
+      },
+      {
+        "y0": 6500,
+        "y1": 6748,
+        "pct": 4.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-what-we-do-customer-experience/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 67,
+    "totalShift": 114,
+    "pass": false
+  },
+  "reason": "pixel aligned 12.02% (unaligned 14.71%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.45%)"
+}

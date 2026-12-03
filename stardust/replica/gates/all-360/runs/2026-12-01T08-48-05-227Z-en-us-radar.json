@@ -1,0 +1,336 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-01T08:48:05.226Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.thoughtworks.com",
+    "eds": "https://main--16f1e0b7--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "en-us-radar",
+      "en-us-reinvent"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 2,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 2,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "en-us-radar",
+      "path": "/en-us/radar",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.97,
+      "textPct": 15.29,
+      "heightDelta": -104,
+      "originH": 11679,
+      "edsH": 11783,
+      "alignedPct": 3.62,
+      "alignedUsed": true,
+      "totalShift": 180,
+      "steps": [
+        {
+          "y": 1812,
+          "shift": -11,
+          "cumulative": -11
+        },
+        {
+          "y": 1983,
+          "shift": -12,
+          "cumulative": -23
+        },
+        {
+          "y": 2130,
+          "shift": -5,
+          "cumulative": -28
+        },
+        {
+          "y": 3651,
+          "shift": 24,
+          "cumulative": -4
+        },
+        {
+          "y": 3927,
+          "shift": 1,
+          "cumulative": -3
+        },
+        {
+          "y": 5093,
+          "shift": 24,
+          "cumulative": 21
+        },
+        {
+          "y": 5357,
+          "shift": -1,
+          "cumulative": 20
+        },
+        {
+          "y": 7069,
+          "shift": 24,
+          "cumulative": 44
+        },
+        {
+          "y": 9187,
+          "shift": 1,
+          "cumulative": 45
+        },
+        {
+          "y": 10406,
+          "shift": 68,
+          "cumulative": 113
+        },
+        {
+          "y": 11357,
+          "shift": -9,
+          "cumulative": 104
+        }
+      ],
+      "offsetBound": 117,
+      "offsetTolerance": 583,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 180px total, largest step 68px (strict bound 117px, tolerance 583px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/en-us-radar",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:18.5%",
+        "5000-5500:21.2%",
+        "7000-7500:32.2%",
+        "8500-9000:24.8%",
+        "10500-11000:47.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "en-us-reinvent",
+      "path": "/en-us/reinvent",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 27.59,
+      "textPct": 19.9,
+      "heightDelta": 113,
+      "originH": 14829,
+      "edsH": 14716,
+      "alignedPct": 6.32,
+      "alignedUsed": true,
+      "totalShift": 515,
+      "steps": [
+        {
+          "y": 1603,
+          "shift": 10,
+          "cumulative": 10
+        },
+        {
+          "y": 2851,
+          "shift": 10,
+          "cumulative": 20
+        },
+        {
+          "y": 4660,
+          "shift": -38,
+          "cumulative": -18
+        },
+        {
+          "y": 5331,
+          "shift": -1,
+          "cumulative": -19
+        },
+        {
+          "y": 5583,
+          "shift": -49,
+          "cumulative": -68
+        },
+        {
+          "y": 5897,
+          "shift": -24,
+          "cumulative": -92
+        },
+        {
+          "y": 9029,
+          "shift": 16,
+          "cumulative": -76
+        },
+        {
+          "y": 9259,
+          "shift": -86,
+          "cumulative": -162
+        },
+        {
+          "y": 9529,
+          "shift": 16,
+          "cumulative": -146
+        },
+        {
+          "y": 10245,
+          "shift": 1,
+          "cumulative": -145
+        },
+        {
+          "y": 10778,
+          "shift": -1,
+          "cumulative": -146
+        },
+        {
+          "y": 12336,
+          "shift": 11,
+          "cumulative": -135
+        }
+      ],
+      "offsetBound": 148,
+      "offsetTolerance": 741,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 515px total, largest step 136px (strict bound 148px, tolerance 741px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 832,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.26%)",
+      "reference": "stardust/replica/gates/all-360/en-us-reinvent",
+      "noiseFloor": 0.26,
+      "variableRows": 832,
+      "hint": null,
+      "hotBands": [
+        "0-500:33.4%",
+        "2500-3000:16%",
+        "3500-4000:19.6%",
+        "5000-5500:34.4%",
+        "6500-7000:36.8%",
+        "7000-7500:18.7%",
+        "7500-8000:25.1%",
+        "8000-8500:54.1%",
+        "8500-9000:22.5%",
+        "9000-9500:48.5%",
+        "9500-10000:70.7%",
+        "10000-10500:66.7%",
+        "10500-11000:69.6%",
+        "11000-11500:63.6%",
+        "11500-12000:54.1%",
+        "12000-12500:27.2%",
+        "12500-13000:20.3%"
+      ],
+      "error": null
+    }
+  ]
+}

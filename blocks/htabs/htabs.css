@@ -1,0 +1,273 @@
+/* stylelint-disable no-descending-specificity -- rules ported in the gated prototype cascade order */
+
+/* ---------- Horizontal tabs (prototype css/en-us-about-us.css "Horizontal tabs") ---------- */
+.htabs .rgrid {
+  padding: 0 24px;
+}
+
+.htabs :is(.htabs-heading, .htabs-label, .htabs-desc) :is(h2, h3, p) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.htabs .htabs-heading {
+  color: #151314;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 35px;
+}
+
+.htabs .htabs-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0 24px;
+}
+
+.htabs .htabs-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 128px;
+  padding: 9px;
+  border: 2px solid transparent;
+  background: var(--c-mist);
+  color: #000;
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 1.5;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.htabs .htabs-tab[aria-selected="true"] {
+  background: var(--c-navy);
+  color: #fff;
+  font-weight: 700;
+}
+
+/* source :hover border rule measured dead (motion-observe hover diff: no change) — not authored */
+.htabs .htabs-label {
+  display: inline-block;
+  line-height: 24px;
+}
+
+.htabs .htabs-panel {
+  display: none;
+}
+
+.htabs .htabs-panel.is-active {
+  display: flex;
+  justify-content: space-between;
+}
+
+.htabs .htabs-desc {
+  margin-bottom: 32px;
+  font-size: 16px;
+  line-height: 32px;
+}
+
+.htabs .htabs-desc p {
+  font-weight: 360;
+  line-height: 24px;
+}
+
+.htabs .htabs-desc strong {
+  font-weight: 700;
+}
+
+.htabs .htabs-desc p:has(strong) {
+  font-weight: 400;
+}
+
+.htabs .htabs-cta {
+  margin-top: 24px;
+}
+
+/* the source CTA holder keeps the description's 32 px line */
+.htabs .htabs-desc .htabs-cta p {
+  line-height: inherit;
+}
+
+.htabs .htabs-cta a.button.secondary {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.htabs a.button.secondary::after {
+  content: none;
+}
+
+.htabs .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px calc(0.5rem + 4.5px);
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+.htabs .htabs-media {
+  display: none;
+  aspect-ratio: 2.3 / 1;
+}
+
+.htabs .htabs-media :is(p, picture) {
+  display: contents;
+}
+
+.htabs .htabs-media img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (width >= 576px) {
+  .htabs .rgrid {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 768px) {
+  .htabs .htabs-heading {
+    font-size: 28px;
+  }
+}
+
+@media (width >= 769px) {
+  .htabs .htabs-desc {
+    font-size: 18px;
+  }
+
+  .htabs .htabs-desc p {
+    line-height: 27px;
+  }
+}
+
+@media (width >= 992px) {
+  .htabs .htabs-tab {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1024px) {
+  .htabs .htabs-heading {
+    font-size: 40px;
+    line-height: 50px;
+  }
+
+  .htabs .htabs-group {
+    gap: 24px;
+    margin: 24px 0 40px;
+  }
+
+  .htabs .htabs-tab {
+    padding: 10px;
+  }
+
+  .htabs .htabs-desc {
+    width: 48%;
+  }
+
+  .htabs .htabs-cta {
+    margin-top: 40px;
+  }
+
+  .htabs .htabs-media {
+    display: block;
+    width: 48%;
+  }
+}
+
+@media (width >= 1200px) {
+  .htabs .rgrid {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+@media (width >= 1440px) {
+  .htabs .htabs-group {
+    margin: 32px 0 40px;
+  }
+
+  .htabs .htabs-desc {
+    width: 50%;
+  }
+
+  .htabs .htabs-cta {
+    margin-top: 48px;
+  }
+
+  .htabs .htabs-media {
+    width: 40%;
+  }
+}
+
+@media (width >= 1440px) {
+  .htabs .htabs-cta a.button.secondary {
+    font-size: 20px;
+  }
+}
+
+@media (width >= 1801px) {
+  .htabs .htabs-cta a.button.secondary {
+    font-size: 18px;
+  }
+}
+
+/* ---------- `rule-t`: the source separator rule above the module (prototype hr.rule,
+   industry margins 16 / 24 / 40 px, about-page padding on the 24 / 32 px / 80 % grid) ---------- */
+.htabs.rule-t::before {
+  content: "";
+  display: block;
+  box-sizing: content-box;
+  height: 1px;
+  padding: 16px 24px;
+  background: linear-gradient(var(--c-rule), var(--c-rule)) content-box, var(--c-paper);
+}
+
+@media (width >= 576px) {
+  .htabs.rule-t::before {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .htabs.rule-t::before {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .htabs.rule-t::before {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding-right: 0;
+    padding-left: 0;
+  }
+}
+
+@media (width >= 1440px) {
+  .htabs.rule-t::before {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+}
+
+.htabs.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.htabs.pad-b {
+  padding-bottom: var(--section-pad);
+}

@@ -1,0 +1,74 @@
+/* byline — "By <author>" + published date (prototype
+   insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.css,
+   .byline; live cmp authorAndDate) */
+.byline {
+  padding: 16px 0;
+}
+
+.byline .byline-inner {
+  padding: 0 24px;
+}
+
+.byline .byline-text p {
+  margin: 0;
+}
+
+.byline .byline-authors {
+  margin-bottom: 16px;
+  overflow-wrap: break-word;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.byline .byline-authors a:any-link {
+  margin-right: -4px;
+  border-bottom: 1px solid;
+  color: inherit;
+  font-size: 16px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.5;
+}
+
+.byline .byline-authors a:any-link:hover {
+  border-color: var(--c-flamingo-dark);
+  color: var(--c-flamingo-dark);
+}
+
+.byline .byline-published {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+@media (width >= 576px) {
+  .byline .byline-inner {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .byline {
+    padding: 24px 0;
+  }
+
+  .byline .byline-text {
+    width: 80%;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .byline .byline-authors a:any-link,
+  .byline .byline-published {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1200px) {
+  .byline .byline-inner {
+    width: 80%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0;
+  }
+}

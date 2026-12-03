@@ -1,0 +1,473 @@
+{
+  "a": "stardust/replica/gates/all-360/en-us-what-we-do-managed-services/origin.png",
+  "b": "stardust/replica/gates/all-360/en-us-what-we-do-managed-services/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 11354,
+    "mode": "overlap"
+  },
+  "heightDelta": 8,
+  "differingPixels": 136278,
+  "pct": 3.33,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-us-what-we-do-managed-services/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 7.01,
+  "textBoxes": 191,
+  "textPixels": 640982,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 12.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 2.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 3.9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 2.1
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 1.6
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 1.5
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 2.2
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 13.5
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 8
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 2.6
+    },
+    {
+      "y0": 11000,
+      "y1": 11354,
+      "pct": 4.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.3,
+    "differingPixels": 93952,
+    "compared": {
+      "width": 360,
+      "height": 11362,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4369,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 11043,
+        "shift": -7,
+        "cumulative": -8
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 8,
+    "insertedRows": 0,
+    "deletedRows": 8,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 12.5,
+        "unaligned": 12.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 11.3,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.4,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 2
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.4,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.2,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.1,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 11.8,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 8.2,
+        "unaligned": 8
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 11000,
+        "y1": 11362,
+        "pct": 2.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-us-what-we-do-managed-services/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 114,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/managed-services",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/managed-services",
+      "source": "https://www.thoughtworks.com/en-us/what-we-do/managed-services",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "87e66c4a48259f77",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d8a536a7d0879b20",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "19f5e5f138d454b0",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block banner-carousel": "45ea20e4f415c903",
+      "block client-stories": "3ca2243f23c45a6f",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block hero-video": "f30b83ae1e82d0f6",
+      "block icon-list": "1ce808d125df5e0d",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block insight-cards": "9c63c1e8a2f6c77e",
+      "block metrics": "946fb354c7fa9fbc",
+      "block promo-banner": "41d3072507552efc",
+      "block text-cta": "81483b98abf9c6bf",
+      "block vtabs": "0a3167a560427d08"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 3,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 4,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 7,
+          "offPage": 49,
+          "textNodes": 144,
+          "controls": 72,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#the-cost-of-project-based-modernization",
+            "text": "the cost of project-based modernization",
+            "cutMin": 207,
+            "cutMax": 207
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+            "text": "nine in ten organizations rely on project-based modernizatio",
+            "cutMin": 206,
+            "cutMax": 206
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "article the ai-powered workforce",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "blog ai for ops vs. ops for ai",
+            "cutMin": 278,
+            "cutMax": 278
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+            "text": "read more",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+            "text": "thoughtworks and connectingyounow launch ai-powered managed ",
+            "cutMin": 259,
+            "cutMax": 259
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "div.icon-list-wrap > div.icon-list-cta > p > span.icon-list-cta-name",
+            "text": "read more",
+            "cutMin": 85,
+            "cutMax": 85
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 2,
+          "controlHidden": 1,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 8,
+          "offPage": 51,
+          "textNodes": 150,
+          "controls": 77,
+          "total": 3
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T10:06:24.249Z"
+  }
+}

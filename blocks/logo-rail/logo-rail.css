@@ -1,0 +1,160 @@
+/* logo-rail — prototype index.css "Logo rail (client / partner tiles)" + motion.css clones */
+.logo-rail {
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+.logo-rail.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.logo-rail.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.logo-rail .logo-rail-viewport {
+  overflow: hidden;
+  padding: 16px 0;
+}
+
+.logo-rail .logo-rail-track {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  width: max-content;
+  padding-top: 16px;
+  will-change: transform;
+}
+
+.logo-rail .logo-rail-track :is(a, .logo-rail-tile, .logo-rail-clone) {
+  display: flex;
+  width: calc(50vw - 1.5rem - 10px);
+  aspect-ratio: 2.5 / 1;
+  overflow: hidden;
+}
+
+.logo-rail .logo-rail-track picture {
+  display: contents;
+}
+
+.logo-rail .logo-rail-track img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.logo-rail .carousel-controls {
+  padding-top: 28px;
+}
+
+@media (width >= 576px) {
+  .logo-rail .logo-rail-track :is(a, .logo-rail-tile, .logo-rail-clone) {
+    width: calc(33.3333vw - 1.3333rem - 13.3333px);
+  }
+}
+
+@media (width >= 768px) {
+  .logo-rail .logo-rail-track :is(a, .logo-rail-tile, .logo-rail-clone) {
+    width: calc(25vw - 1rem - 15px);
+  }
+}
+
+@media (width >= 1024px) {
+  .logo-rail .logo-rail-track :is(a, .logo-rail-tile, .logo-rail-clone) {
+    width: calc(20vw - 0.8rem - 16px);
+  }
+}
+
+@media (width >= 1200px) {
+  .logo-rail .logo-rail-track :is(a, .logo-rail-tile, .logo-rail-clone) {
+    width: calc(13.3333vw - 16.6667px);
+  }
+}
+
+/* ---------- variant `headed` (industry template): heading above the rail, 24 / 32 px / 10 %
+   side padding (prototype en-us-clients-retail-ecommerce.css "Logo rail with heading") ---------- */
+.logo-rail.headed {
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.logo-rail.headed .logo-rail-heading {
+  margin-bottom: 16px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (width >= 576px) {
+  .logo-rail.headed {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .logo-rail.headed .logo-rail-heading {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .logo-rail.headed {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+
+  .logo-rail.headed .logo-rail-heading {
+    font-size: 40px;
+  }
+}
+
+/* ---------- variant `rule-t`: the source separator above the module (prototype .rule; the
+   rail's own side padding is the rule's inset) ---------- */
+.logo-rail.rule-t::before {
+  content: "";
+  display: block;
+  box-sizing: content-box;
+  height: 1px;
+  padding: 16px 0;
+  background: var(--c-rule);
+  background-clip: content-box;
+}
+
+@media (width >= 992px) {
+  .logo-rail.rule-t::before {
+    padding: 24px 0;
+  }
+}
+
+@media (width >= 1440px) {
+  .logo-rail.rule-t::before {
+    padding: 40px 0;
+  }
+}
+
+/* ---------- variant `inset` (static archetype en-us-about-us, partner tiles): the rail on the
+   24 / 32 px / 10 % grid with white control buttons (prototype css/en-us-about-us.css) ---------- */
+.logo-rail.inset {
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.logo-rail.inset .carousel-controls-btn {
+  background: var(--c-paper);
+}
+
+@media (width >= 576px) {
+  .logo-rail.inset {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .logo-rail.inset {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+}

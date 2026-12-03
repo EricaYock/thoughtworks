@@ -1,0 +1,390 @@
+/* stylelint-disable no-duplicate-selectors -- mobile-first base rules, then the per-width overrides in source order */
+
+/* magazine — source .cmp-magazine (measured on /en-us/engineering at 1440): left column 734 px
+   + 72 px gutter, right 346 px; heading 40 / 48 bold, 40 px under it; profile 236 px portrait +
+   mist panel (28 px inset, name 28 / 33.6 bold, role and bio 18 / 21.6); 32 px; talk title
+   28 / 33.6 bold, copy 16, 16:9 player; sidebar head 20 / 24 bold, items 24 px apart (type 18,
+   title 20 / 24 bold), navy promo (24 px inset, title 34 / 40.8 bold, flamingo button) */
+.magazine {
+  padding: 0 24px;
+}
+
+.magazine .magazine-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.magazine :is(h2, h3, h4, p) {
+  margin: 0;
+}
+
+.magazine .magazine-head :is(h2, h3) {
+  margin-bottom: 40px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.magazine .magazine-profile {
+  display: flex;
+  flex-direction: column;
+}
+
+.magazine .magazine-profile-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.magazine .magazine-profile-text {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  background-color: var(--c-mist);
+}
+
+.magazine .magazine-profile-text h3 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.magazine .magazine-profile-text p {
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.magazine .magazine-profile-text p.button-wrapper {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.magazine .magazine-feature {
+  margin-top: 32px;
+}
+
+.magazine .magazine-feature h3 {
+  margin-bottom: 12px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.magazine .magazine-feature p {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.2;
+}
+
+.magazine .magazine-video {
+  position: relative;
+  margin-top: 30px;
+  padding-top: 56.25%;
+}
+
+.magazine .magazine-video > div {
+  position: absolute;
+  inset: 0;
+}
+
+.magazine .magazine-side-head :is(h2, h3) {
+  padding: 8px 0;
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 24px;
+}
+
+.magazine .magazine-item {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding: 24px 0;
+}
+
+.magazine .magazine-item p {
+  font-size: 18px;
+  line-height: 21.6px;
+}
+
+.magazine .magazine-item h4 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 24px;
+}
+
+.magazine .magazine-item p.button-wrapper a {
+  font-size: 16px;
+}
+
+.magazine .magazine-promo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: 40px;
+  padding: 24px;
+  background-color: var(--c-navy);
+  color: var(--c-paper);
+}
+
+.magazine .magazine-promo p:first-child {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.magazine .magazine-promo p:first-child strong {
+  font-weight: inherit;
+}
+
+.magazine .magazine-promo a.button.primary {
+  padding: 16px;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.magazine .magazine-icon {
+  margin-left: 4px;
+  font-family: var(--font-icons);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--c-flamingo);
+  vertical-align: middle;
+}
+
+.magazine .magazine-profile a.button.secondary::after {
+  content: none;
+}
+
+@media (width >= 576px) {
+  .magazine {
+    padding: 0 32px;
+  }
+
+  .magazine .magazine-profile {
+    flex-direction: row;
+  }
+
+  .magazine .magazine-profile-image {
+    flex: 0 0 236px;
+  }
+}
+
+@media (width >= 992px) {
+  .magazine .magazine-inner {
+    flex-direction: row;
+    gap: 0;
+  }
+
+  .magazine .magazine-main {
+    flex: 0 0 70%;
+    box-sizing: border-box;
+    padding-right: 72px;
+  }
+
+  .magazine .magazine-side {
+    flex: 1;
+  }
+
+  .magazine .magazine-profile-text h3,
+  .magazine .magazine-feature h3 {
+    font-size: 28px;
+    line-height: 33.6px;
+  }
+
+  .magazine .magazine-profile-text p {
+    font-size: 18px;
+    line-height: 21.6px;
+  }
+}
+
+@media (width >= 1200px) {
+  .magazine {
+    padding: 0 max(10%, (100% - 1624px) / 2);
+  }
+
+  .magazine .magazine-head :is(h2, h3) {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .magazine .magazine-promo p:first-child {
+    font-size: 34px;
+    line-height: 40.8px;
+  }
+}
+
+/* sidebar links open martinfowler.com: the source hides their chevron and shows a pop-out glyph */
+.magazine .magazine-item a.button.secondary::after {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 6px;
+  border: 0;
+  background: url("/icons/popout-icon-black.svg") no-repeat center / contain;
+  transform: none;
+}
+
+/* below 992 (source mobile, measured at 360): 24 px under the heading, the profile panel
+   flips to name + role (the bio and link are the card's back face, hidden), 20 / 24 px titles,
+   the sidebar articles slide one at a time (20 px inset) above prev / next, 64 px column gap */
+.magazine .magazine-inner {
+  gap: 64px;
+}
+
+.magazine .magazine-head :is(h2, h3) {
+  margin-bottom: 24px;
+}
+
+.magazine .magazine-profile-text {
+  padding: 24px;
+}
+
+.magazine .magazine-profile-text p:not(:first-of-type) {
+  display: none;
+}
+
+.magazine .magazine-profile-text h3,
+.magazine .magazine-feature h3 {
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.magazine .magazine-list {
+  display: flex;
+  overflow: hidden;
+}
+
+.magazine .magazine-item {
+  flex: 0 0 100%;
+  box-sizing: border-box;
+  padding: 20px;
+  transition: transform 0.5s ease-in-out;
+}
+
+.magazine .magazine-promo {
+  gap: 58px;
+  margin-top: 40px;
+}
+
+.magazine .magazine-promo p:first-child {
+  font-size: 24px;
+  line-height: 28.8px;
+}
+
+.magazine .magazine-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 37px;
+}
+
+.magazine .magazine-nav button {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--c-mist);
+  cursor: pointer;
+}
+
+.magazine .magazine-nav button::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border: 2px solid var(--c-ink);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(225deg);
+}
+
+.magazine .magazine-nav .magazine-next::before {
+  transform: rotate(45deg);
+}
+
+@media (width >= 992px) {
+  .magazine .magazine-nav {
+    display: none;
+  }
+}
+
+/* from 992 the desktop layout returns (overrides of the mobile-first rules above) */
+@media (width >= 992px) {
+  .magazine .magazine-head :is(h2, h3) {
+    margin-bottom: 40px;
+  }
+
+  .magazine .magazine-profile-text {
+    padding: 28px;
+  }
+
+  .magazine .magazine-profile-text p:not(:first-of-type) {
+    display: block;
+  }
+
+  .magazine .magazine-list {
+    display: block;
+  }
+
+  .magazine .magazine-item {
+    padding: 24px 0;
+    transform: none;
+  }
+
+  .magazine .magazine-promo {
+    gap: 32px;
+  }
+
+  .magazine .magazine-promo p:first-child {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+}
+
+/* below 992 px the source sidebar (right-coloumn): heading 18 / 21.6 with 24 px under it,
+   each slide a 20 px mist panel (tag 16 px, title 18 / 21.6, 12 px apart), the promo title
+   60 px over an 18 px CTA */
+@media (width < 992px) {
+  .magazine .magazine-side-head :is(h2, h3) {
+    padding: 8px 0 24px;
+    font-size: 18px;
+    line-height: 21.6px;
+  }
+
+  .magazine .magazine-item {
+    gap: 12px;
+    background: var(--c-mist);
+  }
+
+  .magazine .magazine-item p {
+    font-size: 16px;
+    line-height: 19.2px;
+  }
+
+  .magazine .magazine-item h4 {
+    font-size: 18px;
+    line-height: 21.6px;
+  }
+
+  .magazine .magazine-promo {
+    gap: 60px;
+  }
+
+  .magazine .magazine-promo a.button.primary {
+    font-size: 18px;
+    line-height: 21.6px;
+  }
+}

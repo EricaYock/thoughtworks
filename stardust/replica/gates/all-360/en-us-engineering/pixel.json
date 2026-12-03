@@ -1,0 +1,302 @@
+{
+  "a": "stardust/replica/gates/all-360/en-us-engineering/origin.png",
+  "b": "stardust/replica/gates/all-360/en-us-engineering/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8959,
+    "mode": "overlap"
+  },
+  "heightDelta": 19,
+  "differingPixels": 145858,
+  "pct": 4.52,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-us-engineering/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.58,
+  "textBoxes": 166,
+  "textPixels": 564489,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 14.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 5.1
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 15.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 3
+    },
+    {
+      "y0": 8500,
+      "y1": 8959,
+      "pct": 3.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.85,
+    "differingPixels": 60053,
+    "compared": {
+      "width": 360,
+      "height": 9004,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1512,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 2213,
+        "shift": -13,
+        "cumulative": -15
+      },
+      {
+        "y": 2831,
+        "shift": 14,
+        "cumulative": -1
+      },
+      {
+        "y": 6414,
+        "shift": -12,
+        "cumulative": -13
+      },
+      {
+        "y": 6565,
+        "shift": 4,
+        "cumulative": -9
+      },
+      {
+        "y": 6622,
+        "shift": 1,
+        "cumulative": -8
+      },
+      {
+        "y": 6659,
+        "shift": -1,
+        "cumulative": -9
+      },
+      {
+        "y": 6706,
+        "shift": -1,
+        "cumulative": -10
+      },
+      {
+        "y": 7210,
+        "shift": 4,
+        "cumulative": -6
+      },
+      {
+        "y": 7554,
+        "shift": -16,
+        "cumulative": -22
+      },
+      {
+        "y": 8238,
+        "shift": 3,
+        "cumulative": -19
+      }
+    ],
+    "maxOffset": 22,
+    "totalShift": 71,
+    "insertedRows": 26,
+    "deletedRows": 45,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.8,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 10.3,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.7,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.4,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1.7,
+        "unaligned": 14.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.5,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 3.4,
+        "unaligned": 15.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 2.1,
+        "unaligned": 3
+      },
+      {
+        "y0": 8500,
+        "y1": 8978,
+        "pct": 0.2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-us-engineering/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 90,
+    "totalShift": 71,
+    "pass": true
+  },
+  "reason": null
+}

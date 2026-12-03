@@ -1,0 +1,189 @@
+/* rl-cards — source .cmp-featured-cards (research.thoughtworks.com). Measured on the live
+   source: 1440 → padding 60px 60px, rows 872 + 424 and 648 + 648 px, gap 24, cards min 420 px,
+   padding 50, 1 px rgb(0 0 0 / 24%) border, content centred with gap 20; card 1 rgb(205 215 225),
+   card 4 rgb(62 151 163), the others rgb(237 241 243); type 18/21.6 capitalised, title Bitter
+   34/44.2 (3 lines max), byline / description 18/25.2, date 18/21.6.
+   360 → a deck: the front card 328 × 420 at 40 px into a 468 px track, each card behind 10 px
+   higher and narrower (scale .9 / .8 / .7), padding 24, title 28/36.4, description 3 lines;
+   10 px dots, gap 8. */
+.rl-cards {
+  padding: 60px 16px;
+  color: #000;
+  font-family: var(--font-sans);
+}
+
+.rl-cards .rl-cards-track {
+  position: relative;
+  height: 468px;
+}
+
+.rl-cards .rl-cards-card {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  height: 420px;
+  padding: 24px;
+  overflow: hidden;
+  border: 1px solid rgb(0 0 0 / 24%);
+  background-color: rgb(237 241 243);
+  transform-origin: 50% 0;
+}
+
+.rl-cards .rl-cards-card[data-pos='0'] {
+  z-index: 4;
+}
+
+.rl-cards .rl-cards-card[data-pos='1'] {
+  z-index: 3;
+  transform: translateY(-10px) scaleX(0.9);
+}
+
+.rl-cards .rl-cards-card[data-pos='2'] {
+  z-index: 2;
+  transform: translateY(-20px) scaleX(0.8);
+}
+
+.rl-cards .rl-cards-card[data-pos='3'] {
+  z-index: 1;
+  transform: translateY(-30px) scaleX(0.7);
+}
+
+.rl-cards .rl-cards-card p {
+  margin: 0;
+}
+
+.rl-cards .rl-cards-type {
+  font-size: 18px;
+  line-height: 21.6px;
+  text-transform: capitalize;
+}
+
+.rl-cards h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36.4px;
+}
+
+/* long titles stop after three lines (the source's truncated title wrap) */
+.rl-cards .rl-cards-link:any-link {
+  display: -webkit-box;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+/* the whole card is the link's hit area, as on the source (card overlay) */
+.rl-cards .rl-cards-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.rl-cards .rl-cards-byline,
+.rl-cards .rl-cards-desc {
+  font-size: 18px;
+  line-height: 25.2px;
+}
+
+.rl-cards .rl-cards-byline strong {
+  font-weight: 600;
+}
+
+.rl-cards .rl-cards-date {
+  font-size: 18px;
+  line-height: 21.6px;
+}
+
+.rl-cards .rl-cards-desc {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.rl-cards .rl-cards-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 36px;
+}
+
+.rl-cards .rl-cards-dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: rgb(205 215 225);
+  cursor: pointer;
+}
+
+.rl-cards .rl-cards-dot.active {
+  background-color: rgb(62 151 163);
+}
+
+@media (width >= 1200px) {
+  .rl-cards {
+    padding: 60px;
+  }
+
+  .rl-cards .rl-cards-track {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    height: auto;
+  }
+
+  .rl-cards .rl-cards-card,
+  .rl-cards .rl-cards-card[data-pos] {
+    position: relative;
+    top: auto;
+    width: auto;
+    height: auto;
+    min-height: 420px;
+    padding: 50px;
+    transform: none;
+  }
+
+  /* 872 + 24 + 424 and 648 + 24 + 648 of 1320 px */
+  .rl-cards .rl-cards-card:nth-child(4n + 1) {
+    flex: 0 0 calc((100% - 24px) * 872 / 1296);
+    background-color: rgb(205 215 225);
+  }
+
+  .rl-cards .rl-cards-card:nth-child(4n + 2) {
+    flex: 0 0 calc((100% - 24px) * 424 / 1296);
+  }
+
+  .rl-cards .rl-cards-card:nth-child(4n + 3),
+  .rl-cards .rl-cards-card:nth-child(4n) {
+    flex: 0 0 calc((100% - 24px) / 2);
+  }
+
+  .rl-cards .rl-cards-card:nth-child(4n) {
+    background-color: rgb(62 151 163);
+  }
+
+  .rl-cards h3 {
+    font-size: 34px;
+    line-height: 44.2px;
+  }
+
+  .rl-cards .rl-cards-desc {
+    -webkit-line-clamp: unset;
+  }
+
+  .rl-cards .rl-cards-dots {
+    display: none;
+  }
+}

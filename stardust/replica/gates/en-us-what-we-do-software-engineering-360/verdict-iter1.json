@@ -1,0 +1,62 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/en-us-what-we-do-software-engineering-360/diff-iter1.png",
+    "json": "stardust/replica/gates/en-us-what-we-do-software-engineering-360/pixel-iter1.json",
+    "pct": 5.26,
+    "alignedPct": 4.29,
+    "alignedUsed": true,
+    "totalShift": 4,
+    "steps": [
+      {
+        "y": 4339,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 10993,
+        "shift": 3,
+        "cumulative": 2
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-11-30T21:54:42.601Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-what-we-do-software-engineering-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-what-we-do-software-engineering-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-what-we-do-software-engineering-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/en-us-what-we-do-software-engineering-360/clip-iter1.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-what-we-do-software-engineering-360/units-iter1.txt"
+    }
+  },
+  "structural": 11,
+  "nothingLost": 11,
+  "at": "2026-11-30T21:57:15.904Z"
+}

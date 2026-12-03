@@ -1,0 +1,341 @@
+/* stat-cards — prototype index.css "Stat cards (service cards)" */
+.stat-cards {
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+  background-color: var(--c-paper);
+}
+
+.stat-cards.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.stat-cards.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.stat-cards .stat-cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -25px;
+}
+
+.stat-cards .stat-card {
+  position: relative;
+  display: block;
+  width: calc(100% - 1.5rem);
+  margin: 0 0 32px 24px;
+  padding: 40px 16px 96px;
+  background-color: var(--c-mist);
+  color: var(--c-ink);
+  box-shadow: 0 5px 24px 0 rgb(34 29 31 / 12%);
+}
+
+.stat-cards .stat-card::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 12px;
+  background-color: var(--c-card-bar);
+}
+
+.stat-cards .stat-card-body {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+/* the bold lead run is the card title */
+.stat-cards .stat-card-body p {
+  font: inherit;
+}
+
+.stat-cards .stat-card-body strong {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.stat-cards .stat-card-cta {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 0 16px 48px;
+  font-size: 16px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.5;
+}
+
+.stat-cards .stat-card-desc {
+  display: block;
+}
+
+.stat-cards .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px calc(0.5rem + 4.5px);
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+@media (width >= 576px) {
+  .stat-cards .stat-card {
+    width: calc(50% - 1.5625rem);
+  }
+}
+
+@media (width >= 992px) {
+  .stat-cards .stat-card {
+    width: calc(33.33% - 1.5625rem);
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .stat-cards .stat-card-cta {
+    padding: 0 40px 48px;
+    font-size: 18px;
+  }
+
+  .stat-cards .stat-card-body strong {
+    font-size: 24px;
+  }
+
+  .stat-cards .stat-card-body {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1200px) {
+  .stat-cards .stat-card-body strong {
+    font-size: 28px;
+  }
+}
+
+@media (width >= 1440px) {
+  .stat-cards .stat-card-body strong {
+    font-size: 32px;
+  }
+}
+
+/* ---------- industry template variants (cluster-industry): headed, paper, cols-2/4, rule-t ---------- */
+.stat-cards.headed .stat-cards-head :is(h2, h3) {
+  margin: 0 0 24px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* paper: the industry cards — white, on the 24 / 32 px / 10 % insets */
+.stat-cards.paper {
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.stat-cards.paper .stat-card {
+  background-color: var(--c-paper);
+}
+
+@media (width >= 576px) {
+  .stat-cards.paper {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+.stat-cards.rule-t::before {
+  content: "";
+  display: block;
+  box-sizing: content-box;
+  height: 1px;
+  padding: 16px 0;
+  background: linear-gradient(var(--c-rule), var(--c-rule)) content-box, var(--c-paper);
+}
+
+@media (width >= 992px) {
+  .stat-cards.headed .stat-cards-head :is(h2, h3) {
+    margin-bottom: 48px;
+    font-size: 32px;
+  }
+
+  .stat-cards.cols-4 .stat-card {
+    width: calc(25% - 1.5625rem);
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .stat-cards.cols-4 .stat-card-cta {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .stat-cards.cols-2 .stat-cards-grid {
+    justify-content: center;
+  }
+
+  .stat-cards.rule-t::before {
+    padding: 24px 0;
+  }
+}
+
+@media (width >= 1200px) {
+  .stat-cards.headed .stat-cards-head :is(h2, h3) {
+    font-size: 40px;
+  }
+
+  .stat-cards.rule-t::before {
+    padding: 40px 0;
+  }
+
+  .stat-cards.paper {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+}
+
+/* ---------- variant `titles` (listing archetype insights; prototype insights.css "Service cards,
+   title-only variant", size-8): with headed / rule-t; the card body fills the card so the
+   observed hover colour (.6s ease-in-out) covers it ---------- */
+.stat-cards.titles {
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.stat-cards.titles.headed .stat-cards-head :is(h2, h3) {
+  margin-bottom: 0;
+  padding-bottom: 48px;
+}
+
+.stat-cards.titles .stat-card {
+  padding: 0;
+  transition: color 0.6s ease-in-out;
+}
+
+.stat-cards.titles .stat-card-body {
+  box-sizing: border-box;
+  height: 100%;
+  padding: 40px 16px 96px;
+  transition: background-color 0.6s ease-in-out, color 0.6s ease-in-out;
+}
+
+.stat-cards.titles .stat-card-label {
+  color: #000;
+}
+
+.stat-cards.titles .cta-arrow {
+  transition: border-top-color 0.6s ease-in-out, border-right-color 0.6s ease-in-out;
+}
+
+.stat-cards.titles .stat-card:hover,
+.stat-cards.titles .stat-card:hover .stat-card-body {
+  color: #fff;
+}
+
+.stat-cards.titles .stat-card:hover .cta-arrow {
+  border-top-color: #000;
+  border-right-color: #000;
+}
+
+.stat-cards.titles .stat-card:nth-child(4n+1):hover .stat-card-body {
+  background: #e16a7c;
+}
+
+.stat-cards.titles .stat-card:nth-child(4n+2):hover .stat-card-body {
+  background: #6b9e78;
+}
+
+.stat-cards.titles .stat-card:nth-child(4n+3):hover .stat-card-body {
+  background: #cc850a;
+}
+
+.stat-cards.titles .stat-card:nth-child(4n):hover .stat-card-body {
+  background: #634f7d;
+}
+
+@media (width >= 576px) {
+  .stat-cards.titles {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .stat-cards.titles .stat-card {
+    width: calc(25% - 1.5625rem);
+    padding: 0;
+  }
+
+  .stat-cards.titles .stat-card-cta {
+    padding: 0 16px 48px;
+  }
+}
+
+@media (width >= 1200px) {
+  .stat-cards.titles {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding-right: 0;
+    padding-left: 0;
+  }
+}
+
+/* ---------- variant `service` (with headed cols-4; cluster-static-company alumni / careers,
+   source service cards with descriptions): 24 / 32 px / 10 % grid, 48 px under the heading,
+   titles 20 / 32 px, copy 16 / 18 px light ---------- */
+.stat-cards.service {
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.stat-cards.service.headed .stat-cards-head :is(h2, h3) {
+  margin: 0;
+  padding-bottom: 48px;
+}
+
+.stat-cards.service .stat-card-body p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (width >= 576px) {
+  .stat-cards.service {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .stat-cards.service.headed .stat-cards-head :is(h2, h3) {
+    margin-bottom: 0;
+  }
+
+  .stat-cards.service .stat-card-body p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+
+@media (width >= 1200px) {
+  .stat-cards.service {
+    padding-right: max(10%, (100% - 1624px) / 2);
+    padding-left: max(10%, (100% - 1624px) / 2);
+  }
+
+  .stat-cards.service .stat-card-body strong {
+    font-size: 32px;
+  }
+
+  /* source card rows 325 px at 1440 (instrument: 8 px per row short at 96 px) */
+  .stat-cards.service .stat-card {
+    padding-bottom: 104px;
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "a": "stardust/replica/gates/wide-2560/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast/origin.png",
+  "b": "stardust/replica/gates/wide-2560/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 11808,
+    "mode": "overlap"
+  },
+  "heightDelta": -248,
+  "differingPixels": 3296589,
+  "pct": 10.91,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 18.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 10.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 1.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 2.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 3.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 2.3
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 3.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 1.8
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 3.4
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 3
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 7.4
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 31.1
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 48.1
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 74.7
+    },
+    {
+      "y0": 11500,
+      "y1": 11808,
+      "pct": 1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.82,
+    "differingPixels": 1179654,
+    "compared": {
+      "width": 2560,
+      "height": 12064,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 218,
+        "shift": 51,
+        "cumulative": 51
+      },
+      {
+        "y": 420,
+        "shift": 51,
+        "cumulative": 102
+      },
+      {
+        "y": 2467,
+        "shift": 1,
+        "cumulative": 103
+      },
+      {
+        "y": 5194,
+        "shift": -1,
+        "cumulative": 102
+      },
+      {
+        "y": 9781,
+        "shift": 4,
+        "cumulative": 106
+      },
+      {
+        "y": 10306,
+        "shift": 149,
+        "cumulative": 255
+      },
+      {
+        "y": 11656,
+        "shift": -7,
+        "cumulative": 248
+      }
+    ],
+    "maxOffset": 255,
+    "totalShift": 264,
+    "insertedRows": 256,
+    "deletedRows": 8,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 17,
+        "unaligned": 18.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 10.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.4,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 10.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.1,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.2,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.1,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.2,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.1,
+        "unaligned": 3
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 6.3,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 36.6,
+        "unaligned": 31.1
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 8.8,
+        "unaligned": 48.1
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 4,
+        "unaligned": 74.7
+      },
+      {
+        "y0": 11500,
+        "y1": 11808,
+        "pct": 2.8,
+        "unaligned": 1
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 118,
+    "totalShift": 264,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 264px total — +51px at y=218, +51px at y=420, +1px at y=2467, −1px at y=5194, +4px at y=9781, +149px at y=10306, … 1 more (bound 118px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+      "source": "https://www.thoughtworks.com/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "6bb5997a1120f44b",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "89d339f208013fb0",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "b9938d94a6d46c8e",
+      "shared code": "454f3c4645a2bec0"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 160,
+          "controls": 66,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T11:01:22.800Z"
+  }
+}

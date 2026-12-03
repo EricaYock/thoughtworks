@@ -1,0 +1,331 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-us-ai-works/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-us-ai-works/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6853,
+    "mode": "overlap"
+  },
+  "heightDelta": 71,
+  "differingPixels": 1558735,
+  "pct": 15.97,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/en-us-ai-works/diff.png",
+  "masks": [
+    {
+      "yA": 2632,
+      "h": 76,
+      "yB": 2632
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": 25.42,
+  "textBoxes": 83,
+  "textPixels": 1161439,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 30.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 6.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 21
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 17
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 26.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 18.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 13.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 3.9
+    },
+    {
+      "y0": 6500,
+      "y1": 6853,
+      "pct": 58.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 9.55,
+    "differingPixels": 941303,
+    "compared": {
+      "width": 1440,
+      "height": 6848,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 98,
+        "shift": 22,
+        "cumulative": 22
+      },
+      {
+        "y": 4364,
+        "shift": -4,
+        "cumulative": 18
+      },
+      {
+        "y": 5642,
+        "shift": -36,
+        "cumulative": -18
+      },
+      {
+        "y": 6066,
+        "shift": -16,
+        "cumulative": -34
+      },
+      {
+        "y": 6887,
+        "shift": -37,
+        "cumulative": -71
+      }
+    ],
+    "maxOffset": 71,
+    "totalShift": 115,
+    "insertedRows": 22,
+    "deletedRows": 93,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 23,
+        "unaligned": 30.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.6,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 12.2,
+        "unaligned": 21
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.3,
+        "unaligned": 17
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.4,
+        "unaligned": 26.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4,
+        "unaligned": 9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.9,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.8,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.6,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 7.3,
+        "unaligned": 18.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.8,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 8.2,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 5.5,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 6500,
+        "y1": 6924,
+        "pct": 57.7,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/en-us-ai-works/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 69,
+    "totalShift": 115,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 115px total — +22px at y=98, −4px at y=4364, −36px at y=5642, −16px at y=6066, −37px at y=6887 (bound 69px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.26%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works",
+      "source": "https://www.thoughtworks.com/en-us/ai/works",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "69226351d0b31e39",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "11f0ccc2c53c791e",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "c832bec536961a96",
+      "shared code": "45e0f563e2c4bf13",
+      "block aiw-faq": "1c9de769dac0ba87",
+      "block aiw-hero": "f668aa2e32cfc75b",
+      "block aiw-logos": "0546485b93c84f9a",
+      "block aiw-milestones": "00681a5b6d750635",
+      "block aiw-resources": "dbdeb16c5c149729",
+      "block aiw-stories": "cefbe7d84ef91335",
+      "block marketo-form": "234fb936c98b77a2"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 8,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 10,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 1,
+          "textNodes": 84,
+          "controls": 50,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.aiw-resources.block",
+            "path": "div.aiw-resources.block > div.aiw-resources-stage > div.aiw-resources-track > a.aiw-resources-card",
+            "text": "explore the technical foundations of ai/works™chevron_right",
+            "cutMin": 204,
+            "cutMax": 204
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 4,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 7,
+          "textNodes": 72,
+          "controls": 43,
+          "total": 4
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T11:07:51.023Z"
+  }
+}

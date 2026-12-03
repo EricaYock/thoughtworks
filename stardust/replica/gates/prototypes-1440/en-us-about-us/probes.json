@@ -1,0 +1,87 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T06:25:49.351Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 2,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 14,
+   "textNodes": 129,
+   "controls": 91,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.logo-rail__viewport",
+    "path": "div.logo-rail__viewport > ul.logo-rail__track > li > a",
+    "text": "aws partner badge",
+    "cutMin": 38,
+    "cutMax": 157
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.content-card__title",
+    "path": "a.content-card__link > div.content-card__text > div.content-card__body > div.content-card__title",
+    "text": "agent/works™ by thoughtworks: control plane to govern, obser",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.logo-rail__viewport",
+    "path": "div.logo-rail__viewport > ul.logo-rail__track > li > a",
+    "text": "cyn",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list__viewport",
+    "path": "ul.icon-list__cards > li.icon-list__card > div.icon-list__wrap > a.icon-list__link",
+    "text": "learn more",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list__viewport",
+    "path": "ul.icon-list__cards > li.icon-list__card > div.icon-list__wrap > div.icon-list__title",
+    "text": "thoughtworks awarded aws global partner of the year for data",
+    "cutMin": 167,
+    "cutMax": 167
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 1,
+   "within": 6,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

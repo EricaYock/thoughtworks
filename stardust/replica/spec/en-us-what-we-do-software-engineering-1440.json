@@ -1,0 +1,803 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-30T21:31:15.116Z",
+  "url": "https://www.thoughtworks.com/en-us/what-we-do/software-engineering",
+  "width": 1440,
+  "main": ".compensate-header-height--long",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.thoughtworks.com/en-us/what-we-do/software-engineering?f-topic=Engineering%20effectiveness,Generative%20AI,Agile%20engineering%20practices,Platforms,Technology%20strategy,AI%20and%20ML",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 8247,
+  "scrollWidth": 1440,
+  "root": ".compensate-header-height--long",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Inter, \"Noto Sans SC\", sans-serif",
+    "n": 173
+   },
+   {
+    "stack": "Bitter, \"Noto Serif SC\", serif",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "Inter 300 normal",
+   "Inter 600 normal",
+   "Bitter 700 normal",
+   "Material Symbols Outlined 100 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/18.4 400 Inter",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 29,
+    "roles": {
+     "field": 23,
+     "button": 6
+    },
+    "sample": "Automotive (8 results)."
+   },
+   {
+    "key": "18/21.6 360 Inter",
+    "fontSize": 18,
+    "lineHeight": 21.6,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 26,
+    "roles": {
+     "link": 26
+    },
+    "sample": "About us"
+   },
+   {
+    "key": "16/19.2 400 Inter",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 26,
+    "roles": {
+     "div": 3,
+     "span": 23
+    },
+    "sample": "Engineering effectiveness"
+   },
+   {
+    "key": "18/27 630 Inter",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 15,
+    "roles": {
+     "link": 10,
+     "button": 1,
+     "h2": 4
+    },
+    "sample": "What we do"
+   },
+   {
+    "key": "18/27 360 Inter",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 14,
+    "roles": {
+     "p": 5,
+     "link": 9
+    },
+    "sample": "In the AI era, speed is the ultimate advantage but legacy systems often slow in…"
+   },
+   {
+    "key": "20/normal 700 Inter",
+    "fontSize": 20,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "link": 9
+    },
+    "sample": "Empowering a financial services giant to adopt AI-enabled software engineering"
+   },
+   {
+    "key": "16/24 700 Inter",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "link": 9
+    },
+    "sample": "Generative AI"
+   },
+   {
+    "key": "16/normal 700 Inter",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "What we do"
+   },
+   {
+    "key": "16/18.4 700 Inter",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "button": 8
+    },
+    "sample": "Agile engineering practices"
+   },
+   {
+    "key": "40/48 700 Inter",
+    "fontSize": 40,
+    "lineHeight": 48,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "td": 3,
+     "h2": 3
+    },
+    "sample": "10%"
+   },
+   {
+    "key": "18/normal 400 Inter",
+    "fontSize": 18,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "div": 2,
+     "span": 4
+    },
+    "sample": "/"
+   },
+   {
+    "key": "28/32 700 Inter",
+    "fontSize": 28,
+    "lineHeight": 32,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h3": 2,
+     "h4": 2
+    },
+    "sample": "A Visionary in Custom Software Development"
+   },
+   {
+    "key": "20/24 360 Inter",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "button": 4
+    },
+    "sample": "Software engineering insights"
+   },
+   {
+    "key": "24/34 700 Inter",
+    "fontSize": 24,
+    "lineHeight": 34,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Beyond DORA: Metrics, AI and the future of platform engineering"
+   },
+   {
+    "key": "24/28.8 700 Inter",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "div": 3
+    },
+    "sample": "Named as a leader and a customer favorite in The Forrester Wave™: modern applic…"
+   },
+   {
+    "key": "20/27 400 Inter",
+    "fontSize": 20,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "td": 3
+    },
+    "sample": "total engineering cost reduction achieved in year one for a leading business ma…"
+   },
+   {
+    "key": "20/24 630 Inter",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Learn more"
+   },
+   {
+    "key": "18/21.6 400 Inter",
+    "fontSize": 18,
+    "lineHeight": 21.6,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Webinar"
+   },
+   {
+    "key": "34/40.8 700 Inter",
+    "fontSize": 34,
+    "lineHeight": 40.8,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 2
+    },
+    "sample": "Featured content"
+   },
+   {
+    "key": "48/68 700 Bitter",
+    "fontSize": 48,
+    "lineHeight": 68,
+    "fontWeight": "700",
+    "fontFamily": "Bitter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Software engineering services Build with AI, ship with confidence"
+   },
+   {
+    "key": "40/50 700 Inter",
+    "fontSize": 40,
+    "lineHeight": 50,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "How can we help you?"
+   },
+   {
+    "key": "34/46 700 Inter",
+    "fontSize": 34,
+    "lineHeight": 46,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Latest insights"
+   },
+   {
+    "key": "24/28 700 Inter",
+    "fontSize": 24,
+    "lineHeight": 28,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Improving engineering effectiveness to support innovation and drive efficiency"
+   },
+   {
+    "key": "24/36 400 Inter",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Unlock expert insights on AI-first software engineering."
+   },
+   {
+    "key": "24/36 630 Inter",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Filter by"
+   },
+   {
+    "key": "20/24 700 Inter",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Engineering excellence"
+   },
+   {
+    "key": "20/30 630 Inter",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Find out more"
+   },
+   {
+    "key": "18/32 400 Inter",
+    "fontSize": 18,
+    "lineHeight": 32,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Unlock the strategic value of your engineering team, moving past viewing it jus…"
+   },
+   {
+    "key": "18/28 400 Inter capitalize",
+    "fontSize": 18,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "capitalize",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "OTTO Consumer Interactions"
+   },
+   {
+    "key": "18/24 630 Inter",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Read this client story"
+   },
+   {
+    "key": "16/20 700 Inter",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   },
+   {
+    "key": "16/19.2 630 Inter",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Ask Tai"
+   },
+   {
+    "key": "16/18.4 630 Inter",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "1"
+   },
+   {
+    "key": "14/20 600 Inter",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "600",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "United States | English"
+   },
+   {
+    "key": "12/18 360 Inter",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 160
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 15
+   },
+   {
+    "color": "rgb(22, 60, 77)",
+    "n": 8
+   },
+   {
+    "color": "rgb(21, 19, 20)",
+    "n": 6
+   },
+   {
+    "color": "rgb(189, 66, 87)",
+    "n": 3
+   },
+   {
+    "color": "rgb(113, 119, 125)",
+    "n": 1
+   },
+   {
+    "color": "rgb(204, 133, 10)",
+    "n": 1
+   },
+   {
+    "color": "rgb(225, 106, 124)",
+    "n": 1
+   },
+   {
+    "color": "rgb(242, 97, 122)",
+    "n": 1
+   },
+   {
+    "color": "rgb(71, 161, 173)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 84,
+   "right": 122,
+   "content": 1234,
+   "leftCommon": {
+    "x": 164,
+    "n": 24
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":120,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"header.cmp-header.sticky-header","firstText":"United States | English"},
+  {"i":1,"region":"main","y":120,"h":908,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid","firstText":"Software engineering services Build with AI, ship with conf…"},
+  {"i":2,"region":"main","y":1028,"h":6584,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"In the AI era, speed is the ultimate advantage but legacy s…"},
+  {"i":3,"region":"footer","y":7612,"h":635,"background":"none","paddingTop":16,"paddingBottom":24,"selectorHint":"footer.footer__container","firstText":"Company"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Thoughtworks","x":60,"y":20,"w":136,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,48],"src":"https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/thoughtworks-logo.svg","href":"https://www.thoughtworks.com/en-us","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"button","text":"","x":1170,"y":22,"w":24,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[225,150],"src":"https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/us.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"United States | English","x":1202,"y":20,"w":153,"h":20,"fontFamily":"Inter","fontSize":14,"lineHeight":20,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"What we do","x":60,"y":72,"w":92,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(189, 66, 87)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"How we work","x":176,"y":72,"w":104,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/how-we-work","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Who we work with","x":304,"y":72,"w":142,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Insights","x":471,"y":72,"w":62,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Engineering","x":557,"y":72,"w":93,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/engineering","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":674,"y":72,"w":61,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/careers","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"About","x":760,"y":72,"w":47,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Contact","x":832,"y":72,"w":62,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/contact-us","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Search","x":1198,"y":72,"w":78,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Ask Tai","x":1296,"y":65,"w":84,"h":32,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/tai","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":96,"w":1440,"h":804,"bg":true,"fit":"cover","src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/what-we-do/Softwareeng_bannerimage.jpg","scroll":"fixed 96"},
+  {"section":1,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":0,"y":96,"w":1440,"h":846,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1920,1080],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/multimedia/video/what-we-do/play-on-loop-video/Softwareeng_SE%20forest%20keyboard%20blocks_compressed.mp4","scroll":"fixed 96"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Software engineering services Build with AI, ship with confidence","x":144,"y":328,"w":484,"h":340,"fontFamily":"Bitter","fontSize":48,"lineHeight":68,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(242, 97, 122)","lines":5,"scroll":"fixed 96"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"What we do","x":84,"y":943,"w":103,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"In the AI era, speed is the ultimate advantage but legacy systems often slow in…","x":144,"y":1060,"w":629,"h":108,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Our approach uncovers and eliminates hidden inefficiencies across your software…","x":144,"y":1195,"w":629,"h":135,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":2,"region":"main","kind":"text","tag":"td","role":null,"text":"10%","x":835,"y":1060,"w":192,"h":133,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(225, 106, 124)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"td","role":null,"text":"total engineering cost reduction achieved in year one for a leading business ma…","x":1027,"y":1060,"w":269,"h":133,"fontFamily":"Inter","fontSize":20,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"td","role":null,"text":"50%","x":835,"y":1193,"w":192,"h":157,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(204, 133, 10)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"td","role":null,"text":"reduction in cycle time, driven by delivery transformation, for a major commerc…","x":1027,"y":1193,"w":269,"h":157,"fontFamily":"Inter","fontSize":20,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"td","role":null,"text":"1,700+","x":835,"y":1350,"w":192,"h":133,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(71, 161, 173)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"td","role":null,"text":"days of engineering time repurposed for innovation annually for an e-commerce g…","x":1027,"y":1350,"w":269,"h":133,"fontFamily":"Inter","fontSize":20,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"How can we help you?","x":144,"y":1574,"w":1152,"h":50,"fontFamily":"Inter","fontSize":40,"lineHeight":50,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(21, 19, 20)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Engineering excellence","x":144,"y":1656,"w":380,"h":75,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(21, 19, 20)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Software engineering insights","x":144,"y":1731,"w":380,"h":73,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(21, 19, 20)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Developer experience","x":144,"y":1806,"w":380,"h":73,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(21, 19, 20)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Software engineering transformation","x":144,"y":1881,"w":380,"h":97,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(21, 19, 20)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Platform engineering","x":144,"y":1980,"w":380,"h":73,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(21, 19, 20)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Unlock the strategic value of your engineering team, moving past viewing it jus…","x":622,"y":1674,"w":674,"h":128,"fontFamily":"Inter","fontSize":18,"lineHeight":32,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"scroll":"sticky 134"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Improving engineering effectiveness to support innovation and drive efficiency …","x":959,"y":1818,"w":337,"h":360,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1280,880],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/vertical-tab/insights-/2026/cs_vertical_tab_engineering_excellence.jpg","scroll":"sticky 134"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Engineering effectiveness","x":648,"y":1844,"w":211,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"scroll":"sticky 134"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Improving engineering effectiveness to support innovation and drive efficiency","x":648,"y":1880,"w":291,"h":112,"fontFamily":"Inter","fontSize":24,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"scroll":"sticky 134"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"OTTO Consumer Interactions","x":648,"y":2076,"w":291,"h":28,"fontFamily":"Inter","fontSize":18,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"capitalize","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"scroll":"sticky 134"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Read this client story","x":648,"y":2130,"w":205,"h":20,"fontFamily":"Inter","fontSize":18,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/otto-consumer-interactions-improving-engineering-effectiveness","scroll":"sticky 134"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":144,"y":2238,"w":1152,"h":300,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1800,300],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/content-card/insights/MD-3060_Gartner%20MQ_Content_Carousel2_1800x300.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"A Visionary in Custom Software Development","x":176,"y":2570,"w":259,"h":96,"fontFamily":"Inter","fontSize":28,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":3},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Learn more","x":176,"y":2775,"w":153,"h":58,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/reports/2026-gartner--magic-quadrant--for-custom-software-development-se"},
+  {"section":2,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Many organizations are running AI pilots, but few successfully move them into p…","x":499,"y":2570,"w":765,"h":96,"fontFamily":"Inter","fontSize":28,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Thoughtworks has been recognized as a Visionary in the 2026 Gartner® Magic Quad…","x":499,"y":2684,"w":765,"h":81,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"/","x":1117,"y":2801,"w":25,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"1","x":1117,"y":2801,"w":8,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"2","x":1131,"y":2801,"w":11,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Latest insights","x":144,"y":3121,"w":328,"h":46,"fontFamily":"Inter","fontSize":34,"lineHeight":46,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Unlock expert insights on AI-first software engineering.","x":144,"y":3199,"w":328,"h":72,"fontFamily":"Inter","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":520,"y":2994,"w":403,"h":202,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[1333,917],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/content-card-animation-interactive-experience/insights/2026_cube_update/in_contentcard_animation_image_5.jpg","href":"https://www.brighttalk.com/webcast/20835/654554"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Webinar","x":546,"y":3222,"w":345,"h":22,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.brighttalk.com/webcast/20835/654554"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Beyond DORA: Metrics, AI and the future of platform engineering","x":546,"y":3256,"w":345,"h":102,"fontFamily":"Inter","fontSize":24,"lineHeight":34,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.brighttalk.com/webcast/20835/654554"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":947,"y":2994,"w":403,"h":202,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[1333,917],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/content-card-animation-interactive-experience/insights/2026_cube_update/in_contentcard_animation_beyond_dora.jpg","href":"https://www.thoughtworks.com/en-us/insights/articles/the-dora-report-2025--a-thoughtworks-perspective"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Article","x":973,"y":3222,"w":345,"h":22,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/articles/the-dora-report-2025--a-thoughtworks-perspective"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"The 2025 DORA Report: An engineering leadership perspective","x":973,"y":3256,"w":345,"h":102,"fontFamily":"Inter","fontSize":24,"lineHeight":34,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.thoughtworks.com/en-us/insights/articles/the-dora-report-2025--a-thoughtworks-perspective"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1374,"y":2994,"w":403,"h":202,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[1,1],"src":"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7","href":"https://www.thoughtworks.com/en-us/insights/articles/the-future-of-software-development-AI-speed-human-judgment"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Article","x":1400,"y":3222,"w":345,"h":22,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/articles/the-future-of-software-development-AI-speed-human-judgment"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"The future of software development: AI speed, human judgment","x":1400,"y":3256,"w":345,"h":102,"fontFamily":"Inter","fontSize":24,"lineHeight":34,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.thoughtworks.com/en-us/insights/articles/the-future-of-software-development-AI-speed-human-judgment"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Navigate using the next button to view all 5 cards.Next Button Enabled","x":144,"y":-15038,"w":529,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Explore our client stories","x":144,"y":3581,"w":1152,"h":48,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Filter by","x":164,"y":3689,"w":94,"h":36,"fontFamily":"Inter","fontSize":24,"lineHeight":36,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Clear","x":366,"y":3694,"w":46,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(189, 66, 87)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Agile engineering practices","x":160,"y":3750,"w":237,"h":31,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 60, 77)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"AI and ML","x":160,"y":3781,"w":102,"h":31,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 60, 77)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Engineering effectiveness","x":160,"y":3812,"w":227,"h":31,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 60, 77)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Generative AI","x":160,"y":3843,"w":130,"h":31,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 60, 77)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Platforms","x":294,"y":3843,"w":100,"h":31,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 60, 77)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Technology strategy","x":160,"y":3874,"w":185,"h":31,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 60, 77)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Industry","x":144,"y":3912,"w":288,"h":56,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 60, 77)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Automotive (8 results).","x":164,"y":3988,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Automotive","x":200,"y":3990,"w":85,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Energy (6 results).","x":164,"y":4036,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Energy","x":200,"y":4038,"w":52,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Financial Services (33 results).","x":164,"y":4084,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Financial Services","x":200,"y":4086,"w":134,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Life Sciences and Medtech (7 results).","x":164,"y":4132,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Life Sciences and Medtech","x":200,"y":4134,"w":203,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Media and Publishing (16 results).","x":164,"y":4180,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Media and Publishing","x":200,"y":4182,"w":159,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Not-for-profit (7 results).","x":164,"y":4228,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Not-for-profit","x":200,"y":4230,"w":101,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Public Sector (12 results).","x":164,"y":4276,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Public Sector","x":200,"y":4278,"w":99,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Retail and Ecommerce (31 results).","x":164,"y":4324,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Retail and Ecommerce","x":200,"y":4326,"w":167,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Travel and Transport (13 results).","x":164,"y":4372,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Travel and Transport","x":200,"y":4374,"w":154,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Topic (6 selected)","x":144,"y":4432,"w":288,"h":56,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 60, 77)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Agile engineering practices (25 results).","x":164,"y":4508,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Agile engineering practices","x":200,"y":4510,"w":203,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"AI and ML (36 results).","x":164,"y":4556,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"AI and ML","x":200,"y":4558,"w":75,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Engineering effectiveness (7 results).","x":164,"y":4604,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Engineering effectiveness","x":200,"y":4606,"w":193,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Generative AI (6 results).","x":164,"y":4652,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Generative AI","x":200,"y":4654,"w":101,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Platforms (81 results).","x":164,"y":4700,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Platforms","x":200,"y":4702,"w":71,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Technology strategy (28 results).","x":164,"y":4748,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Technology strategy","x":200,"y":4750,"w":153,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Agile project management (1 results).","x":164,"y":4796,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Agile project management","x":200,"y":4798,"w":196,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"APIs (1 results).","x":164,"y":4844,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"APIs","x":200,"y":4846,"w":33,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Blockchain (2 results).","x":164,"y":4892,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Blockchain","x":200,"y":4894,"w":81,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Cloud (9 results).","x":164,"y":4940,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Cloud","x":200,"y":4942,"w":44,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Continuous delivery (3 results).","x":164,"y":4988,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Continuous delivery","x":200,"y":4990,"w":149,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Customer experience (3 results).","x":164,"y":5036,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Customer experience","x":200,"y":5038,"w":160,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Data engineering (3 results).","x":164,"y":5084,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Data engineering","x":200,"y":5086,"w":128,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Data science and analytics (9 results).","x":164,"y":5132,"w":24,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Data science and analytics","x":200,"y":5134,"w":200,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Empowering a financial services giant to adopt AI-enabled software engineering …","x":464,"y":3678,"w":261,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2550,460],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/ab_banner_desktop_cs_banner_fin_services_ai_assisted_software_cubes.jpg.jpg","href":"https://www.thoughtworks.com/en-us/clients/financial-services-ai-assisted-software-delivery"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Generative AI","x":488,"y":3860,"w":213,"h":39,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/financial-services-ai-assisted-software-delivery"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Empowering a financial services giant to adopt AI-enabled software engineering","x":488,"y":3899,"w":213,"h":120,"fontFamily":"Inter","fontSize":20,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5,"href":"https://www.thoughtworks.com/en-us/clients/financial-services-ai-assisted-software-delivery"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Top 10 US Bank","x":488,"y":4063,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/financial-services-ai-assisted-software-delivery"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":488,"y":4063,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/financial-services-ai-assisted-software-delivery"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Bayer AG: Using AI to unleash the potential of preclinical data | Thoughtworks …","x":749,"y":3678,"w":261,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2550,460],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/clients/cs_banner_bayer_cube_desktop.jpg","href":"https://www.thoughtworks.com/en-us/clients/bayer-ag"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"AI and ML","x":773,"y":3860,"w":213,"h":39,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/bayer-ag"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Using AI to unleash the potential of preclinical data","x":773,"y":3899,"w":213,"h":72,"fontFamily":"Inter","fontSize":20,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.thoughtworks.com/en-us/clients/bayer-ag"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Bayer AG","x":773,"y":4063,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/bayer-ag"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":773,"y":4063,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/bayer-ag"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Splio: Unlocking a projected 429% ROI with agentic AI | Thoughtworks United Sta…","x":1035,"y":3678,"w":261,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2550,460],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/cs_splio%20_banner_desktop_2550%20x%20460.jpg","href":"https://www.thoughtworks.com/en-us/clients/Splio"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Generative AI","x":1059,"y":3860,"w":213,"h":39,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/Splio"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Unlocking a projected 429% ROI with agentic AI","x":1059,"y":3899,"w":213,"h":72,"fontFamily":"Inter","fontSize":20,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.thoughtworks.com/en-us/clients/Splio"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Splio","x":1059,"y":4063,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/Splio"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":1059,"y":4063,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/Splio"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Accelerating mainframe modernization with AWS and AI | Thoughtworks United Stat…","x":464,"y":4138,"w":261,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2550,460],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/clients/cs_banner_desktop_leading_manufacturing_company_accelerating_mainframe_modernization.jpg","href":"https://www.thoughtworks.com/en-us/clients/mainframe-modernization-ai/leading-manufacturing-company"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"AI and ML","x":488,"y":4320,"w":213,"h":39,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/mainframe-modernization-ai/leading-manufacturing-company"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Accelerating mainframe modernization with AWS and AI/works™","x":488,"y":4359,"w":213,"h":96,"fontFamily":"Inter","fontSize":20,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"href":"https://www.thoughtworks.com/en-us/clients/mainframe-modernization-ai/leading-manufacturing-company"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"A leading manufacturer","x":488,"y":4499,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/mainframe-modernization-ai/leading-manufacturing-company"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":488,"y":4499,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/mainframe-modernization-ai/leading-manufacturing-company"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Cloud platform development in cars: How Mercedes-Benz uses AWS | Thoughtworks U…","x":749,"y":4138,"w":261,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2550,460],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/cs_banner_mercedes_benz_desktop.jpg","href":"https://www.thoughtworks.com/en-us/clients/daimler-aws"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Platforms","x":773,"y":4320,"w":213,"h":39,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/daimler-aws"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Cloud platform to accelerate business capabilities","x":773,"y":4359,"w":213,"h":72,"fontFamily":"Inter","fontSize":20,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.thoughtworks.com/en-us/clients/daimler-aws"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Mercedes-Benz","x":773,"y":4499,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/daimler-aws"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":773,"y":4499,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/daimler-aws"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Beyond mainframes: Transforming legacy insurance systems with agentic AI | Thou…","x":1035,"y":4138,"w":261,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[5313,958],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/clients/Financial-services-firm_desktop_banner.jpg","href":"https://www.thoughtworks.com/en-us/clients/Financial-services-firm"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"AI and ML","x":1059,"y":4320,"w":213,"h":39,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/Financial-services-firm"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Transforming legacy insurance systems with AI/works™","x":1059,"y":4359,"w":213,"h":72,"fontFamily":"Inter","fontSize":20,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.thoughtworks.com/en-us/clients/Financial-services-firm"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Financial services firm","x":1059,"y":4499,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/Financial-services-firm"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":1059,"y":4499,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/Financial-services-firm"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Building a cybersecurity data platform to protect UK supply chains | Thoughtwor…","x":464,"y":4574,"w":261,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2550,460],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/clients/cs_banner_clientstory_leading-global-retailer_desktop.jpg","href":"https://www.thoughtworks.com/en-us/clients/leading-global-retailer"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"AI and ML","x":488,"y":4756,"w":213,"h":39,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/leading-global-retailer"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Building a cybersecurity data platform to protect UK supply chains","x":488,"y":4795,"w":213,"h":96,"fontFamily":"Inter","fontSize":20,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"href":"https://www.thoughtworks.com/en-us/clients/leading-global-retailer"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Leading global retailer","x":488,"y":4935,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/leading-global-retailer"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":488,"y":4935,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/leading-global-retailer"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Delivering a value-driven, tiered loyalty program in just 10 weeks | Thoughtwor…","x":749,"y":4574,"w":261,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2550,460],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/clients/cs_OTTO_loyalty_program_banner_desktop.jpg","href":"https://www.thoughtworks.com/en-us/clients/European-retail-leader"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Platforms","x":773,"y":4756,"w":213,"h":39,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/European-retail-leader"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Delivering a value-driven, tiered loyalty program in just 10 weeks","x":773,"y":4795,"w":213,"h":96,"fontFamily":"Inter","fontSize":20,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"href":"https://www.thoughtworks.com/en-us/clients/European-retail-leader"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Otto","x":773,"y":4935,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/European-retail-leader"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":773,"y":4935,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/European-retail-leader"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Building an audiobook haven for Vietnam's visually impaired readers | Thoughtwo…","x":1035,"y":4574,"w":261,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2550,460],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/clients/cs_banner_VAF_desktop.jpg","href":"https://www.thoughtworks.com/en-us/clients/vietnam-and-friends"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Platforms","x":1059,"y":4756,"w":213,"h":39,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/vietnam-and-friends"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Building an audiobook haven for visually impaired readers","x":1059,"y":4795,"w":213,"h":96,"fontFamily":"Inter","fontSize":20,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"href":"https://www.thoughtworks.com/en-us/clients/vietnam-and-friends"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Vietnam And Friends","x":1059,"y":4935,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/vietnam-and-friends"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":1059,"y":4935,"w":213,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/vietnam-and-friends"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Showing page 1","x":464,"y":-96495,"w":118,"h":19,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Previous","x":464,"y":5022,"w":90,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0.4,"textTransform":"none","textAlign":"center","color":"rgb(113, 119, 125)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"1","x":625,"y":5022,"w":60,"h":18,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(189, 66, 87)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"2","x":693,"y":5022,"w":60,"h":18,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"3","x":761,"y":5022,"w":60,"h":18,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"4","x":829,"y":5022,"w":60,"h":18,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"5","x":897,"y":5022,"w":60,"h":18,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Next","x":1027,"y":5021,"w":54,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0.4,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Featured content","x":144,"y":5244,"w":1152,"h":81,"fontFamily":"Inter","fontSize":34,"lineHeight":40.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":144,"y":5324,"w":1152,"h":300,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1800,300],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/content-carousel-with-cta-banner/insights/in_content_carousel_ctabanner_the_dora_report.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"The 2025 DORA Report","x":176,"y":5656,"w":259,"h":64,"fontFamily":"Inter","fontSize":28,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Read now","x":176,"y":5797,"w":139,"h":58,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/reports/the-2025-dora-report"},
+  {"section":2,"region":"main","kind":"text","tag":"h4","role":"h4","text":"State of AI-assisted software development","x":499,"y":5656,"w":765,"h":32,"fontFamily":"Inter","fontSize":28,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Key insights: AI is an amplifier, not a fix. AI amplifies existing strengths an…","x":499,"y":5706,"w":765,"h":81,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"/","x":1116,"y":5823,"w":26,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"1","x":1116,"y":5823,"w":8,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"4","x":1131,"y":5823,"w":11,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our partnerships","x":144,"y":5947,"w":1152,"h":48,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Google Cloud Partner Badge","x":144,"y":6027,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/what-we-do/sl_image_tile_google_cloud_partner_logo.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/cloud/google-cloud"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"AWS partner badge","x":340,"y":6027,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/what-we-do/sl_image_tile_aws_partner_logo.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/cloud/aws"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Microsoft Solution Partner badge","x":536,"y":6027,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/what-we-do/sl_image_tile_microsoft_solutions_partner_logo.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/cloud/microsoft"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"DX partner badge","x":732,"y":6027,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/inline-image/about-us/partnerships/sl_image_tile_dx_partner.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/technology/dx"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Spotify Partner Badge","x":928,"y":6027,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/what-we-do/sl_image_tile_spotify_partner.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/technology/backstage-by-spotify"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Thoughtworks crafts best-in-class software solutions leveraging deep partnershi…","x":144,"y":6218,"w":1152,"h":81,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Find out more","x":144,"y":6356,"w":158,"h":20,"fontFamily":"Inter","fontSize":20,"lineHeight":30,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/partnerships"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Awards and news","x":144,"y":6412,"w":1152,"h":41,"fontFamily":"Inter","fontSize":34,"lineHeight":40.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":146,"y":6495,"w":74,"h":74,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[200,200],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/icon-list-with-cta/about-us/ab_icon_list_awards_flamingo.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Named as a leader and a customer favorite in The Forrester Wave™: modern applic…","x":146,"y":6587,"w":316,"h":144,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":530,"y":6495,"w":74,"h":74,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[200,200],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/icon-list-with-cta/about-us/ab_icon_list_awards_turmeric.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Thoughtworks and DX join forces to advance software engineering excellence","x":530,"y":6587,"w":316,"h":115,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":914,"y":6495,"w":74,"h":74,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[200,200],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/icon-list-with-cta/about-us/ab_icon_list_awards_jade.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Thoughtworks Technology Radar highlights the rapid evolution of AI assistance","x":914,"y":6587,"w":316,"h":86,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":6828,"w":1440,"h":560,"bg":true,"fit":"cover","src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/parallax/what-we-do/CTA_Platform_banner_3.jpg"},
+  {"section":2,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":-360,"y":6688,"w":2160,"h":840,"bg":true,"fit":"cover","src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/parallax/what-we-do/CTA_Platform_banner_3.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Transform how you build and deliver software.","x":144,"y":7452,"w":806,"h":96,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Get in touch","x":1114,"y":7452,"w":182,"h":64,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/contact-us"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Company","x":374,"y":7661,"w":230,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"About us","x":374,"y":7718,"w":75,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"What we do","x":374,"y":7748,"w":100,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Partnerships","x":374,"y":7779,"w":106,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/partnerships"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Who we work with","x":374,"y":7810,"w":154,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"AI/works™","x":374,"y":7840,"w":83,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/ai/works"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Agent/works™","x":374,"y":7871,"w":117,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"AI Labs","x":374,"y":7901,"w":62,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://research.thoughtworks.com/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"News","x":374,"y":7932,"w":48,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/news"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Diversity, Equity and Inclusion","x":374,"y":7963,"w":171,"h":43,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.thoughtworks.com/en-us/about-us/diversity-and-inclusion"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":374,"y":8015,"w":66,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/careers"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":374,"y":8045,"w":92,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/contact-us"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Insights","x":605,"y":7661,"w":230,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Preference center","x":605,"y":7718,"w":151,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/preference-center"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Articles","x":605,"y":7748,"w":63,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/articles"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Blogs","x":605,"y":7779,"w":46,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/blog"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Books","x":605,"y":7810,"w":52,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/books"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Podcasts","x":605,"y":7840,"w":78,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/podcasts"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Site info","x":835,"y":7661,"w":230,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy policy and cookie settings","x":835,"y":7718,"w":213,"h":43,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.thoughtworks.com/en-us/about-us/privacy-policy"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility statement","x":835,"y":7770,"w":195,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/accessibility"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Modern slavery statement","x":835,"y":7801,"w":220,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Code of conduct","x":835,"y":7831,"w":141,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Integrity helpline","x":835,"y":7862,"w":167,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sustainable procurement policy","x":835,"y":7892,"w":210,"h":43,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2,"href":"/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Speak up policy","x":835,"y":7945,"w":133,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Anti-bribery and anti-corruption policy","x":835,"y":7975,"w":182,"h":43,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2,"href":"content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fraud advisory note","x":835,"y":8027,"w":168,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/about-us/fraud-advisory-notice"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Security and trust","x":835,"y":8058,"w":150,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/about-us/compliance"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Connect with us","x":0,"y":8105,"w":1440,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":617,"y":8148,"w":21,"h":21,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/thoughtworks/"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":654,"y":8148,"w":10,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/Thoughtworks"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":679,"y":8148,"w":22,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://x.com/thoughtworks/"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":717,"y":8148,"w":26,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"javascript:"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":759,"y":8148,"w":24,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/user/thoughtworks"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":799,"y":8148,"w":24,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/thoughtworks/"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"© 2026 Thoughtworks, Inc.","x":0,"y":8189,"w":1440,"h":18,"fontFamily":"Inter","fontSize":12,"lineHeight":18,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1}
+ ]
+}

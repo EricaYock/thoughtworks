@@ -1,0 +1,101 @@
+/* ---------- Inline image (prototype en-us-clients-retail-ecommerce.css) ---------- */
+.inline-media {
+  margin: 0;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.inline-media p {
+  margin: 0;
+}
+
+.inline-media picture {
+  display: contents;
+}
+
+.inline-media img {
+  width: 100%;
+  height: auto;
+}
+
+@media (width >= 576px) {
+  .inline-media {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .inline-media {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+/* ---------- industry siblings (cluster-industry): `pad-t` / `pad-b` section spacing ---------- */
+.inline-media.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.inline-media.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+/* ---------- variant `column` (archetype-article, source inlineimage between article body
+   blocks): the image on the 80 % / 960 px text column from 992 px (prototype .inline-figure) */
+.inline-media.column img {
+  display: block;
+}
+
+@media (width >= 992px) {
+  .inline-media.column .inline-media-frame {
+    width: 80%;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+}
+
+/* caption (cluster-article siblings, source inline image caption): italic 16 / 24 px light,
+   32 px above and below (padding: the band's height holds it), on the image's column */
+.inline-media .inline-media-caption {
+  margin: 0;
+  padding: 32px 0;
+  font-size: 16px;
+  font-style: italic;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+@media (width >= 992px) {
+  .inline-media.column .inline-media-caption {
+    width: 80%;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+}
+
+/* ---------- variant `art` (listing archetype insights): art-directed picture, the image a block box ---------- */
+.inline-media.art img {
+  display: block;
+}
+
+.inline-media.art .inline-media-crops {
+  display: none;
+}
+
+/* ---------- variant `bleed` (cluster-static-company, en-us-alumni; source inline image without
+   the responsive-grid wrapper): the image spans the viewport at every width ---------- */
+.inline-media.bleed {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.inline-media.bleed img {
+  display: block;
+}

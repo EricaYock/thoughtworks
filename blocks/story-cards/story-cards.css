@@ -1,0 +1,289 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Client story cards (prototype en-us-clients-retail-ecommerce.css) ---------- */
+
+/* register #1 industry-360-horizontal-overflow: the 342 px column min clipped, not scrolled */
+.story-cards {
+  overflow-x: clip;
+}
+
+.story-cards .story-cards-inner {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.story-cards .story-cards-heading {
+  margin-bottom: 40px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.story-cards .story-cards-grid {
+  display: grid;
+  gap: 0;
+  grid-template-columns: repeat(auto-fit, minmax(342px, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.story-cards .story-card {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 32px;
+}
+
+.story-cards .story-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin-bottom: -80px;
+  color: var(--c-ink);
+}
+
+.story-cards .story-card-media {
+  display: contents;
+}
+
+.story-cards .story-card-media picture {
+  display: block;
+}
+
+.story-cards .story-card-media img {
+  display: inline-block;
+  vertical-align: baseline;
+  width: 91%;
+  min-height: 202px;
+  max-height: 202px;
+  object-fit: cover;
+  object-position: left;
+  background: var(--c-mist);
+}
+
+.story-cards .story-card-text {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 94%;
+  min-height: 226px;
+
+  /* < 576 px, measured (source-spec + unit-geometry @360): 98 px under, CTA 6 px under the title */
+  margin: -80px 0 98px 8px;
+  padding: 34px;
+  transform: translate(12px);
+  background: var(--c-paper);
+  box-shadow: 0 5px 56px 0 rgb(34 29 31 / 12%);
+  font-weight: 630;
+}
+
+.story-cards .story-card-text p {
+  display: contents;
+}
+
+.story-cards .story-card-tag {
+  position: absolute;
+  margin: -52.8px 0 30px -44px;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.story-cards .story-card-tag em {
+  padding: 8px 24px;
+  background: #000;
+  color: #fff;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 630;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.story-cards .story-card-title {
+  display: block;
+  min-height: 128px;
+  margin-bottom: 6px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.story-cards .story-card-title strong {
+  display: block;
+  min-height: inherit;
+  font-weight: inherit;
+}
+
+.story-cards .story-card-cta {
+  display: block;
+  font-size: 16px;
+  font-weight: 630;
+  line-height: 1.5;
+}
+
+/* the source's .cta-arrow-icon is content-box — 9 px + 2 px borders = 13 px box */
+.story-cards .cta-arrow {
+  display: inline-block;
+  box-sizing: content-box;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px 0.5rem;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+@media (width >= 992px) {
+  .story-cards .story-card-cta {
+    font-size: 18px;
+  }
+
+  .story-cards .story-cards-heading {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 576px) {
+  .story-cards .story-cards-inner {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .story-cards .story-card {
+    margin-bottom: 64px;
+  }
+
+  .story-cards .story-card-title {
+    margin-bottom: 16px;
+  }
+
+  .story-cards .story-card-text {
+    margin-bottom: 96px;
+  }
+}
+
+@media (width >= 768px) {
+  .story-cards .story-cards-grid {
+    grid-template-columns: repeat(auto-fit, minmax(352px, 1fr));
+  }
+
+  .story-cards .story-card-media img {
+    width: 87%;
+  }
+
+  .story-cards .story-card-text {
+    width: 86%;
+    min-height: 236px;
+    padding: 40px 24px 24px;
+    transform: translate(28px);
+  }
+
+  .story-cards .story-card-tag {
+    margin-left: -36px;
+    margin-top: -56px;
+  }
+}
+
+@media (width >= 1024px) {
+  .story-cards .story-cards-grid {
+    grid-template-columns: repeat(auto-fit, minmax(384px, 1fr));
+  }
+
+  .story-cards .story-card-media img {
+    width: 84%;
+    min-height: 230px;
+    max-height: 230px;
+  }
+
+  .story-cards .story-card-text {
+    width: 84%;
+    transform: translate(36px);
+  }
+
+  .story-cards .story-card-tag {
+    width: 78%;
+    margin-left: -88px;
+    transform: translate(40px);
+  }
+}
+
+@media (width >= 1200px) {
+  .story-cards .story-cards-inner {
+    width: 80%;
+    max-width: 1624px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .story-cards .story-cards-heading {
+    font-size: 40px;
+  }
+
+  .story-cards .story-card-title {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1440px) {
+  .story-cards .story-card-media img {
+    width: 82%;
+    min-height: 206px;
+    max-height: 206px;
+  }
+
+  .story-cards .story-card-text {
+    width: 80%;
+    min-height: 298px;
+    padding: 40px 32px;
+    transform: translate(40px);
+  }
+
+  .story-cards .story-card-tag {
+    margin-left: -96px;
+    margin-top: -56px;
+  }
+}
+
+@media (hover: hover) {
+  .story-cards .story-card-text {
+    transition: transform 0.6s ease-in-out 0.2s, background-color 0.6s ease-in-out 0.2s,
+      color 0.3s linear 0.2s;
+  }
+}
+
+/* the text panel slides toward the image and deepens its shadow on hover (>= 768) */
+@media (width >= 768px) {
+  .story-cards .story-card-text:hover {
+    box-shadow: 0 10px 64px 0 rgb(0 0 0 / 24%);
+    color: #000;
+    transform: translate(18px);
+    transition: transform 0.6s ease-in-out 0s, box-shadow 0.4s ease-in-out 0s, color 0.3s linear 0s;
+  }
+}
+
+/* ---------- industry siblings (cluster-industry): `pad-t` / `pad-b` section spacing ---------- */
+.story-cards.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.story-cards.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+/* ---------- case-study (archetype-case-study): `gap-t` — the source's empty sharing band
+   above the related stories (cmp-sharing, 2 rem, shown below 992 px only) ---------- */
+.story-cards.gap-t {
+  padding-top: 32px;
+}
+
+@media (width >= 992px) {
+  .story-cards.gap-t {
+    padding-top: 0;
+  }
+}

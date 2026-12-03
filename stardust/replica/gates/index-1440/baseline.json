@@ -1,0 +1,83 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-30T20:57:20.350Z",
+  "url": "https://www.thoughtworks.com/",
+  "width": 1440,
+  "vh": 900,
+  "height": 6874,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 43,
+    "intervals": 16,
+    "chains": 27,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      19999,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6874,
+    "pct": 0.76,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6874,
+    6874
+  ],
+  "noiseFloor": 0.16,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 852,
+      "h": 96,
+      "pct": 14.5
+    },
+    {
+      "y": 5232,
+      "h": 76,
+      "pct": 17.4
+    }
+  ],
+  "variableShare": 2.5,
+  "maskArg": "852:96,5232:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-30T20:58:10.014Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

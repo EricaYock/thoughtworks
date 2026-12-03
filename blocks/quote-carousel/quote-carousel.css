@@ -1,0 +1,380 @@
+/* stylelint-disable no-descending-specificity -- rules ported in the gated prototype cascade order */
+
+/* ---------- Quote carousel (prototype css/en-us-about-us.css "Quote carousel") ---------- */
+.quote-carousel {
+  padding: 16px 24px;
+}
+
+.quote-carousel :is(.quote-carousel-heading, .quote-slide-quote, .quote-slide-name,
+  .quote-slide-position, .quote-carousel-cta, .quote-carousel-mobile-cta) :is(h2, h3, p) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.quote-carousel .quote-carousel-heading {
+  color: #151314;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 35px;
+}
+
+.quote-carousel .quote-carousel-viewport {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* observed: transform 0.5s on click next */
+.quote-carousel .quote-carousel-track {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transition: transform 0.5s;
+  will-change: transform;
+}
+
+.quote-carousel .quote-slide {
+  display: flex;
+  flex: 0 0 100%;
+  flex-direction: column;
+  width: 100%;
+}
+
+.quote-carousel .quote-slide-image {
+  margin: 24px 0;
+}
+
+.quote-carousel .quote-slide-image :is(p, picture) {
+  display: contents;
+}
+
+/* inline: the source image box keeps its 4 px descender gap */
+.quote-carousel .quote-slide-image img {
+  display: inline;
+  vertical-align: baseline;
+  width: 148px;
+  height: 148px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.quote-carousel .quote-slide-content {
+  position: relative;
+  z-index: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px 0;
+  text-align: left;
+}
+
+.quote-carousel .quote-slide-content::before {
+  content: "“";
+  position: absolute;
+  top: -20px;
+  left: 0;
+  z-index: -1;
+  color: var(--c-mist);
+  font-family: var(--font-serif);
+  font-size: 150px;
+  letter-spacing: -1.54px;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+.quote-carousel .quote-slide-quote {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 360;
+  line-height: 30px;
+}
+
+.quote-carousel .quote-slide-quote p::before {
+  content: "“";
+}
+
+.quote-carousel .quote-slide-quote p::after {
+  content: "”";
+}
+
+.quote-carousel .quote-slide-leader {
+  margin-top: 24px;
+}
+
+.quote-carousel .quote-slide-name {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 27px;
+}
+
+.quote-carousel .quote-slide-position {
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.quote-carousel .quote-carousel-nav {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.quote-carousel .quote-carousel-cta {
+  display: none;
+}
+
+.quote-carousel .quote-carousel-controls {
+  justify-content: flex-end;
+  margin-left: auto;
+}
+
+.quote-carousel .carousel-controls-nav {
+  gap: 6px;
+}
+
+.quote-carousel .quote-carousel-mobile-cta {
+  display: flex;
+  flex-direction: column;
+  margin-top: 32px;
+  border: 2px solid var(--c-flamingo);
+}
+
+.quote-carousel .quote-carousel-mobile-cta a {
+  display: block;
+  padding: 12px 24px;
+  background: var(--c-paper);
+  color: #000;
+  text-align: center;
+}
+
+.quote-carousel :is(.quote-carousel-cta, .quote-carousel-mobile-cta) a {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  text-decoration: none;
+}
+
+/* quote CTA :hover underline measured dead on live — not authored */
+.quote-carousel .quote-carousel-icon {
+  color: var(--c-flamingo);
+  font-family: var(--font-icons);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+  vertical-align: middle;
+  font-feature-settings: 'liga';
+}
+
+@media (width >= 768px) {
+  .quote-carousel {
+    padding: 16px 32px;
+  }
+
+  .quote-carousel .quote-slide-image img {
+    width: 249px;
+    height: 249px;
+  }
+
+  .quote-carousel .quote-slide-quote {
+    font-size: 22px;
+    line-height: 26px;
+  }
+
+  .quote-carousel .quote-slide-position {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .quote-carousel .quote-carousel-mobile-cta {
+    margin-top: 24px;
+  }
+}
+
+@media (width >= 992px) {
+  .quote-carousel .quote-carousel-heading {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .quote-carousel {
+    padding: 20px 0 20px 32px;
+  }
+
+  .quote-carousel .quote-carousel-heading {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .quote-carousel .quote-carousel-track {
+    gap: 44px;
+  }
+
+  .quote-carousel .quote-slide {
+    flex: 0 0 88.8%;
+    flex-direction: row;
+    width: 88.8%;
+    margin: 32px 0 40px;
+  }
+
+  .quote-carousel .quote-slide-image {
+    margin: 0;
+  }
+
+  .quote-carousel .quote-slide-image img {
+    width: 304px;
+    height: 304px;
+  }
+
+  .quote-carousel .quote-slide-content {
+    gap: 32px;
+    padding: 0 0 0 44px;
+  }
+
+  .quote-carousel .quote-slide-content::before {
+    top: -25px;
+    left: 10px;
+    font-size: 200px;
+  }
+
+  .quote-carousel .quote-slide-quote {
+    font-size: 24px;
+    line-height: 28px;
+  }
+
+  .quote-carousel .quote-slide-leader {
+    margin-top: 0;
+  }
+
+  .quote-carousel .quote-slide-name {
+    margin-bottom: 12px;
+    font-size: 22px;
+    line-height: 26px;
+  }
+
+  .quote-carousel .quote-slide-position {
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .quote-carousel .quote-carousel-nav {
+    align-items: center;
+    justify-content: space-between;
+    width: calc(100% - 2rem);
+    transform: translateY(-12px);
+  }
+
+  .quote-carousel .quote-carousel-cta {
+    display: flex;
+    align-items: center;
+  }
+
+  .quote-carousel .quote-carousel-cta a {
+    color: #000;
+  }
+
+  .quote-carousel .quote-carousel-cta .quote-carousel-icon {
+    vertical-align: bottom;
+  }
+
+  .quote-carousel .quote-carousel-mobile-cta {
+    display: none;
+  }
+}
+
+@media (width >= 1200px) {
+  .quote-carousel {
+    padding: 20px 0 20px max((100% - 1624px) / 2, 10%);
+  }
+
+  .quote-carousel .quote-carousel-heading {
+    font-size: 28px;
+  }
+
+  .quote-carousel .quote-carousel-nav {
+    width: min(88.8%, 1624px);
+  }
+}
+
+@media (width >= 1440px) {
+  .quote-carousel {
+    padding: 32px 0 32px max((100% - 1624px) / 2, 10%);
+  }
+
+  .quote-carousel .quote-carousel-heading {
+    font-size: 34px;
+  }
+
+  .quote-carousel .quote-carousel-track {
+    gap: 64px;
+  }
+
+  .quote-carousel .quote-slide {
+    margin: 40px 0 48px;
+  }
+
+  .quote-carousel .quote-slide-image img {
+    width: 368px;
+    height: 368px;
+  }
+
+  .quote-carousel .quote-slide-content {
+    gap: 48px;
+    padding: 0 0 0 64px;
+  }
+
+  .quote-carousel .quote-slide-content::before {
+    top: -40px;
+    left: 15px;
+    font-size: 300px;
+  }
+
+  .quote-carousel .quote-slide-quote {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .quote-carousel .quote-slide-name {
+    font-size: 24px;
+    line-height: 27px;
+  }
+}
+
+@media (width >= 1800px) {
+  .quote-carousel .quote-carousel-track {
+    gap: 98px;
+  }
+
+  .quote-carousel .quote-slide-image img {
+    width: 464px;
+    height: 464px;
+  }
+
+  .quote-carousel .quote-slide-content {
+    padding-left: 76px;
+  }
+
+  .quote-carousel .quote-slide-content::before {
+    left: 25px;
+  }
+
+  .quote-carousel .quote-slide-quote {
+    line-height: 40px;
+  }
+
+  .quote-carousel .quote-slide-name {
+    line-height: 28px;
+  }
+}
+
+.quote-carousel.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.quote-carousel.pad-b {
+  padding-bottom: var(--section-pad);
+}

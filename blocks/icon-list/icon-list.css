@@ -1,0 +1,282 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Icon list with CTA (awards; carousel below 1024) ---------- */
+.icon-list {
+  display: flow-root;
+  margin: 16px 0;
+}
+
+.icon-list .icon-list-heading {
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.icon-list .icon-list-viewport {
+  /* 4px of the 24px gap moved inside the clipper: the CTA chevron's glyph box (28px) overhangs
+     the card's last line by up to 3px and was clipped (cluster-program, 360) */
+  margin-bottom: 20px;
+  padding-bottom: 4px;
+  overflow: hidden;
+}
+
+.icon-list .icon-list-cards {
+  display: flex;
+  gap: 16px;
+  transition: transform .5s ease-in-out;
+  will-change: transform;
+}
+
+.icon-list .icon-list-card {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.icon-list .icon-list-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding-right: 24px;
+}
+
+.icon-list .icon-list-link {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.icon-list .icon-list-image {
+  width: 58px;
+  height: 58px;
+  margin-bottom: 18px;
+  object-fit: contain;
+  transition: width .3s ease-in-out, height .3s ease-in-out;
+}
+
+.icon-list .icon-list-title {
+  width: 100%;
+  margin-bottom: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: margin-bottom .3s ease-in-out;
+}
+
+.icon-list .icon-list-cta {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  pointer-events: none;
+}
+
+.icon-list .icon-list-cta-name {
+  font-size: 18px;
+  font-weight: 630;
+  line-height: 1.5;
+}
+
+.icon-list .icon-list-cta .material-symbols-outlined {
+  display: inline;
+  margin-left: 1px;
+  vertical-align: bottom;
+  font-family: var(--font-icons);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--c-flamingo);
+}
+
+.icon-list .carousel-controls {
+  justify-content: flex-end;
+}
+
+.icon-list .carousel-controls-nav {
+  gap: 6px;
+}
+
+.icon-list .carousel-controls-btn {
+  width: 45px;
+  height: 45px;
+}
+
+@media (width >= 768px) {
+  .icon-list .icon-list-card {
+  flex: 0 0 calc(50% - 16px);
+  max-width: calc(50% - 16px);
+}
+
+}
+
+@media (width >= 1024px) {
+  .icon-list {
+  margin: 20px 0;
+}
+
+.icon-list .icon-list-heading {
+  margin-bottom: 32px;
+  font-size: 28px;
+}
+
+.icon-list .icon-list-card {
+  flex: 0 0 calc(33.3333% - 16px);
+  max-width: calc(33.3333% - 16px);
+  padding: 2px;
+}
+
+.icon-list .icon-list-controls {
+  display: none;
+}
+
+.icon-list.paged .icon-list-controls {
+  display: flex;
+}
+
+}
+
+@media (width >= 1200px) {
+  .icon-list .icon-list-wrap {
+  padding-right: 48px;
+}
+
+.icon-list .icon-list-image {
+  width: 74px;
+  height: 74px;
+}
+
+.icon-list .icon-list-title {
+  font-size: 24px;
+}
+
+.icon-list .icon-list-cta {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.icon-list .icon-list-wrap:hover .icon-list-image {
+  width: 58px;
+  height: 58px;
+}
+
+.icon-list .icon-list-wrap:hover .icon-list-title {
+  margin-bottom: 8px;
+}
+
+.icon-list .icon-list-wrap:hover .icon-list-cta {
+  opacity: 1;
+  visibility: visible;
+  animation: fade-in .3s ease-in-out;
+}
+
+}
+
+@media (width >= 1440px) {
+  .icon-list {
+  margin: 32px 0;
+}
+
+.icon-list .icon-list-heading {
+  margin-bottom: 40px;
+  font-size: 34px;
+}
+
+}
+
+@keyframes fade-in {
+  0% {
+  opacity: 0;
+}
+
+100% {
+  opacity: 1;
+}
+
+}
+
+
+
+.icon-list .rgrid {
+  padding: 0 24px;
+}
+
+.icon-list :is(ul, ol) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.icon-list :is(.icon-list-heading, .icon-list-title, .icon-list-cta, .image-tiles-item) :is(h2, h3, p) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.icon-list img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.icon-list picture {
+  display: contents;
+}
+
+@media (width >= 576px) {
+  .icon-list .rgrid {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .icon-list .rgrid {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+/* section padding variants (source cmp__padding-top/-bottom = 60px; program siblings) */
+.icon-list.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.icon-list.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+/* ---------- variant `carousel` (static archetype en-us-about-us; prototype
+   css/en-us-about-us.css "Icon list, six-card carousel"): controls at every width ---------- */
+.icon-list.carousel {
+  margin: 0;
+  padding-top: calc(var(--section-pad) + 16px);
+  padding-bottom: 16px;
+}
+
+/* the 24 px chevron overhangs its line box by 2 px */
+.icon-list.carousel .icon-list-viewport {
+  margin-bottom: 22px;
+  padding-bottom: 2px;
+}
+
+@media (width >= 1024px) {
+  .icon-list.carousel .icon-list-controls {
+    display: flex;
+  }
+
+  .icon-list.carousel {
+    padding-top: calc(var(--section-pad) + 20px);
+    padding-bottom: 20px;
+  }
+}
+
+@media (width >= 1440px) {
+  .icon-list.carousel {
+    padding-top: calc(var(--section-pad) + 32px);
+    padding-bottom: 32px;
+  }
+}

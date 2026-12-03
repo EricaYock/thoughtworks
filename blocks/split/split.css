@@ -1,0 +1,321 @@
+/* split — prototype index.css "Split (image + text 50/50)" + motion.css lazy fade */
+.split {
+  display: flex;
+  flex-direction: column;
+}
+
+.split.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.split.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.split .split-media {
+  height: 200px;
+}
+
+.split .split-pic,
+.split .split-media picture {
+  display: contents;
+}
+
+.split .split-pic-lg {
+  display: none;
+}
+
+.split .split-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.6s;
+}
+
+.split .split-pic.is-loading img {
+  opacity: 0;
+}
+
+.split .split-text {
+  padding: 0 16px 64px;
+}
+
+.split .split-title {
+  margin-top: 28px;
+}
+
+.split .split-title :is(h1, h2, h3) {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.split.hero .split-title :is(h1, h2, h3) {
+  font-size: 24px;
+}
+
+.split .split-body {
+  margin-top: 24px;
+}
+
+/* body copy: the prototype's .rich scale */
+.split .split-body h2 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.split .split-body h3 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.split .split-body p {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.split .split-body :is(h3, h4, h5, h6) em {
+  font-style: normal;
+  color: var(--c-flamingo-light);
+}
+
+.split .split-body h2 em {
+  font-style: normal;
+}
+
+.split .split-cta {
+  margin-top: 24px;
+}
+
+.split.hero .split-cta a.button.primary {
+  padding: 12px 24px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.split.mist .split-media,
+.split.mist .split-text {
+  background-color: var(--c-mist);
+}
+
+@media (width >= 768px) {
+  .split .split-media {
+    height: 300px;
+  }
+}
+
+@media (width >= 992px) {
+  .split {
+    flex-direction: row;
+  }
+
+  .split.image-right {
+    flex-direction: row-reverse;
+  }
+
+  .split .split-media,
+  .split .split-text {
+    background-color: var(--c-mist);
+  }
+
+  .split .split-media {
+    flex: 0 0 50vw;
+    height: auto;
+  }
+
+  .split .split-pic-lg {
+    display: contents;
+  }
+
+  .split .split-pic-sm {
+    display: none;
+  }
+
+  .split .split-media img {
+    display: inline;
+    height: 100%;
+    vertical-align: baseline;
+  }
+
+  .split .split-text {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 60px 40px 40px;
+  }
+
+  .split.image-right .split-text {
+    padding: 40px 40px 40px 60px;
+  }
+
+  .split .split-title {
+    margin-top: 0;
+  }
+
+  .split .split-title :is(h1, h2, h3) {
+    font-size: 34px;
+  }
+
+  .split.hero .split-title :is(h1, h2, h3) {
+    font-size: 48px;
+  }
+
+  .split .split-body h2 {
+    font-size: 34px;
+  }
+
+  .split .split-body h3 {
+    font-size: 28px;
+  }
+
+  .split .split-body p {
+    font-size: 18px;
+  }
+
+  .split .split-cta {
+    margin-top: 48px;
+  }
+
+  .split.hero .split-cta a.button.primary {
+    padding: 20px 32px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+}
+
+/* arrow links: element arrow (span.cta-arrow) after the source's space, replaces the ::after */
+.split a.button.secondary::after,
+.split a.button.accent::after {
+  content: none;
+}
+
+.split .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px calc(0.5rem + 4.5px);
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+.split a.button.accent .cta-arrow {
+  width: 12px;
+  height: 12px;
+}
+
+/* variant `sans` — program template 50/50 (source image-and-text on service pages):
+   Inter title, 24 px text gutter, taller mobile image */
+.split.sans .split-media {
+  height: 348px;
+}
+
+.split.sans .split-text {
+  padding: 0 24px 64px;
+}
+
+.split.sans .split-title :is(h1, h2, h3) {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (width >= 992px) {
+  .split.sans .split-media {
+    height: auto;
+  }
+
+  .split.sans .split-text {
+    padding: 32px 65px 32px 32px;
+  }
+
+  .split.sans .split-title :is(h1, h2, h3) {
+    font-size: 40px;
+  }
+}
+
+/* variant navy — listing sibling perspectives (source image-and-text 50-50 with the author
+   background #163c4d): white copy on navy, Inter heads (with `sans`), the source's blank
+   lines, a text box of 42vw pushed to the image from 992 px, large primary button */
+.split.navy .split-media,
+.split.navy .split-text {
+  background-color: var(--c-navy);
+  color: var(--c-paper);
+}
+
+.split.navy .split-text {
+  padding: 0 24px 64px;
+}
+
+.split.navy .split-body :is(h2, h3, p) {
+  margin: 0;
+  color: inherit;
+}
+
+.split.navy .split-body h2 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+}
+
+.split.navy .split-body a:any-link {
+  color: inherit;
+  font-weight: var(--fw-light);
+  text-decoration: none;
+}
+
+.split.navy .split-body a:hover {
+  text-decoration: underline;
+}
+
+@media (width >= 992px) {
+  .split.navy .split-media,
+  .split.navy .split-text {
+    background-color: var(--c-navy);
+  }
+
+  .split.navy .split-media {
+    position: relative;
+    flex-basis: 50%;
+  }
+
+  /* the band's height is the copy's: the image fills it */
+  .split.navy .split-media img {
+    position: absolute;
+    inset: 0;
+  }
+
+  .split.navy .split-text {
+    flex: 0 0 50%;
+    justify-content: flex-start;
+    padding: 40px calc(8vw + 32px) 40px 4.5vw;
+  }
+
+  .split.navy.image-right .split-text {
+    padding: 32px 4.5vw 32px calc(8vw + 32px);
+  }
+
+  .split.navy .split-body h2 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .split.navy .split-body h3 {
+    font-size: 32px;
+    line-height: 38.4px;
+  }
+
+  .split.navy .split-cta a.button.primary {
+    padding: 20px 32px;
+    font-size: 20px;
+    line-height: 27px;
+  }
+}

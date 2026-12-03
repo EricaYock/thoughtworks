@@ -1,0 +1,256 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-us-clients-engineering-research/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-us-clients-engineering-research/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4065,
+    "mode": "overlap"
+  },
+  "heightDelta": 55,
+  "differingPixels": 483661,
+  "pct": 8.26,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/en-us-clients-engineering-research/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.58,
+  "textBoxes": 112,
+  "textPixels": 935556,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 8.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 14.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 9.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4065,
+      "pct": 0.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.6,
+    "differingPixels": 215499,
+    "compared": {
+      "width": 1440,
+      "height": 4156,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 84,
+        "shift": 36,
+        "cumulative": 36
+      },
+      {
+        "y": 2116,
+        "shift": -9,
+        "cumulative": 27
+      },
+      {
+        "y": 4038,
+        "shift": -82,
+        "cumulative": -55
+      }
+    ],
+    "maxOffset": 55,
+    "totalShift": 127,
+    "insertedRows": 36,
+    "deletedRows": 91,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.3,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.3,
+        "unaligned": 14.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.1,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.8,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.4,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4120,
+        "pct": 68.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/en-us-clients-engineering-research/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 41,
+    "totalShift": 127,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 127px total — +36px at y=84, −9px at y=2116, −82px at y=4038 (bound 41px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/engineering-research",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/engineering-research",
+      "source": "https://www.thoughtworks.com/en-us/clients/engineering-research",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "ba3f45986d16bab2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "830b236ab92df6f5",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "8966f4970570ce46",
+      "shared code": "454f3c4645a2bec0",
+      "block rl-cards": "9f6c1f7c161b6cad",
+      "block rl-columns": "4c1848568240fb0c",
+      "block rl-hero": "a63ba60e68960421",
+      "block rl-pubs": "a9cb625fe4123506"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 4,
+          "extraLinks": 6,
+          "missingButtons": 6,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 22,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 91,
+          "controls": 34,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "a.rl-cards-link",
+            "path": "div.rl-cards-track > div.rl-cards-card.linked > h3#calibration-text-for-4-bit-weight-only-quantization-of-nemotron-35-super-vl-checkpoint-bf16-09212026 > a.rl-cards-link",
+            "text": "calibration text for 4-bit weight-only quantization of nemot",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 82,
+          "controls": 28,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T09:35:10.938Z"
+  }
+}

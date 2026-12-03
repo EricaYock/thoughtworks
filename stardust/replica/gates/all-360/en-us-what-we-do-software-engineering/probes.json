@@ -1,0 +1,139 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T14:48:34.525Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 5,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 6,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 9,
+   "offPage": 49,
+   "textNodes": 159,
+   "controls": 80,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.banner-carousel-track",
+    "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+    "text": "discover how enterprise teams rate our technical capabilitie",
+    "cutMin": 221,
+    "cutMax": 226
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.banner-carousel-track",
+    "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#of-surveyed-clients-recommend-thoughtworks-for-custom-software-development-services-on-gartner-peer-insights",
+    "text": "98% of surveyed clients recommend thoughtworks for custom so",
+    "cutMin": 218,
+    "cutMax": 218
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+    "text": "webinar insights to impact with google and thoughtworks",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+    "text": "webinar beyond dora: metrics, ai and the future of platform ",
+    "cutMin": 278,
+    "cutMax": 278
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.banner-carousel-track",
+    "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#state-of-ai-assisted-software-development-1",
+    "text": "state of ai-assisted software development",
+    "cutMin": 173,
+    "cutMax": 173
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+    "text": "learn more",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+    "text": "thoughtworks and dx join forces to advance software engineer",
+    "cutMin": 230,
+    "cutMax": 230
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "div.icon-list-wrap > div.icon-list-cta > p > span.icon-list-cta-name",
+    "text": "learn more",
+    "cutMin": 90,
+    "cutMax": 90
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 2,
+   "controlHidden": 1,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 11,
+   "offPage": 51,
+   "textNodes": 165,
+   "controls": 87,
+   "total": 3
+  },
+  "source": "content-presence"
+ }
+}

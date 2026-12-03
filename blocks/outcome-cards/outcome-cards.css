@@ -1,0 +1,177 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Outcome cards (prototype en-us-clients-retail-ecommerce.css) ---------- */
+.outcome-cards {
+  display: flow-root;
+}
+
+.outcome-cards.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.outcome-cards .outcome-cards-inner {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.outcome-cards .outcome-cards-heading,
+.outcome-cards .outcome-card-body h2 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.outcome-cards .outcome-cards-heading {
+  margin-top: 32px;
+  padding-bottom: 48px;
+}
+
+.outcome-cards .outcome-cards-grid {
+  display: flex;
+  flex-flow: column wrap;
+  margin-left: -25px;
+}
+
+.outcome-cards .outcome-card {
+  position: relative;
+  width: calc(100% - 1.5rem);
+  margin: 0 0 32px 24px;
+  background: var(--c-paper);
+  box-shadow: 0 5px 24px 0 rgb(34 29 31 / 12%);
+}
+
+.outcome-cards .outcome-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 12px;
+  background: var(--c-card-bar);
+}
+
+.outcome-cards .outcome-card:nth-child(2n)::after {
+  background: #6b9e78;
+}
+
+.outcome-cards .outcome-card-body {
+  height: 100%;
+  padding: 16px 16px 96px;
+  background: var(--c-mist);
+}
+
+.outcome-cards .outcome-card-body p {
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 1.5;
+}
+
+@media (width >= 576px) {
+  .outcome-cards .outcome-cards-inner {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .outcome-cards .outcome-cards-heading,
+  .outcome-cards .outcome-card-body h2 {
+    font-size: 32px;
+  }
+
+  .outcome-cards .outcome-cards-grid {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .outcome-cards .outcome-card {
+    width: calc(50% - 1.5625rem);
+  }
+
+  .outcome-cards .outcome-card-body {
+    padding: 40px 40px 96px;
+  }
+
+  .outcome-cards .outcome-card-body p {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1200px) {
+  .outcome-cards .outcome-cards-inner {
+    width: 80%;
+    max-width: 1624px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .outcome-cards .outcome-cards-heading,
+  .outcome-cards .outcome-card-body h2 {
+    font-size: 40px;
+  }
+}
+
+/* ---------- variant `rule-t`: the source separator above the module (prototype .rule) ---------- */
+.outcome-cards.rule-t::before {
+  content: "";
+  display: block;
+  box-sizing: content-box;
+  height: 1px;
+  padding: 16px 24px;
+  background: var(--c-rule);
+  background-clip: content-box;
+}
+
+@media (width >= 576px) {
+  .outcome-cards.rule-t::before {
+    padding: 16px 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .outcome-cards.rule-t::before {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .outcome-cards.rule-t::before {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (width >= 1440px) {
+  .outcome-cards.rule-t::before {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+}
+
+/* ---------- variant `cols-3` (source size-3 outcome cards): three cards per row ---------- */
+@media (width >= 992px) {
+  .outcome-cards.cols-3 .outcome-card {
+    width: calc(33.33% - 1.5625rem);
+  }
+}
+
+/* card titles authored as h3 (industry siblings): the card title scale up to 32 px */
+.outcome-cards .outcome-card-body h3 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (width >= 992px) {
+  .outcome-cards .outcome-card-body h3 {
+    font-size: 32px;
+  }
+}

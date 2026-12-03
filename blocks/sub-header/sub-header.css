@@ -1,0 +1,66 @@
+/* sub-header — source cmp-subheader: black band, white 24 px / 600 title, flamingo button
+   (18 px, 18 / 32 px padding) on the 80 % grid; stacked 18 px title + small button < 992 */
+.sub-header {
+  background: var(--c-ink);
+  color: var(--c-paper);
+}
+
+.sub-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 80%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 24px 0;
+  box-sizing: border-box;
+}
+
+/* with a button the band is the button (63 px) + 16 px above and below */
+.sub-header-inner:has(.sub-header-cta) {
+  padding: 16px 0;
+}
+
+.sub-header-title p {
+  margin: 0;
+  color: var(--c-paper);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.sub-header-cta p {
+  margin: 0;
+}
+
+.sub-header-cta a.button.primary {
+  padding: 18px 32px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+@media (width < 992px) {
+  .sub-header-inner {
+    display: block;
+    width: 100%;
+    padding: 24px;
+  }
+
+  .sub-header-inner:has(.sub-header-cta) {
+    padding: 24px 24px 16px;
+  }
+
+  .sub-header-title p {
+    font-size: 18px;
+  }
+
+  .sub-header-cta {
+    margin-top: 8px;
+  }
+
+  .sub-header-cta a.button.primary {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+}

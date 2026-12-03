@@ -1,0 +1,256 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T09:39:11.439Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/insights",
+  "at": "2026-12-01T09:38:52.405Z",
+  "docH": 4120
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/insights",
+  "at": "2026-12-01T09:39:11.370Z",
+  "docH": 4121
+ },
+ "results": [
+  {
+   "sel": ".cmp-tagList__tab-panel.active .cmp-tagList__tags-list__item=.topic-index__panel.is-active .topic-index__item, .topic-index-panel.is-active li",
+   "family": null,
+   "required": true,
+   "originMatches": 13,
+   "edsMatches": 13,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#tab-panel-0 > ul.cmp-tagList__tags-list > li.cmp-tagList__tags-list__item"
+     },
+     "eds": {
+      "path": "div#topic-panel-1-0 > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:ai and ml",
+       "role": "link",
+       "text": "ai and ml",
+       "edsText": "ai and ml",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 96,
+        "h": 35
+       },
+       "eds": {
+        "x": 0,
+        "y": 8,
+        "w": 96,
+        "h": 35,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "20/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1642,
+       "w": 364,
+       "h": 48
+      },
+      "eds": {
+       "x": 144,
+       "y": 1642,
+       "w": 364,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#tab-panel-0 > ul.cmp-tagList__tags-list > li.cmp-tagList__tags-list__item"
+     },
+     "eds": {
+      "path": "div#topic-panel-1-0 > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:apis",
+       "role": "link",
+       "text": "apis",
+       "edsText": "apis",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 44,
+        "h": 35
+       },
+       "eds": {
+        "x": 0,
+        "y": 8,
+        "w": 44,
+        "h": 35,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "20/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 524,
+       "y": 1642,
+       "w": 364,
+       "h": 48
+      },
+      "eds": {
+       "x": 524,
+       "y": 1642,
+       "w": 364,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#tab-panel-0 > ul.cmp-tagList__tags-list > li.cmp-tagList__tags-list__item"
+     },
+     "eds": {
+      "path": "div#topic-panel-1-0 > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:accessibility",
+       "role": "link",
+       "text": "accessibility",
+       "edsText": "accessibility",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 124,
+        "h": 35
+       },
+       "eds": {
+        "x": 0,
+        "y": 8,
+        "w": 124,
+        "h": 35,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "20/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 904,
+       "y": 1642,
+       "w": 364,
+       "h": 48
+      },
+      "eds": {
+       "x": 904,
+       "y": 1642,
+       "w": 364,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 3,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

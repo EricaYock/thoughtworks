@@ -1,0 +1,38 @@
+origin: cached insights-360-units (2026-12-01T04:06:33.830Z)
+[live-session] waiting to pace live navigations to main--16f1e0b7--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 250 ms
+unit-geometry @ 360px, tol 4px — https://www.thoughtworks.com/insights vs https://main--16f1e0b7--aemcoder.aem.page/insights
+unit 1 of stat-card (required) .cmp-service-cards__card=.stat-card: origin 23,3548 313×176 vs served 23,3548 313×176 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "ai research" | 16,40 281×24 | 16,40 281×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "explore now" | 16,106 95×20 | 16,106 95×20 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 121,110 13×13 | 121,110 13×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of stat-card (required) .cmp-service-cards__card=.stat-card: origin 23,3756 313×176 vs served 23,3756 313×176 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "articles" | 16,40 281×24 | 16,40 281×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "explore all articles" | 16,106 142×20 | 16,106 142×20 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 168,110 13×13 | 168,110 13×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of stat-card (required) .cmp-service-cards__card=.stat-card: origin 23,3964 313×176 vs served 23,3964 313×176 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "blogs" | 16,40 281×24 | 16,40 281×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "explore all blogs" | 16,106 126×20 | 16,106 126×20 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 153,110 13×13 | 153,110 13×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of topic-link (required) .cmp-tagList__tab-panel.active .cmp-tagList__tags-list__item=.topic-index__panel.is-active .topic-index__item, .topic-index-panel.is-active li: origin 24,1689 296×48 vs served 24,1689 296×48 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 1 within 4px, 1 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "ai and ml" | 0,8 101×35 | 0,8 96×35 | 0 | 0 | -5 | 0 | ✗ |
+| box "box:span.cta-arrow#1" | 107,19 13×13 | 107,19 13×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of topic-link (required) .cmp-tagList__tab-panel.active .cmp-tagList__tags-list__item=.topic-index__panel.is-active .topic-index__item, .topic-index-panel.is-active li: origin 24,1737 296×48 vs served 24,1737 296×48 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 1 within 4px, 1 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "apis" | 0,8 49×35 | 0,8 44×35 | 0 | 0 | -5 | 0 | ✗ |
+| box "box:span.cta-arrow#1" | 55,19 13×13 | 55,19 13×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of topic-link (required) .cmp-tagList__tab-panel.active .cmp-tagList__tags-list__item=.topic-index__panel.is-active .topic-index__item, .topic-index-panel.is-active li: origin 24,1785 296×48 vs served 24,1785 296×48 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 1 within 4px, 1 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "accessibility" | 0,8 129×35 | 0,8 124×35 | 0 | 0 | -5 | 0 | ✗ |
+| box "box:span.cta-arrow#1" | 135,19 13×13 | 135,19 13×13 | 0 | 0 | 0 | 0 | ✓ |
+Units: 6 compared; elements within 12, off 3, hidden 0, missing 0 → FAIL
+json → stardust/replica/gates/insights-360/units-pub1.json

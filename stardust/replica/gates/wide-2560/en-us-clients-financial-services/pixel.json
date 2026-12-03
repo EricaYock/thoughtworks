@@ -1,0 +1,229 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-clients-financial-services/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-clients-financial-services/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6033,
+    "mode": "overlap"
+  },
+  "heightDelta": 158,
+  "differingPixels": 2195340,
+  "pct": 14.59,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-clients-financial-services/diff.png",
+  "masks": [
+    {
+      "yA": 2872,
+      "h": 156,
+      "yB": 2872
+    }
+  ],
+  "maskedRows": 156,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 18.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 28.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 14.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 23.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 11.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 7.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 43
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 16.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6033,
+      "pct": 0.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.38,
+    "differingPixels": 972372,
+    "compared": {
+      "width": 2560,
+      "height": 5956,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1370,
+        "shift": -80,
+        "cumulative": -80
+      },
+      {
+        "y": 2094,
+        "shift": -3,
+        "cumulative": -83
+      },
+      {
+        "y": 4351,
+        "shift": -50,
+        "cumulative": -133
+      },
+      {
+        "y": 4652,
+        "shift": 4,
+        "cumulative": -129
+      },
+      {
+        "y": 4977,
+        "shift": -19,
+        "cumulative": -148
+      },
+      {
+        "y": 6035,
+        "shift": -10,
+        "cumulative": -158
+      }
+    ],
+    "maxOffset": 158,
+    "totalShift": 166,
+    "insertedRows": 4,
+    "deletedRows": 162,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 17.6,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.3,
+        "unaligned": 18.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.9,
+        "unaligned": 28.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.5,
+        "unaligned": 14.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 15.7,
+        "unaligned": 23.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 19.4,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 5.5,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 5.8,
+        "unaligned": 43
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.4,
+        "unaligned": 16.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6191,
+        "pct": 5.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-clients-financial-services/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 62,
+    "totalShift": 166,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 166px total — −80px at y=1370, −3px at y=2094, −50px at y=4351, +4px at y=4652, −19px at y=4977, −10px at y=6035 (bound 62px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.16%)"
+}

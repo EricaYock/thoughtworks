@@ -1,0 +1,24 @@
+origin: cached insights-1440-units (2026-12-01T04:05:56.864Z)
+[live-session] waiting to pace live navigations to main--16f1e0b7--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 1440px, tol 4px — https://www.thoughtworks.com/insights vs https://main--16f1e0b7--aemcoder.aem.page/insights
+unit 1 of stat-card (required) .cmp-service-cards__card=.stat-card: origin 143,2848 269×190 vs served 143,2849 269×190 → Δx 0 Δy +1 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "ai research" | 16,40 237×38 | 16,40 237×38 | 0 | 0 | 0 | 0 | ✓ |
+| text "explore now" | 16,118 107×21 | 16,118 107×21 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 133,124 13×13 | 133,124 13×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of stat-card (required) .cmp-service-cards__card=.stat-card: origin 436,2848 269×190 vs served 436,2849 269×190 → Δx 0 Δy +1 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "articles" | 16,40 237×38 | 16,40 237×38 | 0 | 0 | 0 | 0 | ✓ |
+| text "explore all articles" | 16,118 159×21 | 16,118 159×21 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 186,124 13×13 | 186,124 13×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of stat-card (required) .cmp-service-cards__card=.stat-card: origin 730,2848 269×190 vs served 730,2849 269×190 → Δx 0 Δy +1 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "blogs" | 16,40 237×38 | 16,40 237×38 | 0 | 0 | 0 | 0 | ✓ |
+| text "explore all blogs" | 16,118 142×21 | 16,118 142×21 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.cta-arrow#1" | 169,124 13×13 | 169,124 13×13 | 0 | 0 | 0 | 0 | ✓ |
+.cmp-tagList__tab-panel.active .cmp-tagList__tags-list__item=.topic-index__panel.is-active .topic-index__item: no visible unit on the served side (13 / 0 DOM matches)
+Units: 3 compared; elements within 9, off 0, hidden 0, missing 0; 1 selector error(s) → FAIL
+json → stardust/replica/gates/insights-1440/units-pub1.json

@@ -1,0 +1,64 @@
+[live-session] waiting to pace live navigations to www.thoughtworks.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 668 ms
+
+Content diff @ 1440px (profile "generic", roots: .compensate-header-height--long, header, footer)
+root ".compensate-header-height--long"
+  source: 63 text nodes — 13 headings, 0 eyebrows, 12 CTAs, 38 body; 46 img
+  build: 57 text nodes — 12 headings, 0 eyebrows, 9 CTAs, 36 body; 36 img
+  editable texts (outermost h*/p/ul/ol): source 25 / build 25
+  attributes (placeholder/aria-label/title): source 49 / build 28; icons: source 12 / build 4
+root "header"
+  source: 171 text nodes — 8 headings, 0 eyebrows, 111 CTAs, 52 body; 31 img
+  build: 170 text nodes — 8 headings, 0 eyebrows, 111 CTAs, 51 body; 31 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 195 / build 195; icons: source 62 / build 66
+root "footer"
+  source: 33 text nodes — 4 headings, 0 eyebrows, 27 CTAs, 2 body; 1 img
+  build: 33 text nodes — 4 headings, 0 eyebrows, 27 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 8 / build 7
+  attributes (placeholder/aria-label/title): source 9 / build 9; icons: source 7 / build 7
+
+Findings: 43 (11 structural 🔴)
+Tiers: looks-same 🔴 11 · nothing-lost 🟡 10 · accepted 🟢 0 (owner 0, auto 0) · advisory 22
+  🔴 MISSING HEADING [.compensate-header-height--long]: source heading "Retail and e-commerce" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING CTA [.compensate-header-height--long]: source cta "How can we help you?" → https://www.thoughtworks.com/en-us/contact-us has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.compensate-header-height--long]: source cta "Our services" → https://www.thoughtworks.com/en-us/what-we-do has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.compensate-header-height--long]: source cta "View less" → javascript:void(0) has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (13×13) at "user experience coles group limited: per" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (13×13) at "customer experience kroger: omnichannel " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (13×13) at "platforms natura: building a platform to" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (13×13) at "platforms sonic: flexible digital platfo" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (13×13) at "platforms otto: fast and flexible platfo" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (13×13) at "experience design target: a mobile-first" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (0×0) at "view less" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "We empower our retail and e-commerce clients to "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Our end-to-end retail expertise spans large-scal"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Pause" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Play" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Pause" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Play" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Pause" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Play" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Pause" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="Play" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Logo falabella" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Logo Hipages" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Logo Otto" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Logo Total Wine" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Logo Payback" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Logo Reece group" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Logo Metro" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Logo Walmart Chile" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Logo IMC Group" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <div> aria-label="Heinemann" has no build <div> with that aria-label (build <div> aria-labels: "Image tiles navigation"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Retail insights 2026: Practical actions for reta" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Thoughtworks achieves AWS agentic AI specializat" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Agentic AI and the new dynamics of retail" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ICON [.compensate-header-height--long]: source image data:image/gif… (1×1) at "bringing the transformative power of gen" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING BODY [header]: source body "Search"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon bg:popout-icon-black.svg (0×0) at "ask tai, the thoughtworks ai assistant". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F00D (FontAwesome, 0×0) at "close" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image global.svg (24×24) at "worldwide" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build css icon bg:popout-icon-black.svg (0×0) at "ask tai, the thoughtworks ai assistant" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image global.svg (24×24) at "worldwide" has no source source. Build-only icon — confirm it is intended.
+  🟡 EDITABLE COUNT [footer]: build has 7 outermost editable element(s) vs 8 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 ICON KIND [footer]: source empty icon box (27×21) vs build css icon bg:popout-icon-black.svg (16×16) at "integrity helpline. this is an external ". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.

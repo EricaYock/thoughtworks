@@ -1,0 +1,347 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-careers/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-careers/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7480,
+    "mode": "overlap"
+  },
+  "heightDelta": 188,
+  "differingPixels": 3520353,
+  "pct": 18.38,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-careers/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 22.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 19.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 16.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 28.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 41.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 31.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 5.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 59.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7480,
+      "pct": 12.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.66,
+    "differingPixels": 1308048,
+    "compared": {
+      "width": 2560,
+      "height": 7668,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1747,
+        "shift": -58,
+        "cumulative": -58
+      },
+      {
+        "y": 4347,
+        "shift": -34,
+        "cumulative": -92
+      },
+      {
+        "y": 5047,
+        "shift": -34,
+        "cumulative": -126
+      },
+      {
+        "y": 5554,
+        "shift": -33,
+        "cumulative": -159
+      },
+      {
+        "y": 6775,
+        "shift": -19,
+        "cumulative": -178
+      },
+      {
+        "y": 7513,
+        "shift": -10,
+        "cumulative": -188
+      }
+    ],
+    "maxOffset": 188,
+    "totalShift": 188,
+    "insertedRows": 0,
+    "deletedRows": 188,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 8.4,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 22.2,
+        "unaligned": 22.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 19.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.1,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 8.5,
+        "unaligned": 16.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 30.5,
+        "unaligned": 28.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.3,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 8.6,
+        "unaligned": 41.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 9.5,
+        "unaligned": 31.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.8,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 8,
+        "unaligned": 59.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.9,
+        "unaligned": null
+      },
+      {
+        "y0": 7500,
+        "y1": 7668,
+        "pct": 6.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-careers/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 77,
+    "totalShift": 188,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 188px total — −58px at y=1747, −34px at y=4347, −34px at y=5047, −33px at y=5554, −19px at y=6775, −10px at y=7513 (bound 77px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/careers",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/careers",
+      "source": "https://www.thoughtworks.com/en-us/careers",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "4b7606e8313bdf71",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "c29b6d820cdf68fc",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "4f29189490894282",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block inline-media": "6fba5a0dba02340e",
+      "block media-text": "49464cad24e959ac",
+      "block menu-list": "d73d4da5a6916856",
+      "block news-carousel": "d6eabf1af939e2da",
+      "block side-intro": "a21f8e564c2a85f1",
+      "block social-share": "a78be3166b5fc065",
+      "block split": "e719f62772b1df90",
+      "block stat-cards": "c19c8b3a0ad7e722",
+      "block text-cta": "81483b98abf9c6bf",
+      "block vtabs": "0a3167a560427d08"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 47,
+          "textNodes": 172,
+          "controls": 102,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.image-tiles-viewport",
+            "path": "div.image-tiles-viewport > ul.image-tiles-grid > li.image-tiles-item > p",
+            "text": "great place to work 2026, brazil",
+            "cutMin": 0,
+            "cutMax": 266
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.news-carousel-viewport",
+            "path": "li.news-slide > div.news-slide-text > div.news-slide-title > h2#ana-boyero-shares-her-thoughtworks-university-journey",
+            "text": "ana boyero shares her thoughtworks university journey",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.news-carousel-viewport",
+            "path": "li.news-slide > div.news-slide-text > div.news-slide-desc > p",
+            "text": "it doesn't matter what your background is, our graduate and ",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.image-tiles-viewport",
+            "path": "div.image-tiles-viewport > ul.image-tiles-grid > li.image-tiles-item > p",
+            "text": "itviec - vietnam best it companies 2026 (#8)",
+            "cutMin": 54,
+            "cutMax": 54
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T10:22:53.934Z"
+  }
+}

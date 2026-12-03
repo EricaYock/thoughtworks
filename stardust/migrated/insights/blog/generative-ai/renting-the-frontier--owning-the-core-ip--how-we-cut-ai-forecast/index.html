@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-12-01T03:07:34Z
+  page:             How we cut AI forecast costs by 72% with Crusoe | Thoughtworks
+  slug:             insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast
+  pagePath:         migrated/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast/index.html
+  renderBranch:     A
+  sourceProposed:   stardust/.work/rollout/cluster-article/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast.html
+  sourceCurrent:    stardust/current/pages/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast.json
+  againstDirection: stardust/direction.md (Active)
+  designMd:         DESIGN.md (sha: 170d20d402dd)
+  designJson:       DESIGN.json (sha: c1bbc2bcb867)
+  canonShas:        header:9adbea0ea271 footer:28bcba37a698 css:b249654b4590
+  decisionTrace:    _meta.json
+  brokenInternalLinks: 146
+  stardustVersion:  local
+-->
+<style>
+:root {
+  --font-sans: Inter, "Noto Sans SC", sans-serif;
+  --font-serif: Bitter, "Noto Serif SC", serif;
+  --c-ink: #000;
+  --c-paper: #fff;
+  --c-flamingo: #bd4257;        /* buttons, arrows */
+  --c-flamingo-dark: #9b293c;   /* hover */
+  --c-flamingo-light: #f2617a;  /* highlight text */
+  --c-card-bar: #e16a7c;
+  --c-navy: #163c4d;
+  --c-mist: #edf1f3;
+  --c-rule: #d5d9db;
+  --c-header-rule: #707070;
+  --gutter: 16px;               /* page side padding, mobile */
+  --section-pad: 60px;          /* cmp__padding-top / -bottom */
+  --header-h: 54px;
+}
+</style>
+<link rel="stylesheet" href="../../../../assets/css/canon.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How we cut AI forecast costs by 72% with Crusoe | Thoughtworks","description":"Thoughtworks' approach provides leadership with a range they can forecast against, and the confidence to scale AI with the right controls in place.","mainEntityOfPage":"https://www.thoughtworks.com/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast"}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</title>
+<meta name="description" content="Thoughtworks' approach provides leadership with a range they can forecast against, and the confidence to scale AI with the right controls in place.">
+<meta property="og:title" content="Sovereign AI: A practical approach to models, infrastructure and control">
+<meta property="og:description" content="Shangqi Liu talks about sovereign AI for enterprises, based on Thoughtworks Tech Radar vol 35 discussions.">
+<meta property="og:image" content="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/articles/abs_articles_007.jpg">
+<link rel="icon" href="../../../prototypes/assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../prototypes/assets/favicon-32x32.png">
+<link rel="stylesheet" href="../../../prototypes/css/canon.css">
+<link rel="stylesheet" href="../../../prototypes/css/en-us-clients-retail-ecommerce.css">
+<link rel="stylesheet" href="../../../prototypes/css/en-us-clients-porsche.css">
+<link rel="stylesheet" href="../../../prototypes/css/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.css">
+<link rel="stylesheet" href="../../../prototypes/css/motion.css">
+<script src="../../../prototypes/js/chrome.js" defer></script>
+<script src="../../../prototypes/js/motion.js" defer></script>
+<script src="../../../prototypes/js/en-us-clients-retail-ecommerce.js" defer></script>
+<script src="../../../prototypes/js/en-us-clients-porsche.js" defer></script>
+</head>
+<body class="industry-page article-page">
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="site-header__logo" href="../../../../index.html" title="Thoughtworks"><img src="../../../prototypes/assets/logo.svg" alt="Thoughtworks" title="Thoughtworks" width="136" height="24"></a>
+    <a class="site-header__menu-toggle site-header__menu-toggle--open" id="menu-open" role="button" tabindex="0" aria-controls="site-nav" aria-expanded="false">Menu<span class="site-header__menu-icon" aria-hidden="true"></span></a>
+    <a class="site-header__menu-toggle site-header__menu-toggle--close" id="menu-close" role="button" tabindex="0" aria-controls="site-nav">Close <span class="site-header__close-icon" aria-hidden="true"></span></a>
+    <div class="site-header__locale">
+      <div class="locale">
+        <button class="locale__toggle" type="button" aria-expanded="false" aria-controls="locale-menu" aria-label="Language navigation dropdown, Worldwide, English selected"><img class="locale__globe" src="../../../prototypes/assets/icons/global.svg" alt="" title="" width="24" height="24"><span class="locale__label">Worldwide | English</span><span class="locale__chevron" aria-hidden="true"></span></button>
+        <ul class="locale__menu" id="locale-menu" aria-label="country and language selector" hidden>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/au.svg" alt="" title="" width="20" height="15">Australia</span><span class="locale__langs"><a href="../../../../en-au/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Australia, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/br.svg" alt="" title="" width="20" height="15">Brazil</span><span class="locale__langs"><a href="../../../../en-br/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Brazil, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../pt-br/index.html" aria-label="Language navigation, Brazil, Português" title="Português" data-broken-link="true">Português</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/ca.svg" alt="" title="" width="20" height="15">Canada</span><span class="locale__langs"><a href="../../../../en-ca/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Canada, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/cl.svg" alt="" title="" width="20" height="15">Chile</span><span class="locale__langs"><a href="../../../../en-cl/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Chile, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../es-cl/index.html" aria-label="Language navigation, Chile, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/cn.svg" alt="" title="" width="20" height="15">China</span><span class="locale__langs"><a href="../../../../en-cn/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, China, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../zh-cn/index.html" aria-label="Language navigation, China, Chinese" title="Chinese" data-broken-link="true">Chinese</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/ec.svg" alt="" title="" width="20" height="15">Ecuador</span><span class="locale__langs"><a href="../../../../en-ec/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Ecuador, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../es-ec/index.html" aria-label="Language navigation, Ecuador, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/de.svg" alt="" title="" width="20" height="15">Germany</span><span class="locale__langs"><a href="../../../../en-de/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Germany, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../de-de/index.html" aria-label="Language navigation, Germany, Deutsch" title="Deutsch" data-broken-link="true">Deutsch</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/in.svg" alt="" title="" width="20" height="15">India</span><span class="locale__langs"><a href="../../../../en-in/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, India, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/sg.svg" alt="" title="" width="20" height="15">Singapore</span><span class="locale__langs"><a href="../../../../en-sg/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Singapore, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/es.svg" alt="" title="" width="20" height="15">Spain</span><span class="locale__langs"><a href="../../../../en-es/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Spain, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../es-es/index.html" aria-label="Language navigation, Spain, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/th.svg" alt="" title="" width="20" height="15">Thailand</span><span class="locale__langs"><a href="../../../../en-th/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Thailand, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/gb.svg" alt="" title="" width="20" height="15">United Kingdom</span><span class="locale__langs"><a href="../../../../en-gb/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, United Kingdom, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/us.svg" alt="" title="" width="20" height="15">United States</span><span class="locale__langs"><a href="../../../../en-us/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, United States, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/global.svg" alt="" title="" width="20" height="15">Worldwide</span><span class="locale__langs"><a href="../../../../insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Worldwide, English" title="English" class="is-active" aria-current="true">English</a></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="site-header__nav" id="site-nav">
+    <div class="site-header__drawer-top">
+      <form class="site-search" id="site-search-mobile" role="search" action="https://www.thoughtworks.com/search" hidden>
+        <input class="site-search__input" type="search" name="q" role="combobox" aria-expanded="false" aria-label="Type to search..." placeholder="Type to search...">
+        <button class="site-search__submit" type="submit">Search</button>
+        <button class="site-search__close" type="button">Close</button>
+      </form>
+      <a class="site-header__tai" href="../../../../tai/index.html" aria-label="Ask Tai, the Thoughtworks AI assistant" data-broken-link="true">Ask Tai <span class="popout-icon popout-icon--hidden" aria-hidden="true"></span></a>
+    </div>
+    <nav class="primary-nav" aria-label="main menu">
+      <ul class="primary-nav__list">
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../../../what-we-do/index.html" aria-label="What we do" title="What we do" role="button" aria-expanded="false" aria-controls="mega-0" data-broken-link="true">What we do <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-0" hidden>
+            <a class="mega__overview" href="../../../../what-we-do/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <h3 class="mega__heading">Capabilities</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../../../what-we-do/legacy-modernization/index.html" aria-label="Legacy Modernization" title="Legacy Modernization" role="link" data-broken-link="true">Legacy Modernization <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../what-we-do/customer-experience/index.html" aria-label="Customer Experience" title="Customer Experience" role="link" data-broken-link="true">Customer Experience <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../what-we-do/software-engineering/index.html" aria-label="Software Engineering" title="Software Engineering" role="link" data-broken-link="true">Software Engineering <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../../../what-we-do/data-modernization/index.html" aria-label="Data Modernization" title="Data Modernization" role="link" data-broken-link="true">Data Modernization <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../what-we-do/product-development/index.html" aria-label="Product Development" title="Product Development" role="link" data-broken-link="true">Product Development <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../what-we-do/technology-advisory-services/index.html" aria-label="Technology Advisory" title="Technology Advisory" role="link" data-broken-link="true">Technology Advisory <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../../../what-we-do/enterprise-ai/index.html" aria-label="Enterprise AI" title="Enterprise AI" role="link" data-broken-link="true">Enterprise AI <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../what-we-do/managed-services/index.html" aria-label="Managed Services" title="Managed Services" role="link" data-broken-link="true">Managed Services <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../../../how-we-work/index.html" aria-label="How we work" title="How we work" role="button" aria-expanded="false" aria-controls="mega-1" data-broken-link="true">How we work <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-1" hidden>
+            <a class="mega__overview" href="../../../../how-we-work/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../../../ai/works/index.html" aria-label="AI/works™" title="AI/works™" role="link" data-broken-link="true">AI/works™ <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">Agentic development platform for building and modernizing software</p></li>
+                  <li><a class="mega__link" href="../../../../what-we-do/enterprise-ai/agent/works/index.html" aria-label="Agent/works™" title="Agent/works™" role="link" data-broken-link="true">Agent/works™ <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">Control plane to govern, observe and cost-manage AI agents</p></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../../../clients/index.html" aria-label="Who we work with" title="Who we work with" role="button" aria-expanded="false" aria-controls="mega-2" data-broken-link="true">Who we work with <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-2" hidden>
+            <a class="mega__overview" href="../../../../clients/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <h3 class="mega__heading">Industries</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../../../clients/automotive/index.html" aria-label="Automotive" data-broken-link="true">Automotive <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/public-sector/index.html" aria-label="Public Sector" data-broken-link="true">Public Sector <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/cleantech-energy-utilities/index.html" aria-label="Energy " data-broken-link="true">Energy <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/media-publishing/index.html" aria-label="Media and Publishing" data-broken-link="true">Media and Publishing <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/retail-ecommerce/index.html" aria-label="Retail and E-commerce" data-broken-link="true">Retail and E-commerce <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/financial-services/index.html" aria-label="Financial Services" data-broken-link="true">Financial Services <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/not-for-profit/index.html" aria-label="Not-for-profit" data-broken-link="true">Not-for-profit <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/travel-transport/index.html" aria-label="Travel and Transport" data-broken-link="true">Travel and Transport <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/power-and-utilities/index.html" aria-label="Utilities" data-broken-link="true">Utilities <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/manufacturing-and-engineering/index.html" aria-label="Manufacturing and Engineering" data-broken-link="true">Manufacturing and Engineering <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../clients/life-sciences-and-medtech/index.html" aria-label="Life Sciences and Medtech" data-broken-link="true">Life Sciences and Medtech <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link is-active" aria-current="page" href="https://www.thoughtworks.com/insights" aria-label="Insights" title="Insights" role="button" aria-expanded="false" aria-controls="mega-3" data-broken-link="true">Insights <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-3" hidden>
+            <a class="mega__overview" href="https://www.thoughtworks.com/insights" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <h3 class="mega__heading">Featured topics</h3>
+                <ul>
+                  <li><a class="mega__link" href="https://www.thoughtworks.com/insights/topic/machine-learning-and-ai" aria-label="AI" title="AI" role="link" data-broken-link="true">AI <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../insights/topic/cloud/index.html" aria-label="Cloud " title="Cloud " role="link" data-broken-link="true">Cloud <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../insights/topic/customer-experience/index.html" aria-label="Customer Experience" title="Customer Experience" role="link" data-broken-link="true">Customer Experience <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../insights/topic/legacy-modernization/index.html" aria-label="Legacy Modernization" title="Legacy Modernization" role="link" data-broken-link="true">Legacy Modernization <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../insights/topic/platforms/index.html" aria-label="Platforms " title="Platforms " role="link" data-broken-link="true">Platforms <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">Publications and Tools</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../../../radar/index.html" aria-label="Technology Radar" data-broken-link="true">Technology Radar <span class="mega__desc">An opinionated guide to today's technology landscape</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../perspectives/index.html" aria-label="Perspectives" data-broken-link="true">Perspectives <span class="mega__desc">A no-nonsense publication for digital leaders</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../insights/decoder/index.html" aria-label="Decoder" data-broken-link="true">Decoder <span class="mega__desc">The business execs' A-Z guide to technology</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../insights/looking-glass/index.html" aria-label="Looking Glass" data-broken-link="true">Looking Glass <span class="mega__desc">Bringing the tech-led business changes into focus</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">All Insights</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../../../insights/articles/index.html" aria-label="Articles" data-broken-link="true">Articles <span class="mega__desc">In-depth insights to help your business grow</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../insights/blog/index.html" aria-label="Blogs" data-broken-link="true">Blogs <span class="mega__desc">Expert advice on design, engineering, AI and careers</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../insights/books/index.html" aria-label="Books" data-broken-link="true">Books <span class="mega__desc">Explore our extensive library to keep learning</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../insights/podcasts/index.html" aria-label="Podcasts" data-broken-link="true">Podcasts <span class="mega__desc">Conversations on the latest in business and tech</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item">
+          <a class="primary-nav__link" href="../../../../engineering/index.html" aria-label="Engineering" title="Engineering" role="link" data-broken-link="true">Engineering <span class="arrow-icon" aria-hidden="true"></span></a>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../../../careers/index.html" aria-label="Careers" title="Careers" role="button" aria-expanded="false" aria-controls="mega-5" data-broken-link="true">Careers <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-5" hidden>
+            <a class="mega__overview" href="../../../../careers/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../../../careers/our-process/index.html" aria-label="Application Process" title="Application Process" role="link" data-broken-link="true">Application Process <span class="mega__desc">What to expect as you interview with us</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../../../careers/graduates/index.html" aria-label="Graduates and Career Changers" title="Graduates and Career Changers" role="link" data-broken-link="true">Graduates and Career Changers <span class="mega__desc">Thoughtworks University: Preparing future leaders</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../../../careers/jobs/index.html" aria-label="Search Jobs" title="Search Jobs" role="link" data-broken-link="true">Search Jobs <span class="mega__desc">Find open positions in your region</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../../../careers/access/index.html" aria-label="Stay Connected" title="Stay Connected" role="link" data-broken-link="true">Stay Connected <span class="mega__desc">Sign up for our monthly newsletter</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../../../careers/learning-and-development/index.html" aria-label="Learning and Development" title="Learning and Development" role="link" data-broken-link="true">Learning and Development <span class="mega__desc">Explore how we support career growth</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../../../careers/benefits/index.html" aria-label="Benefits" title="Benefits" role="link" data-broken-link="true">Benefits <span class="mega__desc">See how we take care of our people</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../../../about-us/index.html" aria-label="About" title="About" role="button" aria-expanded="false" aria-controls="mega-6" data-broken-link="true">About <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-6" hidden>
+            <a class="mega__overview" href="../../../../about-us/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="https://research.thoughtworks.com" aria-label="AI Labs" title="AI Labs" role="link">AI Labs <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">Research for reliable AI in critical systems at scale</p></li>
+                  <li><a class="mega__link" href="../../../../about-us/partnerships/index.html" aria-label="Partnerships" title="Partnerships" role="link" data-broken-link="true">Partnerships <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">The technology ecosystems we build on</p></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">Who We Are</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../../../about-us/history/index.html" aria-label="History" title="History" role="link" data-broken-link="true">History <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../about-us/our-purpose/index.html" aria-label="Purpose" title="Purpose" role="link" data-broken-link="true">Purpose <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../about-us/leaders/index.html" aria-label="Leaders" title="Leaders" role="link" data-broken-link="true">Leaders <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">Our Impact</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../../../about-us/diversity-and-inclusion/index.html" aria-label="Diversity, Equity and Inclusion" title="Diversity, Equity and Inclusion" role="link" data-broken-link="true">Diversity, Equity and Inclusion <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../about-us/social-change/index.html" aria-label="Social Change" title="Social Change" role="link" data-broken-link="true">Social Change <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../about-us/sustainability/index.html" aria-label="Sustainability" title="Sustainability" role="link" data-broken-link="true">Sustainability <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">News and Events</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../../../about-us/news/index.html" aria-label="News" title="News" role="link" data-broken-link="true">News <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../about-us/events/index.html" aria-label="Events and Conferences" title="Events and Conferences" role="link" data-broken-link="true">Events and Conferences <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../about-us/news/media-resources/index.html" aria-label="Media Resources" title="Media Resources" role="link" data-broken-link="true">Media Resources <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../../../about-us/awards-recognition/index.html" aria-label="Awards" title="Awards" role="link" data-broken-link="true">Awards <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item">
+          <a class="primary-nav__link" href="../../../../contact-us/index.html" aria-label="Contact" title="Contact" role="link" data-broken-link="true">Contact <span class="arrow-icon" aria-hidden="true"></span></a>
+        </li>
+      </ul>
+    </nav>
+    <div class="site-header__actions">
+      <button class="site-header__search-toggle" type="button" aria-expanded="false" aria-controls="site-search">Search</button>
+      <form class="site-search" id="site-search" role="search" action="https://www.thoughtworks.com/search" hidden>
+        <input class="site-search__input" type="search" name="q" role="combobox" aria-expanded="false" aria-label="Type to search..." placeholder="Type to search...">
+        <button class="site-search__submit" type="submit">Search</button>
+        <button class="site-search__close" type="button">Close</button>
+      </form>
+      <a class="site-header__tai" href="../../../../tai/index.html" aria-label="Ask Tai, the Thoughtworks AI assistant" data-broken-link="true">Ask Tai <span class="popout-icon popout-icon--hidden" aria-hidden="true"></span></a>
+    </div>
+    <div class="site-header__drawer-locale">
+      <div class="locale">
+        <button class="locale__toggle" type="button" aria-expanded="false" aria-controls="locale-menu-mobile" aria-label="Language navigation dropdown, Worldwide, English selected"><img class="locale__globe" src="../../../prototypes/assets/icons/global.svg" alt="" title="" width="24" height="24"><span class="locale__label">Worldwide | English</span><span class="locale__chevron" aria-hidden="true"></span></button>
+        <ul class="locale__menu" id="locale-menu-mobile" aria-label="country and language selector" hidden>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/au.svg" alt="" title="" width="20" height="15">Australia</span><span class="locale__langs"><a href="../../../../en-au/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Australia, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/br.svg" alt="" title="" width="20" height="15">Brazil</span><span class="locale__langs"><a href="../../../../en-br/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Brazil, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../pt-br/index.html" aria-label="Language navigation, Brazil, Português" title="Português" data-broken-link="true">Português</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/ca.svg" alt="" title="" width="20" height="15">Canada</span><span class="locale__langs"><a href="../../../../en-ca/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Canada, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/cl.svg" alt="" title="" width="20" height="15">Chile</span><span class="locale__langs"><a href="../../../../en-cl/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Chile, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../es-cl/index.html" aria-label="Language navigation, Chile, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/cn.svg" alt="" title="" width="20" height="15">China</span><span class="locale__langs"><a href="../../../../en-cn/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, China, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../zh-cn/index.html" aria-label="Language navigation, China, Chinese" title="Chinese" data-broken-link="true">Chinese</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/ec.svg" alt="" title="" width="20" height="15">Ecuador</span><span class="locale__langs"><a href="../../../../en-ec/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Ecuador, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../es-ec/index.html" aria-label="Language navigation, Ecuador, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/de.svg" alt="" title="" width="20" height="15">Germany</span><span class="locale__langs"><a href="../../../../en-de/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Germany, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../de-de/index.html" aria-label="Language navigation, Germany, Deutsch" title="Deutsch" data-broken-link="true">Deutsch</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/in.svg" alt="" title="" width="20" height="15">India</span><span class="locale__langs"><a href="../../../../en-in/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, India, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/sg.svg" alt="" title="" width="20" height="15">Singapore</span><span class="locale__langs"><a href="../../../../en-sg/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Singapore, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/es.svg" alt="" title="" width="20" height="15">Spain</span><span class="locale__langs"><a href="../../../../en-es/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Spain, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../../../es-es/index.html" aria-label="Language navigation, Spain, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/th.svg" alt="" title="" width="20" height="15">Thailand</span><span class="locale__langs"><a href="../../../../en-th/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Thailand, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/gb.svg" alt="" title="" width="20" height="15">United Kingdom</span><span class="locale__langs"><a href="../../../../en-gb/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, United Kingdom, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/us.svg" alt="" title="" width="20" height="15">United States</span><span class="locale__langs"><a href="../../../../en-us/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, United States, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../../prototypes/assets/icons/global.svg" alt="" title="" width="20" height="15">Worldwide</span><span class="locale__langs"><a href="../../../../insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html" aria-label="Language navigation, Worldwide, English" title="English" class="is-active" aria-current="true">English</a></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="compensate-header-height--long" data-template="insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast">
+<section class="hero-banner hero-banner--small" data-section="1">
+  <picture class="hero-banner__media">
+    <source media="(max-width: 360px)" srcset="media/in_banner_blogs-360.jpg">
+    <source media="(max-width: 728px)" srcset="media/in_banner_blogs-728.jpg">
+    <source media="(max-width: 1024px)" srcset="media/in_banner_blogs-1024.jpg">
+    <source media="(max-width: 1440px)" srcset="media/in_banner_blogs-1440.jpg">
+    <source media="(max-width: 1800px)" srcset="media/in_banner_blogs-1800.jpg">
+    <img src="media/in_banner_blogs-2550.jpg" alt="" width="2550" height="400">
+  </picture>
+  <div class="hero-banner__overlay">
+    <div class="hero-banner__inner">
+      <h1 class="hero-banner__title">Renting the frontier, owning the core IP</h1>
+      <p class="hero-banner__subtitle">How we cut AI forecast costs by 72% with Crusoe</p>
+    </div>
+  </div>
+</section>
+<div class="back-nav back-nav--share" data-section="2">
+<div class="back-row back-row--share">
+  <div class="back-row__inner">
+    <a href="../../../../insights/blog/index.html" aria-label="Blogs" data-broken-link="true"><span class="back-row__text">Blogs</span><span class="back-row__text-mobile">Back</span></a>
+  </div>
+  <div class="share">
+    <button class="share__btn" type="button" aria-expanded="false" aria-controls="share-menu"><img class="share__icon" src="../../../prototypes/assets/icons/share-fill.svg" alt="Social share button" width="28" height="28"></button>
+    <div class="share__panel hide" id="share-menu" hidden>
+      <ul class="share__list">
+        <li><a class="share__link" data-service="linkedin" href="https://www.linkedin.com/sharing/share-offsite/" aria-label="Share to LinkedIn"><img class="share__glyph" src="../../../prototypes/assets/icons/social-linkedin.svg" alt="" width="20" height="20"></a></li>
+        <li><a class="share__link" data-service="twitter" href="https://twitter.com/intent/tweet" aria-label="Post to X (Twitter)"><img class="share__glyph" src="../../../prototypes/assets/icons/social-twitter.svg" alt="" width="20" height="20"></a></li>
+        <li><a class="share__link" data-service="whatsapp" href="https://api.whatsapp.com/send" aria-label="Share to WhatsApp"><img class="share__glyph" src="../../../prototypes/assets/icons/share-whatsapp.svg" alt="" width="20" height="20"></a></li>
+        <li><a class="share__link" data-service="facebook" href="https://www.facebook.com/sharer/sharer.php" aria-label="Share to Facebook"><img class="share__glyph" src="../../../prototypes/assets/icons/social-facebook.svg" alt="" width="20" height="20"></a></li>
+        <li><a class="share__link" data-service="mastodon" href="https://mastodonshare.com/" aria-label="Toot to Mastodon"><img class="share__glyph" src="../../../prototypes/assets/icons/share-mastodon.svg" alt="" width="20" height="20"></a></li>
+        <li><a class="share__link" data-service="email" href="mailto:" aria-label="Mail to Email This"><img class="share__glyph" src="../../../prototypes/assets/icons/share-email.svg" alt="" width="20" height="20"></a></li>
+        <li><a class="share__link" data-service="copy" href="#copy-link" aria-label="Copy to Copy Link"><img class="share__glyph" src="../../../prototypes/assets/icons/share-link.svg" alt="" width="20" height="20"></a></li>
+      </ul>
+      <button class="share__close" type="button">Close</button>
+    </div>
+  </div>
+</div>
+</div>
+<div class="tags tags--flush" data-section="3">
+  <ul class="tags__list" aria-label="Secondary navigation">
+    <li><a class="tags__link" href="../../../../what-we-do/emerging-technology/genai/index.html" data-broken-link="true">Generative AI</a></li>
+    <li><a class="tags__link" href="../../../../insights/blog/index.html" data-broken-link="true">Blog</a></li>
+  </ul>
+</div>
+<div class="byline" data-section="4">
+  <div class="byline__inner">
+   <div class="byline__text">
+    <div class="byline__authors"><span>By </span><span class="byline__name"><a class="byline__link" href="../../../../profiles/a/andy-nolan/index.html" data-broken-link="true">Andy Nolan</a></span></div>
+    <div class="byline__published"><span>Published: October 15, 2026&nbsp;</span></div>
+   </div>
+  </div>
+</div>
+<div class="story-main" data-section="5">
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><h3><b>TL;DR</b></h3> <p>&nbsp;</p> <p>By September 2026, Thoughtworks was spending $450K a month on frontier model APIs for internal use alone, and the bill was growing about 27% a month.</p></div>
+  </div>
+</section>
+<figure class="inline-figure">
+  <div class="inline-figure__frame"><img src="media/monthly-growth-chart.png" alt=""></div>
+  <figcaption class="inline-figure__caption">2026 AI frontier model token spend for internal usage</figcaption>
+</figure>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><p><b>So, we built a token sourcing strategy:</b>&nbsp;A deliberate choice, workload by workload, of which models we use and where they run, balancing cost, IP protection and regional regulation. Built on our own traffic data, and proven with actual hardware, the strategy was approved and funded to give every Thoughtworker expanded access to AI.<br> <br> Against the "do-nothing" forecast, the strategy cuts the worst-case bill by 55% in 2027 and by 72% in 2028. Doing nothing is forecast at $16M in 2028, and up to $40M if growth doesn't slow; the strategy lands between $6.8M and $11M at 70–90% confidence. Our approach provides leadership with a range they can forecast against, and confidence to scale AI with the right controls in place.</p></div>
+  </div>
+</section>
+<figure class="inline-figure">
+  <div class="inline-figure__frame"><img src="media/rent_the_frontier_own_the_ip.png" alt=""></div>
+  <figcaption class="inline-figure__caption">Our token sourcing projections (green) and the current projections (red). Inference spend only; excludes the platform team and change program.</figcaption>
+</figure>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><p>The strategy rents frontier models for the work that needs frontier-level reasoning. It runs open-weight models, on capacity we choose, for the work that carries our IP or runs at a volume where owning the capacity costs less.<br> <br> <b>This article covers the problem most organizations face: </b>Scaling AI while managing cost, IP and regulation in balance, the process we followed, and why we think any enterprise should follow it.</p></div>
+  </div>
+</section>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><h2>Where your tokens come from</h2> <h2>&nbsp;</h2> <p>Every organization now has a token sourcing strategy. Most have not written it down. It reads: buy everything from a handful of AI labs, at their prices, on their terms, and trust them to protect and respect the critical IP you send their way on a daily basis. That was a reasonable default two years ago. It is a questionable one now for two reasons: cost and IP protection.</p> <p>&nbsp;</p> <p>Thoughtworks' monthly spend on frontier model APIs grew more than eightfold over the first nine months of 2026, as AI use spread from a handful of early adopters towards everyone in the organization. Without intervention, the annual bill was on course for tens of millions of dollars by 2028.&nbsp;</p> <p>&nbsp;</p> <p>Besides spending, there is a second more subtle issue. Every prompt sent to a third-party model provider is something of value: source code, delivery methods. As more of the company's work runs through models owned by someone else, more of its know-how sits outside its control. When we looked, we owned none of the intelligence we depended on.</p> <p>&nbsp;</p> <p><a href="../../../../what-we-do/enterprise-ai/ai-factory/ai-sovereignty/index.html" target="_blank" rel="noopener noreferrer" data-faitracker-click-bind="true" data-broken-link="true">Sovereignty</a> used to mean where the data sits. It now means who owns your intelligence. An enterprise that routes all of its work through a handful of AI labs carries a concentration risk it would not accept from any other supplier.</p> <p>&nbsp;</p> <p>Each model provider can see how its customers use it, even when it does not train on their data. Microsoft's chief executive, <a href="https://snscratchpad.com/posts/reverse-information-paradox/" target="_blank" aria-label="Satya Nadella, wrote in July 2026. This is an external link. Opens in new tab" class="pop-out" data-faitracker-click-bind="true">Satya Nadella, wrote in July 2026</a> that models learn from the prompts, tools and corrections their customers supply, and that "every correction is distilled into institutional know-how". The AI labs are now building businesses in the markets their customers serve. None of this requires bad faith. It is what any supplier does with a clear view of demand.</p> <p>&nbsp;</p> <p>Both problems, cost and IP protection, have the same cause: all of the intelligence is rented from suppliers the enterprise does not control. The answer is not to stop renting. Frontier models are worth their price for some work. The answer is to decide, workload by workload, which AI you rent and which you own.</p> <p>&nbsp;</p> <p>Enterprises are already making that decision. A <a href="https://techstrong.ai/articles/open-weight-ai-models-expected-to-capture-41-of-enterprise-token-usage/" target="_blank" aria-label="September 2026 survey by Enterprise Technology Research. This is an external link. Opens in new tab" class="pop-out" data-faitracker-click-bind="true">September 2026 survey by Enterprise Technology Research</a> found that open-weight models now carry 34% of enterprise AI token usage, up from 23% a year earlier, with 41% expected within twelve months, and 69% of production users cited cost savings.<br> <br> There are so many options available to enterprises today, you just need to spend the time to consciously think about your <a href="../../../../what-we-do/enterprise-ai/ai-factory/token-economics/index.html" target="_blank" rel="noopener noreferrer" data-faitracker-click-bind="true" data-broken-link="true">token sourcing strategy</a>. What follows is how we made the decision for ourselves.</p></div>
+  </div>
+</section>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><h2>Rent the frontier, own the rest</h2> <p>&nbsp;</p> <p>A deliberate token sourcing strategy chooses a model per workload, based on six questions:<br> <br> <b>Domain differentiation (vertical axis):</b></p> <ul><li><p>How unique is the task to us?&nbsp;</p> </li><li><p>What if a competitor used the same model?&nbsp;</p> </li><li><p>How much does a better model change the result?</p> </li></ul> <p><br> <b>Security and sovereignty (horizontal axis):</b></p> <ul><li><p>Can the data leave our environment?&nbsp;</p> </li><li><p>Where must it run?&nbsp;</p> </li><li><p>What if the provider changed terms or switched off?</p> </li></ul> <p>&nbsp;</p> <p>Those two sets of questions place a workload on a grid, the heat map of the <a href="../../../../what-we-do/enterprise-ai/ai-factory/hybrid-ai-strategy/index.html" target="_blank" rel="noopener noreferrer" data-faitracker-click-bind="true" data-broken-link="true">hybrid AI</a> estate shown below. The vertical axis is how much the model differentiates us: commodity compute for stable, high-volume work; frontier-level reasoning, where the best model wins; or custom tuning, where the model learns from our data. The horizontal axis is how much <a href="../../../../what-we-do/enterprise-ai/ai-factory/ai-sovereignty/index.html" target="_blank" rel="noopener noreferrer" data-faitracker-click-bind="true" data-broken-link="true">security and sovereignty</a> the work needs: a vendor-hosted API, our own cloud account in our region, or a governed enclave on infrastructure we run.</p></div>
+  </div>
+</section>
+<figure class="inline-figure">
+  <div class="inline-figure__frame"><img src="media/tw_blog_token_sourcing_image1.png" alt=""></div>
+</figure>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><p>The nine cells run from the cheapest capable API, swapped as prices change, to a fine-tuned open model on our own infrastructure, with full control and full upkeep. For a given workload, the highest score on a given axis determines the right position in the grid. There is no single right place for all workloads. Each organization ends up with its own distribution and mix of workloads across the grid.</p></div>
+  </div>
+</section>
+<figure class="inline-figure pad-t">
+  <div class="inline-figure__frame"><img src="media/tw_blog_token_sourcing_image2.png" alt=""></div>
+</figure>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><p>Frontier models earn their price on the third question: high-complexity reasoning, strategy, creative work, anything new. Open-weight models take the rest: the domain-specific, sensitive and high-volume work. Anyone can download their weights and run them on infrastructure they control. Out of the box they are generally not as capable as a frontier model, and that is fine, because they do not have to be. The best benchmark for any model is your business. So by post-training open-weight models on your specific task you can close the performance gaps. The result is a model that does your work well, runs where you choose, and stays yours.</p> <p>&nbsp;</p> <p>We have tested this twice as an NVIDIA early access partner. Our results with <a href="../../../../insights/blog/generative-ai/putting-nvidia-nemotron-3-5-lightning-test/index.html" target="_blank" rel="noopener noreferrer" data-faitracker-click-bind="true" data-broken-link="true">Nemotron 3.5 Lightning</a> and <a href="https://research.thoughtworks.com/library/nemotron-3-5-super-vl-test" target="_blank" rel="noopener noreferrer" data-faitracker-click-bind="true">Nemotron 3.5 Super VL</a> show adapters trained in hours on domain-specific tasks, and models optimized roughly halving GPU cost per output token.</p> <p>&nbsp;</p> <p>That is why open-weight models belong in every token sourcing strategy. They are not a replacement for the frontier. They are the only way to run the domain-specific, sensitive and high-volume work at a cost you control, on infrastructure you choose, without handing the work itself to a supplier. A strategy that sources only from frontier labs has decided the cost and ownership questions by default.</p></div>
+  </div>
+</section>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><h2>How we built the strategy</h2> <p>&nbsp;</p> <p>We built the strategy on our own AI usage data, with the methods and tooling our AI Factory team offers clients. It took six steps, each run on measured traffic rather than on assumptions. Any enterprise that routes its AI requests through a gateway can repeat them.</p> <p>&nbsp;</p> <ol><li><p><b>Start from the gateway logs.</b> Every request already passed through our AI gateway, so the logs told us who used which model, for what kind of work, at what hour and with how much reused context. Eighteen months of logs, covering thousands of users on frontier and open-weight models, gave us the baseline.</p> <p>&nbsp;</p> </li><li><p><b>Map every workload to the grid.</b> For each workload we asked how much intelligence it needed, where its data was allowed to go, what IP its prompts carried and what it cost at volume. Regional rules set hard limits: EU traffic stays in EU regions under GDPR, and staff in China cannot use the frontier models the rest of the firm uses. The answers placed each workload in a cell of the heat map, and the cell set its sourcing option.</p> <p>&nbsp;</p> </li><li><p><b>Segment the users and model the demand.</b> We grouped people by how they use AI: a few hundred heavy users who drive most of the spend, the three heaviest AI workloads, which together carried about 27% of the bill, and the long tail of everyone else. Then we modeled what demand looks like as access grows to 10,000 users and our AI products ramp up.</p> <p>&nbsp;</p> </li><li><p><b>Benchmark the real traffic.</b> We replayed our traffic profile against frontier and open-weight models, and across the three hosting methods: serverless, where you pay per token with no capacity reserved; managed inference, dedicated capacity that someone else operates; and infrastructure as a service, rented GPUs which we operate ourselves. Each combination gave us a performance profile: quality on our work, tokens per task, throughput and cost. <a href="https://www.crusoe.ai/" target="_blank" rel="noopener noreferrer" aria-label="Crusoe. This is an external link. Opens in new tab" class="pop-out" data-faitracker-click-bind="true">Crusoe</a> supplied the compute, our AI Factory team made it operable, and Agent/works governed which model served each task.</p> <p>&nbsp;</p> </li><li><p><b>Simulate the uncertainty. </b>Nobody knows how much token demand will grow, or what models and GPUs will cost next year. So we ran Monte Carlo simulations: thousands of possible futures, each with its own demand curve and price path, and costed every sourcing option in every one of them. The output for each option is a cost range, from likely to worst case, and the probability of staying within budget.</p> <p>&nbsp;</p> </li><li><p><b>Decide the mix.</b> We decided to source tokens from frontier providers for the work that needs frontier models, from serverless providers for access to open-weight models, from dedicated managed inference nodes for workloads that have reached scale, and from rented GPUs where we need better price and performance than the other options give.</p> </li></ol> <p>&nbsp;</p> <p>Three findings from the benchmarks that shaped the mix.</p> <p>&nbsp;</p> <ol><li><p><b>Utilization, not list price, decides the cost.</b> A dedicated server running flat out beats serverless on cost per token. But interactive demand follows business hours and drops to near zero at weekends. For spiky demand, serverless wins because you're not paying for idle compute.</p> <p>&nbsp;</p> </li><li><p><b>Dedicated capacity earns its place on volume or IP.</b> It pays when a workload's volume will keep a server busy, or when the IP it carries has to stay in-house.</p> <p>&nbsp;</p> </li><li><p><b>Managed or rented is a trade between price and people.</b> Managed inference gives the lower per-token price without a dedicated inference team. Rented GPUs give control over location, architecture and throughput, but need people to run them.</p> </li></ol></div>
+  </div>
+</section>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><h2>What the numbers showed</h2> <p>&nbsp;</p> <p>The token source strategy provided leadership with the opportunity to control token spend, control cost and protect IP.</p></div>
+  </div>
+</section>
+<figure class="inline-figure">
+  <div class="inline-figure__frame"><img src="media/tw_blog_token_sourcing_image4.png" alt=""></div>
+  <figcaption class="inline-figure__caption">Do-nothing forecast (red) vs token sourcing strategy (green), 2026–2028</figcaption>
+</figure>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><ul><li><p><b>Do nothing: </b>spend keeps climbing with adoption, and the range of outcomes widens every year. By 2028 the gap between the likely case and the worst case is larger than the entire bill under the strategy.</p> <p>&nbsp;</p> </li><li><p><b>Token sourcing strategy: </b>spend levels off at a fraction of the do-nothing forecast, with every Thoughtworker using AI, and the range stays narrow from one year to the next.</p> </li></ul> <p>&nbsp;</p> <p>The tighter range matters as much as the lower number. A narrow range is something finance, risk, security and technology leadership can approve. A range that spans tens of millions is not acceptable. Running the simulation is what produces the probability ranges, and the frequent model review loop described below is what keeps spend inside it.</p> <p>&nbsp;</p></div>
+  </div>
+</section>
+<section class="story-body story-body--article">
+  <div class="story-body__inner">
+    <div class="story-body__text"><h2>Our approach</h2> <p>&nbsp;</p> <p>The strategy the C-suite approved gives every Thoughtworker AI access through one platform, sources the tokens behind it from the most cost-effective mix of models and providers, and keeps adjusting that mix as we measure real demand. It has four parts.</p> <p>&nbsp;</p> <ul><li><p><b>One platform.</b> <a href="../../../../en-us/what-we-do/enterprise-ai/agent/works/index.html" target="_blank" rel="noopener noreferrer" data-faitracker-click-bind="true" data-broken-link="true"></a><a href="../../../../what-we-do/enterprise-ai/agent/works/index.html" target="_blank" rel="noopener noreferrer" data-faitracker-click-bind="true" data-broken-link="true">Agent/works™</a>, the AI gateway and control plane we launched in June 2026, is the one way in: each person and application reaches frontier and open-weight models through the same gateway, with one key. People choose a tier, high, medium or light, not a model or a provider. Approved models and regional constraints are enforced centrally. The gateway decides which model and provider serve each tier, so we can change what sits behind a tier without users changing anything, and move traffic between frontier, serverless and self-hosted capacity. Every request is metered and attributed to a person, a workload and a business unit, with budgets per person and per unit, and spend charged back to the unit that creates it. The same data feeds the forecasts and the model reviews.</p> <p>&nbsp;</p> </li><li><p><b>Cost-effective model mix. </b>Three fixed tiers give users a curated list of current models that balance cost and quality. The top tier is a frontier model, for the highest-judgment work: complex agentic coding, strategy and research. The middle tier is a state-of-the-art open-weight model for the bulk of daily use: drafting, summarizing, code assistance and analysis. The light tier is a high-efficiency open-weight model for high-volume, low-complexity work: classification, extraction and routing. To begin with, the mix changes only slightly: the top tier stays on the frontier and the lower tiers move to open-weight alternatives.</p> <p>&nbsp;</p> </li><li><p><b>Adjust as we learn. </b>Prices change faster than infrastructure. New models often cost less than the ones they replace, regional rules limit which providers we can use, new hardware changes the economics of self-hosting, and people who are light users today may be heavy users in a year. So the tiers stay fixed and what sits behind them is reviewed regularly: measure actual usage, replay the traffic profile on new models and providers, decide the mix by tier and region, then reconfigure the gateway or run optimized models on GPUs. The review is triggered by changes in workload characteristics, major price changes and model releases. Having three sources, frontier providers, token-as-a-service providers and rented or owned GPUs, is what makes the adjustment possible.</p> <p>&nbsp;</p> </li><li><p><b>Adoption and enablement. </b>Wider access only stays affordable if people understand how their choices drive cost. Before access opens, every Thoughtworker hears what is changing and why, business unit leaders are briefed on what chargeback means before the first bill arrives, and policy sets the rules for key hygiene, client work and data residency. As access opens, cohorts are onboarded at a controlled pace with token-literacy training on how tokens drive cost and how to choose the right tier, and people see their own usage against their budget.</p> <p>&nbsp;</p> </li></ul> <p><b>That is what gave leadership the confidence to decide:</b> a purchasing decision backed by measured traffic, a review loop that holds spend within the predicted variance, and a plan to upskill people and manage the change rather than mandate it.</p></div>
+  </div>
+</section>
+<section class="story-body story-body--article pad-b">
+  <div class="story-body__inner">
+    <div class="story-body__text"><h2>The pattern any enterprise can follow</h2> <p>&nbsp;</p> <p>The pattern is one any enterprise can follow. Start from your gateway logs, because they already hold your usage pattern. Place every workload on the grid, with regional rules, IP, intelligence and cost as the axes. Segment your users and model demand as adoption grows. Benchmark your real traffic, not a spreadsheet, across models and hosting options. Simulate demand and price uncertainty so leadership signs a range, not a single number. Put curated models behind one gateway with fixed tiers, and review what sits behind each tier as prices, models and usage change. Keep the work that carries your IP on models you control.</p> <p>&nbsp;</p> <h4><b>Rent the frontier. Own the rest.</b></h4></div>
+  </div>
+</section>
+<section class="media-text media-text--article media-text--mist media-text--img-link">
+  <div class="media-text__media"><a href="../../../../profiles/a/andy-nolan/index.html" data-broken-link="true"><img src="media/pro_andy_nolan-1200.jpg" alt=""></a></div>
+  <div class="media-text__text">
+    <h2 class="media-text__title">Meet the author</h2>
+    <div class="media-text__body"><h4>&nbsp;</h4> <p><b>Andy Nolan</b></p> <p><b>Global Vice President, Artificial Intelligence</b></p> <p>&nbsp;</p> <p><a href="../../../../profiles/a/andy-nolan/index.html" target="_blank" rel="noopener noreferrer" data-faitracker-click-bind="true" data-broken-link="true">Read Andy's bio</a></p></div>
+    <p class="media-text__cta"><a class="btn btn--primary" href="../../../../what-we-do/enterprise-ai/ai-factory/index.html" data-broken-link="true">See what he's been working on</a></p>
+  </div>
+</section>
+</div>
+<div class="story-disclaimer" aria-hidden="true" data-section="6"></div>
+<div class="story-sharing pad-b" aria-hidden="true" data-section="7"></div>
+<section class="content-cards content-cards--paper" data-section="8">
+  <div class="content-cards__inner">
+    <h2 class="content-cards__heading">More insights</h2>
+    <ul class="content-cards__grid">
+      <li class="content-card">
+        <a class="content-card__link" href="https://research.thoughtworks.com/library/nemotron-3-5-super-vl-test" title="Putting NVIDIA Nemotron 3.5 Super VL to the test">
+          <div class="content-card__media"><img src="media/in_content_scaling_ai_cubes.jpg" alt=""></div>
+          <div class="content-card__text">
+            <div class="content-card__body">
+              <div class="content-card__tag"><span>AI and ML</span></div>
+              <div class="content-card__title">Putting NVIDIA Nemotron 3.5 Super VL to the test <span class="pop-out-icon" aria-hidden="true"></span></div>
+            </div>
+            <div class="content-card__cta"><span class="content-card__cta-text">Read now</span> <span class="cta-arrow" aria-hidden="true"></span></div>
+          </div>
+        </a>
+      </li>
+      <li class="content-card">
+        <a class="content-card__link" href="../../../../insights/blog/generative-ai/putting-nvidia-nemotron-3-5-lightning-test/index.html" title="Putting NVIDIA Nemotron 3.5 Lightning to the test" data-broken-link="true">
+          <div class="content-card__media"><img src="media/tw_agentic_AI_article_web_assets_content_card_640_x_440.jpg" alt=""></div>
+          <div class="content-card__text">
+            <div class="content-card__body">
+              <div class="content-card__tag"><span>AI and ML</span></div>
+              <div class="content-card__title">Putting NVIDIA Nemotron 3.5 Lightning to the test <span class="pop-out-icon" aria-hidden="true"></span></div>
+            </div>
+            <div class="content-card__cta"><span class="content-card__cta-text">Read this blog</span> <span class="cta-arrow" aria-hidden="true"></span></div>
+          </div>
+        </a>
+      </li>
+      <li class="content-card">
+        <a class="content-card__link" href="../../../../insights/blog/generative-ai/navigating-ai-token-crisis/index.html" title="Navigating today’s AI token crisis" data-broken-link="true">
+          <div class="content-card__media"><img src="media/blg_content_cards_platform_engineering_9.jpg" alt=""></div>
+          <div class="content-card__text">
+            <div class="content-card__body">
+              <div class="content-card__tag"><span>AI and ML</span></div>
+              <div class="content-card__title">Navigating today’s AI token crisis <span class="pop-out-icon" aria-hidden="true"></span></div>
+            </div>
+            <div class="content-card__cta"><span class="content-card__cta-text">Read this blog</span> <span class="cta-arrow" aria-hidden="true"></span></div>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="cta-band" data-section="9">
+  <div class="cta-band__inner">
+    <h2 class="cta-band__title">Take control of your AI Future, today.</h2>
+    <p class="cta-band__cta"><a class="btn btn--primary" href="../../../../contact-us/index.html" data-broken-link="true">Contact us</a></p>
+  </div>
+</section>
+</main>
+
+
+<footer class="site-footer">
+  <nav class="site-footer__lists" aria-label="footer links">
+    <section class="site-footer__list is-open">
+      <h2 class="site-footer__heading" tabindex="0" aria-expanded="true">Company</h2>
+      <ul>
+        <li><a href="../../../../about-us/index.html" data-broken-link="true">About us</a></li>
+        <li><a href="../../../../what-we-do/index.html" data-broken-link="true">What we do</a></li>
+        <li><a href="../../../../about-us/partnerships/index.html" data-broken-link="true">Partnerships</a></li>
+        <li><a href="../../../../clients/index.html" data-broken-link="true">Who we work with</a></li>
+        <li><a href="../../../../ai/works/index.html" data-broken-link="true">AI/works™</a></li>
+        <li><a href="../../../../what-we-do/enterprise-ai/agent/works/index.html" data-broken-link="true">Agent/works™</a></li>
+        <li><a href="https://research.thoughtworks.com/">AI Labs</a></li>
+        <li><a href="../../../../about-us/news/index.html" data-broken-link="true">News</a></li>
+        <li><a href="../../../../about-us/diversity-and-inclusion/index.html" data-broken-link="true">Diversity, Equity and Inclusion</a></li>
+        <li><a href="../../../../careers/index.html" data-broken-link="true">Careers</a></li>
+        <li><a href="../../../../contact-us/index.html" data-broken-link="true">Contact us</a></li>
+      </ul>
+    </section>
+    <section class="site-footer__list">
+      <h2 class="site-footer__heading" tabindex="0" aria-expanded="false">Insights</h2>
+      <ul>
+        <li><a href="../../../../insights/preference-center/index.html" data-broken-link="true">Preference center</a></li>
+        <li><a href="../../../../insights/articles/index.html" data-broken-link="true">Articles</a></li>
+        <li><a href="../../../../insights/blog/index.html" data-broken-link="true">Blogs</a></li>
+        <li><a href="../../../../insights/books/index.html" data-broken-link="true">Books</a></li>
+        <li><a href="../../../../insights/podcasts/index.html" data-broken-link="true">Podcasts</a></li>
+      </ul>
+    </section>
+    <section class="site-footer__list">
+      <h2 class="site-footer__heading" tabindex="0" aria-expanded="false">Site info</h2>
+      <ul>
+        <li><a href="../../../../about-us/privacy-policy/index.html" data-broken-link="true">Privacy policy and cookie settings</a></li>
+        <li><a href="../../../../about-us/accessibility/index.html" data-broken-link="true">Accessibility statement</a></li>
+        <li><a href="../../../../content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf" data-broken-link="true">Modern slavery statement</a></li>
+        <li><a href="../../../../content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf" data-broken-link="true">Code of conduct</a></li>
+        <li><a class="is-external" href="https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html" target="_blank" rel="noopener" aria-label="Integrity helpline. This is an external link. Opens in new tab">Integrity helpline<span class="popout-icon" aria-hidden="true"></span></a></li>
+        <li><a href="../../../../content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf" data-broken-link="true">Sustainable procurement policy</a></li>
+        <li><a href="../../../../content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf" data-broken-link="true">Speak up policy</a></li>
+        <li><a href="../../../../content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf" data-broken-link="true">Anti-bribery and anti-corruption policy</a></li>
+        <li><a href="../../../../about-us/fraud-advisory-notice/index.html" data-broken-link="true">Fraud advisory note</a></li>
+        <li><a href="../../../../about-us/compliance/index.html" data-broken-link="true">Security and trust</a></li>
+      </ul>
+    </section>
+  </nav>
+  <h2 class="site-footer__connect">Connect with us</h2>
+  <ul class="social-icons">
+    <li><a href="https://www.linkedin.com/company/thoughtworks/" title="Read Thoughtworks company news on LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="21.048" height="21.182" viewBox="0 0 19.048 18.182"> <g data-name="LinkedIN_Color" transform="translate(51 110)"> <path d="M10.667,18.182H6.584c0-.1.054-11.114,0-12.266h4.084V7.652a4.081,4.081,0,0,1,3.68-2.026,4.422,4.422,0,0,1,3.358,1.348,5.963,5.963,0,0,1,1.343,4.174V18.18H14.965V11.618c0-1.265-.359-2.773-2.069-2.773A2.231,2.231,0,0,0,10.8,10.336a2.694,2.694,0,0,0-.135.994v6.851Zm-6.342,0H.242V5.913H4.325V18.18ZM2.283,4.239H2.257A2.125,2.125,0,1,1,2.31,0a2.126,2.126,0,1,1-.027,4.239Z" transform="translate(-51 -110)" fill="#bd4257"></path> </g> </svg></a></li>
+    <li><a href="https://www.facebook.com/Thoughtworks" title="Visit Thoughtworks on Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="9.585" height="22" viewBox="0 0 8.585 18"> <path d="M5.708,18V9h2.54l.337-3.1H5.708l0-1.552c0-.809.079-1.242,1.266-1.242H8.567V0H6.027C2.976,0,1.9,1.5,1.9,4.035V5.9H0V9H1.9v9Z" fill="#bd4257"></path> </svg></a></li>
+    <li><a href="https://x.com/thoughtworks/" title="Follow @thoughtworks on twitter"><svg xmlns="http://www.w3.org/2000/svg" width="21.642" height="22.001" viewBox="0 0 18.642 17.001"> <path d="M22.89,8.7H25.7l-6.331,7.152L26.642,25.7H20.78l-4.573-5.98L10.931,25.7H8.352l6.683-7.621L8,8.7h5.98l4.1,5.393ZM21.718,24.059h1.641l-10.318-13.6H11.4Z" transform="translate(-8 -8.7)" fill="#bd4257"></path> </svg></a></li>
+    <li><a href="#wechat-modal" title="Thoughtworks China WeChat subscription account QR code" class="js-wechat" aria-haspopup="dialog"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20" width="26" height="22"> <g data-name="LinkedIN_Color" transform="translate(-1 -3)"> <path class="st0" d="M8.7,11.5c-0.7,0-1.3-0.6-1.3-1.3c0-0.7,0.6-1.3,1.3-1.3c0.7,0,1.3,0.6,1.3,1.3C10,10.9,9.4,11.5,8.7,11.5z M15.3,11.5c-0.7,0-1.3-0.6-1.3-1.3c0-0.7,0.6-1.3,1.3-1.3s1.3,0.6,1.3,1.3C16.6,10.9,16.1,11.5,15.3,11.5z M6.8,19.2l0.7-0.4 c0.8-0.5,1.8-0.7,2.7-0.5c0.2,0,0.4,0.1,0.5,0.1c0.4,0.1,0.8,0.1,1.2,0.1c4.4,0,7.9-3,7.9-6.6c0-3.6-3.5-6.6-7.9-6.6 c-4.4,0-7.9,3-7.9,6.6c0,1.4,0.5,2.7,1.4,3.8c0,0.1,0.1,0.1,0.2,0.2c0.8,0.8,1.2,2,1.1,3.1L6.8,19.2z M6.2,21.9 c-0.2,0.1-0.4,0.2-0.6,0.1c-0.6,0-1-0.5-0.9-1.1l0.2-2.3c0-0.6-0.2-1.1-0.6-1.6C4.2,17.1,4.1,17,4,16.9c-1.2-1.4-1.9-3.2-1.9-5.1 c0-4.7,4.4-8.6,9.9-8.6c5.5,0,9.9,3.9,9.9,8.6c0,4.7-4.4,8.6-9.9,8.6c-0.5,0-1,0-1.5-0.1c-0.2,0-0.3,0-0.6-0.1 c-0.5-0.1-0.9,0-1.4,0.3L6.2,21.9z"></path> </g> </svg></a></li>
+    <li><a href="https://www.youtube.com/user/thoughtworks" title="Watch Thoughtworks videos on YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="24.048" height="22.182" viewBox="0 0 24.048 20.182"> <g transform="scale(1.2) translate(-2 -4)"> <path class="st0" d="M19.6,7c-0.1-0.3-0.3-0.5-0.5-0.6C18.6,6.3,16.5,6,12,6C7.5,6,5.4,6.3,4.9,6.4C4.7,6.5,4.5,6.7,4.4,7 C4.3,7.4,4,9.2,4,12c0,2.8,0.3,4.6,0.4,5c0.1,0.3,0.3,0.5,0.5,0.6C5.4,17.7,7.5,18,12,18c4.5,0,6.6-0.3,7.1-0.4 c0.2-0.1,0.5-0.3,0.5-0.6c0.1-0.4,0.4-2.2,0.4-5S19.7,7.4,19.6,7z M21.5,6.5C22,8.3,22,12,22,12s0,3.7-0.5,5.5c-0.3,1-1,1.8-1.9,2 C17.9,20,12,20,12,20s-5.9,0-7.6-0.5c-0.9-0.3-1.7-1-1.9-2C2,15.7,2,12,2,12s0-3.7,0.5-5.5c0.3-1,1-1.8,1.9-2C6.1,4,12,4,12,4 s5.9,0,7.6,0.5C20.6,4.7,21.3,5.5,21.5,6.5z M10,15.5v-7l6,3.5L10,15.5z"></path> </g> </svg></a></li>
+    <li><a href="https://www.instagram.com/thoughtworks/" title="Follow Thoughtworks on Instagram"><svg id="instagram_icon" xmlns="http://www.w3.org/2000/svg" width="24.048" height="22.182" viewBox="0 0 24.048 23"> <g transform="scale(1.2)"> <defs> <clipPath> <rect id="Rectangle_6550" data-name="Rectangle 6550" width="18.109" height="18.182" fill="#bd4257"></rect> </clipPath> </defs> <g data-name="Group 61708" clip-path="url(#clip-path)"> <path data-name="Path 27349" d="M13.8,3.161a1.229,1.229,0,0,0-1.083,1.076,1.079,1.079,0,1,0,2.158,0A1.014,1.014,0,0,0,13.8,3.161M9.055,6.322a2.607,2.607,0,0,1,2.66,2.66,2.624,2.624,0,0,1-2.66,2.732,2.7,2.7,0,1,1,0-5.392m0-1.795a4.491,4.491,0,1,0,0,8.982,4.448,4.448,0,0,0,4.454-4.527A4.387,4.387,0,0,0,9.055,4.527m0-2.732a19.921,19.921,0,0,1,3.6.145,4.578,4.578,0,0,1,1.576.218,2.878,2.878,0,0,1,1.011.647,5.05,5.05,0,0,1,.646,1,4.6,4.6,0,0,1,.283,1.584c.073,1,.073,1.359.073,3.59,0,2.3,0,2.587-.073,3.589a5.464,5.464,0,0,1-.283,1.657,3.147,3.147,0,0,1-.646.93,3.737,3.737,0,0,1-1.011.646,3.229,3.229,0,0,1-1.576.291c-1.011.073-1.366.073-3.6.073s-2.587,0-3.589-.073A3.757,3.757,0,0,1,3.808,15.8a2.082,2.082,0,0,1-.929-.646,2.586,2.586,0,0,1-.647-.93,3.763,3.763,0,0,1-.291-1.657c-.073-1-.073-1.294-.073-3.589,0-2.231,0-2.587.073-3.59a3.25,3.25,0,0,1,.291-1.584,2.166,2.166,0,0,1,.647-1,6.429,6.429,0,0,1,.929-.647A5.379,5.379,0,0,1,5.465,1.94a20.767,20.767,0,0,1,3.589-.145M9.055,0A19.759,19.759,0,0,0,5.393.146,6.994,6.994,0,0,0,3.234.574,5.537,5.537,0,0,0,1.585,1.649,4.168,4.168,0,0,0,.5,3.234,5.507,5.507,0,0,0,.073,5.392C0,6.322,0,6.685,0,9.127,0,11.5.073,11.787.073,12.79A13.369,13.369,0,0,0,.5,14.948a6.084,6.084,0,0,0,1.083,1.576,3.192,3.192,0,0,0,1.649,1.083,4.174,4.174,0,0,0,2.158.5c.857.073,1.221.073,3.662.073s2.66-.073,3.662-.073a9.962,9.962,0,0,0,2.158-.5,6.686,6.686,0,0,0,1.658-1.083,4.155,4.155,0,0,0,1.075-1.576,5.359,5.359,0,0,0,.429-2.158c.073-.93.073-1.294.073-3.662,0-2.442-.073-2.733-.073-3.736a12.524,12.524,0,0,0-.429-2.158,6.456,6.456,0,0,0-1.075-1.584A3.946,3.946,0,0,0,14.875.574,4.173,4.173,0,0,0,12.717.146,19.285,19.285,0,0,0,9.055,0" transform="translate(0 0)" fill="#bd4257" fill-rule="evenodd"></path> </g> </g> </svg></a></li>
+  </ul>
+  <div class="site-footer__copyright">© 2026 Thoughtworks, Inc.</div>
+  <div class="wechat-modal" id="wechat-modal" role="dialog" aria-labelledby="wechat-title" hidden>
+    <div class="wechat-modal__dialog">
+      <div class="wechat-modal__header"><a class="wechat-modal__close" href="#" role="button">×</a> <span class="wechat-modal__title" id="wechat-title">WeChat</span></div>
+      <img src="../../../prototypes/assets/media/wechat_qr_code.jpg" alt="QR code to Thoughtworks China WeChat subscription account" title="Thoughtworks China WeChat QR code" loading="lazy">
+    </div>
+  </div>
+</footer>
+</body>
+</html>

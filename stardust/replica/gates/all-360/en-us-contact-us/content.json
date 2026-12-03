@@ -1,0 +1,2680 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T10:00:55.151Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/contact-us",
+  "at": "2026-12-01T10:00:55.018Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3408,
+  "root": "main.compensate-header-height--short",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__logo-section > a.cmp-header__logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "href": "/en-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo-section > a.cmp-header__logo > img#tw-logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "file": "thoughtworks-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__icon > a#cmp-header__icon__button--open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__icon > a#cmp-header__icon__button--open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "label": "trigger",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-form-container > div.contact-form-wrapper > h1.contact-form-title",
+    "x": 24,
+    "y": 114,
+    "w": 312,
+    "h": 29,
+    "level": 1,
+    "text": "contact us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-form-container > div.contact-form-wrapper > div.inquiry-type-title",
+    "x": 24,
+    "y": 163,
+    "w": 312,
+    "h": 22,
+    "text": "Select inquiry type below"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inquiry-type-tabs > div#marketo-form-0 > button.tab-button",
+    "x": 24,
+    "y": 200,
+    "w": 204,
+    "h": 48,
+    "text": "thoughtworks services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblFirstName",
+    "x": 24,
+    "y": 378,
+    "w": 94,
+    "h": 24,
+    "text": "First Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblLastName",
+    "x": 24,
+    "y": 456,
+    "w": 93,
+    "h": 24,
+    "text": "Last Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblEmail",
+    "x": 24,
+    "y": 534,
+    "w": 124,
+    "h": 24,
+    "text": "Business Email"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblCompany",
+    "x": 24,
+    "y": 612,
+    "w": 108,
+    "h": 24,
+    "text": "Organization"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblCountry",
+    "x": 24,
+    "y": 690,
+    "w": 77,
+    "h": 24,
+    "text": "Location"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > select#Country",
+    "x": 24,
+    "y": 718,
+    "w": 312,
+    "h": 40,
+    "label": "location",
+    "value": "select location",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblTitle",
+    "x": 24,
+    "y": 768,
+    "w": 78,
+    "h": 24,
+    "text": "Job Title"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblpersonNotesAppend",
+    "x": 24,
+    "y": 846,
+    "w": 149,
+    "h": 24,
+    "text": "How can we help?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#Lblconsent_Privacy_Policy",
+    "x": 58,
+    "y": 966,
+    "w": 270,
+    "h": 93,
+    "text": "I agree to share my information with you and understand it will be used as descr"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldWrap.mktoRequiredField > label#Lblconsent_Privacy_Policy > a",
+    "x": 72,
+    "y": 1030,
+    "w": 217,
+    "h": 21,
+    "text": "thoughtworks' privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoButtonRow > span.mktoButtonWrap.mktoSimple > button.mktoButton",
+    "x": 80,
+    "y": 1103,
+    "w": 200,
+    "h": 48,
+    "text": "submit"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inquiry-type-tabs > div#marketo-form-1 > button.tab-button",
+    "x": 24,
+    "y": 257,
+    "w": 104,
+    "h": 48,
+    "text": "ai/works™"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inquiry-type-tabs > div#marketo-form-2 > button.tab-button",
+    "x": 136,
+    "y": 257,
+    "w": 143,
+    "h": 48,
+    "text": "general inquiry"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inquiry-type-tabs > div#careers-tab > button.tab-button",
+    "x": 24,
+    "y": 313,
+    "w": 88,
+    "h": 48,
+    "text": "careers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.full-width-wrapper > div.more-info__container > h3.more-info__heading.no-label",
+    "x": 24,
+    "y": 1199,
+    "w": 312,
+    "h": 29,
+    "level": 3,
+    "text": "more information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.more-info__container > div.more-info__cards-list > a.more-info__card",
+    "x": 24,
+    "y": 1252,
+    "w": 312,
+    "h": 350,
+    "text": "our locations find our locations",
+    "href": "/en-us/contact-us/office-locations"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.more-info__card > div.more-info__card__image.mobile-image > img.lazyloaded",
+    "x": 24,
+    "y": 1252,
+    "w": 312,
+    "h": 175,
+    "text": "",
+    "file": "cu_contactus_location_mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.more-info__card > div.more-info__card__text > h2.more-info__card__title",
+    "x": 56,
+    "y": 1459,
+    "w": 248,
+    "h": 24,
+    "level": 2,
+    "text": "our locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.more-info__container > div.more-info__cards-list > a.more-info__card",
+    "x": 24,
+    "y": 1630,
+    "w": 312,
+    "h": 350,
+    "text": "careers explore open roles",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.more-info__card > div.more-info__card__image.mobile-image > img.lazyloaded",
+    "x": 24,
+    "y": 1630,
+    "w": 312,
+    "h": 175,
+    "text": "",
+    "file": "cu_contactus_careers_mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.more-info__card > div.more-info__card__text > h2.more-info__card__title",
+    "x": 56,
+    "y": 1837,
+    "w": 248,
+    "h": 24,
+    "level": 2,
+    "text": "careers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.more-info__container > div.employment-verification__container > h3.employment-verification__heading",
+    "x": 24,
+    "y": 2040,
+    "w": 312,
+    "h": 29,
+    "level": 3,
+    "text": "employment verification"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.more-info__container > div.employment-verification__container > div.employment-verification__description",
+    "x": 24,
+    "y": 2081,
+    "w": 312,
+    "h": 216,
+    "text": "Select your region below to request a verification of employment letter. Please "
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.region.accordion-group > div.region-container.accordion-wrapper > button.region-title-container.accordion__menu",
+    "x": 24,
+    "y": 2313,
+    "w": 312,
+    "h": 70,
+    "text": "china and apac"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.region.accordion-group > div.region-container.accordion-wrapper > button.region-title-container.accordion__menu",
+    "x": 24,
+    "y": 2313,
+    "w": 312,
+    "h": 70,
+    "label": "china and apac",
+    "value": "china and apac",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.region-container.accordion-wrapper > button.region-title-container.accordion__menu > h4.region__title",
+    "x": 24,
+    "y": 2329,
+    "w": 312,
+    "h": 36,
+    "level": 4,
+    "text": "china and apac"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.region.accordion-group > div.region-container.accordion-wrapper > button.region-title-container.accordion__menu",
+    "x": 24,
+    "y": 2384,
+    "w": 312,
+    "h": 70,
+    "text": "india, middle east and europe"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.region.accordion-group > div.region-container.accordion-wrapper > button.region-title-container.accordion__menu",
+    "x": 24,
+    "y": 2384,
+    "w": 312,
+    "h": 70,
+    "label": "india, middle east and europe",
+    "value": "india, middle east and europe",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.region-container.accordion-wrapper > button.region-title-container.accordion__menu > h4.region__title",
+    "x": 24,
+    "y": 2400,
+    "w": 312,
+    "h": 36,
+    "level": 4,
+    "text": "india, middle east and europe"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.region.accordion-group > div.region-container.accordion-wrapper > button.region-title-container.accordion__menu",
+    "x": 24,
+    "y": 2455,
+    "w": 312,
+    "h": 70,
+    "text": "americas"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.region.accordion-group > div.region-container.accordion-wrapper > button.region-title-container.accordion__menu",
+    "x": 24,
+    "y": 2455,
+    "w": 312,
+    "h": 70,
+    "label": "americas",
+    "value": "americas",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.region-container.accordion-wrapper > button.region-title-container.accordion__menu > h4.region__title",
+    "x": 24,
+    "y": 2471,
+    "w": 312,
+    "h": 36,
+    "level": 4,
+    "text": "americas"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 2591,
+    "w": 360,
+    "h": 73,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 2663,
+    "w": 67,
+    "h": 20,
+    "text": "about us",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 2702,
+    "w": 89,
+    "h": 20,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 2742,
+    "w": 94,
+    "h": 20,
+    "text": "partnerships",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 2781,
+    "w": 137,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 2820,
+    "w": 74,
+    "h": 20,
+    "text": "ai/works™",
+    "href": "/en-us/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 2859,
+    "w": 104,
+    "h": 20,
+    "text": "agent/works™",
+    "href": "/en-us/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 2898,
+    "w": 55,
+    "h": 20,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 2937,
+    "w": 43,
+    "h": 20,
+    "text": "news",
+    "href": "/en-us/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 2977,
+    "w": 223,
+    "h": 20,
+    "text": "diversity, equity and inclusion",
+    "href": "/en-us/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 3016,
+    "w": 58,
+    "h": 20,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 3055,
+    "w": 82,
+    "h": 20,
+    "text": "contact us",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 3106,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 3179,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > h2.footer__connect-with-us",
+    "x": 0,
+    "y": 3268,
+    "w": 360,
+    "h": 24,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#linkedin-link",
+    "x": 77,
+    "y": 3317,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#facebook-link",
+    "x": 114,
+    "y": 3318,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#twitter-link",
+    "x": 139,
+    "y": 3318,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#wechat-link",
+    "x": 177,
+    "y": 3318,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#youtube-link",
+    "x": 219,
+    "y": 3318,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#instagram-link",
+    "x": 259,
+    "y": 3318,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > div.footer__copyright",
+    "x": 0,
+    "y": 3350,
+    "w": 360,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 45,
+    "controls": 30,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/contact-us",
+  "at": "2026-12-01T10:00:54.353Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3403,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a.site-header-logo",
+    "x": 16,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "href": "/en-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-header-logo > picture > img",
+    "x": 16,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "file": "media_1f9e7a6f48da36daf529922db036050137"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a#menu-open",
+    "x": 282,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a#menu-open",
+    "x": 282,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "label": "trigger",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-main > div.contact-us-intro > h1#contact-us",
+    "x": 24,
+    "y": 114,
+    "w": 312,
+    "h": 29,
+    "level": 1,
+    "text": "contact us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-main > div.contact-us-intro > p",
+    "x": 24,
+    "y": 163,
+    "w": 312,
+    "h": 22,
+    "text": "Select inquiry type below*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblFirstName",
+    "x": 24,
+    "y": 378,
+    "w": 105,
+    "h": 22,
+    "text": "First Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblLastName",
+    "x": 24,
+    "y": 455,
+    "w": 104,
+    "h": 22,
+    "text": "Last Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblEmail",
+    "x": 24,
+    "y": 533,
+    "w": 138,
+    "h": 22,
+    "text": "Business Email"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblCompany",
+    "x": 24,
+    "y": 610,
+    "w": 120,
+    "h": 22,
+    "text": "Organization"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblCountry",
+    "x": 24,
+    "y": 688,
+    "w": 87,
+    "h": 22,
+    "text": "Location"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > select#Country",
+    "x": 24,
+    "y": 716,
+    "w": 312,
+    "h": 40,
+    "label": "*location",
+    "value": "select location",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblTitle",
+    "x": 24,
+    "y": 766,
+    "w": 87,
+    "h": 22,
+    "text": "Job Title"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#LblpersonNotesAppend",
+    "x": 24,
+    "y": 843,
+    "w": 167,
+    "h": 22,
+    "text": "How can we help?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > label#Lblconsent_Privacy_Policy",
+    "x": 24,
+    "y": 965,
+    "w": 312,
+    "h": 86,
+    "text": "I agree to share my information with you and understand it will be used as descr"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoFieldWrap.mktoRequiredField > label#Lblconsent_Privacy_Policy > a",
+    "x": 24,
+    "y": 1020,
+    "w": 265,
+    "h": 41,
+    "text": "thoughtworks' privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mktoButtonRow > span.mktoButtonWrap.mktoSimple > button.mktoButton",
+    "x": 80,
+    "y": 1112,
+    "w": 200,
+    "h": 48,
+    "text": "submit"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-group > div.contact-us-group-head > h3#more-information",
+    "x": 24,
+    "y": 1192,
+    "w": 312,
+    "h": 29,
+    "level": 3,
+    "text": "more information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-aside > div.contact-us-group > a.contact-us-card",
+    "x": 24,
+    "y": 1245,
+    "w": 312,
+    "h": 350,
+    "text": "our locations find our locations",
+    "href": "/en-us/contact-us/office-locations"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 1245,
+    "w": 312,
+    "h": 175,
+    "text": "",
+    "file": "media_14db20ccbeae9d6e16fc2faf792afb7525"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.contact-us-card > div.contact-us-card-text > h2#our-locations",
+    "x": 56,
+    "y": 1452,
+    "w": 248,
+    "h": 24,
+    "level": 2,
+    "text": "our locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-aside > div.contact-us-group > a.contact-us-card",
+    "x": 24,
+    "y": 1632,
+    "w": 312,
+    "h": 350,
+    "text": "careers explore open roles",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 1632,
+    "w": 312,
+    "h": 175,
+    "text": "",
+    "file": "media_17bad9f4c8057141ea1373776482410b24"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.contact-us-card > div.contact-us-card-text > h2#careers",
+    "x": 56,
+    "y": 1839,
+    "w": 248,
+    "h": 24,
+    "level": 2,
+    "text": "careers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-group > div.contact-us-group-head > h3#employment-verification",
+    "x": 24,
+    "y": 2045,
+    "w": 312,
+    "h": 29,
+    "level": 3,
+    "text": "employment verification"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-group > div.contact-us-group-head > p",
+    "x": 24,
+    "y": 2086,
+    "w": 312,
+    "h": 216,
+    "text": "Select your region below to request a verification of employment letter. Please "
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-group > div.contact-us-region > div.contact-us-region-title",
+    "x": 24,
+    "y": 2318,
+    "w": 312,
+    "h": 70,
+    "text": "china and apac"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-group > div.contact-us-region > div.contact-us-region-title",
+    "x": 24,
+    "y": 2318,
+    "w": 312,
+    "h": 70,
+    "label": "trigger",
+    "value": "china and apac",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-region > div.contact-us-region-title > h4#china-and-apac",
+    "x": 24,
+    "y": 2334,
+    "w": 294,
+    "h": 19,
+    "level": 4,
+    "text": "china and apac"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-group > div.contact-us-region > div.contact-us-region-title",
+    "x": 24,
+    "y": 2389,
+    "w": 312,
+    "h": 70,
+    "text": "india, middle east and europe"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-group > div.contact-us-region > div.contact-us-region-title",
+    "x": 24,
+    "y": 2389,
+    "w": 312,
+    "h": 70,
+    "label": "trigger",
+    "value": "india, middle east and europe",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-region > div.contact-us-region-title > h4#india-middle-east-and-europe",
+    "x": 24,
+    "y": 2405,
+    "w": 294,
+    "h": 19,
+    "level": 4,
+    "text": "india, middle east and europe"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-group > div.contact-us-region > div.contact-us-region-title",
+    "x": 24,
+    "y": 2460,
+    "w": 312,
+    "h": 70,
+    "text": "americas"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-group > div.contact-us-region > div.contact-us-region-title",
+    "x": 24,
+    "y": 2460,
+    "w": 312,
+    "h": 70,
+    "label": "trigger",
+    "value": "americas",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-region > div.contact-us-region-title > h4#americas",
+    "x": 24,
+    "y": 2476,
+    "w": 294,
+    "h": 19,
+    "level": 4,
+    "text": "americas"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list.is-open > h2#company",
+    "x": 0,
+    "y": 2596,
+    "w": 360,
+    "h": 73,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 2668,
+    "w": 67,
+    "h": 20,
+    "text": "about us",
+    "href": "/en-us/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 2707,
+    "w": 89,
+    "h": 20,
+    "text": "what we do",
+    "href": "/en-us/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 2747,
+    "w": 94,
+    "h": 20,
+    "text": "partnerships",
+    "href": "/en-us/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 2786,
+    "w": 137,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/en-us/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 2825,
+    "w": 74,
+    "h": 20,
+    "text": "ai/works™",
+    "href": "/en-us/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 2864,
+    "w": 104,
+    "h": 20,
+    "text": "agent/works™",
+    "href": "/en-us/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 2903,
+    "w": 55,
+    "h": 20,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 2942,
+    "w": 43,
+    "h": 20,
+    "text": "news",
+    "href": "/en-us/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 2982,
+    "w": 223,
+    "h": 20,
+    "text": "diversity, equity and inclusion",
+    "href": "/en-us/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 3021,
+    "w": 58,
+    "h": 20,
+    "text": "careers",
+    "href": "/en-us/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 3060,
+    "w": 82,
+    "h": 20,
+    "text": "contact us",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#insights",
+    "x": 0,
+    "y": 3101,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#site-info",
+    "x": 0,
+    "y": 3174,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer > h2#connect-with-us",
+    "x": 0,
+    "y": 3263,
+    "w": 360,
+    "h": 24,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 77,
+    "y": 3312,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-linkedin > img",
+    "x": 77,
+    "y": 3303,
+    "w": 21,
+    "h": 21,
+    "text": "",
+    "file": "social-linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 114,
+    "y": 3313,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 139,
+    "y": 3313,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-twitter > img",
+    "x": 139,
+    "y": 3303,
+    "w": 22,
+    "h": 22,
+    "text": "",
+    "file": "social-twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a.js-wechat",
+    "x": 177,
+    "y": 3313,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": "/en-us/contact-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.js-wechat > span.icon.icon-social-wechat > img",
+    "x": 177,
+    "y": 3303,
+    "w": 26,
+    "h": 22,
+    "text": "",
+    "file": "social-wechat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 219,
+    "y": 3313,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-youtube > img",
+    "x": 219,
+    "y": 3303,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 259,
+    "y": 3313,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-instagram > img",
+    "x": 259,
+    "y": 3303,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-instagram"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.site-footer-copyright > p",
+    "x": 0,
+    "y": 3345,
+    "w": 360,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 52,
+    "controls": 30,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "contact us",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 5,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "more information",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "our locations",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "careers",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "employment verification",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 3,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "CONTROL MISSING",
+    "CONTROL MISSING",
+    "CONTROL MISSING"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"thoughtworks services\" in band \"contact us\" (origin y 200) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "thoughtworks services"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"ai/works™\" in band \"contact us\" (origin y 257) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "ai/works™"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"general inquiry\" in band \"contact us\" (origin y 257) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "general inquiry"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"careers\" in band \"contact us\" (origin y 313) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "careers"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "china and apac = \"china and apac\" (band \"employment verification\") has no served counterpart",
+   "band": 5,
+   "label": "china and apac",
+   "value": "china and apac"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "india, middle east and europe = \"india, middle east and europe\" (band \"employment verification\") has no served counterpart",
+   "band": 5,
+   "label": "india, middle east and europe",
+   "value": "india, middle east and europe"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "americas = \"americas\" (band \"employment verification\") has no served counterpart",
+   "band": 5,
+   "label": "americas",
+   "value": "americas"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 4,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 7,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 274,
+    "y": 18,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 114,
+    "w": 120,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 163,
+    "w": 212,
+    "h": 21
+   },
+   {
+    "x": 240,
+    "y": 163,
+    "w": 9,
+    "h": 21
+   },
+   {
+    "x": 39,
+    "y": 214,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 381,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 459,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 537,
+    "w": 111,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 615,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 693,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 771,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 849,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 72,
+    "y": 973,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 72,
+    "y": 992,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 72,
+    "y": 1011,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 72,
+    "y": 1030,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 289,
+    "y": 1030,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 146,
+    "y": 1114,
+    "w": 13,
+    "h": 24
+   },
+   {
+    "x": 159,
+    "y": 1114,
+    "w": 56,
+    "h": 24
+   },
+   {
+    "x": 39,
+    "y": 271,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 151,
+    "y": 271,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 39,
+    "y": 327,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1198,
+    "w": 199,
+    "h": 29
+   },
+   {
+    "x": 56,
+    "y": 1459,
+    "w": 129,
+    "h": 24
+   },
+   {
+    "x": 56,
+    "y": 1548,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 1837,
+    "w": 76,
+    "h": 24
+   },
+   {
+    "x": 56,
+    "y": 1926,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2039,
+    "w": 282,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2084,
+    "w": 299,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2111,
+    "w": 292,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2138,
+    "w": 292,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2165,
+    "w": 274,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2192,
+    "w": 257,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2219,
+    "w": 268,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2246,
+    "w": 310,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2273,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2336,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2407,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2478,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2618,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2663,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2702,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2742,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2781,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2820,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2859,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2898,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2937,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2977,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3016,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3055,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3132,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3205,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 117,
+    "y": 3270,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 3351,
+    "w": 154,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 282,
+    "y": 18,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 114,
+    "w": 120,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 163,
+    "w": 221,
+    "h": 21
+   },
+   {
+    "x": 39,
+    "y": 214,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 39,
+    "y": 271,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 151,
+    "y": 271,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 39,
+    "y": 327,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 378,
+    "w": 9,
+    "h": 21
+   },
+   {
+    "x": 38,
+    "y": 378,
+    "w": 91,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 455,
+    "w": 9,
+    "h": 21
+   },
+   {
+    "x": 38,
+    "y": 455,
+    "w": 90,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 533,
+    "w": 9,
+    "h": 21
+   },
+   {
+    "x": 38,
+    "y": 533,
+    "w": 124,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 610,
+    "w": 9,
+    "h": 21
+   },
+   {
+    "x": 38,
+    "y": 610,
+    "w": 106,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 688,
+    "w": 9,
+    "h": 21
+   },
+   {
+    "x": 38,
+    "y": 688,
+    "w": 73,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 766,
+    "w": 9,
+    "h": 21
+   },
+   {
+    "x": 38,
+    "y": 766,
+    "w": 73,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 843,
+    "w": 9,
+    "h": 21
+   },
+   {
+    "x": 38,
+    "y": 843,
+    "w": 153,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 965,
+    "w": 9,
+    "h": 21
+   },
+   {
+    "x": 38,
+    "y": 965,
+    "w": 261,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 987,
+    "w": 283,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1009,
+    "w": 174,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 1030,
+    "w": 245,
+    "h": 21
+   },
+   {
+    "x": 289,
+    "y": 1030,
+    "w": 5,
+    "h": 21
+   },
+   {
+    "x": 146,
+    "y": 1124,
+    "w": 69,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1191,
+    "w": 199,
+    "h": 29
+   },
+   {
+    "x": 56,
+    "y": 1452,
+    "w": 129,
+    "h": 24
+   },
+   {
+    "x": 56,
+    "y": 1541,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 1839,
+    "w": 76,
+    "h": 24
+   },
+   {
+    "x": 56,
+    "y": 1928,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2044,
+    "w": 282,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2089,
+    "w": 299,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2116,
+    "w": 292,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2143,
+    "w": 292,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2170,
+    "w": 274,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2197,
+    "w": 257,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2224,
+    "w": 268,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2251,
+    "w": 310,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2278,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2333,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2404,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2475,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2623,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2668,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2707,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2747,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2786,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2825,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2864,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2903,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2942,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2982,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3021,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3060,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3127,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3200,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 117,
+    "y": 3265,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 3346,
+    "w": 154,
+    "h": 15
+   }
+  ]
+ }
+}

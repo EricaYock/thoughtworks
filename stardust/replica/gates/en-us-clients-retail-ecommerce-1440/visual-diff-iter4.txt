@@ -1,0 +1,1549 @@
+[live-session] waiting to pace live navigations to www.thoughtworks.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 508 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/en-us-clients-retail-ecommerce-1440/vdiff-iter4/
+
+build red flags (advisory): 
+  • HEADING FACE: <h1> "Retail and e-commerce" is 40px Noto Serif SC in build vs 32px Noto Serif SC in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5393,
+  "textLen": 3404,
+  "images": [
+   {
+    "src": "thoughtworks-logo.svg",
+    "natural": "300x48",
+    "rendered": "136x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "us.svg",
+    "natural": "225x150",
+    "rendered": "24x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_inline_retail_and_ecommerce.jpg",
+    "natural": "5333x1500",
+    "rendered": "1152x324",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "side_by_side_GenAI_in_retail_banner_image_2.jpg",
+    "natural": "1280x880",
+    "rendered": "720x499",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_coles:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_kroger_omnichannel:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_natura:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_sonic:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0&fmt=png-alpha",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_otto:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_target_australia:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_falabella.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_hipages.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_otto.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_total_wine.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_payback.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_reece_group.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_metro.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_walmart_chile.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_imc.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_heinemann.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_falabella.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_hipages.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_otto.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_total_wine.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_payback.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_reece_group.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_metro.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_walmart_chile.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_imc.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_heinemann.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rep_content_card_retail_Insights_2026:1440?wid=336&hei=222&qlt=95%2C1",
+    "natural": "336x222",
+    "rendered": "365x232",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ab_featured_card_aws_agentic_ai_specialization:1440?wid=662&hei=474&qlt=95%2C1",
+    "natural": "662x474",
+    "rendered": "365x232",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_content_card_agentic_ai_in_retail:1440?wid=336&hei=222&qlt=95%2C1",
+    "natural": "336x222",
+    "rendered": "365x232",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_aws_partner_logo.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_microsoft_solutions_partner_logo.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_google_cloud_partner_logo.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_databricks_partner_logo.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_stripe_partner.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "thoughtworks_flamingo_wave.png",
+    "natural": "4000x650",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=1&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=1&event_id=cff2a748-a076-4d73-9da4-4e63e0e916b0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=36534ae8-efa4-48de-823b-fcf277b02200&tw_document_href=https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fretail-ecommerce&tw_engaged_ms=0&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796074118511-199628413&twpid=tw.1796074118511.782046386862875600&txn_id=nugd8&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=1&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=1&event_id=cff2a748-a076-4d73-9da4-4e63e0e916b0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=36534ae8-efa4-48de-823b-fcf277b02200&tw_document_href=https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fretail-ecommerce&tw_engaged_ms=0&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796074118511-199628413&twpid=tw.1796074118511.782046386862875600&txn_id=nugd8&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "464526.gif",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=307000746&Ver=2&mid=6eb2b199-7dcb-41b7-8091-1a3fa8472481&bo=1&sid=02247ae0ed0511f1a79e67442d042447&vid=0224c200ed0511f1805cabf02597d2fe&vids=0&msclkid=N&pi=918639831&lg=en-US&sw=1440&sh=1000&sc=24&tl=Retail%20and%20E-commerce%20%7C%20Thoughtworks%20United%20States&p=https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fretail-ecommerce&r=&lt=2052&evt=pageLoad&sv=2&cdb=AQER&rn=416159",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Retail and e-commerce",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h1",
+    "text": "Retail and e-commerce",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Our industry expertise",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Digital commerce",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Supply chain",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Bringing the transformative  pow",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Client stories",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Our retail and e-commerce client",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Recommended reading",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Our trusted partners",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Let us help you transform your c",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "aem-responsive-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "cmp-outcome-cards-container",
+    "width": 1177,
+    "left": 119
+   },
+   {
+    "sel": "image-and-text-5050__container",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "cmp-related-client-stories__card-collection",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "aem-responsive-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "cmp-content-cards__container",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "aem-responsive-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "aem-Grid",
+    "width": 1152,
+    "left": 144
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5515,
+  "textLen": 3412,
+  "images": [
+   {
+    "src": "logo.svg",
+    "natural": "300x48",
+    "rendered": "136x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "us.svg",
+    "natural": "225x150",
+    "rendered": "24x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "au.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "br.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ca.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cl.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cn.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ec.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "de.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sg.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "es.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "th.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gb.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "au.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "br.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ca.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cl.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cn.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ec.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "de.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sg.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "es.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "th.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gb.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_inline_retail_and_ecommerce.jpg",
+    "natural": "5333x1500",
+    "rendered": "1152x324",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "side_by_side_GenAI_in_retail_banner_image_2.jpg",
+    "natural": "1280x880",
+    "rendered": "720x498",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_coles-card.jpg",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_kroger_omnichannel-card.jpg",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_natura-card.jpg",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_sonic-card.png",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_otto-card.jpg",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_target_australia-card.jpg",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_falabella.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_hipages.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_otto.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_total_wine.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_payback.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_reece_group.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_metro.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_walmart_chile.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_imc.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_heinemann.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_falabella.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_hipages.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_otto.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_total_wine.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_payback.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_reece_group.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_metro.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_walmart_chile.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_imc.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_heinemann.png",
+    "natural": "1333x917",
+    "rendered": "175x70",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rep_content_card_retail_Insights_2026.jpg",
+    "natural": "336x222",
+    "rendered": "365x232",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ab_featured_card_aws_agentic_ai_specialization.jpg",
+    "natural": "662x474",
+    "rendered": "365x232",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_content_card_agentic_ai_in_retail.jpg",
+    "natural": "336x222",
+    "rendered": "365x232",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_aws_partner_logo.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_microsoft_solutions_partner_logo.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_google_cloud_partner_logo.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_databricks_partner_logo.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sl_image_tile_stripe_partner.jpg",
+    "natural": "640x440",
+    "rendered": "172x115",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "wechat_qr_code.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Retail and e-commerce",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Our industry expertise",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Digital commerce",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Supply chain",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Bringing the transformative powe",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Client stories",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Our retail and e-commerce client",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Recommended reading",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Our trusted partners",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Let us help you transform your c",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "side-intro__inner",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "statement__inner",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "outcome-cards__grid",
+    "width": 1177,
+    "left": 119
+   },
+   {
+    "sel": "media-text",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "story-cards__inner",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "quote__grid",
+    "width": 922,
+    "left": 259
+   },
+   {
+    "sel": "logo-rail",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "content-cards__inner",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "image-tiles__inner",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "statement__inner",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "cta-band__inner",
+    "width": 1152,
+    "left": 144
+   }
+  ]
+ }
+}

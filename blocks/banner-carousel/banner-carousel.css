@@ -1,0 +1,240 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Content carousel with CTA and banner ---------- */
+.banner-carousel .banner-carousel-heading {
+  padding-bottom: 24px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.banner-carousel .banner-carousel-banner {
+  display: none;
+  line-height: 0;
+}
+
+.banner-carousel .banner-carousel-banner img {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-carousel .banner-carousel-lower {
+  display: flex;
+  flex-direction: column;
+}
+
+.banner-carousel .banner-carousel-cta {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px;
+  background: var(--c-navy);
+}
+
+.banner-carousel .banner-carousel-cta-title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #fff;
+}
+
+.banner-carousel .banner-carousel-cta-btn a.button {
+  font-size: 16px;
+  line-height: 24px;
+  padding: 14px 12px;
+}
+
+.banner-carousel .banner-carousel-carousel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.banner-carousel .banner-carousel-slides {
+  width: 100%;
+  padding: 20px;
+  background: var(--c-mist);
+}
+
+.banner-carousel .banner-carousel-track {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: hidden;
+  width: 100%;
+}
+
+.banner-carousel .banner-carousel-slide {
+  min-width: 100%;
+}
+
+.banner-carousel .banner-carousel-slide-title {
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.banner-carousel .banner-carousel-slide-desc {
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 24px;
+}
+
+.banner-carousel .carousel-controls {
+  justify-content: flex-end;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.banner-carousel .carousel-controls-nav {
+  gap: 6px;
+}
+
+@media (width >= 1024px) {
+  .banner-carousel .banner-carousel-heading {
+  padding-bottom: 32px;
+  font-size: 28px;
+}
+
+.banner-carousel .banner-carousel-banner {
+  display: block;
+  height: 300px;
+}
+
+.banner-carousel .banner-carousel-lower {
+  flex-direction: row;
+}
+
+.banner-carousel .banner-carousel-cta {
+  width: 32%;
+  padding: 24px;
+}
+
+.banner-carousel .banner-carousel-cta-title {
+  margin-bottom: 0;
+}
+
+.banner-carousel .banner-carousel-cta-btn a.button {
+  font-size: 20px;
+  line-height: 24px;
+  padding: 17px 22px;
+}
+
+.banner-carousel .banner-carousel-carousel {
+  width: 68%;
+  padding: 24px;
+  background: var(--c-mist);
+}
+
+.banner-carousel .banner-carousel-slides {
+  padding: 0;
+  background: none;
+}
+
+.banner-carousel .banner-carousel-slide-title {
+  margin-bottom: 16px;
+}
+
+.banner-carousel .banner-carousel-slide-desc {
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.banner-carousel .carousel-controls {
+  margin-top: 20px;
+}
+
+.banner-carousel .carousel-controls-btn {
+  background: var(--c-paper);
+}
+
+}
+
+@media (width >= 1440px) {
+  .banner-carousel .banner-carousel-heading {
+  padding-bottom: 40px;
+  font-size: 34px;
+}
+
+.banner-carousel .banner-carousel-cta {
+  width: 28%;
+  padding: 32px;
+}
+
+.banner-carousel .banner-carousel-cta-title {
+  font-size: 28px;
+  line-height: 32px;
+}
+
+.banner-carousel .banner-carousel-carousel {
+  width: 72%;
+  padding: 32px;
+}
+
+.banner-carousel .banner-carousel-slide-title {
+  margin-bottom: 18px;
+  font-size: 28px;
+  line-height: 32px;
+}
+
+.banner-carousel .carousel-controls {
+  margin-top: 24px;
+}
+
+}
+
+/* ---------- Featured content (second banner carousel, with heading) ---------- */
+.banner-carousel.pad-t {
+  padding-top: var(--section-pad);
+}
+
+
+
+.banner-carousel .rgrid {
+  padding: 0 24px;
+}
+
+.banner-carousel.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.banner-carousel :is(.banner-carousel-heading, .banner-carousel-cta-title, .banner-carousel-slide-title, .banner-carousel-slide-desc) :is(h2, h3, h4, p) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.banner-carousel .banner-carousel-banner picture {
+  display: block;
+  height: 100%;
+}
+
+.banner-carousel .banner-carousel-track {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (width >= 576px) {
+  .banner-carousel .rgrid {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .banner-carousel .rgrid {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+/* section padding variant (source cmp__padding-bottom = 60px; program siblings) */
+.banner-carousel.pad-b {
+  padding-bottom: var(--section-pad);
+}

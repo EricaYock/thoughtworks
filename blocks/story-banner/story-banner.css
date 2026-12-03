@@ -1,0 +1,284 @@
+/* story-banner — client story banner (prototype en-us-clients-porsche.css, .story-banner) */
+.story-banner {
+  display: grid;
+  grid-template-areas: "stack";
+  grid-template-columns: 1fr;
+  height: 300px;
+  background: #221d1f;
+  color: var(--c-paper);
+}
+
+.story-banner .story-banner-media {
+  grid-area: stack;
+  height: 100%;
+  overflow: hidden;
+}
+
+.story-banner .story-banner-media picture {
+  display: block;
+  height: 100%;
+}
+
+.story-banner .story-banner-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.story-banner .story-banner-overlay {
+  display: grid;
+  grid-area: stack;
+  align-self: center;
+  z-index: 1;
+  padding: 0 24px;
+}
+
+.story-banner .story-banner-inner p {
+  display: inline-block;
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.story-banner .story-banner-inner h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+@media (width >= 576px) {
+  .story-banner .story-banner-overlay {
+    padding: 0 32px;
+  }
+
+  .story-banner .story-banner-inner h1 {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 768px) {
+  .story-banner .story-banner-inner {
+    max-width: 76vw;
+  }
+}
+
+@media (width >= 992px) {
+  .story-banner {
+    height: 460px;
+  }
+
+  .story-banner .story-banner-inner p {
+    margin-bottom: 24px;
+    font-size: 24px;
+  }
+
+  .story-banner .story-banner-inner h1 {
+    font-size: 40px;
+  }
+}
+
+@media (width >= 1200px) {
+  .story-banner .story-banner-overlay {
+    width: 80%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .story-banner .story-banner-inner {
+    max-width: 56vw;
+  }
+
+  .story-banner .story-banner-inner h1 {
+    font-size: 48px;
+  }
+}
+
+@media (width >= 1440px) {
+  .story-banner .story-banner-inner h1 {
+    font-size: 56px;
+  }
+}
+
+/* ---------- Chrome deltas of the non-home templates, scoped to pages carrying this block
+   (prototype .industry-page overrides, as side-intro carries them for the industry template).
+   Foundation is frozen: stardust/rollout/foundation-requests.md (archetype-industry). ---------- */
+body:has(.story-banner) header .site-header {
+  padding: 0 24px;
+}
+
+body:has(.story-banner) footer .site-footer-heading {
+  padding: 24px;
+}
+
+body:has(.story-banner) footer .site-footer-list ul {
+  padding: 0 24px;
+}
+
+body:has(.story-banner) footer .site-footer-list.is-open ul {
+  padding-bottom: 0.6125rem;
+}
+
+@media (width >= 576px) {
+  body:has(.story-banner) header .site-header {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.story-banner) footer .site-footer-heading {
+    padding: 0;
+  }
+
+  body:has(.story-banner) footer .site-footer-list ul,
+  body:has(.story-banner) footer .site-footer-list.is-open ul {
+    padding: 30px 0 0;
+  }
+}
+
+@media (width >= 1440px) {
+  body:has(.story-banner) header .site-header {
+    padding: 0 60px;
+  }
+}
+
+/* ---------- variant `hero` (archetype-article, insights-articles-sovereign-ai…): the source
+   hero banner (herobanner, large-banner regular) — the image stack grows with the overlay
+   (min 300 / 450 px), title only plus an optional subtitle paragraph under it (prototype
+   insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.css,
+   .hero-banner) ---------- */
+.story-banner.hero {
+  height: auto;
+  grid-template-rows: minmax(300px, auto);
+  background: var(--c-navy);
+}
+
+.story-banner.hero .story-banner-media {
+  height: auto;
+  min-height: 300px;
+}
+
+.story-banner.hero .story-banner-overlay {
+  padding: 60px 24px;
+}
+
+.story-banner.hero .story-banner-inner p {
+  display: block;
+  margin: 24px 0 0;
+  font-size: 18px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+@media (width >= 576px) {
+  .story-banner.hero .story-banner-overlay {
+    padding: 60px 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .story-banner.hero {
+    grid-template-rows: minmax(450px, auto);
+  }
+}
+
+@media (width >= 1024px) {
+  .story-banner.hero .story-banner-media {
+    min-height: 450px;
+  }
+}
+
+@media (width >= 1200px) {
+  .story-banner.hero .story-banner-overlay {
+    padding: 60px 0;
+  }
+
+  .story-banner.hero .story-banner-inner {
+    max-width: 76vw;
+  }
+
+  .story-banner.hero .story-banner-inner p {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1440px) {
+  .story-banner.hero .story-banner-inner {
+    max-width: 56vw;
+  }
+}
+
+/* ---------- variant `small` with `hero` (cluster-article siblings, source herobanner
+   small-banner): the band keeps the 300 px minimum at every width (grows with the overlay) ---------- */
+@media (width >= 992px) {
+  .story-banner.hero.small {
+    grid-template-rows: minmax(300px, auto);
+  }
+}
+
+@media (width >= 1024px) {
+  .story-banner.hero.small .story-banner-media {
+    min-height: 300px;
+  }
+}
+
+/* ---------- variant `cta` with `hero` (cluster-static-company, en-us-alumni; source herobanner
+   large-banner with a headline wrapper and a CTA): eyebrow line before the h1, flamingo
+   accent <em>, button paragraph under the title ---------- */
+.story-banner.hero.cta .story-banner-inner p {
+  margin: 0;
+}
+
+.story-banner.hero.cta .story-banner-inner p:first-child {
+  margin: 0 0 24px;
+  font-size: 18px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.story-banner.hero.cta .story-banner-inner h1 em {
+  color: var(--c-flamingo-light);
+  font-style: normal;
+}
+
+.story-banner.hero.cta .story-banner-inner p:has(a.button),
+.story-banner.hero.cta .story-banner-inner p:last-child:not(:first-child) {
+  margin: 16px 0 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+@media (width >= 576px) {
+  .story-banner.hero.cta .story-banner-inner h1 {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 992px) {
+  .story-banner.hero.cta .story-banner-inner h1 {
+    font-size: 40px;
+  }
+}
+
+@media (width >= 1200px) {
+  .story-banner.hero.cta .story-banner-inner p:first-child {
+    font-size: 24px;
+  }
+
+  .story-banner.hero.cta .story-banner-inner h1 {
+    font-size: 48px;
+  }
+}
+
+@media (width >= 1440px) {
+  .story-banner.hero.cta .story-banner-inner h1 {
+    font-size: 56px;
+  }
+}

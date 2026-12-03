@@ -1,0 +1,330 @@
+/* radar — source cmp-explore-radar. >= 1024 px: 1088 px column (two 512 px quadrants, 32 px
+   gutters), 21 px above and below, ring-name strips (34 px) between the rows, legend under it.
+   < 1024 px: the four quadrant links as coloured tiles in a 2 x 2 grid (column flow). */
+.radar {
+  --radar-k: 0.7353;
+  --radar-c1: #1f8290;
+  --radar-c2: #a06908;
+  --radar-c3: #517b5c;
+  --radar-c4: #9b293c;
+
+  color: #221d1f;
+}
+
+.radar-graph {
+  position: relative;
+  width: 1088px;
+  height: 1100px;
+  margin: 0 auto;
+}
+
+.radar-quadrant {
+  position: absolute;
+  top: 21px;
+  left: 0;
+  width: 512px;
+  height: 512px;
+  background: var(--c-mist);
+}
+
+.radar-quadrant-2 {
+  top: 567px;
+}
+
+.radar-quadrant-3 {
+  left: 544px;
+}
+
+.radar-quadrant-4 {
+  top: 567px;
+  left: 544px;
+}
+
+.radar-rings {
+  display: block;
+  position: absolute;
+  inset: 0;
+}
+
+.radar-ring {
+  fill: var(--c-paper);
+  stroke: #808080;
+  stroke-width: 1.5;
+}
+
+.radar-quadrant-link {
+  position: absolute;
+  inset: 0;
+}
+
+.radar-blips {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.radar-blip {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.radar-glyph {
+  display: block;
+  position: absolute;
+  top: calc(-24px * var(--radar-k));
+  left: calc(-24px * var(--radar-k));
+  width: calc(48px * var(--radar-k));
+  height: calc(48px * var(--radar-k));
+  pointer-events: none;
+}
+
+.radar-quadrant-1 .radar-glyph {
+  fill: var(--radar-c1);
+}
+
+.radar-quadrant-2 .radar-glyph {
+  fill: var(--radar-c2);
+}
+
+.radar-quadrant-3 .radar-glyph {
+  fill: var(--radar-c3);
+}
+
+.radar-quadrant-4 .radar-glyph {
+  fill: var(--radar-c4);
+}
+
+.radar-blip-num {
+  position: absolute;
+  top: -8px;
+  left: -15px;
+  width: 30px;
+  pointer-events: none;
+}
+
+.radar-blip-num p {
+  margin: 0;
+  color: var(--c-paper);
+  font-size: 11.76px;
+  font-weight: var(--fw-bold);
+  line-height: 16px;
+  text-align: center;
+}
+
+.radar-blip-name {
+  position: absolute;
+  top: -12px;
+  left: -12px;
+  width: 24px;
+  height: 24px;
+}
+
+.radar-blip-name p {
+  margin: 0;
+}
+
+.radar-blip-name a {
+  display: block;
+  pointer-events: auto;
+  width: 24px;
+  height: 24px;
+  overflow: hidden;
+  border-radius: 50%;
+  color: transparent;
+  font-size: 0;
+}
+
+.radar-title {
+  position: absolute;
+  top: 36px;
+  left: 40px;
+}
+
+.radar-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: var(--fw-semibold);
+  line-height: 20px;
+}
+
+.radar-title a {
+  color: #221d1f;
+  text-decoration: none;
+}
+
+.radar-title a::after {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin: 0 0 2px 12px;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+.radar-quadrant-2 .radar-title {
+  top: 456px;
+}
+
+.radar-quadrant-3 .radar-title {
+  right: 43px;
+  left: auto;
+}
+
+.radar-quadrant-4 .radar-title {
+  top: 436px;
+  left: 337px;
+  width: 140px;
+}
+
+.radar-ring-names {
+  position: absolute;
+  top: 533px;
+  left: 0;
+  width: 512px;
+  height: 34px;
+  background: var(--c-paper);
+}
+
+.radar-ring-names-right {
+  left: 544px;
+}
+
+.radar-ring-name {
+  position: absolute;
+  top: 6px;
+  transform: translateX(-50%);
+}
+
+.radar-ring-name p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: var(--fw-semibold);
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.radar-legend {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 20px 0 0;
+  list-style: none;
+}
+
+.radar-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 46px;
+  margin: 0 20px;
+}
+
+.radar-legend-item .radar-glyph {
+  position: static;
+  width: 36px;
+  height: 36px;
+  fill: var(--c-navy);
+}
+
+.radar-legend-text p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+@media (width < 1024px) {
+  .radar-graph {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(2, auto);
+    grid-template-columns: repeat(2, 1fr);
+    width: auto;
+    max-width: 612px;
+    height: auto;
+    margin: 0 24px;
+    padding-bottom: 42px;
+  }
+
+  .radar-quadrant {
+    display: flex;
+    position: relative;
+    inset: auto;
+    width: auto;
+    height: 136px;
+    margin: 6px;
+    background: var(--radar-c1);
+  }
+
+  .radar-quadrant-1 {
+    background: #47a1ad;
+  }
+
+  .radar-quadrant-2 {
+    background: #cc850a;
+  }
+
+  .radar-quadrant-3 {
+    background: #6b9e78;
+  }
+
+  .radar-quadrant-4 {
+    background: #e16a7c;
+  }
+
+  .radar-rings,
+  .radar-quadrant-link,
+  .radar-blips,
+  .radar-ring-names,
+  .radar-legend {
+    display: none;
+  }
+
+  .radar-title,
+  .radar-quadrant-4 .radar-title {
+    display: flex;
+    position: static;
+    flex: 1;
+    width: auto;
+  }
+
+  .radar-title :is(h1, h2, h3, h4, h5, h6) {
+    display: flex;
+    flex: 1;
+    font-size: 24px;
+    line-height: 36px;
+  }
+
+  .radar-title a {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8px;
+    color: var(--c-paper);
+    text-align: center;
+  }
+
+  .radar-title a::after {
+    border-color: var(--c-paper);
+  }
+}
+
+@media (width < 600px) {
+  .radar-quadrant {
+    height: 70px;
+    margin: 3px;
+  }
+
+  .radar-title :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 16px;
+    line-height: 1.2;
+  }
+}

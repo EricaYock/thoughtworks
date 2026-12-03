@@ -1,0 +1,4 @@
+clip-probe http://localhost:8792/en-us-about-us-proposed.html @ 360px — docH 8694, 110 text nodes, 63 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×1     in div.icon-list__viewport  li.icon-list__card > div.icon-list__wrap > div.icon-list__cta > span.material-symbols-outlined  "chevron_right"  cut 2px
+Clipped: 1 (text clipped 1, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 8)
+json → stardust/replica/gates/en-us-about-us-360/clip-iter1.json

@@ -1,0 +1,214 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-clients-retail-ecommerce/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-clients-retail-ecommerce/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6408,
+    "mode": "overlap"
+  },
+  "heightDelta": 50,
+  "differingPixels": 1277740,
+  "pct": 7.91,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/en-us-clients-retail-ecommerce/diff.png",
+  "masks": [
+    {
+      "yA": 4252,
+      "h": 96,
+      "yB": 4252
+    }
+  ],
+  "maskedRows": 96,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 20.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 21.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 23.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 20.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6408,
+      "pct": 0.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.44,
+    "differingPixels": 886961,
+    "compared": {
+      "width": 2560,
+      "height": 6365,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4429,
+        "shift": -46,
+        "cumulative": -46
+      },
+      {
+        "y": 5099,
+        "shift": 3,
+        "cumulative": -43
+      },
+      {
+        "y": 6305,
+        "shift": -7,
+        "cumulative": -50
+      }
+    ],
+    "maxOffset": 50,
+    "totalShift": 56,
+    "insertedRows": 3,
+    "deletedRows": 53,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 20.1,
+        "unaligned": 20.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 21.4,
+        "unaligned": 21.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 15,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 23.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 4.7,
+        "unaligned": 20.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6458,
+        "pct": 2.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-clients-retail-ecommerce/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 65,
+    "totalShift": 56,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.02%)"
+}

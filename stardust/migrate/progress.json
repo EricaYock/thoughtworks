@@ -1,0 +1,66 @@
+{
+  "units": {
+    "index": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "index"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-30T22:27:51.608Z",
+      "endedAt": "2026-11-30T22:41:35.838Z",
+      "verdict": "rendered 2, unchanged 0, refused 0, passthrough 0"
+    },
+    "article": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 2,
+      "startedAt": "2026-12-01T02:54:15.000Z",
+      "endedAt": "2026-12-01T03:36:42.000Z",
+      "verdict": "rendered 0, unchanged 2, refused 0, passthrough 0"
+    },
+    "listing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "pages": 3,
+      "startedAt": "2026-12-01T04:29:32.000Z",
+      "endedAt": "2026-12-01T05:48:04.000Z",
+      "verdict": "rendered 3, unchanged 0, refused 0, passthrough 0"
+    },
+    "static-hubs": {
+      "status": "running",
+      "kind": "render",
+      "templates": [
+        "static"
+      ],
+      "pages": 5,
+      "startedAt": "2026-12-01T07:01:59.602Z"
+    },
+    "static-company": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "static"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-01T07:01:59.602Z",
+      "endedAt": "2026-12-01T08:15:50.750Z",
+      "verdict": "rendered 4 (careers, alumni, contact-us, joe-murray), refused 0"
+    },
+    "static-radar": {
+      "status": "running",
+      "kind": "render",
+      "templates": [
+        "static"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-01T07:01:59.602Z"
+    }
+  }
+}

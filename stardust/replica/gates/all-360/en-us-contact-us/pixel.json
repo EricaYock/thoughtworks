@@ -1,0 +1,225 @@
+{
+  "a": "stardust/replica/gates/all-360/en-us-contact-us/origin.png",
+  "b": "stardust/replica/gates/all-360/en-us-contact-us/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3403,
+    "mode": "overlap"
+  },
+  "heightDelta": 5,
+  "differingPixels": 74399,
+  "pct": 6.07,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-us-contact-us/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.39,
+  "textBoxes": 55,
+  "textPixels": 154123,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 18.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3403,
+      "pct": 3.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.04,
+    "differingPixels": 37379,
+    "compared": {
+      "width": 360,
+      "height": 3420,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1179,
+        "shift": -7,
+        "cumulative": -7
+      },
+      {
+        "y": 1630,
+        "shift": 9,
+        "cumulative": 2
+      },
+      {
+        "y": 2044,
+        "shift": 3,
+        "cumulative": 5
+      },
+      {
+        "y": 3085,
+        "shift": -10,
+        "cumulative": -5
+      }
+    ],
+    "maxOffset": 7,
+    "totalShift": 29,
+    "insertedRows": 12,
+    "deletedRows": 17,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.5,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.6,
+        "unaligned": 18.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.8,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.2,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3408,
+        "pct": 3.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-us-contact-us/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 34,
+    "totalShift": 29,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/contact-us",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/contact-us",
+      "source": "https://www.thoughtworks.com/en-us/contact-us",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "c900936de2ad48c4",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "86bac068eee7d06d",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "d9a9c7a284296ea0",
+      "shared code": "454f3c4645a2bec0",
+      "block contact-us": "8bcc013e21930cd6"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 4,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 7,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 52,
+          "controls": 30,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 45,
+          "controls": 30,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T10:00:56.964Z"
+  }
+}

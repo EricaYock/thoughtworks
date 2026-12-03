@@ -1,0 +1,116 @@
+/* profiles — source cmp "collection of profiles" (technology advisory leaders grid) */
+.profiles {
+  padding: 60px 0;
+  background-color: #fff;
+}
+
+.profiles .profiles-inner {
+  padding: 0 24px;
+}
+
+.profiles .profiles-heading :is(h2, h3) {
+  margin: 32px 0 0;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.profiles .profiles-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  padding: 24px 0 0;
+  list-style: none;
+}
+
+.profiles .profiles-item {
+  display: flex;
+  padding-bottom: 24px;
+}
+
+.profiles .profiles-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  color: var(--c-ink);
+  text-decoration: none;
+}
+
+.profiles .profiles-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.profiles .profiles-details {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  padding: 24px;
+  background-color: var(--c-mist);
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.profiles .profiles-upper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 16px;
+}
+
+.profiles .profiles-details p {
+  margin: 0;
+}
+
+.profiles .profiles-name p {
+  display: inline;
+  font-weight: 700;
+}
+
+.profiles .profiles-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 2px 5px;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+@media (width >= 768px) {
+  .profiles .profiles-inner {
+    padding: 0 32px;
+  }
+
+  .profiles .profiles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .profiles .profiles-item {
+    padding-bottom: 0;
+  }
+}
+
+@media (width >= 1024px) {
+  .profiles .profiles-heading :is(h2, h3) {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .profiles .profiles-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding-top: 40px;
+  }
+}
+
+@media (width >= 1200px) {
+  .profiles .profiles-inner {
+    padding: 0;
+    margin: 0 10%;
+  }
+}

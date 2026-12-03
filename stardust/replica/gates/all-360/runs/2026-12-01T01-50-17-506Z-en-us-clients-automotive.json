@@ -1,0 +1,994 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-01T01:50:17.505Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.thoughtworks.com",
+    "eds": "https://main--16f1e0b7--aemcoder.aem.page",
+    "edsHostOverride": "https://main--16f1e0b7--aemcoder.aem.page",
+    "only": [
+      "en-us-clients-automotive",
+      "en-us-clients-cleantech-energy-utilities",
+      "en-us-clients-financial-services",
+      "en-us-clients-media-publishing",
+      "en-us-clients-not-for-profit",
+      "en-us-clients-public-sector",
+      "en-us-clients-travel-transport",
+      "en-us-what-we-do-software-defined-vehicles"
+    ]
+  },
+  "totals": {
+    "pages": 8,
+    "pass": 6,
+    "pixelOnlyPass": 8,
+    "overridePass": 2,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 2,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 4,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 8
+  },
+  "rows": [
+    {
+      "slug": "en-us-clients-automotive",
+      "path": "/en-us/clients/automotive",
+      "template": "industry",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.43,
+      "textPct": 13.15,
+      "heightDelta": -24,
+      "originH": 12872,
+      "edsH": 12896,
+      "alignedPct": 1.5,
+      "alignedUsed": true,
+      "totalShift": 92,
+      "steps": [
+        {
+          "y": 1423,
+          "shift": -24,
+          "cumulative": -24
+        },
+        {
+          "y": 5923,
+          "shift": 4,
+          "cumulative": -20
+        },
+        {
+          "y": 7987,
+          "shift": 1,
+          "cumulative": -19
+        },
+        {
+          "y": 9197,
+          "shift": 10,
+          "cumulative": -9
+        },
+        {
+          "y": 10141,
+          "shift": 14,
+          "cumulative": 5
+        },
+        {
+          "y": 10698,
+          "shift": -9,
+          "cumulative": -4
+        },
+        {
+          "y": 11246,
+          "shift": 14,
+          "cumulative": 10
+        },
+        {
+          "y": 11761,
+          "shift": 14,
+          "cumulative": 24
+        },
+        {
+          "y": 12522,
+          "shift": -1,
+          "cumulative": 23
+        },
+        {
+          "y": 12817,
+          "shift": 1,
+          "cumulative": 24
+        }
+      ],
+      "offsetBound": 129,
+      "offsetTolerance": 643,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 42,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/en-us-clients-automotive",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:33.6%",
+        "3500-4000:24.8%",
+        "4000-4500:23.9%",
+        "4500-5000:18.2%",
+        "5000-5500:25.2%",
+        "5500-6000:15.3%",
+        "6500-7000:27.1%",
+        "7500-8000:26.5%",
+        "9500-10000:16%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "en-us-clients-cleantech-energy-utilities",
+      "path": "/en-us/clients/cleantech-energy-utilities",
+      "template": "industry",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.51,
+      "textPct": 14.64,
+      "heightDelta": -50,
+      "originH": 10620,
+      "edsH": 10670,
+      "alignedPct": 2.11,
+      "alignedUsed": true,
+      "totalShift": 124,
+      "steps": [
+        {
+          "y": 875,
+          "shift": -24,
+          "cumulative": -24
+        },
+        {
+          "y": 3598,
+          "shift": 57,
+          "cumulative": 33
+        },
+        {
+          "y": 3908,
+          "shift": -1,
+          "cumulative": 32
+        },
+        {
+          "y": 6032,
+          "shift": 1,
+          "cumulative": 33
+        },
+        {
+          "y": 7772,
+          "shift": 14,
+          "cumulative": 47
+        },
+        {
+          "y": 8353,
+          "shift": -6,
+          "cumulative": 41
+        },
+        {
+          "y": 8941,
+          "shift": -5,
+          "cumulative": 36
+        },
+        {
+          "y": 9509,
+          "shift": 14,
+          "cumulative": 50
+        },
+        {
+          "y": 9604,
+          "shift": -1,
+          "cumulative": 49
+        },
+        {
+          "y": 10565,
+          "shift": 1,
+          "cumulative": 50
+        }
+      ],
+      "offsetBound": 106,
+      "offsetTolerance": 531,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 124px total, largest step 57px (strict bound 106px, tolerance 531px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 40,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/en-us-clients-cleantech-energy-utilities",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:19.5%",
+        "4000-4500:22.3%",
+        "4500-5000:26.5%",
+        "5500-6000:21.7%",
+        "7000-7500:38.2%",
+        "7500-8000:29.1%",
+        "8000-8500:33.3%",
+        "8500-9000:27.7%",
+        "9000-9500:27%",
+        "9500-10000:28.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "en-us-clients-financial-services",
+      "path": "/en-us/clients/financial-services",
+      "template": "industry",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.09,
+      "textPct": 12.7,
+      "heightDelta": 8,
+      "originH": 8150,
+      "edsH": 8142,
+      "alignedPct": 1.8,
+      "alignedUsed": true,
+      "totalShift": 80,
+      "steps": [
+        {
+          "y": 1297,
+          "shift": -24,
+          "cumulative": -24
+        },
+        {
+          "y": 4232,
+          "shift": 24,
+          "cumulative": 0
+        },
+        {
+          "y": 4487,
+          "shift": -19,
+          "cumulative": -19
+        },
+        {
+          "y": 5648,
+          "shift": 2,
+          "cumulative": -17
+        },
+        {
+          "y": 5886,
+          "shift": -1,
+          "cumulative": -18
+        },
+        {
+          "y": 6852,
+          "shift": 10,
+          "cumulative": -8
+        }
+      ],
+      "offsetBound": 82,
+      "offsetTolerance": 407,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 18,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 96,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.07%)",
+      "reference": "stardust/replica/gates/all-360/en-us-clients-financial-services",
+      "noiseFloor": 0.07,
+      "variableRows": 96,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:31.7%",
+        "3500-4000:23.3%",
+        "5000-5500:23%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "en-us-clients-media-publishing",
+      "path": "/en-us/clients/media-publishing",
+      "template": "industry",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.4,
+      "textPct": 1.32,
+      "heightDelta": -1,
+      "originH": 6741,
+      "edsH": 6742,
+      "alignedPct": 0.97,
+      "alignedUsed": true,
+      "totalShift": 1,
+      "steps": [
+        {
+          "y": 5060,
+          "shift": 1,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 67,
+      "offsetTolerance": 337,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 42,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/en-us-clients-media-publishing",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "en-us-clients-not-for-profit",
+      "path": "/en-us/clients/not-for-profit",
+      "template": "industry",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.84,
+      "textPct": 2.05,
+      "heightDelta": -1,
+      "originH": 7980,
+      "edsH": 7981,
+      "alignedPct": 0.17,
+      "alignedUsed": true,
+      "totalShift": 1,
+      "steps": [
+        {
+          "y": 5546,
+          "shift": 1,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 80,
+      "offsetTolerance": 399,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 2 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 36,
+        "off": 2,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "accepted (probe normalization) — owner review",
+        "reason": "industry sibling (cluster-industry): unit-geometry key mismatch, not a geometry defect — the source card markup is inconsistent (some cards wrap the image in <picture>, these carry a bare <img>), so the probe pairs the source img (365x232 / 315x206) with the served inline <picture> line box; the served img itself sits at the same box as the source img (pixel row passes, content 0/0). Re-gate on preview host after push aa6b8d2, 2026-12-01. Waives only units; pixel/height/clip/content/fonts still judged. At 360 card 0 also measures its \"Learn more\" label 5 px wider on the source (103 vs 98 px, same x/y/h — source string carries a trailing space in the link label); position within tolerance.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/en-us-clients-not-for-profit",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "en-us-clients-public-sector",
+      "path": "/en-us/clients/public-sector",
+      "template": "industry",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.54,
+      "textPct": 12.07,
+      "heightDelta": 16,
+      "originH": 15638,
+      "edsH": 15622,
+      "alignedPct": 3.71,
+      "alignedUsed": true,
+      "totalShift": 212,
+      "steps": [
+        {
+          "y": 3091,
+          "shift": -24,
+          "cumulative": -24
+        },
+        {
+          "y": 5529,
+          "shift": 1,
+          "cumulative": -23
+        },
+        {
+          "y": 6857,
+          "shift": 1,
+          "cumulative": -22
+        },
+        {
+          "y": 8568,
+          "shift": 12,
+          "cumulative": -10
+        },
+        {
+          "y": 9153,
+          "shift": 13,
+          "cumulative": 3
+        },
+        {
+          "y": 9715,
+          "shift": 11,
+          "cumulative": 14
+        },
+        {
+          "y": 10253,
+          "shift": 12,
+          "cumulative": 26
+        },
+        {
+          "y": 10792,
+          "shift": 12,
+          "cumulative": 38
+        },
+        {
+          "y": 11486,
+          "shift": 12,
+          "cumulative": 50
+        },
+        {
+          "y": 12024,
+          "shift": 13,
+          "cumulative": 63
+        },
+        {
+          "y": 12562,
+          "shift": 11,
+          "cumulative": 74
+        },
+        {
+          "y": 14437,
+          "shift": -90,
+          "cumulative": -16
+        }
+      ],
+      "offsetBound": 156,
+      "offsetTolerance": 781,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 212px total, largest step 90px (strict bound 156px, tolerance 781px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 5,
+        "within": 26,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 56,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.04%)",
+      "reference": "stardust/replica/gates/all-360/en-us-clients-public-sector",
+      "noiseFloor": 0.04,
+      "variableRows": 56,
+      "hint": null,
+      "hotBands": [
+        "5000-5500:30.7%",
+        "6000-6500:18.4%",
+        "8000-8500:18.7%",
+        "8500-9000:16%",
+        "9500-10000:21.2%",
+        "10000-10500:24.1%",
+        "10500-11000:24.4%",
+        "11000-11500:23.8%",
+        "11500-12000:36.7%",
+        "12000-12500:38.7%",
+        "12500-13000:42.1%",
+        "13000-13500:45%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "en-us-clients-travel-transport",
+      "path": "/en-us/clients/travel-transport",
+      "template": "industry",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.15,
+      "textPct": 3.48,
+      "heightDelta": -1,
+      "originH": 9151,
+      "edsH": 9152,
+      "alignedPct": 1.65,
+      "alignedUsed": true,
+      "totalShift": 13,
+      "steps": [
+        {
+          "y": 2308,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2518,
+          "shift": -5,
+          "cumulative": -4
+        },
+        {
+          "y": 3088,
+          "shift": 4,
+          "cumulative": 0
+        },
+        {
+          "y": 6858,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 8220,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 9096,
+          "shift": 1,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 457,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 36,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "accepted (probe normalization) — owner review",
+        "reason": "industry sibling (cluster-industry): unit-geometry key mismatch, not a geometry defect — the source card markup is inconsistent (some cards wrap the image in <picture>, these carry a bare <img>), so the probe pairs the source img (365x232 / 315x206) with the served inline <picture> line box; the served img itself sits at the same box as the source img (pixel row passes, content 0/0). Re-gate on preview host after push aa6b8d2, 2026-12-01. Waives only units; pixel/height/clip/content/fonts still judged.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/en-us-clients-travel-transport",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6000-6500:20.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "en-us-what-we-do-software-defined-vehicles",
+      "path": "/en-us/what-we-do/software-defined-vehicles",
+      "template": "industry",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.87,
+      "textPct": 9.59,
+      "heightDelta": 9,
+      "originH": 8181,
+      "edsH": 8172,
+      "alignedPct": 1.94,
+      "alignedUsed": true,
+      "totalShift": 43,
+      "steps": [
+        {
+          "y": 3035,
+          "shift": 14,
+          "cumulative": 14
+        },
+        {
+          "y": 4727,
+          "shift": 1,
+          "cumulative": 15
+        },
+        {
+          "y": 4856,
+          "shift": -1,
+          "cumulative": 14
+        },
+        {
+          "y": 5071,
+          "shift": -24,
+          "cumulative": -10
+        },
+        {
+          "y": 6942,
+          "shift": 1,
+          "cumulative": -9
+        },
+        {
+          "y": 7793,
+          "shift": 1,
+          "cumulative": -8
+        },
+        {
+          "y": 8124,
+          "shift": -1,
+          "cumulative": -9
+        }
+      ],
+      "offsetBound": 82,
+      "offsetTolerance": 409,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 18,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 92,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.15%)",
+      "reference": "stardust/replica/gates/all-360/en-us-what-we-do-software-defined-vehicles",
+      "noiseFloor": 0.15,
+      "variableRows": 92,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:23.6%"
+      ],
+      "error": null
+    }
+  ]
+}

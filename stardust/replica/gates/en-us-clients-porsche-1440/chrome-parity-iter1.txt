@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.thoughtworks.com/en-us/clients/porsche (live side from cache stardust/replica/gates/en-us-clients-porsche-1440/chrome-live.json, probed 2026-12-01T00:30:41.370Z — delete the file to re-probe)
+  build: http://localhost:8794/en-us-clients-porsche-proposed.html
+
+■ header: ✓ parity — 11 paired of 11/11 texts, 2/2 icons
+  region live:  header.cmp-header.sticky-header — outermost <header>, box 0,0 1440×120; selector body > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div > div > div > div > header
+  region build: header.site-header — outermost <header>, box 0,0 1440×120; selector body > header
+
+■ footer: ✓ parity — 31 paired of 31/31 texts, 6/6 icons
+  region live:  footer.footer__container — outermost <footer>, box 0,2641 1440×635; selector body > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > div > div > footer
+  region build: footer.site-footer — outermost <footer>, box 0,2641 1440×635; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

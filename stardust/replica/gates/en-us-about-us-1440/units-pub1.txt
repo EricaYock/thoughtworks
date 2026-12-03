@@ -1,0 +1,13 @@
+origin: cached en-us-about-us-1440-units (2026-12-01T06:22:30.177Z)
+unit-geometry @ 1440px, tol 4px — https://www.thoughtworks.com/en-us/about-us vs https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us
+unit 1 of content-card (required) .cmp-content-cards .cmp-content-card=.content-card: origin 144,5332 365×305 vs served 144,5332 365×305 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "news and stories thoughtworks joins " | 0,0 365×305 | 0,0 365×305 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.cmp-content-card__text.card-" | 0,0 365×293 | 0,0 365×293 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.cmp-content-card__text-conte" | 0,0 365×285 | 0,0 365×285 | 0 | 0 | 0 | 0 | ✓ |
+| text "news and stories" | 26,26 146×21 | 26,26 146×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "thoughtworks joins anthropic’s claud" | 26,60 307×115 | 26,60 307×115 | 0 | 0 | 0 | 0 | ✓ |
+| text "august 19, 2026" | 26,215 307×22 | 26,215 307×22 | 0 | 0 | 0 | 0 | ✓ |
+Units: 1 compared; elements within 6, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/en-us-about-us-1440/units-pub1.json

@@ -1,0 +1,84 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-30T23:39:06.973Z",
+  "url": "https://www.thoughtworks.com/en-us/what-we-do/managed-services",
+  "width": 1440,
+  "vh": 900,
+  "height": 7546,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 59,
+    "intervals": 15,
+    "chains": 44,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      10000,
+      19993,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7546,
+    "pct": 0.41,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7546,
+    7546
+  ],
+  "noiseFloor": 0.09,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 832,
+      "h": 36,
+      "pct": 0.9
+    },
+    {
+      "y": 6312,
+      "h": 356,
+      "pct": 3.6
+    }
+  ],
+  "variableShare": 5.19,
+  "maskArg": "832:36,6312:356",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-30T23:39:53.326Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

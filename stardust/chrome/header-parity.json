@@ -1,0 +1,42 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-01T14:41:19.067Z",
+ "source": "https://www.thoughtworks.com/en-us",
+ "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "published",
+ "round": {
+  "label": "compare-3",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 0,
+  "warn": 2,
+  "decided": 0,
+  "classed": 0
+ },
+ "findings": [
+  {
+   "key": "budget-truncated@390 (source)",
+   "width": 390,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "motion@1440 Search [click]",
+   "width": 1440,
+   "path": "Search",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates expandSides; the build does not"
+  }
+ ]
+}

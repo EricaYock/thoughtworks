@@ -1,0 +1,573 @@
+{
+ "source": "http://127.0.0.1:8811/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero-banner",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Sovereign AI: A practical approach to models, infrastructure and control"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "quote",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Sovereignty is rarely all-or-nothing. The useful question is “Sovereign enough for what?"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Shangqi Liu"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Tech Principal of Thoughtworks Apac"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "story-body",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Start with the risk, not the architecture"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "What happens to your organization when an AI provider raises its prices, changes its terms or stops serving a region?"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "We've been there ourselves. Our developers were using Cursor across several projects, and they liked it. Then its pricing changed, and the new costs no longer worked for us. We had alternatives, including GitHub Copilot and Claude Code, but switching took more than a new subscription. We had workflows to migrate, developers to bring along and disruption to manage across projects."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "That experience raises a question for enterprise leaders. Which parts of your AI capability must remain under your control, and which can you safely leave to a provider?"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Sovereignty is about reducing the risks that matter to your organization: regulatory exposure, supplier dependency, loss of proprietary knowledge, cost volatility or losing a critical service when circumstances change."
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Sovereignty depends on what you’re protecting"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "“Sovereign AI” means very different things depending on who’s asking. At a national level, technological sovereignty often means being able to build or control essential technologies, infrastructure, services and data, while relying less on others, including rivals, to supply them."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "For an enterprise, the scope is usually narrower and more practical. A bank typically cares first about controlling sensitive information and managing third-party AI risk. A multinational organization, meanwhile, needs to know which data, models or services it can move between countries or regions."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "A public-sector organization treats continuity of access to compute as a strategic requirement. A retailer may decide that the main risk is cost concentration rather than physical control of infrastructure."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "A system can be portable and still not sovereign enough for a particular workload. You might switch model providers easily and still face unacceptable jurisdictional exposure. Equally, a system can depend heavily on a managed cloud provider and still provide adequate sovereignty if its contractual, technical and operational controls match the risk."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Sovereignty is rarely all-or-nothing. The useful question is “Sovereign enough for what?”"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Decide what you must control, what you should control and what you can rent"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "We look at each workload rather than write a single sovereignty policy for the whole organization."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "covers anything where losing control would create an unacceptable regulatory, security or continuity risk. That could include highly sensitive data, encryption keys, critical business rules, audit evidence or any workload where provider outage would stop an essential service."
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Must control"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "covers capabilities that set you apart or would be expensive to recreate. Enterprise knowledge, evaluation suites, prompts, agent skills, policies, workflow logic and reusable connectors often belong here. No regulator may require you to hold them, but letting them become inseparable from one provider creates a real strategic dependency."
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Should control"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "covers capabilities where depending on someone else is acceptable: the market offers sufficient alternatives, switching is manageable and the workload is not materially exposed if the provider changes. For many organizations, general-purpose model inference and cloud compute will land here, at least for some workloads."
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Can rent"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 16,
+   "repeats": [
+    {
+     "unitSelector": "P.",
+     "count": 30,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "story-body",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "The same technology can fall into different categories for different workloads. A managed frontier model might be fine for summarizing public research, while the same organization may decide that a model handling confidential merger documents requires stronger controls."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Think about sovereignty across three layers"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Once you understand the risk, it helps to map sovereignty across three architectural layers: context, models and infrastructure. Governance and operations cut across all three."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "story-body",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "holds your proprietary knowledge and intellectual property, along with the prompts, evaluations, agent skills, guardrails and policies that make AI useful within your organization. This is often where differentiation lives."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "The context layer"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "is about which models you use, where they run and how easily you can switch between them. This includes choosing between proprietary frontier models and open-weight alternatives."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "The model layer"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "covers the compute that runs those models, including whether you own your GPUs or rent capacity from cloud providers."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "The infrastructure layer"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "You can control your most valuable AI assets without owning the models or GPUs underneath them. You can also own your infrastructure and still depend heavily on a particular vendor, toolchain or operating model."
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Start with the context layer"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "For many enterprises, the context layer is the most valuable place to establish sovereignty. It holds the proprietary knowledge, business processes, policies, workflows and organizational expertise that make general-purpose AI models useful for your specific needs."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "As AI agents become more capable, their effectiveness increasingly depends on the engineering around the model: how they , use tools, follow organizational policies and improve through ."
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "access knowledge",
+     "href": "https://www.thoughtworks.com/radar/techniques/agent-maintained-knowledge-bases"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "feedback",
+     "href": "https://www.thoughtworks.com/radar/techniques/feedback-flywheel"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "An brings together , integrations, guardrails and evaluations. By managing these as shared enterprise capabilities rather than embedding them in individual AI products, organizations can retain control over the knowledge and workflows they've invested in. That also makes it easier to change models or providers without rebuilding everything around them."
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "enterprise harness",
+     "href": "https://www.thoughtworks.com/radar/techniques/enterprise-harness"
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "reusable agent skills",
+     "href": "https://www.thoughtworks.com/radar/techniques/agent-plugin-marketplace"
+    },
+    {
+     "role": "heading",
+     "order": 15,
+     "text": "Keep your options open at the model layer"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Controlling your enterprise context is one part of sovereignty. The next is ensuring that your AI capabilities don't depend entirely on a single model provider."
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Until recently, enterprises had relatively few alternatives to . are changing that, as reflected in .. As their capabilities grow, organizations get more choice over which models they use, where they run and how much they depend on external providers."
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "proprietary frontier models",
+     "href": "https://www.thoughtworks.com/radar/techniques/blanket-frontier-model-usage"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "Open-weight models",
+     "href": "https://www.thoughtworks.com/radar/techniques/open-weight-models"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "Thoughtworks Technology Radar Vol. 35",
+     "href": "https://www.thoughtworks.com/radar"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Take the family of open-weight models. In our internal evaluations, we've found GLM 5.3 can handle many everyday coding tasks at a lower inference cost than some frontier alternatives. It may not match the strongest proprietary models on every task, but it’s a viable option for workloads where its performance is sufficient."
+    },
+    {
+     "role": "cta",
+     "order": 22,
+     "text": "GLM",
+     "href": "https://www.thoughtworks.com/radar/tools/glm"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "If a provider raises prices, changes its terms or restricts access, having an alternative helps you keep running and reduces your dependency."
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "We're exploring this approach internally through an that routes requests between commercial frontier models and self-hosted open-weight alternatives. Most traffic still goes to commercial providers, but keeping other options gives us greater control over model selection and a stronger negotiating position."
+    },
+    {
+     "role": "cta",
+     "order": 25,
+     "text": "agentic gateway",
+     "href": "https://www.thoughtworks.com/what-we-do/enterprise-ai/agent/works"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 14,
+   "repeats": [
+    {
+     "unitSelector": "P.",
+     "count": 25,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "story-body",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Invest in the infrastructure layer when necessary"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Infrastructure is often where sovereign AI conversations begin, but for most enterprises, it should be the last layer you consider owning."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "AI infrastructure is turning into programmable platforms that manage models, compute, networking and storage as one integrated capability. Technologies such as , and make AI workloads easier to deploy and operate, whether on owned infrastructure or rented cloud capacity."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "KServe",
+     "href": "https://www.thoughtworks.com/radar/platforms/kserve"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "KAITO",
+     "href": "https://www.thoughtworks.com/radar/platforms/kaito"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "llm-d",
+     "href": "https://www.thoughtworks.com/radar/platforms/llm-d"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "For many organizations, managed infrastructure provides sufficient control. Others have specific reasons to invest more directly: regulatory constraints, critical service continuity, predictable high-volume workloads or a need for tighter control over deployment and operations."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Let requirements drive the decision. Invest in infrastructure control where it creates measurable value, and look outside for whatever the market can provide safely and economically."
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "How much sovereignty does your organization need?"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "The answer depends on your industry, where you operate and what you're trying to protect. Accountability for third-party AI doesn't mean you have to self-host it. A may provide sufficient control for one workload, while another involving sensitive data or critical operations may justify stronger measures."
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "managed service",
+     "href": "https://www.thoughtworks.com/radar/techniques/managed-agents-runtime"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "In Singapore, for example, the Monetary Authority of Singapore (MAS) sets expectations for financial institutions around technology risk and governance. For banks using AI, that means auditable AI workloads and tight control over sensitive information. But meeting those requirements doesn't mean owning the models or infrastructure."
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "For some government and defense organizations, continuity of access is a bigger concern. Singapore's Home Team Science and Technology Agency (HTX), for example, operates its own GPU infrastructure. In these environments, relying entirely on external compute providers introduces risks they won’t accept."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Geography also affects the choices available. Our own teams in China can't use OpenAI or Anthropic models, while multinational enterprises serving European markets must consider applicable data protection and residency requirements. A model hosted in an AWS European region can meet some residency needs without building your own infrastructure. But keeping data in a particular region doesn't automatically settle who can access it, which laws apply or what happens if a provider becomes unavailable."
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "The starting point is to translate these concerns into specific requirements. Where must your data reside? Who can access it? What audit evidence do you need? How critical is uninterrupted access to compute?"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Those answers should determine whether managed services provide sufficient control or whether a workload justifies regional deployment, sovereign cloud or self-hosting."
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "The cost of owning more"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Greater sovereignty isn't free. It often costs more in infrastructure and specialist talent, adds operational complexity and can slow your access to new capabilities."
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Self-hosting takes more than GPUs. You need expertise in model serving, capacity planning, security, observability and ongoing operations. Low utilization can make owned infrastructure considerably more expensive than rented capacity. Conversely, predictable high-volume workloads may benefit from dedicated infrastructure or smaller, optimized models."
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Energy efficiency, latency and access to talent shape the economics too. Organizations that already run AI infrastructure face a different calculation from those building it from scratch."
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "That's why we suggest weighing the sovereignty premium at the workload level. What happens if a provider doubles its prices, withdraws service or becomes unacceptable to a regulator? What would it cost to maintain an alternative?"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "The goal is sufficient control at a cost the organization can justify."
+    },
+    {
+     "role": "heading",
+     "order": 22,
+     "text": "Making sovereignty a deliberate choice"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "For most enterprises, the place to start isn’t which models to build or which GPUs to buy. It’s understanding the dependencies your organization is creating, what would happen if they changed and which capabilities are too important to leave outside your control."
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Start by mapping your AI dependencies and who controls each one. Then test one fallback to confirm it works when circumstances change."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 21,
+   "repeats": [
+    {
+     "unitSelector": "P.",
+     "count": 41,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "content-cards",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Generative AI"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Model sovereignty is not about owning the model"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Learn more"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "AI and ML"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "The agentic control tower: From supply chain visibility to action"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Learn more"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "AI and ML"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "The next chapter: Why quantum is the catalyst AI has been waiting for"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Learn more"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.content-card",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "cta-band",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Explore a snapshot of today's tech landscape"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Read Tech Radar",
+     "href": "https://www.thoughtworks.com/radar"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

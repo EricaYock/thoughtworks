@@ -1,0 +1,204 @@
+{
+  "live": "stardust/replica/motion/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-live.json",
+  "build": "stardust/replica/motion/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 5,
+  "counts": {
+    "behaviors": 26,
+    "parity": 18,
+    "missing": 4,
+    "extra": 0,
+    "tolerance": 1,
+    "dead": 3,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "tolerance",
+      "deltas": [
+        "magnitude delta 24px > 8px [height change: live 24px, build 0px]"
+      ],
+      "note": "Δheight 24px, restore never, 200ms",
+      "line": "motion header scroll-morph: magnitude delta 24px > 8px [height change: live 24px, build 0px] (Δheight 24px, restore never, 200ms)"
+    },
+    {
+      "cls": "widget",
+      "name": ".share-btn → .share__btn",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .share-btn → .share__btn: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-content-card__cta → .content-card__link",
+      "state": "parity",
+      "note": "span.transform; 600ms; paired by order",
+      "line": "motion hover .cmp-content-card__cta → .content-card__link: parity (span.transform; 600ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-tags__link → .tags__link",
+      "state": "parity",
+      "note": "self.background; n/a; paired by order",
+      "line": "motion hover .cmp-tags__link → .tags__link: parity (self.background; n/a; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".share-btn → .share__btn",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .share-btn → .share__btn: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".back-navigation__link → .back-row__inner a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .back-navigation__link → .back-row__inner a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".text-container a → .story-body__text a",
+      "state": "parity",
+      "note": "self.color; n/a; paired by order",
+      "line": "motion hover .text-container a → .story-body__text a: parity (self.color; n/a; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".author-dates__authors__profile-link → .byline__link",
+      "state": "parity",
+      "note": "self.color; n/a; paired by order",
+      "line": "motion hover .author-dates__authors__profile-link → .byline__link: parity (self.color; n/a; paired by order)"
+    },
+    {
+      "cls": "entrance",
+      "name": "fadeIn",
+      "state": "parity",
+      "note": "fired on 1 element(s)",
+      "line": "motion entrance fadeIn: parity (fired on 1 element(s))"
+    },
+    {
+      "cls": "entrance",
+      "name": "slideFromLeft",
+      "state": "parity",
+      "note": "fired on 1 element(s)",
+      "line": "motion entrance slideFromLeft: parity (fired on 1 element(s))"
+    },
+    {
+      "cls": "entrance",
+      "name": "slideFromRight",
+      "state": "parity",
+      "note": "fired on 1 element(s)",
+      "line": "motion entrance slideFromRight: parity (fired on 1 element(s))"
+    },
+    {
+      "cls": "transition",
+      "name": "height",
+      "state": "parity",
+      "note": "3 event(s) on live, 3 on build, 200ms",
+      "line": "motion transition height: parity (3 event(s) on live, 3 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "margin-top",
+      "state": "missing",
+      "note": "3 event(s) on live, 200ms",
+      "line": "motion transition margin-top: MISSING on build (3 event(s) on live, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "padding-top",
+      "state": "parity",
+      "note": "3 event(s) on live, 3 on build, 200ms",
+      "line": "motion transition padding-top: parity (3 event(s) on live, 3 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "12 event(s) on live, 12 on build, 300ms",
+      "line": "motion transition transform: parity (12 event(s) on live, 12 on build, 300ms)"
+    },
+    {
+      "cls": "class",
+      "name": "compensate-header-height--long",
+      "state": "parity",
+      "note": "added 1× on live, 2× on build",
+      "line": "motion class compensate-header-height--long: parity (added 1× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "compensate-header-height--short",
+      "state": "parity",
+      "note": "added 4× on live, 2× on build",
+      "line": "motion class compensate-header-height--short: parity (added 4× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hide",
+      "state": "parity",
+      "note": "added 3× on live, 3× on build",
+      "line": "motion class hide: parity (added 3× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hide-header",
+      "state": "parity",
+      "note": "added 3× on live, 3× on build",
+      "line": "motion class hide-header: parity (added 3× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloaded",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class lazyloaded: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloading",
+      "state": "missing",
+      "note": "trigger class added 7× on live, never on build",
+      "line": "motion class lazyloading: MISSING on build (trigger class added 7× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ls-is-cached",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class ls-is-cached: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "show",
+      "state": "parity",
+      "note": "added 2× on live, 2× on build",
+      "line": "motion class show: parity (added 2× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "show-hiding-animation",
+      "state": "parity",
+      "note": "added 1× on live, 1× on build",
+      "line": "motion class show-hiding-animation: parity (added 1× on live, 1× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "shrink-header",
+      "state": "parity",
+      "note": "added 4× on live, 4× on build",
+      "line": "motion class shrink-header: parity (added 4× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "sticky",
+      "state": "parity",
+      "note": "added 3× on live, 3× on build",
+      "line": "motion class sticky: parity (added 3× on live, 3× on build)"
+    }
+  ]
+}

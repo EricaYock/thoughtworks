@@ -1,0 +1,335 @@
+/* news-carousel — prototype index.css "News carousel (content carousel, peek right)" */
+
+/* section head authored as default content before the block */
+.news-carousel-container .default-content-wrapper h2 {
+  margin-bottom: 32px;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.news-carousel {
+  padding-left: var(--gutter);
+}
+
+.news-carousel .news-carousel-viewport {
+  position: relative;
+  overflow: hidden;
+}
+
+.news-carousel .news-carousel-track {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 16px;
+  transition: transform 0.6s ease;
+}
+
+.news-carousel .news-slide {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: calc(100% - 1.5rem);
+}
+
+.news-carousel .news-slide-media picture {
+  display: contents;
+}
+
+.news-carousel .news-slide-media img {
+  width: 100%;
+  aspect-ratio: 1.5 / 1;
+  object-fit: cover;
+}
+
+.news-carousel .news-slide-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  margin-bottom: 18px;
+  padding: 18px;
+  background-color: var(--c-mist);
+}
+
+.news-carousel .news-slide-tag {
+  align-self: flex-start;
+  margin-bottom: 12px;
+}
+
+.news-carousel .news-slide-tag p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.news-carousel .news-slide-title :is(h2, h3, h4) {
+  margin-bottom: 0;
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.news-carousel .news-slide-desc {
+  display: none;
+  margin-top: 12px;
+}
+
+.news-carousel .news-slide-desc p {
+  font-size: 18px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.news-carousel .news-slide-cta {
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.news-carousel .carousel-controls {
+  width: calc(100% - 1.5rem);
+  margin: 24px 0 16px;
+}
+
+@media (width >= 1024px) {
+  .news-carousel .news-slide,
+  .news-carousel .carousel-controls {
+    width: calc(100% - 2rem);
+  }
+}
+
+@media (width >= 1200px) {
+  .news-carousel-container .default-content-wrapper h2 {
+    font-size: 34px;
+  }
+
+  .news-carousel .news-carousel-track {
+    gap: 32px;
+  }
+
+  .news-carousel .news-slide,
+  .news-carousel .carousel-controls {
+    width: min(88.75%, 1624px);
+  }
+
+  .news-carousel .news-slide {
+    flex-direction: row;
+  }
+
+  .news-carousel .news-slide-media {
+    flex: 0 0 32%;
+  }
+
+  .news-carousel .news-slide-media img {
+    height: 100%;
+    aspect-ratio: 392 / 362;
+  }
+
+  .news-carousel .news-slide-text {
+    margin-bottom: 0;
+    padding: 24px;
+  }
+
+  .news-carousel .news-slide-title :is(h2, h3, h4) {
+    font-size: 28px;
+  }
+
+  /* the source's description box fills the text column down to the link */
+  .news-carousel .news-slide-desc {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+  }
+
+  .news-carousel .news-slide-desc p {
+    flex: 1 0 auto;
+  }
+
+  .news-carousel .news-slide-cta {
+    padding-top: 21px;
+  }
+}
+
+/* arrow links: element arrow (span.cta-arrow) after the source's space, replaces the ::after */
+.news-carousel a.button.secondary::after,
+.news-carousel a.button.accent::after {
+  content: none;
+}
+
+.news-carousel .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px calc(0.5rem + 4.5px);
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+.news-carousel a.button.accent .cta-arrow {
+  width: 12px;
+  height: 12px;
+}
+
+/* ---------- block head (a heading-only first row) ---------- */
+.news-carousel .news-carousel-heading :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0 0 32px;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+/* ---------- variant `list` + pad-t / pad-b (listing archetype insights; prototype insights.css
+   "Content carousel, list variant": no home-page peek overrides, Inter heads, list text stack) ---------- */
+.news-carousel.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.news-carousel.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.news-carousel.list {
+  padding-left: 24px;
+}
+
+.news-carousel.list .news-carousel-heading :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.news-carousel.list .news-slide-title {
+  margin-bottom: 18px;
+}
+
+.news-carousel.list .news-slide-title :is(h2, h3, h4) {
+  font-family: var(--font-sans);
+}
+
+.news-carousel.list .news-slide-desc {
+  flex-grow: 1;
+  margin-top: 0;
+}
+
+.news-carousel.list .news-slide-cta {
+  padding-top: 0;
+}
+
+@media (width >= 768px) {
+  .news-carousel.list {
+    padding-left: 32px;
+  }
+
+  .news-carousel.list .news-slide-title {
+    margin-bottom: 12px;
+  }
+
+  .news-carousel.list .news-slide-desc {
+    margin-bottom: 20px;
+  }
+}
+
+@media (width >= 992px) {
+  .news-carousel.list .news-carousel-heading :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .news-carousel .news-carousel-heading :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 34px;
+  }
+
+  .news-carousel.list {
+    padding-left: max((100% - 1624px) / 2, 10%);
+  }
+
+  .news-carousel.list .news-carousel-heading :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 40px;
+  }
+
+  .news-carousel.list .news-slide-text {
+    margin-bottom: 20px;
+  }
+}
+
+/* ---------- variant `quote` (with `list`; listing sibling perspectives, source content carousel
+   of image-and-text quote slides): headshot beside the quote from 1200 px, the slide's height
+   is the text's (the headshot fills it) ---------- */
+@media (width >= 1200px) {
+  .news-carousel.quote .news-slide-media {
+    position: relative;
+  }
+
+  .news-carousel.quote .news-slide-media img {
+    position: absolute;
+    inset: 0;
+    aspect-ratio: auto;
+  }
+
+  .news-carousel.list.quote .news-slide-text {
+    margin-bottom: 0;
+  }
+
+  /* the source's author box holds 87 px (its text-typography block) */
+  .news-carousel.list.quote .news-slide-desc {
+    min-height: 87px;
+  }
+}
+
+/* rule-t (cluster-static-hubs, /en-us/engineering): the source separator above the carousel —
+   a 1 px rule 16 / 24 / 40 px clear above and below, on the 24 / 32 px / 10 % inset */
+.news-carousel.rule-t::before {
+  content: "";
+  display: block;
+  box-sizing: content-box;
+  height: 1px;
+  margin: 0 24px;
+  padding: 16px 0;
+  background: var(--c-rule);
+  background-clip: content-box;
+}
+
+/* with pad-t the rule sits above the section padding: the padding moves under the rule */
+.news-carousel.rule-t.pad-t {
+  padding-top: 0;
+}
+
+.news-carousel.rule-t.pad-t::before {
+  padding-bottom: calc(16px + var(--section-pad));
+}
+
+@media (width >= 576px) {
+  .news-carousel.rule-t::before {
+    margin: 0 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .news-carousel.rule-t::before {
+    padding: 24px 0;
+  }
+
+  .news-carousel.rule-t.pad-t::before {
+    padding-bottom: calc(24px + var(--section-pad));
+  }
+}
+
+@media (width >= 1200px) {
+  .news-carousel.rule-t::before {
+    margin: 0 10%;
+  }
+}
+
+@media (width >= 1440px) {
+  .news-carousel.rule-t::before {
+    padding: 40px 0;
+  }
+
+  .news-carousel.rule-t.pad-t::before {
+    padding-bottom: calc(40px + var(--section-pad));
+  }
+}

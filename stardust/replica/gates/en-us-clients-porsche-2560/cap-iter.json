@@ -1,0 +1,359 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-01T00:47:14.674Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.thoughtworks.com/en-us/clients/porsche",
+      "http://localhost:8794/en-us-clients-porsche-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/current/DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.thoughtworks.com/en-us/clients/porsche",
+    "http://localhost:8794/en-us-clients-porsche-proposed.html"
+  ],
+  "probeNote": "from stardust/current/DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.clientstorypage.contentpage > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > main.compensate-header-height--long",
+      "isBody": false,
+      "leaves": 26,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1624,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.clientstorybanner.image > div.client-story-banner.aem-Grid > div.client-story-banner__overlay.aem-responsive-grid",
+        "tier": 5,
+        "share": 0.08,
+        "section": 0,
+        "w1": 1152,
+        "maxWidth": "1624px"
+      },
+      {
+        "kind": "module",
+        "px": 330,
+        "via": "fixed",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.backNavigation.aem-GridColumn > div.backNavigation__wrapper > div.social-share-container",
+        "tier": 5,
+        "share": 0,
+        "section": 1,
+        "w1": 330,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1624,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.textwithcta.text > div.aem-Grid.cmp-text-wcta > div.aem-responsive-grid",
+        "tier": 7,
+        "share": 0.27,
+        "section": 3,
+        "w1": 1152,
+        "maxWidth": "1624px"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "max-width",
+        "selector": "div.textwithcta.text > div.aem-Grid.cmp-text-wcta > div.aem-responsive-grid > div.cmp-text-wcta-container.aem-responsive-grid-text-block",
+        "tier": 8,
+        "share": 0.27,
+        "section": 3,
+        "w1": 922,
+        "maxWidth": "960px"
+      },
+      {
+        "kind": "module",
+        "px": 543,
+        "via": "fixed",
+        "selector": "div.cmp-text-wcta__content.text-typography > div.text-container > h6 > i",
+        "tier": 12,
+        "share": 0.04,
+        "section": 3,
+        "w1": 543,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "max-width",
+        "selector": "div.cmp-quote-container > div.cmp-quote__without-image > div.aem-responsive-grid.cmp-quote__container > div.cmp-quote__text.aem-responsive-grid-text-block",
+        "tier": 11,
+        "share": 0.08,
+        "section": 3,
+        "w1": 712,
+        "maxWidth": "960px"
+      },
+      {
+        "kind": "module",
+        "px": 1624,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.relatedclientstories.list > div.cmp-related-client-stories.aem-GridColumn > div.aem-responsive-grid",
+        "tier": 8,
+        "share": 0.35,
+        "section": 4,
+        "w1": 1152,
+        "maxWidth": "1624px"
+      },
+      {
+        "kind": "module",
+        "px": 1624,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.ctabanner.aem-GridColumn > div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10",
+        "tier": 8,
+        "share": 0.08,
+        "section": 5,
+        "w1": 1152,
+        "maxWidth": "1624px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "main.compensate-header-height--long > div.responsivegrid > div.aem-Grid.aem-Grid--12 > div.clientstorybanner.image",
+        "px": 1624,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.clientstorybanner.image > div.client-story-banner.aem-Grid > div.client-story-banner__overlay.aem-responsive-grid"
+      },
+      {
+        "index": 1,
+        "selector": "main.compensate-header-height--long > div.responsivegrid > div.aem-Grid.aem-Grid--12 > div.backNavigation.aem-GridColumn",
+        "px": 330,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.backNavigation.aem-GridColumn > div.backNavigation__wrapper > div.social-share-container"
+      },
+      {
+        "index": 2,
+        "selector": "main.compensate-header-height--long > div.responsivegrid > div.aem-Grid.aem-Grid--12 > div.tags.aem-GridColumn",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "main.compensate-header-height--long > div.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn",
+        "px": 1624,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.textwithcta.text > div.aem-Grid.cmp-text-wcta > div.aem-responsive-grid"
+      },
+      {
+        "index": 4,
+        "selector": "main.compensate-header-height--long > div.responsivegrid > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": 1624,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.relatedclientstories.list > div.cmp-related-client-stories.aem-GridColumn > div.aem-responsive-grid"
+      },
+      {
+        "index": 5,
+        "selector": "main.compensate-header-height--long > div.responsivegrid > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": 1624,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.ctabanner.aem-GridColumn > div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1624,
+    "contentFrom": "module",
+    "maxCap": 1624,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 114
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.industry-page.case-study-page > main.compensate-header-height--long",
+      "isBody": false,
+      "leaves": 26,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1624,
+        "via": "max-width",
+        "selector": "body.industry-page.case-study-page > main.compensate-header-height--long > section.story-banner > div.story-banner__overlay",
+        "tier": 2,
+        "share": 0.08,
+        "section": 0,
+        "w1": 1152,
+        "maxWidth": "1624px"
+      },
+      {
+        "kind": "module",
+        "px": 330,
+        "via": "fixed",
+        "selector": "main.compensate-header-height--long > div.back-nav.back-nav--share > div.back-row.back-row--share > div.share",
+        "tier": 3,
+        "share": 0,
+        "section": 1,
+        "w1": 330,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1624,
+        "via": "max-width",
+        "selector": "main.compensate-header-height--long > div.story-main > section.story-body > div.story-body__inner",
+        "tier": 3,
+        "share": 0.27,
+        "section": 3,
+        "w1": 1152,
+        "maxWidth": "1624px"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "max-width",
+        "selector": "div.story-main > section.story-body > div.story-body__inner > div.story-body__text",
+        "tier": 4,
+        "share": 0.27,
+        "section": 3,
+        "w1": 922,
+        "maxWidth": "960px"
+      },
+      {
+        "kind": "module",
+        "px": 543,
+        "via": "fixed",
+        "selector": "div.story-body__inner > div.story-body__text > h6 > i",
+        "tier": 6,
+        "share": 0.04,
+        "section": 3,
+        "w1": 543,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 840,
+        "via": "other",
+        "selector": "div.quote__grid > div.quote__text > div.quote__author > span.quote__name",
+        "tier": 7,
+        "share": 0.04,
+        "section": 3,
+        "w1": 665,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1624,
+        "via": "max-width",
+        "selector": "body.industry-page.case-study-page > main.compensate-header-height--long > section.story-cards.story-cards--related > div.story-cards__inner",
+        "tier": 2,
+        "share": 0.35,
+        "section": 4,
+        "w1": 1152,
+        "maxWidth": "1624px"
+      },
+      {
+        "kind": "module",
+        "px": 1624,
+        "via": "max-width",
+        "selector": "body.industry-page.case-study-page > main.compensate-header-height--long > section.cta-band > div.cta-band__inner",
+        "tier": 2,
+        "share": 0.08,
+        "section": 5,
+        "w1": 1152,
+        "maxWidth": "1624px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.industry-page.case-study-page > main.compensate-header-height--long > section.story-banner",
+        "px": 1624,
+        "capSelector": "body.industry-page.case-study-page > main.compensate-header-height--long > section.story-banner > div.story-banner__overlay"
+      },
+      {
+        "index": 1,
+        "selector": "body.industry-page.case-study-page > main.compensate-header-height--long > div.back-nav.back-nav--share",
+        "px": 330,
+        "capSelector": "main.compensate-header-height--long > div.back-nav.back-nav--share > div.back-row.back-row--share > div.share"
+      },
+      {
+        "index": 2,
+        "selector": "body.industry-page.case-study-page > main.compensate-header-height--long > div.tags",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "body.industry-page.case-study-page > main.compensate-header-height--long > div.story-main",
+        "px": 1624,
+        "capSelector": "main.compensate-header-height--long > div.story-main > section.story-body > div.story-body__inner"
+      },
+      {
+        "index": 4,
+        "selector": "body.industry-page.case-study-page > main.compensate-header-height--long > section.story-cards.story-cards--related",
+        "px": 1624,
+        "capSelector": "body.industry-page.case-study-page > main.compensate-header-height--long > section.story-cards.story-cards--related > div.story-cards__inner"
+      },
+      {
+        "index": 5,
+        "selector": "body.industry-page.case-study-page > main.compensate-header-height--long > section.cta-band",
+        "px": 1624,
+        "capSelector": "body.industry-page.case-study-page > main.compensate-header-height--long > section.cta-band > div.cta-band__inner"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1624,
+    "contentFrom": "module",
+    "maxCap": 1624,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 74
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1624px = build 1624px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/6",
+        "detail": "1624px = 1624px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/6",
+        "detail": "330px = 330px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/6",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/6",
+        "detail": "1624px = 1624px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/6",
+        "detail": "1624px = 1624px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 6/6",
+        "detail": "1624px = 1624px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/en-us-clients-porsche-2560/cap-iter.json"
+}
