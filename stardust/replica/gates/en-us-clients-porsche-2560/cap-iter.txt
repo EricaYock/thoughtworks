@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2560 (from stardust/current/DESIGN.json)
+live   https://www.thoughtworks.com/en-us/clients/porsche
+  modules  6 sections: capped 1624 ×4, 330 ×1 · full-bleed ×1
+  contentMaxWidth 1624px (module) · shellMaxWidth fluid · root body.clientstorypage.contentpage > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > main.compensate-header-height--long
+build  http://localhost:8794/en-us-clients-porsche-proposed.html
+  modules  6 sections: capped 1624 ×4, 330 ×1 · full-bleed ×1
+  contentMaxWidth 1624px (module) · shellMaxWidth fluid · root body.industry-page.case-study-page > main.compensate-header-height--long
+rows
+  ✓ content cap: live 1624px = build 1624px (±20, shared module cap)
+  ✓ module 1/6: 1624px = 1624px
+  ✓ module 2/6: 330px = 330px
+  ✓ module 3/6: full-bleed on both
+  ✓ module 4/6: 1624px = 1624px
+  ✓ module 5/6: 1624px = 1624px
+  ✓ module 6/6: 1624px = 1624px
+cap-probe: PASS at 2560 — 0 of 7 rows failed (evidence stardust/replica/gates/en-us-clients-porsche-2560/cap-iter.json)

@@ -1,0 +1,159 @@
+{
+  "a": "stardust/replica/gates/insights-topic-machine-learning-and-ai-1440/live.png",
+  "b": "stardust/replica/gates/insights-topic-machine-learning-and-ai-1440/build.png",
+  "compared": {
+    "width": 1440,
+    "height": 4018,
+    "mode": "overlap"
+  },
+  "heightDelta": -24,
+  "differingPixels": 512656,
+  "pct": 9.62,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/insights-topic-machine-learning-and-ai-1440/diff-pub1.png",
+  "masks": [
+    {
+      "yA": 2812,
+      "h": 316,
+      "yB": 2812
+    }
+  ],
+  "maskedRows": 316,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 22.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 12.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 14.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 10.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4018,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.16,
+    "differingPixels": 221509,
+    "compared": {
+      "width": 1440,
+      "height": 3702,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1022,
+        "shift": 24,
+        "cumulative": 24
+      }
+    ],
+    "maxOffset": 24,
+    "totalShift": 24,
+    "insertedRows": 24,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 22.5,
+        "unaligned": 22.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7.3,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 14.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4018,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/insights-topic-machine-learning-and-ai-1440/diff-pub1-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 40,
+    "totalShift": 24,
+    "pass": true
+  },
+  "reason": null
+}

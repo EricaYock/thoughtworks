@@ -1,0 +1,3360 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T10:16:20.573Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us",
+  "at": "2026-12-01T10:15:55.759Z",
+  "docH": 8027
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us",
+  "at": "2026-12-01T10:16:20.404Z",
+  "docH": 7986
+ },
+ "results": [
+  {
+   "sel": ".cmp-service-cards__card=.stat-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-3 > a.cmp-service-cards__card.ce-module-tracking"
+     },
+     "eds": {
+      "path": "div.stat-cards.pad-b > div.stat-cards-grid > a.stat-card"
+     },
+     "rows": [
+      {
+       "key": "text:50% faster order verification",
+       "role": "text",
+       "text": "50% faster order verification",
+       "edsText": "50% faster order verification",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 40,
+        "w": 586,
+        "h": 38
+       },
+       "eds": {
+        "x": 40,
+        "y": 40,
+        "w": 586,
+        "h": 38,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/38/700",
+        "eds": "32/38/700"
+       }
+      },
+      {
+       "key": "text:with agentic ai, turning specialist expe",
+       "role": "text",
+       "text": "with agentic ai, turning specialist expertise knowledge into",
+       "edsText": "with agentic ai, turning specialist expertise knowledge into",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 94,
+        "w": 586,
+        "h": 54
+       },
+       "eds": {
+        "x": 40,
+        "y": 94,
+        "w": 586,
+        "h": 54,
+        "sel": "span.stat-card-desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      },
+      {
+       "key": "text:read the story",
+       "role": "text",
+       "text": "read the story",
+       "edsText": "read the story",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 172,
+        "w": 127,
+        "h": 21
+       },
+       "eds": {
+        "x": 40,
+        "y": 172,
+        "w": 127,
+        "h": 21,
+        "sel": "span.stat-card-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 178,
+        "y": 178,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 178,
+        "y": 178,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 255,
+       "y": 1723,
+       "w": 666,
+       "h": 244
+      },
+      "eds": {
+       "x": 255,
+       "y": 1723,
+       "w": 666,
+       "h": 244
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-3 > a.cmp-service-cards__card.ce-module-tracking"
+     },
+     "eds": {
+      "path": "div.stat-cards.pad-b > div.stat-cards-grid > a.stat-card"
+     },
+     "rows": [
+      {
+       "key": "text:90% cost savings",
+       "role": "text",
+       "text": "90% cost savings",
+       "edsText": "90% cost savings",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 40,
+        "w": 586,
+        "h": 38
+       },
+       "eds": {
+        "x": 40,
+        "y": 40,
+        "w": 586,
+        "h": 38,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/38/700",
+        "eds": "32/38/700"
+       }
+      },
+      {
+       "key": "text:with 80% faster analysis of the legacy m",
+       "role": "text",
+       "text": "with 80% faster analysis of the legacy mainframe code behind",
+       "edsText": "with 80% faster analysis of the legacy mainframe code behind",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 94,
+        "w": 586,
+        "h": 54
+       },
+       "eds": {
+        "x": 40,
+        "y": 94,
+        "w": 586,
+        "h": 54,
+        "sel": "span.stat-card-desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      },
+      {
+       "key": "text:read the story",
+       "role": "text",
+       "text": "read the story",
+       "edsText": "read the story",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 172,
+        "w": 127,
+        "h": 21
+       },
+       "eds": {
+        "x": 40,
+        "y": 172,
+        "w": 127,
+        "h": 21,
+        "sel": "span.stat-card-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 178,
+        "y": 178,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 178,
+        "y": 178,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 945,
+       "y": 1723,
+       "w": 666,
+       "h": 244
+      },
+      "eds": {
+       "x": 945,
+       "y": 1723,
+       "w": 666,
+       "h": 244
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-3 > a.cmp-service-cards__card.ce-module-tracking"
+     },
+     "eds": {
+      "path": "div.stat-cards.pad-b > div.stat-cards-grid > a.stat-card"
+     },
+     "rows": [
+      {
+       "key": "text:429% projected roi",
+       "role": "text",
+       "text": "429% projected roi",
+       "edsText": "429% projected roi",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 40,
+        "w": 586,
+        "h": 38
+       },
+       "eds": {
+        "x": 40,
+        "y": 40,
+        "w": 586,
+        "h": 38,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/38/700",
+        "eds": "32/38/700"
+       }
+      },
+      {
+       "key": "text:over three years and a four-month paybac",
+       "role": "text",
+       "text": "over three years and a four-month payback, from an agentic a",
+       "edsText": "over three years and a four-month payback, from an agentic a",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 94,
+        "w": 586,
+        "h": 54
+       },
+       "eds": {
+        "x": 40,
+        "y": 94,
+        "w": 586,
+        "h": 54,
+        "sel": "span.stat-card-desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      },
+      {
+       "key": "text:read the story",
+       "role": "text",
+       "text": "read the story",
+       "edsText": "read the story",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 172,
+        "w": 127,
+        "h": 21
+       },
+       "eds": {
+        "x": 40,
+        "y": 172,
+        "w": 127,
+        "h": 21,
+        "sel": "span.stat-card-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 178,
+        "y": 178,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 178,
+        "y": 178,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1635,
+       "y": 1723,
+       "w": 666,
+       "h": 244
+      },
+      "eds": {
+       "x": 1635,
+       "y": 1723,
+       "w": 666,
+       "h": 244
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-collection-of-media__card=.media-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-collection-of-media.aem-responsive-grid > div.cmp-collection-of-media__card-collection.aem-Grid > div.cmp-collection-of-media__card.aem-GridColumn"
+     },
+     "eds": {
+      "path": "div.media-cards.pad-b > div.media-cards-grid > div.media-card"
+     },
+     "rows": [
+      {
+       "key": "image:img.image.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 666,
+        "h": 12
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 666,
+        "h": 12,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "heading:rebuild core systems",
+       "role": "heading",
+       "text": "rebuild core systems",
+       "edsText": "rebuild core systems",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 44,
+        "w": 666,
+        "h": 41
+       },
+       "eds": {
+        "x": 13,
+        "y": 44,
+        "w": 666,
+        "h": 41,
+        "sel": "h2#rebuild-core-systems",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "34/41/630",
+        "eds": "34/41/630"
+       }
+      },
+      {
+       "key": "text:modernize core systems and move delivery",
+       "role": "text",
+       "text": "modernize core systems and move delivery onto an agentic sof",
+       "edsText": "modernize core systems and move delivery onto an agentic sof",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 101,
+        "w": 666,
+        "h": 54
+       },
+       "eds": {
+        "x": 13,
+        "y": 101,
+        "w": 666,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      },
+      {
+       "key": "link:legacy modernization",
+       "role": "link",
+       "text": "legacy modernization",
+       "edsText": "legacy modernization",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 218,
+        "w": 215,
+        "h": 20
+       },
+       "eds": {
+        "x": 13,
+        "y": 217,
+        "w": 215,
+        "h": 21,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 217,
+        "y": 222,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 217,
+        "y": 222,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 244,
+       "y": 4131,
+       "w": 691,
+       "h": 305
+      },
+      "eds": {
+       "x": 244,
+       "y": 4088,
+       "w": 691,
+       "h": 305
+      },
+      "dx": 0,
+      "dy": -43,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-collection-of-media.aem-responsive-grid > div.cmp-collection-of-media__card-collection.aem-Grid > div.cmp-collection-of-media__card.aem-GridColumn"
+     },
+     "eds": {
+      "path": "div.media-cards.pad-b > div.media-cards-grid > div.media-card"
+     },
+     "rows": [
+      {
+       "key": "image:img.image.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 666,
+        "h": 12
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 666,
+        "h": 12,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "heading:rewire for agents",
+       "role": "heading",
+       "text": "rewire for agents",
+       "edsText": "rewire for agents",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 44,
+        "w": 666,
+        "h": 41
+       },
+       "eds": {
+        "x": 13,
+        "y": 44,
+        "w": 666,
+        "h": 41,
+        "sel": "h2#rewire-for-agents",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "34/41/630",
+        "eds": "34/41/630"
+       }
+      },
+      {
+       "key": "text:start with a critical workflow or transf",
+       "role": "text",
+       "text": "start with a critical workflow or transform entire operation",
+       "edsText": "start with a critical workflow or transform entire operation",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 101,
+        "w": 666,
+        "h": 81
+       },
+       "eds": {
+        "x": 13,
+        "y": 101,
+        "w": 666,
+        "h": 81,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      },
+      {
+       "key": "link:enterprise ai",
+       "role": "link",
+       "text": "enterprise ai",
+       "edsText": "enterprise ai",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 218,
+        "w": 134,
+        "h": 20
+       },
+       "eds": {
+        "x": 13,
+        "y": 217,
+        "w": 134,
+        "h": 21,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 136,
+        "y": 222,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 136,
+        "y": 222,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 935,
+       "y": 4131,
+       "w": 691,
+       "h": 305
+      },
+      "eds": {
+       "x": 935,
+       "y": 4088,
+       "w": 691,
+       "h": 305
+      },
+      "dx": 0,
+      "dy": -43,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-collection-of-media.aem-responsive-grid > div.cmp-collection-of-media__card-collection.aem-Grid > div.cmp-collection-of-media__card.aem-GridColumn"
+     },
+     "eds": {
+      "path": "div.media-cards.pad-b > div.media-cards-grid > div.media-card"
+     },
+     "rows": [
+      {
+       "key": "image:img.image.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 666,
+        "h": 12
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 666,
+        "h": 12,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "heading:reimagine for growth",
+       "role": "heading",
+       "text": "reimagine for growth",
+       "edsText": "reimagine for growth",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 44,
+        "w": 666,
+        "h": 41
+       },
+       "eds": {
+        "x": 13,
+        "y": 44,
+        "w": 666,
+        "h": 41,
+        "sel": "h2#reimagine-for-growth",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "34/41/630",
+        "eds": "34/41/630"
+       }
+      },
+      {
+       "key": "text:when building costs less, ideas you shel",
+       "role": "text",
+       "text": "when building costs less, ideas you shelved deserve another ",
+       "edsText": "when building costs less, ideas you shelved deserve another ",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 101,
+        "w": 666,
+        "h": 81
+       },
+       "eds": {
+        "x": 13,
+        "y": 101,
+        "w": 666,
+        "h": 81,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      },
+      {
+       "key": "link:product development",
+       "role": "link",
+       "text": "product development",
+       "edsText": "product development",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 218,
+        "w": 209,
+        "h": 20
+       },
+       "eds": {
+        "x": 13,
+        "y": 217,
+        "w": 209,
+        "h": 21,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 210,
+        "y": 222,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 210,
+        "y": 222,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1626,
+       "y": 4131,
+       "w": 691,
+       "h": 305
+      },
+      "eds": {
+       "x": 1626,
+       "y": 4088,
+       "w": 691,
+       "h": 305
+      },
+      "dx": 0,
+      "dy": -43,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".footer__list=.site-footer__list, .site-footer-list",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.footer-links > div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn"
+     },
+     "eds": {
+      "path": "div.site-footer > nav.site-footer-lists > section.site-footer-list.is-open"
+     },
+     "rows": [
+      {
+       "key": "heading:company",
+       "role": "heading",
+       "text": "company",
+       "edsText": "company",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 27
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 410,
+        "h": 27,
+        "sel": "h2#company",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 85,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "link:about us",
+       "role": "link",
+       "text": "about us",
+       "edsText": "about us",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 57,
+        "w": 75,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 57,
+        "w": 75,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:what we do",
+       "role": "link",
+       "text": "what we do",
+       "edsText": "what we do",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 88,
+        "w": 100,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 88,
+        "w": 100,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:partnerships",
+       "role": "link",
+       "text": "partnerships",
+       "edsText": "partnerships",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 118,
+        "w": 106,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 118,
+        "w": 106,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:who we work with",
+       "role": "link",
+       "text": "who we work with",
+       "edsText": "who we work with",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 149,
+        "w": 154,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 149,
+        "w": 154,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:ai/works™",
+       "role": "link",
+       "text": "ai/works™",
+       "edsText": "ai/works™",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 179,
+        "w": 83,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 179,
+        "w": 83,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:agent/works™",
+       "role": "link",
+       "text": "agent/works™",
+       "edsText": "agent/works™",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 210,
+        "w": 117,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 210,
+        "w": 117,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:ai labs",
+       "role": "link",
+       "text": "ai labs",
+       "edsText": "ai labs",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 241,
+        "w": 62,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 241,
+        "w": 62,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:news",
+       "role": "link",
+       "text": "news",
+       "edsText": "news",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 271,
+        "w": 48,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 271,
+        "w": 48,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:diversity, equity and inclusion",
+       "role": "link",
+       "text": "diversity, equity and inclusion",
+       "edsText": "diversity, equity and inclusion",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 302,
+        "w": 250,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 302,
+        "w": 250,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:careers",
+       "role": "link",
+       "text": "careers",
+       "edsText": "careers",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 332,
+        "w": 66,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 332,
+        "w": 66,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:contact us",
+       "role": "link",
+       "text": "contact us",
+       "edsText": "contact us",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 363,
+        "w": 92,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 363,
+        "w": 92,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 793,
+       "y": 7475,
+       "w": 325,
+       "h": 394
+      },
+      "eds": {
+       "x": 666,
+       "y": 7434,
+       "w": 410,
+       "h": 394
+      },
+      "dx": -127,
+      "dy": -41,
+      "dw": 85,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 12,
+      "within": 11,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.footer-links > div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn"
+     },
+     "eds": {
+      "path": "div.site-footer > nav.site-footer-lists > section.site-footer-list"
+     },
+     "rows": [
+      {
+       "key": "heading:insights",
+       "role": "heading",
+       "text": "insights",
+       "edsText": "insights",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 27
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 410,
+        "h": 27,
+        "sel": "h2#insights",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 85,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "link:preference center",
+       "role": "link",
+       "text": "preference center",
+       "edsText": "preference center",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 57,
+        "w": 151,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 57,
+        "w": 151,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:articles",
+       "role": "link",
+       "text": "articles",
+       "edsText": "articles",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 88,
+        "w": 63,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 88,
+        "w": 63,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:blogs",
+       "role": "link",
+       "text": "blogs",
+       "edsText": "blogs",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 118,
+        "w": 46,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 118,
+        "w": 46,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:books",
+       "role": "link",
+       "text": "books",
+       "edsText": "books",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 149,
+        "w": 52,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 149,
+        "w": 52,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:podcasts",
+       "role": "link",
+       "text": "podcasts",
+       "edsText": "podcasts",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 179,
+        "w": 78,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 179,
+        "w": 78,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1118,
+       "y": 7475,
+       "w": 325,
+       "h": 394
+      },
+      "eds": {
+       "x": 1075,
+       "y": 7434,
+       "w": 410,
+       "h": 394
+      },
+      "dx": -43,
+      "dy": -41,
+      "dw": 85,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 5,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.footer-links > div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn"
+     },
+     "eds": {
+      "path": "div.site-footer > nav.site-footer-lists > section.site-footer-list"
+     },
+     "rows": [
+      {
+       "key": "heading:site info",
+       "role": "heading",
+       "text": "site info",
+       "edsText": "site info",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 27
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 410,
+        "h": 27,
+        "sel": "h2#site-info",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 85,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "link:privacy policy and cookie settings",
+       "role": "link",
+       "text": "privacy policy and cookie settings",
+       "edsText": "privacy policy and cookie settings",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 57,
+        "w": 285,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 57,
+        "w": 285,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:accessibility statement",
+       "role": "link",
+       "text": "accessibility statement",
+       "edsText": "accessibility statement",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 88,
+        "w": 195,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 88,
+        "w": 195,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:modern slavery statement",
+       "role": "link",
+       "text": "modern slavery statement",
+       "edsText": "modern slavery statement",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 118,
+        "w": 220,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 118,
+        "w": 220,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:code of conduct",
+       "role": "link",
+       "text": "code of conduct",
+       "edsText": "code of conduct",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 149,
+        "w": 141,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 149,
+        "w": 141,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:integrity helpline",
+       "role": "link",
+       "text": "integrity helpline",
+       "edsText": "integrity helpline",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 179,
+        "w": 167,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 179,
+        "w": 167,
+        "h": 21,
+        "sel": "a.is-external",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:sustainable procurement policy",
+       "role": "link",
+       "text": "sustainable procurement policy",
+       "edsText": "sustainable procurement policy",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 210,
+        "w": 265,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 210,
+        "w": 265,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:speak up policy",
+       "role": "link",
+       "text": "speak up policy",
+       "edsText": "speak up policy",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 241,
+        "w": 133,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 241,
+        "w": 133,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:anti-bribery and anti-corruption policy",
+       "role": "link",
+       "text": "anti-bribery and anti-corruption policy",
+       "edsText": "anti-bribery and anti-corruption policy",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 271,
+        "w": 323,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 271,
+        "w": 323,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:fraud advisory note",
+       "role": "link",
+       "text": "fraud advisory note",
+       "edsText": "fraud advisory note",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 302,
+        "w": 168,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 302,
+        "w": 168,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      },
+      {
+       "key": "link:security and trust",
+       "role": "link",
+       "text": "security and trust",
+       "edsText": "security and trust",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 332,
+        "w": 150,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 332,
+        "w": 150,
+        "h": 21,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/360",
+        "eds": "18/22/360"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.popout-icon",
+       "text": "",
+       "boxed": true,
+       "x": 151,
+       "y": 182,
+       "w": 16,
+       "h": 16,
+       "absY": 7616,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "360",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "box:span.popout-icon#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1442,
+       "y": 7475,
+       "w": 325,
+       "h": 394
+      },
+      "eds": {
+       "x": 1485,
+       "y": 7434,
+       "w": 410,
+       "h": 394
+      },
+      "dx": 43,
+      "dy": -41,
+      "dw": 85,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 11,
+      "within": 10,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-image-tile-carousel .cmp-image-tile-item=.logo-rail__track li, .logo-rail-track li",
+   "family": null,
+   "required": true,
+   "originMatches": 17,
+   "edsMatches": 34,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-image-tile-carousel > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.logo-rail-viewport > ul.logo-rail-track > li"
+     },
+     "rows": [
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:foxtel",
+       "role": "image",
+       "text": "foxtel",
+       "edsText": "foxtel",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": -30,
+       "y": 1156,
+       "w": 325,
+       "h": 130
+      },
+      "eds": {
+       "x": -99,
+       "y": 1156,
+       "w": 325,
+       "h": 130
+      },
+      "dx": -69,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-image-tile-carousel > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.logo-rail-viewport > ul.logo-rail-track > li"
+     },
+     "rows": [
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:latam",
+       "role": "image",
+       "text": "latam",
+       "edsText": "latam",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 314,
+       "y": 1156,
+       "w": 325,
+       "h": 130
+      },
+      "eds": {
+       "x": 245,
+       "y": 1156,
+       "w": 325,
+       "h": 130
+      },
+      "dx": -69,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-image-tile-carousel > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.logo-rail-viewport > ul.logo-rail-track > li"
+     },
+     "rows": [
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:paypal",
+       "role": "image",
+       "text": "paypal",
+       "edsText": "paypal",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 130,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 659,
+       "y": 1156,
+       "w": 325,
+       "h": 130
+      },
+      "eds": {
+       "x": 590,
+       "y": 1156,
+       "w": 325,
+       "h": 130
+      },
+      "dx": -69,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-content-carousel__slides__list-item=.news-slide",
+   "family": null,
+   "required": true,
+   "originMatches": 15,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-content-carousel__slides > ul.cmp-content-carousel__slides__list > li.cmp-content-carousel__slides__list-item"
+     },
+     "eds": {
+      "path": "div.news-carousel-viewport > ul.news-carousel-track > li.news-slide"
+     },
+     "rows": [
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 650,
+        "h": 522
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 480,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -130,
+       "dh": -42,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-image-and-text__container__text.text-on-left#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 650,
+        "y": 0,
+        "w": 974,
+        "h": 522
+       },
+       "eds": {
+        "x": 520,
+        "y": 0,
+        "w": 1104,
+        "h": 480,
+        "sel": "div.news-slide-text",
+        "role": "box"
+       },
+       "dx": -130,
+       "dy": 0,
+       "dw": 130,
+       "dh": -42,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:blog",
+       "role": "text",
+       "text": "blog",
+       "edsText": "blog",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 38,
+        "w": 37,
+        "h": 27
+       },
+       "eds": {
+        "x": 544,
+        "y": 24,
+        "w": 37,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -144,
+       "dy": -14,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "18/27/400",
+        "eds": "18/27/400"
+       }
+      },
+      {
+       "key": "heading:renting the frontier, owning the core ip",
+       "role": "heading",
+       "text": "renting the frontier, owning the core ip",
+       "edsText": "renting the frontier, owning the core ip",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 77,
+        "w": 898,
+        "h": 38
+       },
+       "eds": {
+        "x": 544,
+        "y": 63,
+        "w": 1056,
+        "h": 34,
+        "sel": "h2#renting-the-frontier-owning-the-core-ip",
+        "role": "heading"
+       },
+       "dx": -144,
+       "dy": -14,
+       "dw": 158,
+       "dh": -4,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "32/38/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "text:how we cut ai forecast costs by 72% with",
+       "role": "text",
+       "text": "how we cut ai forecast costs by 72% with crusoe. this articl",
+       "edsText": "how we cut ai forecast costs by 72% with crusoe. this articl",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 127,
+        "w": 898,
+        "h": 302
+       },
+       "eds": {
+        "x": 544,
+        "y": 109,
+        "w": 1056,
+        "h": 299,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -144,
+       "dy": -18,
+       "dw": 158,
+       "dh": -3,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      },
+      {
+       "key": "text:read more",
+       "role": "text",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 460,
+        "w": 93,
+        "h": 21
+       },
+       "eds": {
+        "x": 544,
+        "y": 432,
+        "w": 93,
+        "h": 21,
+        "sel": "span.cta-name",
+        "role": "text"
+       },
+       "dx": -144,
+       "dy": -28,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "link:a.ctaDefaultLink.cmp__link-with-arrow#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 461,
+        "w": 114,
+        "h": 20
+       },
+       "eds": {
+        "x": 544,
+        "y": 432,
+        "w": 114,
+        "h": 21,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": -144,
+       "dy": -29,
+       "dw": 0,
+       "dh": 1,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 791,
+        "y": 465,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 647,
+        "y": 437,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": -144,
+       "dy": -28,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": -1400,
+       "y": 2192,
+       "w": 1624,
+       "h": 522
+      },
+      "eds": {
+       "x": -1400,
+       "y": 2192,
+       "w": 1624,
+       "h": 480
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": -42
+     },
+     "summary": {
+      "elements": 8,
+      "within": 0,
+      "off": 8,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-content-carousel__slides > ul.cmp-content-carousel__slides__list > li.cmp-content-carousel__slides__list-item"
+     },
+     "eds": {
+      "path": "div.news-carousel-viewport > ul.news-carousel-track > li.news-slide"
+     },
+     "rows": [
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 650,
+        "h": 522
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 480,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -130,
+       "dh": -42,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-image-and-text__container__text.text-on-left#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 650,
+        "y": 0,
+        "w": 974,
+        "h": 522
+       },
+       "eds": {
+        "x": 520,
+        "y": 0,
+        "w": 1104,
+        "h": 480,
+        "sel": "div.news-slide-text",
+        "role": "box"
+       },
+       "dx": -130,
+       "dy": 0,
+       "dw": 130,
+       "dh": -42,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:report",
+       "role": "text",
+       "text": "report",
+       "edsText": "report",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 38,
+        "w": 57,
+        "h": 27
+       },
+       "eds": {
+        "x": 544,
+        "y": 24,
+        "w": 57,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -144,
+       "dy": -14,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/400",
+        "eds": "18/27/400"
+       }
+      },
+      {
+       "key": "heading:a visionary in custom software developme",
+       "role": "heading",
+       "text": "a visionary in custom software development service",
+       "edsText": "a visionary in custom software development service",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 77,
+        "w": 898,
+        "h": 38
+       },
+       "eds": {
+        "x": 544,
+        "y": 63,
+        "w": 1056,
+        "h": 34,
+        "sel": "h2#a-visionary-in-custom-software-development-service",
+        "role": "heading"
+       },
+       "dx": -144,
+       "dy": -14,
+       "dw": 158,
+       "dh": -4,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "32/38/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "text:thoughtworks has been recognized as a vi",
+       "role": "text",
+       "text": "thoughtworks has been recognized as a visionary in the 2026 ",
+       "edsText": "thoughtworks has been recognized as a visionary in the 2026 ",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 127,
+        "w": 898,
+        "h": 302
+       },
+       "eds": {
+        "x": 544,
+        "y": 109,
+        "w": 1056,
+        "h": 299,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -144,
+       "dy": -18,
+       "dw": 158,
+       "dh": -3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      },
+      {
+       "key": "link:learn more",
+       "role": "link",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 461,
+        "w": 120,
+        "h": 20
+       },
+       "eds": {
+        "x": 544,
+        "y": 432,
+        "w": 120,
+        "h": 21,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": -144,
+       "dy": -29,
+       "dw": 0,
+       "dh": 1,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 796,
+        "y": 465,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 653,
+        "y": 437,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": -143,
+       "dy": -28,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 256,
+       "y": 2192,
+       "w": 1624,
+       "h": 522
+      },
+      "eds": {
+       "x": 256,
+       "y": 2192,
+       "w": 1624,
+       "h": 480
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": -42
+     },
+     "summary": {
+      "elements": 7,
+      "within": 0,
+      "off": 7,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-content-carousel__slides > ul.cmp-content-carousel__slides__list > li.cmp-content-carousel__slides__list-item"
+     },
+     "eds": {
+      "path": "div.news-carousel-viewport > ul.news-carousel-track > li.news-slide"
+     },
+     "rows": [
+      {
+       "key": "image:img.lazyload#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 650,
+        "h": 522
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 480,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -130,
+       "dh": -42,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-image-and-text__container__text.text-on-left#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 650,
+        "y": 0,
+        "w": 974,
+        "h": 522
+       },
+       "eds": {
+        "x": 520,
+        "y": 0,
+        "w": 1104,
+        "h": 480,
+        "sel": "div.news-slide-text",
+        "role": "box"
+       },
+       "dx": -130,
+       "dy": 0,
+       "dw": 130,
+       "dh": -42,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:report",
+       "role": "text",
+       "text": "report",
+       "edsText": "report",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 38,
+        "w": 57,
+        "h": 27
+       },
+       "eds": {
+        "x": 544,
+        "y": 24,
+        "w": 57,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -144,
+       "dy": -14,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/400",
+        "eds": "18/27/400"
+       }
+      },
+      {
+       "key": "text:as ai reshapes enterprise, technology le",
+       "role": "text",
+       "text": "as ai reshapes enterprise, technology leaders have been push",
+       "edsText": "as ai reshapes enterprise, technology leaders have been push",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 127,
+        "w": 898,
+        "h": 302
+       },
+       "eds": {
+        "x": 544,
+        "y": 109,
+        "w": 1056,
+        "h": 299,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -144,
+       "dy": -18,
+       "dw": 158,
+       "dh": -3,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      },
+      {
+       "key": "text:explore now",
+       "role": "text",
+       "text": "explore now",
+       "edsText": "explore now",
+       "byPosition": false,
+       "origin": {
+        "x": 688,
+        "y": 460,
+        "w": 107,
+        "h": 21
+       },
+       "eds": {
+        "x": 544,
+        "y": 432,
+        "w": 128,
+        "h": 21,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": -144,
+       "dy": -28,
+       "dw": 21,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 805,
+        "y": 465,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 661,
+        "y": 437,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": -144,
+       "dy": -28,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "heading",
+       "tag": "h2",
+       "sel": "h2.cmp-image-and-text__container__text__title",
+       "text": "",
+       "boxed": false,
+       "x": 688,
+       "y": 77,
+       "w": 898,
+       "h": 38,
+       "absY": 2269,
+       "hidden": true,
+       "fs": 32,
+       "lh": 38,
+       "fw": "700",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:h2.cmp-image-and-text__container__text__title#1"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.ctaDefaultLink.cmp__link-with-arrow",
+       "text": "",
+       "boxed": false,
+       "x": 688,
+       "y": 461,
+       "w": 128,
+       "h": 20,
+       "absY": 2653,
+       "hidden": true,
+       "fs": 16,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a.ctaDefaultLink.cmp__link-with-arrow#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h2",
+       "sel": "h2#who-governs-enterprise-ai",
+       "text": "who governs enterprise ai?",
+       "boxed": false,
+       "x": 544,
+       "y": 63,
+       "w": 1056,
+       "h": 34,
+       "absY": 2255,
+       "hidden": true,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:who governs enterprise ai?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1912,
+       "y": 2192,
+       "w": 1624,
+       "h": 522
+      },
+      "eds": {
+       "x": 1912,
+       "y": 2192,
+       "w": 1624,
+       "h": 480
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": -42
+     },
+     "summary": {
+      "elements": 8,
+      "within": 0,
+      "off": 6,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 1,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 15,
+  "within": 59,
+  "off": 24,
+  "hidden": 0,
+  "missing": 2,
+  "errors": 0,
+  "requiredOff": 26
+ }
+}

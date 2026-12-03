@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-30T21:27:06.998Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.thoughtworks.com/",
+    "da": {
+      "org": "aemcoder",
+      "site": "16f1e0b7",
+      "ref": "main"
+    },
+    "liveHost": "main--16f1e0b7--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 43,
+    "discovered": 43,
+    "capped": false,
+    "pageCap": null
+  },
+  "lastRun": {
+    "at": "2026-12-01T11:39:19.776Z",
+    "pages": {
+      "total": 43,
+      "verified": 43,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 8,
+      "converted": 0,
+      "pending": 8
+    },
+    "verifyFailures": 0
+  }
+}

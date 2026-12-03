@@ -1,0 +1,69 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T11:07:40.112Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 8,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 10,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 1,
+   "textNodes": 84,
+   "controls": 50,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.aiw-resources.block",
+    "path": "div.aiw-resources.block > div.aiw-resources-stage > div.aiw-resources-track > a.aiw-resources-card",
+    "text": "explore the technical foundations of ai/works™chevron_right",
+    "cutMin": 204,
+    "cutMax": 204
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 4,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 7,
+   "textNodes": 72,
+   "controls": 43,
+   "total": 4
+  },
+  "source": "content-presence"
+ }
+}

@@ -1,0 +1,4196 @@
+{
+ "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering",
+ "at": "2026-12-01T10:25:06.052Z",
+ "width": 2560,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 7181,
+ "pageW": 2560,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 121,
+  "horizontal": 1,
+  "offPage": 14,
+  "textNodes": 295,
+  "controls": 103,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.news-slide > div.news-slide-text > div.news-slide-desc > p",
+   "text": "on this episode of the thoughtworks technology podcast, cat ",
+   "clipper": "div.news-carousel-viewport",
+   "rect": {
+    "l": -644,
+    "t": 689,
+    "r": 401,
+    "b": 710,
+    "w": 1045,
+    "h": 21
+   },
+   "clip": {
+    "l": 468,
+    "t": 577,
+    "r": 2560,
+    "b": 1057,
+    "w": 2092,
+    "h": 480
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "customer experience",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3288,
+    "r": 684,
+    "b": 3308,
+    "w": 160,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "data architecture",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3336,
+    "r": 653,
+    "b": 3356,
+    "w": 129,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "data engineering",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3384,
+    "r": 652,
+    "b": 3404,
+    "w": 128,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "data mesh",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3432,
+    "r": 604,
+    "b": 3452,
+    "w": 80,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "data strategy",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3480,
+    "r": 625,
+    "b": 3500,
+    "w": 101,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "devops",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3528,
+    "r": 583,
+    "b": 3548,
+    "w": 59,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "digital innovation",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3576,
+    "r": 652,
+    "b": 3596,
+    "w": 128,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "digital transformation",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3624,
+    "r": 684,
+    "b": 3644,
+    "w": 160,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "emerging tech",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3672,
+    "r": 632,
+    "b": 3692,
+    "w": 108,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "engineering effectiveness",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3720,
+    "r": 717,
+    "b": 3740,
+    "w": 193,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "evolutionary architecture",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3768,
+    "r": 710,
+    "b": 3788,
+    "w": 186,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "generative ai",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3816,
+    "r": 625,
+    "b": 3836,
+    "w": 101,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "infrastructure",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3864,
+    "r": 625,
+    "b": 3884,
+    "w": 101,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "it organizational design",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3912,
+    "r": 702,
+    "b": 3932,
+    "w": 178,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "leadership",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 3960,
+    "r": 607,
+    "b": 3980,
+    "w": 83,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "legacy modernization",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4008,
+    "r": 689,
+    "b": 4028,
+    "w": 165,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "managed services",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4056,
+    "r": 661,
+    "b": 4076,
+    "w": 137,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "mlops",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4104,
+    "r": 577,
+    "b": 4124,
+    "w": 53,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "mobile",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4152,
+    "r": 574,
+    "b": 4172,
+    "w": 50,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "open source",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4200,
+    "r": 619,
+    "b": 4220,
+    "w": 95,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "platforms",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4248,
+    "r": 595,
+    "b": 4268,
+    "w": 71,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "privacy",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4296,
+    "r": 578,
+    "b": 4316,
+    "w": 54,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "product innovation",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4344,
+    "r": 664,
+    "b": 4364,
+    "w": 140,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "programming languages",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4392,
+    "r": 704,
+    "b": 4412,
+    "w": 180,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "responsible tech",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4440,
+    "r": 652,
+    "b": 4460,
+    "w": 128,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "security",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4488,
+    "r": 585,
+    "b": 4508,
+    "w": 61,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "sustainability",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4536,
+    "r": 623,
+    "b": 4556,
+    "w": 99,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "technology strategy",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4584,
+    "r": 677,
+    "b": 4604,
+    "w": 153,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "testing",
+   "clipper": "ul#facet-1-0",
+   "rect": {
+    "l": 524,
+    "t": 4632,
+    "r": 579,
+    "b": 4652,
+    "w": 55,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 2882,
+    "r": 874,
+    "b": 3282,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "birgitta böckeler",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 3760,
+    "r": 646,
+    "b": 3780,
+    "w": 122,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "sunit parekh",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 3808,
+    "r": 618,
+    "b": 3828,
+    "w": 94,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "gitanjali venkatraman",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 3856,
+    "r": 686,
+    "b": 3876,
+    "w": 162,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "chris ford",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 3904,
+    "r": 601,
+    "b": 3924,
+    "w": 77,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "larissa dornelles",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 3952,
+    "r": 651,
+    "b": 3972,
+    "w": 127,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "ben o'mahony",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4000,
+    "r": 632,
+    "b": 4020,
+    "w": 108,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "danilo sato",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4048,
+    "r": 609,
+    "b": 4068,
+    "w": 85,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "thuc van hoang",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4096,
+    "r": 648,
+    "b": 4116,
+    "w": 124,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "shodhan sheth",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4144,
+    "r": 639,
+    "b": 4164,
+    "w": 115,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "max griffiths",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4192,
+    "r": 620,
+    "b": 4212,
+    "w": 96,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "markus buhmann",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4240,
+    "r": 653,
+    "b": 4260,
+    "w": 129,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "cameron casher",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4288,
+    "r": 649,
+    "b": 4308,
+    "w": 125,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "carlos cavero",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4336,
+    "r": 629,
+    "b": 4356,
+    "w": 105,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "irene sandler",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4384,
+    "r": 623,
+    "b": 4404,
+    "w": 99,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "jem joseph elias",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4432,
+    "r": 653,
+    "b": 4452,
+    "w": 129,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "omar bashir",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4480,
+    "r": 615,
+    "b": 4500,
+    "w": 91,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "usman sule",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4528,
+    "r": 613,
+    "b": 4548,
+    "w": 89,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "yue ma",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4576,
+    "r": 580,
+    "b": 4596,
+    "w": 56,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "parag mahajani",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4624,
+    "r": 638,
+    "b": 4644,
+    "w": 114,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "mike mason",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4672,
+    "r": 614,
+    "b": 4692,
+    "w": 90,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "pramod sadalage",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4720,
+    "r": 655,
+    "b": 4740,
+    "w": 131,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "sarah taraporewalla",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4768,
+    "r": 676,
+    "b": 4788,
+    "w": 152,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "kevin kristianto",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4816,
+    "r": 639,
+    "b": 4836,
+    "w": 115,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "scott shaw",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4864,
+    "r": 610,
+    "b": 4884,
+    "w": 86,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "alessio ferri",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4912,
+    "r": 615,
+    "b": 4932,
+    "w": 91,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "raul vega",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 4960,
+    "r": 598,
+    "b": 4980,
+    "w": 74,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "deepak raghavan",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5008,
+    "r": 659,
+    "b": 5028,
+    "w": 135,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "tom coggrave",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5056,
+    "r": 633,
+    "b": 5076,
+    "w": 109,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "swapnil panchal",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5104,
+    "r": 646,
+    "b": 5124,
+    "w": 122,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "anirban brahmochari",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5152,
+    "r": 680,
+    "b": 5172,
+    "w": 156,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "allen roush",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5200,
+    "r": 611,
+    "b": 5220,
+    "w": 87,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "rachel laycock",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5248,
+    "r": 640,
+    "b": 5268,
+    "w": 116,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "sebastian werner",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5296,
+    "r": 656,
+    "b": 5316,
+    "w": 132,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "chetan chhabra",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5344,
+    "r": 646,
+    "b": 5364,
+    "w": 122,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "steven peh",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5392,
+    "r": 609,
+    "b": 5412,
+    "w": 85,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "tiankai feng",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5440,
+    "r": 618,
+    "b": 5460,
+    "w": 94,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "karrtik iyer",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5488,
+    "r": 605,
+    "b": 5508,
+    "w": 81,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "jayanth penumarthi",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5536,
+    "r": 673,
+    "b": 5556,
+    "w": 149,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "kaiwanyawit chawankul",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5584,
+    "r": 704,
+    "b": 5604,
+    "w": 180,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "yahya fidouh",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5632,
+    "r": 624,
+    "b": 5652,
+    "w": 100,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "rajib chakravorty",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5680,
+    "r": 656,
+    "b": 5700,
+    "w": 132,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "annie mani",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5728,
+    "r": 607,
+    "b": 5748,
+    "w": 83,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "vinay chaudhari",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5776,
+    "r": 646,
+    "b": 5796,
+    "w": 122,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "aakash jha",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5824,
+    "r": 610,
+    "b": 5844,
+    "w": 86,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "yang zhao",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5872,
+    "r": 603,
+    "b": 5892,
+    "w": 79,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "bosco ho",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5920,
+    "r": 596,
+    "b": 5940,
+    "w": 72,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "rahul punjabi",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 5968,
+    "r": 624,
+    "b": 5988,
+    "w": 100,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "ismael antich",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6016,
+    "r": 624,
+    "b": 6036,
+    "w": 100,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "vinod sankaranarayanan",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6064,
+    "r": 709,
+    "b": 6084,
+    "w": 185,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "gaurav patole",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6112,
+    "r": 629,
+    "b": 6132,
+    "w": 105,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "erin francis nicholson",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6160,
+    "r": 689,
+    "b": 6180,
+    "w": 165,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "wilder galvão",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6208,
+    "r": 627,
+    "b": 6228,
+    "w": 103,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "liu shangqi",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6256,
+    "r": 611,
+    "b": 6276,
+    "w": 87,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "ruipeng wang",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6304,
+    "r": 631,
+    "b": 6324,
+    "w": 107,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "gustavo lujan",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6352,
+    "r": 630,
+    "b": 6372,
+    "w": 106,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "ricardo piccoli",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6400,
+    "r": 633,
+    "b": 6420,
+    "w": 109,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "amy pellegrini",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6448,
+    "r": 629,
+    "b": 6468,
+    "w": 105,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "maría josé lalama",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6496,
+    "r": 663,
+    "b": 6516,
+    "w": 139,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "vitória regina ragazzon toebe",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6544,
+    "r": 756,
+    "b": 6564,
+    "w": 232,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "pramida tumma",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6592,
+    "r": 644,
+    "b": 6612,
+    "w": 120,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "vy nguyen",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6640,
+    "r": 606,
+    "b": 6660,
+    "w": 82,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "visalakshi subramaniam",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6688,
+    "r": 704,
+    "b": 6708,
+    "w": 180,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "tomas heiskanen",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6736,
+    "r": 656,
+    "b": 6756,
+    "w": 132,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "thiyagu palanisamy",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6784,
+    "r": 672,
+    "b": 6804,
+    "w": 148,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "thamys abrahão",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6832,
+    "r": 650,
+    "b": 6852,
+    "w": 126,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "rujia wang",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6880,
+    "r": 606,
+    "b": 6900,
+    "w": 82,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "juan infante zumer",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6928,
+    "r": 669,
+    "b": 6948,
+    "w": 145,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "jaiganesh b",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 6976,
+    "r": 615,
+    "b": 6996,
+    "w": 91,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "sachin dharmapurikar",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7024,
+    "r": 688,
+    "b": 7044,
+    "w": 164,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "jiří novacek",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7072,
+    "r": 615,
+    "b": 7092,
+    "w": 91,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "jj tang",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7120,
+    "r": 582,
+    "b": 7140,
+    "w": 58,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "ivana ciric",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7168,
+    "r": 602,
+    "b": 7188,
+    "w": 78,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "karen suenaga",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7216,
+    "r": 637,
+    "b": 7236,
+    "w": 113,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "ke zhou (eric)",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7264,
+    "r": 629,
+    "b": 7284,
+    "w": 105,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "andy nolan",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7312,
+    "r": 610,
+    "b": 7332,
+    "w": 86,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "kiran prakash",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7360,
+    "r": 626,
+    "b": 7380,
+    "w": 102,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "sichu zhang",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7408,
+    "r": 617,
+    "b": 7428,
+    "w": 93,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "mara cajar-robinson",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7456,
+    "r": 681,
+    "b": 7476,
+    "w": 157,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "maría peláez",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7504,
+    "r": 619,
+    "b": 7524,
+    "w": 95,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "divye singh",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7552,
+    "r": 612,
+    "b": 7572,
+    "w": 88,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "paul rinaldi",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7600,
+    "r": 610,
+    "b": 7620,
+    "w": 86,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "yewande ige",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7648,
+    "r": 620,
+    "b": 7668,
+    "w": 96,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "lucky bajaj",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7696,
+    "r": 608,
+    "b": 7716,
+    "w": 84,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "lucian moss",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7744,
+    "r": 617,
+    "b": 7764,
+    "w": 93,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "adam hicks",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7792,
+    "r": 612,
+    "b": 7812,
+    "w": 88,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "adhavan kp",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7840,
+    "r": 614,
+    "b": 7860,
+    "w": 90,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "aman tiwari",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7888,
+    "r": 616,
+    "b": 7908,
+    "w": 92,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "anoop unnikrishnan",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7936,
+    "r": 674,
+    "b": 7956,
+    "w": 150,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "banu pavithra v",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 7984,
+    "r": 642,
+    "b": 8004,
+    "w": 118,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "barton friedland",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 8032,
+    "r": 648,
+    "b": 8052,
+    "w": 124,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "jack naglieri",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 8080,
+    "r": 620,
+    "b": 8100,
+    "w": 96,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "carlos barroso",
+   "clipper": "ul#facet-1-1",
+   "rect": {
+    "l": 524,
+    "t": 8128,
+    "r": 634,
+    "b": 8148,
+    "w": 110,
+    "h": 20
+   },
+   "clip": {
+    "l": 468,
+    "t": 3354,
+    "r": 874,
+    "b": 3754,
+    "w": 406,
+    "h": 400
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 2322,
+   "y": 23,
+   "w": 153,
+   "h": 17
+  },
+  {
+   "x": 60,
+   "y": 72,
+   "w": 92,
+   "h": 20
+  },
+  {
+   "x": 176,
+   "y": 72,
+   "w": 104,
+   "h": 20
+  },
+  {
+   "x": 304,
+   "y": 72,
+   "w": 142,
+   "h": 20
+  },
+  {
+   "x": 471,
+   "y": 72,
+   "w": 62,
+   "h": 20
+  },
+  {
+   "x": 557,
+   "y": 72,
+   "w": 93,
+   "h": 20
+  },
+  {
+   "x": 674,
+   "y": 72,
+   "w": 61,
+   "h": 20
+  },
+  {
+   "x": 760,
+   "y": 72,
+   "w": 47,
+   "h": 20
+  },
+  {
+   "x": 832,
+   "y": 72,
+   "w": 62,
+   "h": 20
+  },
+  {
+   "x": 2342,
+   "y": 72,
+   "w": 54,
+   "h": 20
+  },
+  {
+   "x": 2444,
+   "y": 70,
+   "w": 56,
+   "h": 20
+  },
+  {
+   "x": 468,
+   "y": 180,
+   "w": 348,
+   "h": 48
+  },
+  {
+   "x": 1132,
+   "y": 183,
+   "w": 651,
+   "h": 21
+  },
+  {
+   "x": 1132,
+   "y": 237,
+   "w": 890,
+   "h": 21
+  },
+  {
+   "x": 1132,
+   "y": 264,
+   "w": 714,
+   "h": 21
+  },
+  {
+   "x": 1132,
+   "y": 318,
+   "w": 934,
+   "h": 21
+  },
+  {
+   "x": 486,
+   "y": 310,
+   "w": 208,
+   "h": 24
+  },
+  {
+   "x": 754,
+   "y": 310,
+   "w": 71,
+   "h": 24
+  },
+  {
+   "x": 468,
+   "y": 496,
+   "w": 332,
+   "h": 49
+  },
+  {
+   "x": -644,
+   "y": 689,
+   "w": 1045,
+   "h": 21
+  },
+  {
+   "x": 1012,
+   "y": 604,
+   "w": 37,
+   "h": 21
+  },
+  {
+   "x": 1012,
+   "y": 639,
+   "w": 273,
+   "h": 34
+  },
+  {
+   "x": 1012,
+   "y": 689,
+   "w": 1037,
+   "h": 21
+  },
+  {
+   "x": 1012,
+   "y": 716,
+   "w": 1043,
+   "h": 21
+  },
+  {
+   "x": 1012,
+   "y": 743,
+   "w": 1041,
+   "h": 21
+  },
+  {
+   "x": 1012,
+   "y": 770,
+   "w": 491,
+   "h": 21
+  },
+  {
+   "x": 1012,
+   "y": 989,
+   "w": 85,
+   "h": 21
+  },
+  {
+   "x": 1931,
+   "y": 1092,
+   "w": 11,
+   "h": 21
+  },
+  {
+   "x": 1942,
+   "y": 1092,
+   "w": 6,
+   "h": 21
+  },
+  {
+   "x": 1949,
+   "y": 1092,
+   "w": 11,
+   "h": 21
+  },
+  {
+   "x": 256,
+   "y": 1218,
+   "w": 549,
+   "h": 41
+  },
+  {
+   "x": 270,
+   "y": 1301,
+   "w": 99,
+   "h": 21
+  },
+  {
+   "x": 417,
+   "y": 1301,
+   "w": 76,
+   "h": 21
+  },
+  {
+   "x": 541,
+   "y": 1301,
+   "w": 218,
+   "h": 21
+  },
+  {
+   "x": 256,
+   "y": 1394,
+   "w": 620,
+   "h": 21
+  },
+  {
+   "x": 256,
+   "y": 1421,
+   "w": 603,
+   "h": 21
+  },
+  {
+   "x": 256,
+   "y": 1448,
+   "w": 40,
+   "h": 21
+  },
+  {
+   "x": 256,
+   "y": 1529,
+   "w": 148,
+   "h": 21
+  },
+  {
+   "x": 282,
+   "y": 1637,
+   "w": 37,
+   "h": 21
+  },
+  {
+   "x": 282,
+   "y": 1668,
+   "w": 338,
+   "h": 29
+  },
+  {
+   "x": 282,
+   "y": 1696,
+   "w": 235,
+   "h": 29
+  },
+  {
+   "x": 767,
+   "y": 1651,
+   "w": 37,
+   "h": 21
+  },
+  {
+   "x": 767,
+   "y": 1682,
+   "w": 287,
+   "h": 29
+  },
+  {
+   "x": 1252,
+   "y": 1651,
+   "w": 37,
+   "h": 21
+  },
+  {
+   "x": 1252,
+   "y": 1682,
+   "w": 294,
+   "h": 29
+  },
+  {
+   "x": 256,
+   "y": 1878,
+   "w": 686,
+   "h": 49
+  },
+  {
+   "x": 1141,
+   "y": 2006,
+   "w": 92,
+   "h": 17
+  },
+  {
+   "x": 1205,
+   "y": 2092,
+   "w": 1042,
+   "h": 39
+  },
+  {
+   "x": 1205,
+   "y": 2152,
+   "w": 1050,
+   "h": 21
+  },
+  {
+   "x": 1205,
+   "y": 2184,
+   "w": 624,
+   "h": 21
+  },
+  {
+   "x": 1205,
+   "y": 2402,
+   "w": 94,
+   "h": 21
+  },
+  {
+   "x": 468,
+   "y": 2581,
+   "w": 199,
+   "h": 49
+  },
+  {
+   "x": 468,
+   "y": 2691,
+   "w": 99,
+   "h": 24
+  },
+  {
+   "x": 601,
+   "y": 2692,
+   "w": 227,
+   "h": 21
+  },
+  {
+   "x": 488,
+   "y": 2757,
+   "w": 94,
+   "h": 29
+  },
+  {
+   "x": 808,
+   "y": 2761,
+   "w": 46,
+   "h": 21
+  },
+  {
+   "x": 488,
+   "y": 2844,
+   "w": 42,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 2904,
+   "w": 93,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 2952,
+   "w": 203,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3000,
+   "w": 75,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3048,
+   "w": 33,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3096,
+   "w": 91,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3144,
+   "w": 44,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3192,
+   "w": 88,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3240,
+   "w": 149,
+   "h": 20
+  },
+  {
+   "x": 488,
+   "y": 3316,
+   "w": 53,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3376,
+   "w": 89,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3424,
+   "w": 106,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3472,
+   "w": 99,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3520,
+   "w": 108,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3568,
+   "w": 117,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3616,
+   "w": 109,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3664,
+   "w": 104,
+   "h": 20
+  },
+  {
+   "x": 524,
+   "y": 3712,
+   "w": 97,
+   "h": 20
+  },
+  {
+   "x": 930,
+   "y": 2772,
+   "w": 101,
+   "h": 20
+  },
+  {
+   "x": 930,
+   "y": 2805,
+   "w": 477,
+   "h": 24
+  },
+  {
+   "x": 930,
+   "y": 2879,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 1535,
+   "y": 2772,
+   "w": 75,
+   "h": 20
+  },
+  {
+   "x": 1535,
+   "y": 2805,
+   "w": 195,
+   "h": 24
+  },
+  {
+   "x": 1535,
+   "y": 2879,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 930,
+   "y": 2978,
+   "w": 101,
+   "h": 20
+  },
+  {
+   "x": 930,
+   "y": 3011,
+   "w": 498,
+   "h": 24
+  },
+  {
+   "x": 930,
+   "y": 3035,
+   "w": 249,
+   "h": 24
+  },
+  {
+   "x": 930,
+   "y": 3109,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 1535,
+   "y": 2978,
+   "w": 101,
+   "h": 20
+  },
+  {
+   "x": 1535,
+   "y": 3011,
+   "w": 523,
+   "h": 24
+  },
+  {
+   "x": 1535,
+   "y": 3035,
+   "w": 191,
+   "h": 24
+  },
+  {
+   "x": 1535,
+   "y": 3109,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 930,
+   "y": 3208,
+   "w": 101,
+   "h": 20
+  },
+  {
+   "x": 930,
+   "y": 3241,
+   "w": 518,
+   "h": 24
+  },
+  {
+   "x": 930,
+   "y": 3265,
+   "w": 256,
+   "h": 24
+  },
+  {
+   "x": 930,
+   "y": 3339,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 1535,
+   "y": 3208,
+   "w": 101,
+   "h": 20
+  },
+  {
+   "x": 1535,
+   "y": 3241,
+   "w": 453,
+   "h": 24
+  },
+  {
+   "x": 1535,
+   "y": 3339,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 930,
+   "y": 3438,
+   "w": 101,
+   "h": 20
+  },
+  {
+   "x": 930,
+   "y": 3471,
+   "w": 482,
+   "h": 24
+  },
+  {
+   "x": 930,
+   "y": 3545,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 1535,
+   "y": 3438,
+   "w": 101,
+   "h": 20
+  },
+  {
+   "x": 1535,
+   "y": 3471,
+   "w": 469,
+   "h": 24
+  },
+  {
+   "x": 1535,
+   "y": 3545,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 930,
+   "y": 3644,
+   "w": 101,
+   "h": 20
+  },
+  {
+   "x": 930,
+   "y": 3677,
+   "w": 507,
+   "h": 24
+  },
+  {
+   "x": 930,
+   "y": 3701,
+   "w": 44,
+   "h": 24
+  },
+  {
+   "x": 930,
+   "y": 3775,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 1535,
+   "y": 3644,
+   "w": 180,
+   "h": 20
+  },
+  {
+   "x": 1535,
+   "y": 3677,
+   "w": 388,
+   "h": 24
+  },
+  {
+   "x": 1535,
+   "y": 3775,
+   "w": 93,
+   "h": 21
+  },
+  {
+   "x": 923,
+   "y": 3855,
+   "w": 67,
+   "h": 20
+  },
+  {
+   "x": 1121,
+   "y": 3856,
+   "w": 8,
+   "h": 20
+  },
+  {
+   "x": 1188,
+   "y": 3856,
+   "w": 10,
+   "h": 20
+  },
+  {
+   "x": 1256,
+   "y": 3856,
+   "w": 10,
+   "h": 20
+  },
+  {
+   "x": 1324,
+   "y": 3856,
+   "w": 10,
+   "h": 20
+  },
+  {
+   "x": 1392,
+   "y": 3856,
+   "w": 10,
+   "h": 20
+  },
+  {
+   "x": 1526,
+   "y": 3855,
+   "w": 37,
+   "h": 20
+  },
+  {
+   "x": 536,
+   "y": 4154,
+   "w": 836,
+   "h": 41
+  },
+  {
+   "x": 468,
+   "y": 5249,
+   "w": 632,
+   "h": 49
+  },
+  {
+   "x": 732,
+   "y": 5366,
+   "w": 133,
+   "h": 24
+  },
+  {
+   "x": 732,
+   "y": 5390,
+   "w": 253,
+   "h": 21
+  },
+  {
+   "x": 732,
+   "y": 5412,
+   "w": 728,
+   "h": 21
+  },
+  {
+   "x": 732,
+   "y": 5434,
+   "w": 726,
+   "h": 21
+  },
+  {
+   "x": 732,
+   "y": 5455,
+   "w": 297,
+   "h": 21
+  },
+  {
+   "x": 732,
+   "y": 5522,
+   "w": 64,
+   "h": 21
+  },
+  {
+   "x": 800,
+   "y": 5523,
+   "w": 20,
+   "h": 24
+  },
+  {
+   "x": 468,
+   "y": 5606,
+   "w": 532,
+   "h": 24
+  },
+  {
+   "x": 468,
+   "y": 5641,
+   "w": 996,
+   "h": 20
+  },
+  {
+   "x": 468,
+   "y": 5661,
+   "w": 687,
+   "h": 20
+  },
+  {
+   "x": 1669,
+   "y": 5258,
+   "w": 316,
+   "h": 24
+  },
+  {
+   "x": 1669,
+   "y": 5314,
+   "w": 54,
+   "h": 21
+  },
+  {
+   "x": 1669,
+   "y": 5347,
+   "w": 347,
+   "h": 24
+  },
+  {
+   "x": 1669,
+   "y": 5384,
+   "w": 76,
+   "h": 20
+  },
+  {
+   "x": 1669,
+   "y": 5454,
+   "w": 54,
+   "h": 21
+  },
+  {
+   "x": 1669,
+   "y": 5487,
+   "w": 214,
+   "h": 24
+  },
+  {
+   "x": 1669,
+   "y": 5524,
+   "w": 76,
+   "h": 20
+  },
+  {
+   "x": 1669,
+   "y": 5594,
+   "w": 54,
+   "h": 21
+  },
+  {
+   "x": 1669,
+   "y": 5626,
+   "w": 263,
+   "h": 24
+  },
+  {
+   "x": 1669,
+   "y": 5663,
+   "w": 76,
+   "h": 20
+  },
+  {
+   "x": 1693,
+   "y": 5773,
+   "w": 355,
+   "h": 33
+  },
+  {
+   "x": 1693,
+   "y": 5807,
+   "w": 286,
+   "h": 33
+  },
+  {
+   "x": 1693,
+   "y": 5840,
+   "w": 118,
+   "h": 33
+  },
+  {
+   "x": 1709,
+   "y": 5922,
+   "w": 109,
+   "h": 24
+  },
+  {
+   "x": 468,
+   "y": 6342,
+   "w": 492,
+   "h": 48
+  },
+  {
+   "x": 468,
+   "y": 6390,
+   "w": 396,
+   "h": 48
+  },
+  {
+   "x": 1267,
+   "y": 6371,
+   "w": 783,
+   "h": 21
+  },
+  {
+   "x": 1267,
+   "y": 6399,
+   "w": 700,
+   "h": 21
+  },
+  {
+   "x": 1267,
+   "y": 6456,
+   "w": 159,
+   "h": 20
+  },
+  {
+   "x": 1267,
+   "y": 6514,
+   "w": 161,
+   "h": 20
+  },
+  {
+   "x": 1432,
+   "y": 6513,
+   "w": 20,
+   "h": 24
+  },
+  {
+   "x": 1512,
+   "y": 6452,
+   "w": 81,
+   "h": 21
+  },
+  {
+   "x": 486,
+   "y": 6502,
+   "w": 177,
+   "h": 24
+  },
+  {
+   "x": 666,
+   "y": 6632,
+   "w": 83,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6686,
+   "w": 75,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6716,
+   "w": 100,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6747,
+   "w": 106,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6778,
+   "w": 154,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6808,
+   "w": 83,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6839,
+   "w": 117,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6869,
+   "w": 62,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6900,
+   "w": 48,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6931,
+   "w": 250,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6961,
+   "w": 66,
+   "h": 21
+  },
+  {
+   "x": 666,
+   "y": 6992,
+   "w": 92,
+   "h": 21
+  },
+  {
+   "x": 1075,
+   "y": 6632,
+   "w": 69,
+   "h": 21
+  },
+  {
+   "x": 1075,
+   "y": 6686,
+   "w": 151,
+   "h": 21
+  },
+  {
+   "x": 1075,
+   "y": 6716,
+   "w": 63,
+   "h": 21
+  },
+  {
+   "x": 1075,
+   "y": 6747,
+   "w": 46,
+   "h": 21
+  },
+  {
+   "x": 1075,
+   "y": 6778,
+   "w": 52,
+   "h": 21
+  },
+  {
+   "x": 1075,
+   "y": 6808,
+   "w": 78,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6632,
+   "w": 71,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6686,
+   "w": 285,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6716,
+   "w": 195,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6747,
+   "w": 220,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6778,
+   "w": 141,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6808,
+   "w": 140,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6839,
+   "w": 265,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6869,
+   "w": 133,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6900,
+   "w": 323,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6931,
+   "w": 168,
+   "h": 21
+  },
+  {
+   "x": 1485,
+   "y": 6961,
+   "w": 150,
+   "h": 21
+  },
+  {
+   "x": 1209,
+   "y": 7041,
+   "w": 142,
+   "h": 21
+  },
+  {
+   "x": 1203,
+   "y": 7124,
+   "w": 154,
+   "h": 15
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 92,
+   "clipper": "ul#facet-1-1",
+   "path": "ul#facet-1-1 > li > label.facet-option > span",
+   "text": "birgitta böckeler",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 29,
+   "clipper": "ul#facet-1-0",
+   "path": "ul#facet-1-0 > li > label.facet-option > span",
+   "text": "customer experience",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.news-carousel-viewport",
+   "path": "li.news-slide > div.news-slide-text > div.news-slide-desc > p",
+   "text": "on this episode of the thoughtworks technology podcast, cat ",
+   "cutMin": 0,
+   "cutMax": 0
+  }
+ ],
+ "tier": "chrome"
+}

@@ -1,0 +1,430 @@
+/* media-cards — prototype index.css "Media cards (collection of media)" */
+.media-cards {
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+  background-color: var(--c-paper);
+}
+
+.media-cards.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.media-cards.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.media-cards .media-cards-grid {
+  display: flex;
+  flex-direction: column;
+  margin: 0 -12.5px;
+}
+
+.media-cards .media-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0 12.5px 64px;
+}
+
+.media-cards .media-card-media picture {
+  display: contents;
+}
+
+.media-cards .media-card-media img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.media-cards .media-card-title {
+  margin-top: 16px;
+}
+
+.media-cards .media-card-title :is(h2, h3, h4) {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+}
+
+.media-cards .media-card-desc {
+  margin-top: 16px;
+}
+
+.media-cards .media-card-desc p {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.media-cards .media-card-cta {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+@media (width >= 992px) {
+  .media-cards .media-cards-grid {
+    flex-direction: row;
+  }
+
+  .media-cards .media-card {
+    flex: 1 1 0;
+  }
+
+  .media-cards .media-card-title {
+    margin-top: 32px;
+  }
+
+  .media-cards .media-card-title :is(h2, h3, h4) {
+    font-size: 34px;
+  }
+
+  .media-cards .media-card-desc p {
+    font-size: 18px;
+  }
+
+  .media-cards .media-card-cta {
+    padding-top: 32px;
+  }
+}
+
+/* arrow links: element arrow (span.cta-arrow) after the source's space, replaces the ::after */
+.media-cards a.button.secondary::after,
+.media-cards a.button.accent::after {
+  content: none;
+}
+
+.media-cards .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px calc(0.5rem + 4.5px);
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+.media-cards a.button.accent .cta-arrow {
+  width: 12px;
+  height: 12px;
+}
+
+/* ---------- industry template variants (cluster-industry) ----------
+   headed — heading row above the grid, source insets 24 / 32 px / 10 % and the
+   "collection of media" card rhythm (image, 32 px, copy, link, 64 px); cols-4 / cols-6 —
+   cards per row from 992 px (source aem-Grid--large--N); rule-t — separator rule above */
+.media-cards.headed {
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.media-cards.headed .media-cards-head :is(h2, h3) {
+  margin: 0 0 32px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.media-cards.headed .media-cards-grid {
+  margin: 0 -12px;
+}
+
+.media-cards.headed .media-card {
+  padding: 0 12px;
+}
+
+.media-cards.headed .media-card-title {
+  margin-top: 32px;
+}
+
+/* a name heading inside the copy (h4) sits 48 px under the photo, as the source copy box */
+.media-cards.headed .media-card-title:has(h4) {
+  margin-top: 48px;
+}
+
+.media-cards.headed .media-card-title h3 {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* person cards: the authored h4 name (Inter, not the home serif card title) */
+.media-cards.headed .media-card-title h4 {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.media-cards.headed .media-card-desc {
+  margin: 0 0 16px;
+}
+
+.media-cards.headed .media-card-title:has(h3) + .media-card-desc {
+  margin-top: 16px;
+}
+
+.media-cards.headed .media-card-cta {
+  margin-top: 0;
+  padding: 0 0 64px;
+}
+
+.media-cards.rule-t::before {
+  content: "";
+  display: block;
+  box-sizing: content-box;
+  height: 1px;
+  padding: 16px 0;
+  background: linear-gradient(var(--c-rule), var(--c-rule)) content-box, var(--c-paper);
+}
+
+@media (width >= 576px) {
+  .media-cards.headed {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .media-cards.headed .media-cards-head :is(h2, h3) {
+    font-size: 32px;
+  }
+
+  .media-cards.headed .media-cards-grid {
+    flex-wrap: wrap;
+    margin: 0 -12.5px;
+  }
+
+  .media-cards.headed .media-card {
+    flex: 0 0 25%;
+    max-width: 25%;
+    padding: 0 12.5px;
+  }
+
+  .media-cards.headed.cols-6 .media-card {
+    flex-basis: 16.666%;
+    max-width: 16.666%;
+  }
+
+  .media-cards.headed.cols-6 .media-card-media img {
+    aspect-ratio: 2 / 3;
+  }
+
+  .media-cards.headed .media-card-desc {
+    margin-bottom: 32px;
+  }
+
+  .media-cards.headed .media-card-title h4 {
+    font-size: 24px;
+  }
+
+  .media-cards.rule-t::before {
+    padding: 24px 0;
+  }
+}
+
+@media (width >= 1200px) {
+  .media-cards.headed {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+
+  .media-cards.headed .media-cards-head :is(h2, h3) {
+    font-size: 40px;
+  }
+
+  .media-cards.rule-t::before {
+    padding: 40px 0;
+  }
+}
+
+.media-cards .media-card-media-link {
+  display: block;
+}
+
+/* stylelint-disable no-descending-specificity -- additive variant block, ordered after the
+   base rules on purpose */
+
+/* ---------- variant `collection` (cluster-static-radar: radar, radar FAQ, reinvent,
+   paradigmshift — source cmp-collection-of-media on the static siblings): 24 px / 80 % grid,
+   cards 12.5 px apart, 40 px bold heading 32 px above the cards, 16:9 video or image, text
+   32 px below it (title 32 px / 630, copy 18 px light), arrow link, 64 px under each card;
+   a video-only card keeps 32 px under the player. `mist` — mist band (source #edf1f3) ---------- */
+.media-cards.collection {
+  padding-right: 24px;
+  padding-left: 24px;
+  background: none;
+}
+
+.media-cards.collection.mist {
+  background: var(--c-mist);
+}
+
+.media-cards.collection .media-cards-head :is(h2, h3) {
+  margin: 0 0 32px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.media-cards.collection .media-cards-grid {
+  margin: 0 -12.5px;
+}
+
+.media-cards.collection .media-card {
+  padding: 0 12.5px;
+}
+
+.media-cards.collection .media-card-video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--c-ink);
+}
+
+.media-cards.collection .media-card-video > div {
+  position: absolute;
+  inset: 0;
+}
+
+.media-cards.collection .media-card-video p {
+  margin: 0;
+}
+
+.media-cards.collection .media-card-media:only-child {
+  padding-bottom: 32px;
+}
+
+.media-cards.collection .media-card-title {
+  margin-top: 16px;
+}
+
+.media-cards.collection .media-card-title :is(h2, h3, h4) {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 32px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+}
+
+.media-cards.collection .media-card-desc {
+  margin: 16px 0;
+}
+
+.media-cards.collection .media-card-media + .media-card-desc {
+  margin-top: 32px;
+}
+
+.media-cards.collection .media-card-desc :is(p, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.media-cards.collection .media-card-desc :is(h2, h3, h4, h5, h6) {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-bold);
+}
+
+.media-cards.collection .media-card-cta {
+  margin-top: 0;
+}
+
+.media-cards.collection .media-card-cta:has(a.button) {
+  padding-bottom: 64px;
+}
+
+.media-cards.collection .media-card-cta a.button:any-link {
+  font-size: 16px;
+}
+
+@media (width >= 992px) {
+  .media-cards.collection {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+
+  .media-cards.collection .media-cards-head :is(h2, h3) {
+    font-size: 40px;
+  }
+
+  .media-cards.collection .media-card-title {
+    margin-top: 32px;
+  }
+
+  .media-cards.collection .media-card-desc :is(p, h2, h3, h4, h5, h6) {
+    font-size: 18px;
+  }
+
+  .media-cards.collection .media-card-desc {
+    margin-bottom: 32px;
+  }
+
+  .media-cards.collection .media-card-media + .media-card-desc {
+    margin-top: 48px;
+  }
+
+  .media-cards.collection .media-card-cta {
+    margin-top: auto;
+  }
+}
+
+@media (width >= 992px) {
+  /* `collection` cards share the row equally (the headed industry grid fixes 4 per row) */
+  .media-cards.collection.headed .media-card {
+    flex: 1 1 0;
+    max-width: none;
+  }
+}
+
+/* `collection` below 992 px: the source Wistia media box is 312 x 254 at 360 (player + its
+   chrome); the link-only CTA (no button) has no top padding */
+@media (width < 992px) {
+  .media-cards.collection .media-card-video {
+    aspect-ratio: 312 / 254;
+  }
+
+  .media-cards.collection .media-card-cta {
+    padding-top: 0;
+  }
+}
+
+/* below 576 px the source player keeps a 16:9 box at the 254 px height (452 x 254 at 360)
+   and runs past the card into the viewport edge; clipped here, so the page never scrolls */
+@media (width < 576px) {
+  .media-cards.collection {
+    overflow-x: clip;
+  }
+
+  .media-cards.collection .media-card-video {
+    width: 452px;
+    aspect-ratio: auto;
+    height: 254px;
+  }
+}
+
+/* `desc-head` with `collection` (radar, radar FAQ download / newsletter cards — source heading
+   inside the card copy, centred, 20 / 32 px bold): the heading runs straight into the copy;
+   the 10 px image bar */
+.media-cards.collection.desc-head .media-card-media img {
+  height: 10px;
+}
+
+.media-cards.collection.desc-head .media-card-title :is(h2, h3, h4) {
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  text-align: center;
+}
+
+.media-cards.collection.desc-head .media-card-title + .media-card-desc {
+  margin-top: 0;
+}
+
+@media (width >= 992px) {
+  .media-cards.collection.desc-head .media-card-title :is(h2, h3, h4) {
+    font-size: 32px;
+  }
+}

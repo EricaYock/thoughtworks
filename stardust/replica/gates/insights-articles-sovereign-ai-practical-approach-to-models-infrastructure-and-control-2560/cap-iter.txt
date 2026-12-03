@@ -1,0 +1,17 @@
+cap-probe  base 1440 → probe 2560 (from stardust/current/DESIGN.json)
+live   https://www.thoughtworks.com/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control
+  modules  7 sections: capped 1624 ×5, 330 ×1 · full-bleed ×1
+  contentMaxWidth 1624px (module) · shellMaxWidth fluid · root body.contentpage.page > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > main.compensate-header-height--long
+build  http://localhost:8793/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-proposed.html
+  modules  7 sections: capped 1624 ×5, 330 ×1 · full-bleed ×1
+  contentMaxWidth 1624px (module) · shellMaxWidth fluid · root body.industry-page.article-page > main.compensate-header-height--long
+rows
+  ✓ content cap: live 1624px = build 1624px (±20, shared module cap)
+  ✓ module 1/7: 1624px = 1624px
+  ✓ module 2/7: 330px = 330px
+  ✓ module 3/7: full-bleed on both
+  ✓ module 4/7: 1624px = 1624px
+  ✓ module 5/7: 1624px = 1624px
+  ✓ module 6/7: 1624px = 1624px
+  ✓ module 7/7: 1624px = 1624px
+cap-probe: PASS at 2560 — 0 of 8 rows failed (evidence stardust/replica/gates/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-2560/cap-iter.json)

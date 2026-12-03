@@ -1,0 +1,890 @@
+[live-session] waiting to pace live navigations to www.thoughtworks.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 958 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/en-us-clients-porsche-1440/vdiff-local2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2521,
+  "textLen": 2504,
+  "images": [
+   {
+    "src": "thoughtworks-logo.svg",
+    "natural": "300x48",
+    "rendered": "136x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "us.svg",
+    "natural": "225x150",
+    "rendered": "24x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_porsche:1440?wid=1440&hei=420&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+    "natural": "1440x420",
+    "rendered": "1440x460",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-fill.svg",
+    "natural": "150x150",
+    "rendered": "28x28",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_mercedes-benz3:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_manheim-express:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_banner_the-trainline:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "thoughtworks_flamingo_wave.png",
+    "natural": "4000x650",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=1&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=1&event_id=217b34ec-4287-4de4-83d8-a8360bf37bf0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f20a2390-5e69-4546-9605-e9980378d45f&tw_document_href=https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fporsche&tw_engaged_ms=0&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=2&tw_session_id=1796080698625-572152195&twpid=tw.1796074118511.782046386862875600&txn_id=nugd8&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=1&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=1&event_id=217b34ec-4287-4de4-83d8-a8360bf37bf0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f20a2390-5e69-4546-9605-e9980378d45f&tw_document_href=https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fporsche&tw_engaged_ms=0&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=2&tw_session_id=1796080698625-572152195&twpid=tw.1796074118511.782046386862875600&txn_id=nugd8&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "464526.gif",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=307000746&Ver=2&mid=570bee56-cc10-40a8-b5ad-6a4c4d719de0&bo=1&sid=02247ae0ed0511f1a79e67442d042447&vid=0224c200ed0511f1805cabf02597d2fe&vids=0&msclkid=N&pi=918639831&lg=en-US&sw=1440&sh=1000&sc=24&tl=Porsche%20%7C%20Thoughtworks%20%7C%20Thoughtworks%20United%20States&kw=automotive,%20digital,%20customer%20experience,%20Porsche&p=https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fporsche&r=&lt=1326&evt=pageLoad&sv=2&cdb=AQER&rn=22572",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Customer-focused solutions for t",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "How can we help you achieve fast",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "client-story-banner__overlay",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "text-container",
+    "width": 922,
+    "left": 259
+   },
+   {
+    "sel": "aem-Grid",
+    "width": 1152,
+    "left": 144
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2521,
+  "textLen": 2509,
+  "images": [
+   {
+    "src": "media_1f9e7a6f48da36daf529922db036050137578e7ec.svg?width=2000&format=svg&optimize=medium",
+    "natural": "300x48",
+    "rendered": "136x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-us.svg",
+    "natural": "225x150",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-au.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-br.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-ca.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-cl.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-cn.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-ec.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-de.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-in.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-sg.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-es.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-th.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-gb.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-au.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-br.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-ca.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-cl.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-cn.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-ec.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-de.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-in.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-sg.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-es.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-th.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-gb.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1dda0be9b783d9e3a77c0be45166321f901740ad2.jpg?width=1440&format=webply&optimize=medium",
+    "natural": "1440x420",
+    "rendered": "1440x460",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1dda0be9b783d9e3a77c0be45166321f901740ad2.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_18af4cd4cea6eb1ef5875fe638dbdf3d071b8d60c.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_17ed85e1dd544a907aefab00044859eae639df977.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_12ca0a97b923df7e96d93759c182578bdb762ad1e.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-fill.svg",
+    "natural": "150x150",
+    "rendered": "28x28",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-linkedin.svg",
+    "natural": "21x21",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-twitter.svg",
+    "natural": "22x22",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-whatsapp.svg",
+    "natural": "20x20",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-facebook.svg",
+    "natural": "10x22",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-mastodon.svg",
+    "natural": "20x20",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-email.svg",
+    "natural": "20x20",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-link.svg",
+    "natural": "20x20",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1cf1d275e0854ab7b2b7890da98d895db519c719f.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_14ba77470ee90c11dd6c4ce458e502344ed941baa.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_13bb3c8d940a932354c7a87c326cbbaffceb0b24f.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "424x280",
+    "rendered": "315x206",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-linkedin.svg",
+    "natural": "21x21",
+    "rendered": "21x21",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-facebook.svg",
+    "natural": "10x22",
+    "rendered": "10x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-twitter.svg",
+    "natural": "22x22",
+    "rendered": "22x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-wechat.svg",
+    "natural": "26x22",
+    "rendered": "26x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-youtube.svg",
+    "natural": "24x22",
+    "rendered": "24x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-instagram.svg",
+    "natural": "24x22",
+    "rendered": "24x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_12622891d22b8019fb0029d682ab80659292c1dc7.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Customer-focused solutions for t",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "How can we help you achieve fast",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "story-banner-overlay",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "back-row-inner",
+    "width": 1320,
+    "left": 60
+   },
+   {
+    "sel": "story-body-text",
+    "width": 922,
+    "left": 259
+   },
+   {
+    "sel": "quote-grid",
+    "width": 922,
+    "left": 259
+   },
+   {
+    "sel": "story-cards-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "cta-band-inner",
+    "width": 1152,
+    "left": 144
+   }
+  ]
+ }
+}

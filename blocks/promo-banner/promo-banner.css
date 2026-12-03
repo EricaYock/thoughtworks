@@ -1,0 +1,193 @@
+/* promo-banner — prototype index.css "Promo banner (large CTA banner)" */
+.promo-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 16px;
+  background-color: var(--c-navy);
+}
+
+.promo-banner .promo-banner-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.promo-banner .promo-banner-bg picture {
+  display: contents;
+}
+
+.promo-banner .promo-banner-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+.promo-banner .promo-banner-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 274px;
+  padding: 24px;
+  background-color: var(--c-paper);
+}
+
+.promo-banner .promo-banner-title {
+  margin-bottom: 8px;
+}
+
+.promo-banner .promo-banner-title :is(h2, h3) {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.promo-banner .promo-banner-desc p {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.promo-banner .promo-banner-cta {
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.promo-banner .promo-banner-cta a:any-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 27px;
+  font-weight: var(--fw-semibold);
+}
+
+.promo-banner .promo-banner-icon {
+  color: var(--c-flamingo);
+  font-family: var(--font-icons);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+  font-feature-settings: 'liga';
+}
+
+@media (width >= 768px) {
+  .promo-banner {
+    padding: 32px;
+  }
+
+  .promo-banner .promo-banner-panel {
+    width: 52%;
+    min-height: 320px;
+  }
+
+  .promo-banner .promo-banner-title :is(h2, h3) {
+    font-size: 28px;
+  }
+}
+
+@media (width >= 1024px) {
+  .promo-banner {
+    padding: 40px 60px;
+  }
+
+  .promo-banner .promo-banner-panel {
+    width: 40%;
+    min-height: 386px;
+    padding: 32px;
+  }
+
+  .promo-banner .promo-banner-title {
+    margin-bottom: 16px;
+  }
+
+  .promo-banner .promo-banner-title :is(h2, h3) {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 1440px) {
+  .promo-banner {
+    padding: 64px 60px;
+  }
+
+  .promo-banner .promo-banner-panel {
+    width: 38%;
+    min-height: 432px;
+    padding: 40px;
+  }
+
+  .promo-banner .promo-banner-title {
+    margin-bottom: 20px;
+  }
+
+  .promo-banner .promo-banner-title :is(h2, h3) {
+    font-size: 40px;
+  }
+
+  .promo-banner .promo-banner-desc p {
+    font-size: 18px;
+  }
+}
+
+/* variant platform — program template banner insets (prototype promo-banner--platform);
+   `books` sits on the same program-layer insets */
+.promo-banner:is(.platform, .books) {
+  padding: 24px;
+}
+
+@media (width >= 768px) {
+  .promo-banner:is(.platform, .books) {
+    padding: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .promo-banner:is(.platform, .books) {
+    padding: 40px 32px;
+  }
+}
+
+@media (width >= 1440px) {
+  .promo-banner:is(.platform, .books) {
+    padding: 64px 140px;
+  }
+}
+
+@media (width >= 1800px) {
+  .promo-banner:is(.platform, .books) {
+    padding: 64px 176px;
+  }
+
+  .promo-banner:is(.platform, .books) .promo-banner-panel {
+    width: 32%;
+  }
+}
+
+/* ---------- variant `books` (static archetype en-us-about-us; source ctabanner large without
+   description): the link underlines on hover (text-decoration-color .3 s) ---------- */
+.promo-banner.books .promo-banner-cta a {
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+  transition: text-decoration-color 0.3s;
+}
+
+.promo-banner.books .promo-banner-cta a:hover {
+  text-decoration-color: currentcolor;
+}
+
+/* the chevron stays out of the underline */
+.promo-banner.books .promo-banner-icon {
+  display: inline-block;
+}
+
+/* mar-t / mar-b (cluster-static-hubs hubs): the source's cmp__margin-top / cmp__margin-bottom —
+   3.75 rem of page white above / below the band */
+.promo-banner.mar-t {
+  margin-top: 60px;
+}
+
+.promo-banner.mar-b {
+  margin-bottom: 60px;
+}

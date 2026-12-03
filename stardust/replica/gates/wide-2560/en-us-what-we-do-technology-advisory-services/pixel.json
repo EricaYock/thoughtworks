@@ -1,0 +1,246 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-what-we-do-technology-advisory-services/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-what-we-do-technology-advisory-services/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 8061,
+    "mode": "overlap"
+  },
+  "heightDelta": -229,
+  "differingPixels": 5514415,
+  "pct": 26.72,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-what-we-do-technology-advisory-services/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 19.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 18.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 31.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 28
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 29.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 39.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 18.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 60.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 13.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 53.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 69.7
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 37.4
+    },
+    {
+      "y0": 8000,
+      "y1": 8061,
+      "pct": 0.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 19.54,
+    "differingPixels": 4147804,
+    "compared": {
+      "width": 2560,
+      "height": 8290,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4609,
+        "shift": 205,
+        "cumulative": 205
+      },
+      {
+        "y": 7917,
+        "shift": 24,
+        "cumulative": 229
+      }
+    ],
+    "maxOffset": 229,
+    "totalShift": 229,
+    "insertedRows": 229,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 19.3,
+        "unaligned": 19.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 9,
+        "unaligned": 9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 18.5,
+        "unaligned": 18.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 31.3,
+        "unaligned": 31.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 28,
+        "unaligned": 28
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 29.9,
+        "unaligned": 29.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 42.8,
+        "unaligned": 39.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 12.6,
+        "unaligned": 18.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 44.8,
+        "unaligned": 60.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.8,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 14.6,
+        "unaligned": 53.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 44.5,
+        "unaligned": 69.7
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 5.5,
+        "unaligned": 37.4
+      },
+      {
+        "y0": 8000,
+        "y1": 8061,
+        "pct": 0,
+        "unaligned": 0.8
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-what-we-do-technology-advisory-services/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 81,
+    "totalShift": 229,
+    "pass": false
+  },
+  "reason": "pixel aligned 19.54% (unaligned 26.72%) > 10%"
+}

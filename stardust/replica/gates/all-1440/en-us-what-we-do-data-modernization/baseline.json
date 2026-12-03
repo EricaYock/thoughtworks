@@ -1,0 +1,84 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-30T23:33:30.863Z",
+  "url": "https://www.thoughtworks.com/en-us/what-we-do/data-modernization",
+  "width": 1440,
+  "vh": 900,
+  "height": 7605,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 58,
+    "intervals": 15,
+    "chains": 43,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      10000,
+      19997,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7605,
+    "pct": 0.19,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7605,
+    7605
+  ],
+  "noiseFloor": 0.03,
+  "heightSpread": 0,
+  "outside": 0.01,
+  "variable": [
+    {
+      "y": 6312,
+      "h": 36,
+      "pct": 0.8
+    },
+    {
+      "y": 6572,
+      "h": 136,
+      "pct": 1.9
+    }
+  ],
+  "variableShare": 2.26,
+  "maskArg": "6312:36,6572:136",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-30T23:34:21.044Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

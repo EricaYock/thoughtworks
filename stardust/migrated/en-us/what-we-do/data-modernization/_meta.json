@@ -1,0 +1,683 @@
+{
+  "slug": "en-us-what-we-do-data-modernization",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero-video",
+    "back-row",
+    "metrics",
+    "vtabs",
+    "insight-cards",
+    "client-stories",
+    "banner-carousel",
+    "image-tiles",
+    "text-cta",
+    "icon-list",
+    "promo-banner",
+    "cta-band"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "page-intro",
+    "page-body"
+  ],
+  "canonShas": {
+    "header": "02b0366bd91f",
+    "footer": "cebf53aea434",
+    "css": "b249654b4590"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "variance-probe",
+      "result": "exit 2: per-page module set/heights only; style deltas = existing variants (banner-carousel titled, pad-t/pad-b); no new variant",
+      "json": "stardust/.work/rollout/cluster-program/variance.json"
+    }
+  ],
+  "metadata": {
+    "title": "Data Modernization Services | Thoughtworks United States",
+    "description": "Prepare data for AI with Thoughtworks data modernization services. Build a data mesh and data products that reduce costs and speed up impact. Learn more.\n",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Data Modernization Services | Thoughtworks United States",
+    "description": "Prepare data for AI with Thoughtworks data modernization services. Build a data mesh and data products that reduce costs and speed up impact. Learn more.\n",
+    "url": "https://www.thoughtworks.com/en-us/what-we-do/data-modernization"
+  },
+  "migratedAt": "2026-11-30T23:42:43Z",
+  "designMdSha": "170d20d402dd",
+  "designJsonSha": "c1bbc2bcb867",
+  "sourceCurrentSha": "1be43aea32eb",
+  "sourceProposedSha": "9f44324029b0",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "delivery-lint",
+    "media-reconcile",
+    "content-fidelity",
+    "content-count"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance.mjs exit 2: module set/heights only; style deltas = existing variants + new plain/sans/pad/paged variants (stardust/.work/rollout/cluster-program/variance.json)",
+    "delivery-lint": "delivery-lint 0 P0 / 0 P1 / 0 P2",
+    "media-reconcile": "media-reconcile all hosted (DA media/program, da-media-upload ledger); delivered .plain.html 0 about:error, img count = content",
+    "content-fidelity": "clone.mjs copies source DOM verbatim; encoder = archetype encoder fork (regression: identical encoding of the archetype)",
+    "content-count": "headings/body vs current/pages json: only footer chrome headings + generated facet crumbs unmatched (ew-exempt UI)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.thoughtworks.com/en-au/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-br/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/pt-br/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-ca/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-cl/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-cl/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-cn/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/zh-cn/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-ec/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-ec/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-de/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/de-de/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-in/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-sg/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-es/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-es/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-th/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-gb/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/tai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/what-we-do",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/what-we-do",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/ai/works",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/automotive",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/public-sector",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/cleantech-energy-utilities",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/media-publishing",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/retail-ecommerce",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/financial-services",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/not-for-profit",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/travel-transport",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/scaleups",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/power-and-utilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/manufacturing-and-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/life-sciences-and-medtech",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/topic/machine-learning-and-ai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/topic/cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/topic/customer-experience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/topic/legacy-modernization",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/topic/platforms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/radar",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/perspectives",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/decoder",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/looking-glass",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/articles",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/blog",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/books",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/podcasts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/engineering",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/careers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/careers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/careers/our-process",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/careers/graduates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/careers/jobs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/careers/access",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/careers/learning-and-development",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/careers/benefits",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/our-purpose",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/leaders",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/diversity-and-inclusion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/social-change",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/sustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/news",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/news/media-resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/awards-recognition",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/tai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-au/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-br/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/pt-br/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-ca/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-cl/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-cl/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-cn/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/zh-cn/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-ec/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-ec/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-de/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/de-de/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-in/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-sg/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-es/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/es-es/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-th/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-gb/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/what-we-do/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/what-we-do",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/a-transformational-data-journey-of-a-leading-insurer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/bosch",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/bayer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/what-we-do/data/data-mesh",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/blog/data-strategy/top-five-data-modernization-strategies-for-business-success",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/reports/modernizing-data-with-strategic-purpose",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/events/webinars/tech-horizons-webinars/unlock-the-power-of-data-modernization/on_demand_recording",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/articles/data-products-get-more-value-enterprise-data",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/reports/readiness-index/bridging_the_data_modernization_gap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/global-mobility-leader",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/bayer-ag",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/bluestone",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/mainframe-modernization-ai/leading-manufacturing-company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/cleartrip-airline-booking-platform-modernization-case-study",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/Financial-services-firm",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/leading-global-retailer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/unieuro-legacy-sap-commerce",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients/a-transformational-data-journey-of-a-leading-insurer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/whitepaper//tw_beyond_platform_clouds_Data_Mod_whitepaper_digital.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/partnerships/cloud/google-cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/partnerships/cloud/aws",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/partnerships/cloud/microsoft",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/partnerships/technology/databricks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/news/2025/thoughtworks-2025-aws-partner-award",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/news/2025/thoughtworks-award-databricks-latam-cme-partner-year",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/agent/works",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/what-we-do",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/clients",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/ai/works",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/news",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/diversity-and-inclusion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/careers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/preference-center",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/articles",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/blog",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/books",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/insights/podcasts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/en-us/about-us/accessibility",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.thoughtworks.com/about-us/compliance",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en-us/what-we-do/data-modernization/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "en-us/what-we-do/data-modernization/_meta.json",
+  "driverVersion": "1"
+}

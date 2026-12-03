@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-12-01T05:47:30Z
+  page:             Insights | Thoughtworks United States
+  slug:             en-us-insights
+  pagePath:         migrated/en-us/insights/index.html
+  renderBranch:     A'
+  template:         insights
+  archetypePath:    stardust/prototypes/insights-proposed.html
+  archetypeSha:     8d0ad3f15172
+  sourceCurrent:    stardust/current/pages/en-us-insights.json
+  againstDirection: stardust/direction.md (Active)
+  designMd:         DESIGN.md (sha: 170d20d402dd)
+  designJson:       DESIGN.json (sha: c1bbc2bcb867)
+  canonShas:        header:4a21050498cf footer:3ff2951a42e5 css:b249654b4590
+  decisionTrace:    _meta.json
+  brokenInternalLinks: 199
+  stardustVersion:  local
+-->
+<style>
+:root {
+  --font-sans: Inter, "Noto Sans SC", sans-serif;
+  --font-serif: Bitter, "Noto Serif SC", serif;
+  --c-ink: #000;
+  --c-paper: #fff;
+  --c-flamingo: #bd4257;        /* buttons, arrows */
+  --c-flamingo-dark: #9b293c;   /* hover */
+  --c-flamingo-light: #f2617a;  /* highlight text */
+  --c-card-bar: #e16a7c;
+  --c-navy: #163c4d;
+  --c-mist: #edf1f3;
+  --c-rule: #d5d9db;
+  --c-header-rule: #707070;
+  --gutter: 16px;               /* page side padding, mobile */
+  --section-pad: 60px;          /* cmp__padding-top / -bottom */
+  --header-h: 54px;
+}
+</style>
+<link rel="stylesheet" href="../../assets/css/canon.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Insights | Thoughtworks United States","description":"From deep technical topics to current business trends, our articles, blogs, report and podcasts have you covered.","url":"https://www.thoughtworks.com/en-us/insights"}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insights | Thoughtworks United States</title>
+<meta name="description" content="From deep technical topics to current business trends, our articles, blogs, report and podcasts have you covered.">
+<meta property="og:title" content="Insights">
+<meta property="og:description" content="From deep technical topics to current business trends, our articles, blogs, report and podcasts have you covered.">
+<meta property="og:image" content="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/meta/insights/in_meta_insights_overview_2025.jpg">
+<link rel="icon" href="../../prototypes/assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../prototypes/assets/favicon-32x32.png">
+<link rel="stylesheet" href="../../prototypes/css/canon.css">
+<link rel="stylesheet" href="../../prototypes/css/en-us-clients-retail-ecommerce.css">
+<link rel="stylesheet" href="../../prototypes/css/index.css">
+<link rel="stylesheet" href="../../prototypes/css/en-us-what-we-do-software-engineering.css">
+<link rel="stylesheet" href="../../prototypes/css/insights.css">
+<link rel="stylesheet" href="../../prototypes/css/motion.css">
+<script src="../../prototypes/js/chrome.js" defer></script>
+<script src="../../prototypes/js/motion.js" defer></script>
+<script src="../../prototypes/js/en-us-what-we-do-software-engineering.js" defer></script>
+<script src="../../prototypes/js/insights.js" defer></script>
+</head>
+<body class="industry-page listing-page">
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="site-header__logo" href="../../index.html" title="Thoughtworks"><img src="../../prototypes/assets/logo.svg" alt="Thoughtworks" title="Thoughtworks" width="136" height="24"></a>
+    <a class="site-header__menu-toggle site-header__menu-toggle--open" id="menu-open" role="button" tabindex="0" aria-controls="site-nav" aria-expanded="false">Menu<span class="site-header__menu-icon" aria-hidden="true"></span></a>
+    <a class="site-header__menu-toggle site-header__menu-toggle--close" id="menu-close" role="button" tabindex="0" aria-controls="site-nav">Close <span class="site-header__close-icon" aria-hidden="true"></span></a>
+    <div class="site-header__locale">
+      <div class="locale">
+        <button class="locale__toggle" type="button" aria-expanded="false" aria-controls="locale-menu" aria-label="Language navigation dropdown, Worldwide, English selected"><img class="locale__globe" src="../../prototypes/assets/icons/global.svg" alt="" title="" width="24" height="24"><span class="locale__label">Worldwide | English</span><span class="locale__chevron" aria-hidden="true"></span></button>
+        <ul class="locale__menu" id="locale-menu" aria-label="country and language selector" hidden>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/au.svg" alt="" title="" width="20" height="15">Australia</span><span class="locale__langs"><a href="../../en-au/insights/index.html" aria-label="Language navigation, Australia, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/br.svg" alt="" title="" width="20" height="15">Brazil</span><span class="locale__langs"><a href="../../en-br/insights/index.html" aria-label="Language navigation, Brazil, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../pt-br/index.html" aria-label="Language navigation, Brazil, Português" title="Português" data-broken-link="true">Português</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/ca.svg" alt="" title="" width="20" height="15">Canada</span><span class="locale__langs"><a href="../../en-ca/insights/index.html" aria-label="Language navigation, Canada, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/cl.svg" alt="" title="" width="20" height="15">Chile</span><span class="locale__langs"><a href="../../en-cl/insights/index.html" aria-label="Language navigation, Chile, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-cl/index.html" aria-label="Language navigation, Chile, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/cn.svg" alt="" title="" width="20" height="15">China</span><span class="locale__langs"><a href="../../en-cn/insights/index.html" aria-label="Language navigation, China, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../zh-cn/index.html" aria-label="Language navigation, China, Chinese" title="Chinese" data-broken-link="true">Chinese</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/ec.svg" alt="" title="" width="20" height="15">Ecuador</span><span class="locale__langs"><a href="../../en-ec/insights/index.html" aria-label="Language navigation, Ecuador, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-ec/index.html" aria-label="Language navigation, Ecuador, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/de.svg" alt="" title="" width="20" height="15">Germany</span><span class="locale__langs"><a href="../../en-de/insights/index.html" aria-label="Language navigation, Germany, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../de-de/index.html" aria-label="Language navigation, Germany, Deutsch" title="Deutsch" data-broken-link="true">Deutsch</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/in.svg" alt="" title="" width="20" height="15">India</span><span class="locale__langs"><a href="../../en-in/insights/index.html" aria-label="Language navigation, India, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/sg.svg" alt="" title="" width="20" height="15">Singapore</span><span class="locale__langs"><a href="../../en-sg/insights/index.html" aria-label="Language navigation, Singapore, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/es.svg" alt="" title="" width="20" height="15">Spain</span><span class="locale__langs"><a href="../../en-es/insights/index.html" aria-label="Language navigation, Spain, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-es/index.html" aria-label="Language navigation, Spain, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/th.svg" alt="" title="" width="20" height="15">Thailand</span><span class="locale__langs"><a href="../../en-th/insights/index.html" aria-label="Language navigation, Thailand, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/gb.svg" alt="" title="" width="20" height="15">United Kingdom</span><span class="locale__langs"><a href="../../en-gb/insights/index.html" aria-label="Language navigation, United Kingdom, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/us.svg" alt="" title="" width="20" height="15">United States</span><span class="locale__langs"><a href="../../en-us/insights/index.html" aria-label="Language navigation, United States, English" title="English">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/global.svg" alt="" title="" width="20" height="15">Worldwide</span><span class="locale__langs"><a href="https://www.thoughtworks.com/insights" aria-label="Language navigation, Worldwide, English" title="English" class="is-active" aria-current="true" data-broken-link="true">English</a></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="site-header__nav" id="site-nav">
+    <div class="site-header__drawer-top">
+      <form class="site-search" id="site-search-mobile" role="search" action="https://www.thoughtworks.com/search" hidden>
+        <input class="site-search__input" type="search" name="q" role="combobox" aria-expanded="false" aria-label="Type to search..." placeholder="Type to search...">
+        <button class="site-search__submit" type="submit">Search</button>
+        <button class="site-search__close" type="button">Close</button>
+      </form>
+      <a class="site-header__tai" href="../../tai/index.html" aria-label="Ask Tai, the Thoughtworks AI assistant" data-broken-link="true">Ask Tai <span class="popout-icon popout-icon--hidden" aria-hidden="true"></span></a>
+    </div>
+    <nav class="primary-nav" aria-label="main menu">
+      <ul class="primary-nav__list">
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../what-we-do/index.html" aria-label="What we do" title="What we do" role="button" aria-expanded="false" aria-controls="mega-0" data-broken-link="true">What we do <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-0" hidden>
+            <a class="mega__overview" href="../../what-we-do/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <h3 class="mega__heading">Capabilities</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../what-we-do/legacy-modernization/index.html" aria-label="Legacy Modernization" title="Legacy Modernization" role="link" data-broken-link="true">Legacy Modernization <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../what-we-do/customer-experience/index.html" aria-label="Customer Experience" title="Customer Experience" role="link" data-broken-link="true">Customer Experience <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../what-we-do/software-engineering/index.html" aria-label="Software Engineering" title="Software Engineering" role="link" data-broken-link="true">Software Engineering <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../what-we-do/data-modernization/index.html" aria-label="Data Modernization" title="Data Modernization" role="link" data-broken-link="true">Data Modernization <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../what-we-do/product-development/index.html" aria-label="Product Development" title="Product Development" role="link" data-broken-link="true">Product Development <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../what-we-do/technology-advisory-services/index.html" aria-label="Technology Advisory" title="Technology Advisory" role="link" data-broken-link="true">Technology Advisory <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../what-we-do/enterprise-ai/index.html" aria-label="Enterprise AI" title="Enterprise AI" role="link" data-broken-link="true">Enterprise AI <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../what-we-do/managed-services/index.html" aria-label="Managed Services" title="Managed Services" role="link" data-broken-link="true">Managed Services <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../how-we-work/index.html" aria-label="How we work" title="How we work" role="button" aria-expanded="false" aria-controls="mega-1" data-broken-link="true">How we work <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-1" hidden>
+            <a class="mega__overview" href="../../how-we-work/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../ai/works/index.html" aria-label="AI/works™" title="AI/works™" role="link" data-broken-link="true">AI/works™ <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">Agentic development platform for building and modernizing software</p></li>
+                  <li><a class="mega__link" href="../../what-we-do/enterprise-ai/agent/works/index.html" aria-label="Agent/works™" title="Agent/works™" role="link" data-broken-link="true">Agent/works™ <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">Control plane to govern, observe and cost-manage AI agents</p></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../clients/index.html" aria-label="Who we work with" title="Who we work with" role="button" aria-expanded="false" aria-controls="mega-2" data-broken-link="true">Who we work with <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-2" hidden>
+            <a class="mega__overview" href="../../clients/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <h3 class="mega__heading">Industries</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../clients/automotive/index.html" aria-label="Automotive" data-broken-link="true">Automotive <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/public-sector/index.html" aria-label="Public Sector" data-broken-link="true">Public Sector <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/cleantech-energy-utilities/index.html" aria-label="Energy " data-broken-link="true">Energy <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/media-publishing/index.html" aria-label="Media and Publishing" data-broken-link="true">Media and Publishing <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/retail-ecommerce/index.html" aria-label="Retail and E-commerce" data-broken-link="true">Retail and E-commerce <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/financial-services/index.html" aria-label="Financial Services" data-broken-link="true">Financial Services <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/not-for-profit/index.html" aria-label="Not-for-profit" data-broken-link="true">Not-for-profit <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/travel-transport/index.html" aria-label="Travel and Transport" data-broken-link="true">Travel and Transport <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/power-and-utilities/index.html" aria-label="Utilities" data-broken-link="true">Utilities <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/manufacturing-and-engineering/index.html" aria-label="Manufacturing and Engineering" data-broken-link="true">Manufacturing and Engineering <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../clients/life-sciences-and-medtech/index.html" aria-label="Life Sciences and Medtech" data-broken-link="true">Life Sciences and Medtech <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link is-active" aria-current="page" href="https://www.thoughtworks.com/insights" aria-label="Insights" title="Insights" role="button" aria-expanded="false" aria-controls="mega-3" data-broken-link="true">Insights <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-3" hidden>
+            <a class="mega__overview" href="https://www.thoughtworks.com/insights" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <h3 class="mega__heading">Featured topics</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../insights/topic/machine-learning-and-ai/index.html" aria-label="AI" title="AI" role="link">AI <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../insights/topic/cloud/index.html" aria-label="Cloud " title="Cloud " role="link" data-broken-link="true">Cloud <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../insights/topic/customer-experience/index.html" aria-label="Customer Experience" title="Customer Experience" role="link" data-broken-link="true">Customer Experience <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../insights/topic/legacy-modernization/index.html" aria-label="Legacy Modernization" title="Legacy Modernization" role="link" data-broken-link="true">Legacy Modernization <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../insights/topic/platforms/index.html" aria-label="Platforms " title="Platforms " role="link" data-broken-link="true">Platforms <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">Publications and Tools</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../radar/index.html" aria-label="Technology Radar" data-broken-link="true">Technology Radar <span class="mega__desc">An opinionated guide to today's technology landscape</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../perspectives/index.html" aria-label="Perspectives" data-broken-link="true">Perspectives <span class="mega__desc">A no-nonsense publication for digital leaders</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../insights/decoder/index.html" aria-label="Decoder" data-broken-link="true">Decoder <span class="mega__desc">The business execs' A-Z guide to technology</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../insights/looking-glass/index.html" aria-label="Looking Glass" data-broken-link="true">Looking Glass <span class="mega__desc">Bringing the tech-led business changes into focus</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">All Insights</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../insights/articles/index.html" aria-label="Articles" data-broken-link="true">Articles <span class="mega__desc">In-depth insights to help your business grow</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../insights/blog/index.html" aria-label="Blogs" data-broken-link="true">Blogs <span class="mega__desc">Expert advice on design, engineering, AI and careers</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../insights/books/index.html" aria-label="Books" data-broken-link="true">Books <span class="mega__desc">Explore our extensive library to keep learning</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../insights/podcasts/index.html" aria-label="Podcasts" data-broken-link="true">Podcasts <span class="mega__desc">Conversations on the latest in business and tech</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item">
+          <a class="primary-nav__link" href="../../engineering/index.html" aria-label="Engineering" title="Engineering" role="link" data-broken-link="true">Engineering <span class="arrow-icon" aria-hidden="true"></span></a>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../careers/index.html" aria-label="Careers" title="Careers" role="button" aria-expanded="false" aria-controls="mega-5" data-broken-link="true">Careers <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-5" hidden>
+            <a class="mega__overview" href="../../careers/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../careers/our-process/index.html" aria-label="Application Process" title="Application Process" role="link" data-broken-link="true">Application Process <span class="mega__desc">What to expect as you interview with us</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../careers/graduates/index.html" aria-label="Graduates and Career Changers" title="Graduates and Career Changers" role="link" data-broken-link="true">Graduates and Career Changers <span class="mega__desc">Thoughtworks University: Preparing future leaders</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../careers/jobs/index.html" aria-label="Search Jobs" title="Search Jobs" role="link" data-broken-link="true">Search Jobs <span class="mega__desc">Find open positions in your region</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../careers/access/index.html" aria-label="Stay Connected" title="Stay Connected" role="link" data-broken-link="true">Stay Connected <span class="mega__desc">Sign up for our monthly newsletter</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../careers/learning-and-development/index.html" aria-label="Learning and Development" title="Learning and Development" role="link" data-broken-link="true">Learning and Development <span class="mega__desc">Explore how we support career growth</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../careers/benefits/index.html" aria-label="Benefits" title="Benefits" role="link" data-broken-link="true">Benefits <span class="mega__desc">See how we take care of our people</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../about-us/index.html" aria-label="About" title="About" role="button" aria-expanded="false" aria-controls="mega-6" data-broken-link="true">About <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-6" hidden>
+            <a class="mega__overview" href="../../about-us/index.html" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="https://research.thoughtworks.com" aria-label="AI Labs" title="AI Labs" role="link">AI Labs <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">Research for reliable AI in critical systems at scale</p></li>
+                  <li><a class="mega__link" href="../../about-us/partnerships/index.html" aria-label="Partnerships" title="Partnerships" role="link" data-broken-link="true">Partnerships <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">The technology ecosystems we build on</p></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">Who We Are</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../about-us/history/index.html" aria-label="History" title="History" role="link" data-broken-link="true">History <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../about-us/our-purpose/index.html" aria-label="Purpose" title="Purpose" role="link" data-broken-link="true">Purpose <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../about-us/leaders/index.html" aria-label="Leaders" title="Leaders" role="link" data-broken-link="true">Leaders <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">Our Impact</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../about-us/diversity-and-inclusion/index.html" aria-label="Diversity, Equity and Inclusion" title="Diversity, Equity and Inclusion" role="link" data-broken-link="true">Diversity, Equity and Inclusion <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../about-us/social-change/index.html" aria-label="Social Change" title="Social Change" role="link" data-broken-link="true">Social Change <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../about-us/sustainability/index.html" aria-label="Sustainability" title="Sustainability" role="link" data-broken-link="true">Sustainability <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">News and Events</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../about-us/news/index.html" aria-label="News" title="News" role="link" data-broken-link="true">News <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../about-us/events/index.html" aria-label="Events and Conferences" title="Events and Conferences" role="link" data-broken-link="true">Events and Conferences <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../about-us/news/media-resources/index.html" aria-label="Media Resources" title="Media Resources" role="link" data-broken-link="true">Media Resources <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../about-us/awards-recognition/index.html" aria-label="Awards" title="Awards" role="link" data-broken-link="true">Awards <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item">
+          <a class="primary-nav__link" href="../../contact-us/index.html" aria-label="Contact" title="Contact" role="link" data-broken-link="true">Contact <span class="arrow-icon" aria-hidden="true"></span></a>
+        </li>
+      </ul>
+    </nav>
+    <div class="site-header__actions">
+      <button class="site-header__search-toggle" type="button" aria-expanded="false" aria-controls="site-search">Search</button>
+      <form class="site-search" id="site-search" role="search" action="https://www.thoughtworks.com/search" hidden>
+        <input class="site-search__input" type="search" name="q" role="combobox" aria-expanded="false" aria-label="Type to search..." placeholder="Type to search...">
+        <button class="site-search__submit" type="submit">Search</button>
+        <button class="site-search__close" type="button">Close</button>
+      </form>
+      <a class="site-header__tai" href="../../tai/index.html" aria-label="Ask Tai, the Thoughtworks AI assistant" data-broken-link="true">Ask Tai <span class="popout-icon popout-icon--hidden" aria-hidden="true"></span></a>
+    </div>
+    <div class="site-header__drawer-locale">
+      <div class="locale">
+        <button class="locale__toggle" type="button" aria-expanded="false" aria-controls="locale-menu-mobile" aria-label="Language navigation dropdown, Worldwide, English selected"><img class="locale__globe" src="../../prototypes/assets/icons/global.svg" alt="" title="" width="24" height="24"><span class="locale__label">Worldwide | English</span><span class="locale__chevron" aria-hidden="true"></span></button>
+        <ul class="locale__menu" id="locale-menu-mobile" aria-label="country and language selector" hidden>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/au.svg" alt="" title="" width="20" height="15">Australia</span><span class="locale__langs"><a href="../../en-au/insights/index.html" aria-label="Language navigation, Australia, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/br.svg" alt="" title="" width="20" height="15">Brazil</span><span class="locale__langs"><a href="../../en-br/insights/index.html" aria-label="Language navigation, Brazil, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../pt-br/index.html" aria-label="Language navigation, Brazil, Português" title="Português" data-broken-link="true">Português</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/ca.svg" alt="" title="" width="20" height="15">Canada</span><span class="locale__langs"><a href="../../en-ca/insights/index.html" aria-label="Language navigation, Canada, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/cl.svg" alt="" title="" width="20" height="15">Chile</span><span class="locale__langs"><a href="../../en-cl/insights/index.html" aria-label="Language navigation, Chile, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-cl/index.html" aria-label="Language navigation, Chile, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/cn.svg" alt="" title="" width="20" height="15">China</span><span class="locale__langs"><a href="../../en-cn/insights/index.html" aria-label="Language navigation, China, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../zh-cn/index.html" aria-label="Language navigation, China, Chinese" title="Chinese" data-broken-link="true">Chinese</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/ec.svg" alt="" title="" width="20" height="15">Ecuador</span><span class="locale__langs"><a href="../../en-ec/insights/index.html" aria-label="Language navigation, Ecuador, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-ec/index.html" aria-label="Language navigation, Ecuador, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/de.svg" alt="" title="" width="20" height="15">Germany</span><span class="locale__langs"><a href="../../en-de/insights/index.html" aria-label="Language navigation, Germany, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../de-de/index.html" aria-label="Language navigation, Germany, Deutsch" title="Deutsch" data-broken-link="true">Deutsch</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/in.svg" alt="" title="" width="20" height="15">India</span><span class="locale__langs"><a href="../../en-in/insights/index.html" aria-label="Language navigation, India, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/sg.svg" alt="" title="" width="20" height="15">Singapore</span><span class="locale__langs"><a href="../../en-sg/insights/index.html" aria-label="Language navigation, Singapore, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/es.svg" alt="" title="" width="20" height="15">Spain</span><span class="locale__langs"><a href="../../en-es/insights/index.html" aria-label="Language navigation, Spain, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-es/index.html" aria-label="Language navigation, Spain, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/th.svg" alt="" title="" width="20" height="15">Thailand</span><span class="locale__langs"><a href="../../en-th/insights/index.html" aria-label="Language navigation, Thailand, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/gb.svg" alt="" title="" width="20" height="15">United Kingdom</span><span class="locale__langs"><a href="../../en-gb/insights/index.html" aria-label="Language navigation, United Kingdom, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/us.svg" alt="" title="" width="20" height="15">United States</span><span class="locale__langs"><a href="../../en-us/insights/index.html" aria-label="Language navigation, United States, English" title="English">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/global.svg" alt="" title="" width="20" height="15">Worldwide</span><span class="locale__langs"><a href="https://www.thoughtworks.com/insights" aria-label="Language navigation, Worldwide, English" title="English" class="is-active" aria-current="true" data-broken-link="true">English</a></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="compensate-header-height--long" data-template="insights">
+<div class="listing-body" data-section="1">
+<section class="side-intro pad-t pad-b">
+  <div class="side-intro__inner">
+    <h1 class="side-intro__title">Unlock expert insights</h1>
+    <div class="side-intro__desc">
+      <h4><b>For three decades, we've been at the forefront of technology innovation.</b></h4>
+      <p>&nbsp;</p>
+      <p>Rooted in a culture of learning and sharing, we believe that knowledge should be accessible for all. We are committed to improving the tech industry and are passionate about sharing our expertise.&nbsp;</p>
+    </div>
+    <div class="side-intro__ctas">
+      <a class="btn btn--primary side-intro__btn" href="../../en-us/insights/preference-center/index.html" data-broken-link="true">Sign up here</a>
+    </div>
+  </div>
+</section>
+
+<figure class="inline-media">
+  <picture>
+    <source media="(max-width: 991px)" srcset="../../prototypes/assets/media/insights/in_inline_insights_overview_april_2026_mobile.jpg">
+    <img src="../../prototypes/assets/media/insights/in_inline_insights_overview_april_2026_desktop.jpg" alt="" width="2560" height="720">
+  </picture>
+</figure>
+
+<section class="news-carousel news-carousel--list pad-t pad-b">
+  <div class="news-carousel__inner">
+    <h2 class="news-carousel__heading">What's new?</h2>
+    <div class="news-carousel__viewport">
+      <ul class="news-carousel__track">
+        <li class="news-slide">
+          <div class="news-slide__media"><img src="../../prototypes/assets/media/insights/MD-3174_TW_Global_CIO_Featured_Card_1280x880.jpg" alt="" width="1280" height="880"></div>
+          <div class="news-slide__text">
+            <div class="news-slide__tag">Report</div>
+            <h2 class="news-slide__title"> Who governs enterprise AI?</h2>
+            <div class="news-slide__desc">As AI reshapes enterprise, technology leaders have been pushed into new territory: balancing rapid adoption against lagging governance, split budgets and accountability for outcomes they can't fully control. To help navigate this complexity, Thoughtworks surveyed 3,200 CIOs globally. The results reveal how CIOs are navigating the tension of distributed AI, and what it means for C-suite leadership, enterprise governance and the redesign of work.</div>
+            <p class="news-slide__cta"><a class="link-arrow" href="../../en-us/insights/reports/global-cio-survey-2026/index.html" aria-label="Read the survey" data-broken-link="true"><span>Read the survey</span> <span class="cta-arrow" aria-hidden="true"></span></a></p>
+          </div>
+        </li>
+        <li class="news-slide">
+          <div class="news-slide__media"><img src="../../prototypes/assets/media/insights/MD-2143_ContentCard_AWS_Transform_blog_640x440.jpg" alt="" width="640" height="440"></div>
+          <div class="news-slide__text">
+            <div class="news-slide__tag">Article</div>
+            <h2 class="news-slide__title"> How Thoughtworks combines AI/works™ with AWS Transform to modernize legacy systems for the AI era</h2>
+            <div class="news-slide__desc">Enterprise leaders no longer ask whether AI matters. They ask why it still can't move beyond pilots and into the systems that run the business. The answer is simple: AI can't reason across systems it can't understand. Most enterprises already have the data and workflows AI needs, but that intelligence sits trapped inside decades-old applications and disconnected data estates.</div>
+            <p class="news-slide__cta"><a class="link-arrow" href="../../en-us/insights/articles/thoughtworks-combines-ai-works-with-aws-transform-to-modernize-legacy-systems-for-the-ai-era/index.html" aria-label="Read more" data-broken-link="true"><span>Read more</span> <span class="cta-arrow" aria-hidden="true"></span></a></p>
+          </div>
+        </li>
+        <li class="news-slide">
+          <div class="news-slide__media"><img src="../../prototypes/assets/media/insights/ab_content_carousel_idc_infobrief_1000_x_820.jpg" alt="" width="1000" height="820"></div>
+          <div class="news-slide__text">
+            <div class="news-slide__tag">Report</div>
+            <h2 class="news-slide__title"> Modernization is no longer a project: AI-enabled managed services for continuous change</h2>
+            <div class="news-slide__desc">In partnership with IDC, this research report reveals how to transform reactive IT into an engine of AI-driven, continuous modernization. Discover how to build systems that “grow up” instead of growing old, freeing up capital to fuel future innovation.</div>
+            <p class="news-slide__cta"><a class="link-arrow" href="../../en-us/insights/reports/idc-infobrief--modernization-is-no-longer-a-project---ai-enabled/index.html" aria-label="Read the report" data-broken-link="true"><span>Read the report</span> <span class="cta-arrow" aria-hidden="true"></span></a></p>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="carousel-controls carousel-controls--counter" role="toolbar" aria-label="Carousel controls">
+      <button class="carousel-controls__btn carousel-controls__btn--pause" type="button" aria-label="Pause carousel" title="Pause carousel"><span class="carousel-controls__icon carousel-controls__icon--pause"></span></button>
+      <div class="carousel-controls__nav">
+        <div class="carousel-controls__count"><span class="carousel-controls__current">1</span>/<span>3</span></div>
+        <div class="carousel-controls__buttons">
+          <button class="carousel-controls__btn" type="button" aria-label="Previous slide" title="Previous slide"><span class="carousel-controls__icon carousel-controls__icon--prev"></span></button>
+          <button class="carousel-controls__btn" type="button" aria-label="Next slide" title="Next slide"><span class="carousel-controls__icon carousel-controls__icon--next"></span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="topic-index pad-b">
+  <div class="topic-index__inner">
+    <h2 class="topic-index__heading">Explore all topics</h2>
+    <div class="topic-index__groups" role="tablist">
+      <button class="topic-index__group is-active" id="topic-group-0" type="button" role="tab" aria-selected="true" aria-controls="topic-panel-0">A-C</button>
+      <button class="topic-index__group" id="topic-group-1" type="button" role="tab" aria-selected="false" aria-controls="topic-panel-1">D-F</button>
+      <button class="topic-index__group" id="topic-group-2" type="button" role="tab" aria-selected="false" aria-controls="topic-panel-2">G-L</button>
+      <button class="topic-index__group" id="topic-group-3" type="button" role="tab" aria-selected="false" aria-controls="topic-panel-3">M-Q</button>
+      <button class="topic-index__group" id="topic-group-4" type="button" role="tab" aria-selected="false" aria-controls="topic-panel-4">R-Z</button>
+    </div>
+    <div class="topic-index__panel is-active" id="topic-panel-0" role="tabpanel" aria-labelledby="topic-group-0">
+      <ul class="topic-index__list">
+        <li class="topic-index__item"><a class="topic-index__link" href="../../machine-learning-artifical-intelligence/index.html" aria-label="AI and ML" data-broken-link="true">AI and ML </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/api/index.html" aria-label="APIs" data-broken-link="true">APIs </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/accessibility/index.html" aria-label="Accessibility" data-broken-link="true">Accessibility </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/agile-engineering-practices/index.html" aria-label="Agile engineering practices" data-broken-link="true">Agile engineering practices </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/agile-project-management/index.html" aria-label="Agile project management" data-broken-link="true">Agile project management </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../careers/our-process/index.html" aria-label="Application process" data-broken-link="true">Application process </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/architecture/index.html" aria-label="Architecture" data-broken-link="true">Architecture </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/blockchain/index.html" aria-label="Blockchain" data-broken-link="true">Blockchain </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../careers/index.html" aria-label="Careers at Thoughtworks" data-broken-link="true">Careers at Thoughtworks </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../cloud/index.html" aria-label="Cloud" data-broken-link="true">Cloud </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/compliance/index.html" aria-label="Compliance" data-broken-link="true">Compliance </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../continuous-delivery/index.html" aria-label="Continuous delivery" data-broken-link="true">Continuous delivery </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/customer-experience/index.html" aria-label="Customer experience" data-broken-link="true">Customer experience </a><span class="cta-arrow" aria-hidden="true"></span></li>
+      </ul>
+    </div>
+    <div class="topic-index__panel" id="topic-panel-1" role="tabpanel" aria-labelledby="topic-group-1">
+      <ul class="topic-index__list">
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/data-architecture/index.html" aria-label="Data architecture" data-broken-link="true">Data architecture </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/data-engineering/index.html" aria-label="Data engineering" data-broken-link="true">Data engineering </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/data-mesh/index.html" aria-label="Data mesh" data-broken-link="true">Data mesh </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/data-science-analytics/index.html" aria-label="Data science and analytics" data-broken-link="true">Data science and analytics </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/data-strategy/index.html" aria-label="Data strategy" data-broken-link="true">Data strategy </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/devops/index.html" aria-label="DevOps" data-broken-link="true">DevOps </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/digital-innovation/index.html" aria-label="Digital innovation" data-broken-link="true">Digital innovation </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../digital-transformation/index.html" aria-label="Digital transformation" data-broken-link="true">Digital transformation </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/distributed-agile/index.html" aria-label="Distributed agile" data-broken-link="true">Distributed agile </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../about-us/diversity-and-inclusion/index.html" aria-label="Diversity, equity and inclusion" data-broken-link="true">Diversity, equity and inclusion </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../what-we-do/emerging-technology/index.html" aria-label="Emerging tech" data-broken-link="true">Emerging tech </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../what-we-do/enterprise-modernization-platforms-cloud/engineering-effectiveness/index.html" aria-label="Engineering effectiveness" data-broken-link="true">Engineering effectiveness </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/ethical-tech/index.html" aria-label="Ethical tech" data-broken-link="true">Ethical tech </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../evolutionary-architecture/index.html" aria-label="Evolutionary architecture" data-broken-link="true">Evolutionary architecture </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../user-experience-design/index.html" aria-label="Experience design" data-broken-link="true">Experience design </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../what-we-do/emerging-technology/extended-reality/index.html" aria-label="Extended reality" data-broken-link="true">Extended reality </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/frontend/index.html" aria-label="Frontend" data-broken-link="true">Frontend </a><span class="cta-arrow" aria-hidden="true"></span></li>
+      </ul>
+    </div>
+    <div class="topic-index__panel" id="topic-panel-2" role="tabpanel" aria-labelledby="topic-group-2">
+      <ul class="topic-index__list">
+        <li class="topic-index__item"><a class="topic-index__link" href="../../what-we-do/emerging-technology/genai/index.html" aria-label="Generative AI" data-broken-link="true">Generative AI </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../careers/graduates/index.html" aria-label="Graduates" data-broken-link="true">Graduates </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/it-organizational-design/index.html" aria-label="IT organizational design" data-broken-link="true">IT organizational design </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/infrastructure/index.html" aria-label="Infrastructure" data-broken-link="true">Infrastructure </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../internet-of-things/index.html" aria-label="IoT" data-broken-link="true">IoT </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/leadership/index.html" aria-label="Leadership" data-broken-link="true">Leadership </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/legacy-modernization/index.html" aria-label="Legacy modernization" data-broken-link="true">Legacy modernization </a><span class="cta-arrow" aria-hidden="true"></span></li>
+      </ul>
+    </div>
+    <div class="topic-index__panel" id="topic-panel-3" role="tabpanel" aria-labelledby="topic-group-3">
+      <ul class="topic-index__list">
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/mlops/index.html" aria-label="MLOps" data-broken-link="true">MLOps </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/managed-services/index.html" aria-label="Managed services" data-broken-link="true">Managed services </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../microservices/index.html" aria-label="Microservices" data-broken-link="true">Microservices </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/mobile/index.html" aria-label="Mobile" data-broken-link="true">Mobile </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../about-us/news/index.html" aria-label="Newsroom" data-broken-link="true">Newsroom </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/observability/index.html" aria-label="Observability" data-broken-link="true">Observability </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../open-source/index.html" aria-label="Open source" data-broken-link="true">Open source </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/platforms/index.html" aria-label="Platforms" data-broken-link="true">Platforms </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/privacy/index.html" aria-label="Privacy" data-broken-link="true">Privacy </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/product-innovation/index.html" aria-label="Product innovation" data-broken-link="true">Product innovation </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/programming-languages/index.html" aria-label="Programming languages" data-broken-link="true">Programming languages </a><span class="cta-arrow" aria-hidden="true"></span></li>
+      </ul>
+    </div>
+    <div class="topic-index__panel" id="topic-panel-4" role="tabpanel" aria-labelledby="topic-group-4">
+      <ul class="topic-index__list">
+        <li class="topic-index__item"><a class="topic-index__link" href="../../careers/remote-working/index.html" aria-label="Remote working" data-broken-link="true">Remote working </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/responsible-tech/index.html" aria-label="Responsible tech" data-broken-link="true">Responsible tech </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../security/index.html" aria-label="Security" data-broken-link="true">Security </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../social-change/index.html" aria-label="Social change" data-broken-link="true">Social change </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../about-us/sustainability/index.html" aria-label="Sustainability" data-broken-link="true">Sustainability </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/technology-strategy/index.html" aria-label="Technology strategy" data-broken-link="true">Technology strategy </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/testing/index.html" aria-label="Testing" data-broken-link="true">Testing </a><span class="cta-arrow" aria-hidden="true"></span></li>
+        <li class="topic-index__item"><a class="topic-index__link" href="../../insights/topic/user-experience/index.html" aria-label="User experience" data-broken-link="true">User experience </a><span class="cta-arrow" aria-hidden="true"></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="vtabs vtabs--media pad-t pad-b">
+  <div class="rgrid">
+    <h2 class="vtabs__heading"> Explore our publications</h2>
+    <div class="vtabs__grid" role="tablist">
+      <button class="vtabs__tab" id="vtab-0" role="tab" type="button" aria-selected="true" aria-controls="vpanel-0" aria-label="Technology Radar"><span class="vtabs__label">Technology Radar</span></button>
+      <div class="vtabs__panel is-active" id="vpanel-0" role="tabpanel" aria-labelledby="vtab-0">
+        <div class="vtabs__desc"><p>Thoughtworks Technology Radar is a twice-yearly snapshot of tools, techniques, platforms, languages and frameworks. This knowledge-sharing tool is based on our global teams’ experience and highlights things you may want to explore on your projects.&nbsp;</p></div>
+        <div class="vtabs__cta"><a class="link-arrow" href="https://www.thoughtworks.com/en-us/radar" aria-label="Explore the latest edition" data-broken-link="true"><span>Explore the latest edition</span> <span class="cta-arrow" aria-hidden="true"></span></a></div>
+        <div class="vtabs__media"><img src="../../prototypes/assets/media/insights/in_vertical_tab_tr35.jpg" alt="" width="1280" height="530"></div>
+      </div>
+      <button class="vtabs__tab" id="vtab-1" role="tab" type="button" aria-selected="false" aria-controls="vpanel-1" aria-label="Perspectives"><span class="vtabs__label">Perspectives</span></button>
+      <div class="vtabs__panel" id="vpanel-1" role="tabpanel" aria-labelledby="vtab-1">
+        <div class="vtabs__desc"><p>&nbsp;</p><p>Perspectives is a no-nonsense publication for digital leaders to help you cut through the noise. Published every two months, it will provide a lens to inspire, question, and challenge you. Up for the task? Seize the day and subscribe.</p><p>&nbsp;</p></div>
+        <div class="vtabs__cta"><a class="link-arrow" href="../../en-us/perspectives/index.html" aria-label="Get inspired"><span>Get inspired</span> <span class="cta-arrow" aria-hidden="true"></span></a></div>
+        <div class="vtabs__media"><img src="../../prototypes/assets/media/insights/in_vertical_tab_insights_overview_perspectives.jpg" alt="" width="2667" height="1104"></div>
+      </div>
+      <button class="vtabs__tab" id="vtab-2" role="tab" type="button" aria-selected="false" aria-controls="vpanel-2" aria-label="Looking Glass Report"><span class="vtabs__label">Looking Glass Report</span></button>
+      <div class="vtabs__panel" id="vpanel-2" role="tabpanel" aria-labelledby="vtab-2">
+        <div class="vtabs__desc"><p>Unlike many tech trend reports, Thoughtworks’ Looking Glass is not intended to shine a light on the latest buzzwords. Instead, we take a long term look at the technology horizons and explore what that means for businesses. What are the things you need to know about now, and what’s likely to be important in the longer term.&nbsp;</p></div>
+        <div class="vtabs__cta"><a class="link-arrow" href="../../en-us/insights/looking-glass/index.html" aria-label="Read the Looking Glass 2026 Report" data-broken-link="true"><span>Read the Looking Glass 2026 Report</span> <span class="cta-arrow" aria-hidden="true"></span></a></div>
+        <div class="vtabs__media"><img src="../../prototypes/assets/media/insights/in_vertical_tab_insights_overview_looking_glass.jpg" alt="" width="2667" height="1104"></div>
+      </div>
+      <button class="vtabs__tab" id="vtab-3" role="tab" type="button" aria-selected="false" aria-controls="vpanel-3" aria-label="Decoder"><span class="vtabs__label">Decoder</span></button>
+      <div class="vtabs__panel" id="vpanel-3" role="tabpanel" aria-labelledby="vtab-3">
+        <div class="vtabs__desc"><p>The tech landscape changes pretty fast. There are always new terms, techniques and tools emerging. But don't let tech be an enigma: Thoughtworks Decoder is here to help. Simply search for the term you're interested in, and we'll give you the lowdown on what it is, what it can do for your enterprise and what the potential drawbacks are.</p></div>
+        <div class="vtabs__cta"><a class="link-arrow" href="../../en-us/insights/decoder/index.html" aria-label="Get started " data-broken-link="true"><span>Get started </span> <span class="cta-arrow" aria-hidden="true"></span></a></div>
+        <div class="vtabs__media"><img src="../../prototypes/assets/media/insights/in_vertical_tab_insights_overview_decoder.jpg" alt="" width="2667" height="1104"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section class="stat-cards stat-cards--titles">
+  <h2 class="stat-cards__heading">Looking for something specific?</h2>
+  <div class="stat-cards__grid">
+    <a class="stat-card" href="https://research.thoughtworks.com/">
+      <div class="stat-card__body"><span class="stat-card__title">AI research </span></div>
+      <div class="stat-card__cta"><span class="link-arrow"><span>Explore now</span> <span class="cta-arrow" aria-hidden="true"></span></span></div>
+    </a>
+    <a class="stat-card" href="../../en-us/insights/articles/index.html" data-broken-link="true">
+      <div class="stat-card__body"><span class="stat-card__title">Articles</span></div>
+      <div class="stat-card__cta"><span class="link-arrow"><span>Explore all articles</span> <span class="cta-arrow" aria-hidden="true"></span></span></div>
+    </a>
+    <a class="stat-card" href="../../en-us/insights/blog/index.html" data-broken-link="true">
+      <div class="stat-card__body"><span class="stat-card__title">Blogs</span></div>
+      <div class="stat-card__cta"><span class="link-arrow"><span>Explore all blogs</span> <span class="cta-arrow" aria-hidden="true"></span></span></div>
+    </a>
+    <a class="stat-card" href="../../en-us/insights/books/index.html" data-broken-link="true">
+      <div class="stat-card__body"><span class="stat-card__title">Books</span></div>
+      <div class="stat-card__cta"><span class="link-arrow"><span>Explore our library</span> <span class="cta-arrow" aria-hidden="true"></span></span></div>
+    </a>
+    <a class="stat-card" href="../../en-us/insights/e-books/index.html" data-broken-link="true">
+      <div class="stat-card__body"><span class="stat-card__title">E-books</span></div>
+      <div class="stat-card__cta"><span class="link-arrow"><span>Learn more</span> <span class="cta-arrow" aria-hidden="true"></span></span></div>
+    </a>
+    <a class="stat-card" href="../../en-us/insights/reports/index.html" data-broken-link="true">
+      <div class="stat-card__body"><span class="stat-card__title">Reports</span></div>
+      <div class="stat-card__cta"><span class="link-arrow"><span>Access our latest reports</span> <span class="cta-arrow" aria-hidden="true"></span></span></div>
+    </a>
+    <a class="stat-card" href="../../en-us/insights/whitepapers/index.html" data-broken-link="true">
+      <div class="stat-card__body"><span class="stat-card__title">Whitepapers</span></div>
+      <div class="stat-card__cta"><span class="link-arrow"><span>Read more</span> <span class="cta-arrow" aria-hidden="true"></span></span></div>
+    </a>
+    <a class="stat-card" href="../../en-us/insights/podcasts/index.html" data-broken-link="true">
+      <div class="stat-card__body"><span class="stat-card__title">Podcasts</span></div>
+      <div class="stat-card__cta"><span class="link-arrow"><span>Listen now</span> <span class="cta-arrow" aria-hidden="true"></span></span></div>
+    </a>
+  </div>
+</section>
+</div>
+
+<section class="cta-band" data-section="2">
+  <div class="cta-band__inner">
+    <h2 class="cta-band__title">Let's talk about your next project</h2>
+    <p class="cta-band__cta"><a class="btn btn--primary" href="https://www.thoughtworks.com/en-us/contact-us" data-broken-link="true">Get in touch</a></p>
+  </div>
+</section>
+</main>
+
+
+
+<footer class="site-footer">
+  <nav class="site-footer__lists" aria-label="footer links">
+    <section class="site-footer__list is-open">
+      <h2 class="site-footer__heading" tabindex="0" aria-expanded="true">Company</h2>
+      <ul>
+        <li><a href="../../about-us/index.html" data-broken-link="true">About us</a></li>
+        <li><a href="../../what-we-do/index.html" data-broken-link="true">What we do</a></li>
+        <li><a href="../../about-us/partnerships/index.html" data-broken-link="true">Partnerships</a></li>
+        <li><a href="../../clients/index.html" data-broken-link="true">Who we work with</a></li>
+        <li><a href="../../ai/works/index.html" data-broken-link="true">AI/works™</a></li>
+        <li><a href="../../what-we-do/enterprise-ai/agent/works/index.html" data-broken-link="true">Agent/works™</a></li>
+        <li><a href="https://research.thoughtworks.com/">AI Labs</a></li>
+        <li><a href="../../about-us/news/index.html" data-broken-link="true">News</a></li>
+        <li><a href="../../about-us/diversity-and-inclusion/index.html" data-broken-link="true">Diversity, Equity and Inclusion</a></li>
+        <li><a href="../../careers/index.html" data-broken-link="true">Careers</a></li>
+        <li><a href="../../contact-us/index.html" data-broken-link="true">Contact us</a></li>
+      </ul>
+    </section>
+    <section class="site-footer__list">
+      <h2 class="site-footer__heading" tabindex="0" aria-expanded="false">Insights</h2>
+      <ul>
+        <li><a href="../../insights/preference-center/index.html" data-broken-link="true">Preference center</a></li>
+        <li><a href="../../insights/articles/index.html" data-broken-link="true">Articles</a></li>
+        <li><a href="../../insights/blog/index.html" data-broken-link="true">Blogs</a></li>
+        <li><a href="../../insights/books/index.html" data-broken-link="true">Books</a></li>
+        <li><a href="../../insights/podcasts/index.html" data-broken-link="true">Podcasts</a></li>
+      </ul>
+    </section>
+    <section class="site-footer__list">
+      <h2 class="site-footer__heading" tabindex="0" aria-expanded="false">Site info</h2>
+      <ul>
+        <li><a href="../../about-us/privacy-policy/index.html" data-broken-link="true">Privacy policy and cookie settings</a></li>
+        <li><a href="../../about-us/accessibility/index.html" data-broken-link="true">Accessibility statement</a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf" data-broken-link="true">Modern slavery statement</a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf" data-broken-link="true">Code of conduct</a></li>
+        <li><a class="is-external" href="https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html" target="_blank" rel="noopener" aria-label="Integrity helpline. This is an external link. Opens in new tab">Integrity helpline<span class="popout-icon" aria-hidden="true"></span></a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf" data-broken-link="true">Sustainable procurement policy</a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf" data-broken-link="true">Speak up policy</a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf" data-broken-link="true">Anti-bribery and anti-corruption policy</a></li>
+        <li><a href="../../about-us/fraud-advisory-notice/index.html" data-broken-link="true">Fraud advisory note</a></li>
+        <li><a href="../../about-us/compliance/index.html" data-broken-link="true">Security and trust</a></li>
+      </ul>
+    </section>
+  </nav>
+  <h2 class="site-footer__connect">Connect with us</h2>
+  <ul class="social-icons">
+    <li><a href="https://www.linkedin.com/company/thoughtworks/" title="Read Thoughtworks company news on LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="21.048" height="21.182" viewBox="0 0 19.048 18.182"> <g data-name="LinkedIN_Color" transform="translate(51 110)"> <path d="M10.667,18.182H6.584c0-.1.054-11.114,0-12.266h4.084V7.652a4.081,4.081,0,0,1,3.68-2.026,4.422,4.422,0,0,1,3.358,1.348,5.963,5.963,0,0,1,1.343,4.174V18.18H14.965V11.618c0-1.265-.359-2.773-2.069-2.773A2.231,2.231,0,0,0,10.8,10.336a2.694,2.694,0,0,0-.135.994v6.851Zm-6.342,0H.242V5.913H4.325V18.18ZM2.283,4.239H2.257A2.125,2.125,0,1,1,2.31,0a2.126,2.126,0,1,1-.027,4.239Z" transform="translate(-51 -110)" fill="#bd4257"></path> </g> </svg></a></li>
+    <li><a href="https://www.facebook.com/Thoughtworks" title="Visit Thoughtworks on Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="9.585" height="22" viewBox="0 0 8.585 18"> <path d="M5.708,18V9h2.54l.337-3.1H5.708l0-1.552c0-.809.079-1.242,1.266-1.242H8.567V0H6.027C2.976,0,1.9,1.5,1.9,4.035V5.9H0V9H1.9v9Z" fill="#bd4257"></path> </svg></a></li>
+    <li><a href="https://x.com/thoughtworks/" title="Follow @thoughtworks on twitter"><svg xmlns="http://www.w3.org/2000/svg" width="21.642" height="22.001" viewBox="0 0 18.642 17.001"> <path d="M22.89,8.7H25.7l-6.331,7.152L26.642,25.7H20.78l-4.573-5.98L10.931,25.7H8.352l6.683-7.621L8,8.7h5.98l4.1,5.393ZM21.718,24.059h1.641l-10.318-13.6H11.4Z" transform="translate(-8 -8.7)" fill="#bd4257"></path> </svg></a></li>
+    <li><a href="#wechat-modal" title="Thoughtworks China WeChat subscription account QR code" class="js-wechat" aria-haspopup="dialog"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20" width="26" height="22"> <g data-name="LinkedIN_Color" transform="translate(-1 -3)"> <path class="st0" d="M8.7,11.5c-0.7,0-1.3-0.6-1.3-1.3c0-0.7,0.6-1.3,1.3-1.3c0.7,0,1.3,0.6,1.3,1.3C10,10.9,9.4,11.5,8.7,11.5z M15.3,11.5c-0.7,0-1.3-0.6-1.3-1.3c0-0.7,0.6-1.3,1.3-1.3s1.3,0.6,1.3,1.3C16.6,10.9,16.1,11.5,15.3,11.5z M6.8,19.2l0.7-0.4 c0.8-0.5,1.8-0.7,2.7-0.5c0.2,0,0.4,0.1,0.5,0.1c0.4,0.1,0.8,0.1,1.2,0.1c4.4,0,7.9-3,7.9-6.6c0-3.6-3.5-6.6-7.9-6.6 c-4.4,0-7.9,3-7.9,6.6c0,1.4,0.5,2.7,1.4,3.8c0,0.1,0.1,0.1,0.2,0.2c0.8,0.8,1.2,2,1.1,3.1L6.8,19.2z M6.2,21.9 c-0.2,0.1-0.4,0.2-0.6,0.1c-0.6,0-1-0.5-0.9-1.1l0.2-2.3c0-0.6-0.2-1.1-0.6-1.6C4.2,17.1,4.1,17,4,16.9c-1.2-1.4-1.9-3.2-1.9-5.1 c0-4.7,4.4-8.6,9.9-8.6c5.5,0,9.9,3.9,9.9,8.6c0,4.7-4.4,8.6-9.9,8.6c-0.5,0-1,0-1.5-0.1c-0.2,0-0.3,0-0.6-0.1 c-0.5-0.1-0.9,0-1.4,0.3L6.2,21.9z"></path> </g> </svg></a></li>
+    <li><a href="https://www.youtube.com/user/thoughtworks" title="Watch Thoughtworks videos on YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="24.048" height="22.182" viewBox="0 0 24.048 20.182"> <g transform="scale(1.2) translate(-2 -4)"> <path class="st0" d="M19.6,7c-0.1-0.3-0.3-0.5-0.5-0.6C18.6,6.3,16.5,6,12,6C7.5,6,5.4,6.3,4.9,6.4C4.7,6.5,4.5,6.7,4.4,7 C4.3,7.4,4,9.2,4,12c0,2.8,0.3,4.6,0.4,5c0.1,0.3,0.3,0.5,0.5,0.6C5.4,17.7,7.5,18,12,18c4.5,0,6.6-0.3,7.1-0.4 c0.2-0.1,0.5-0.3,0.5-0.6c0.1-0.4,0.4-2.2,0.4-5S19.7,7.4,19.6,7z M21.5,6.5C22,8.3,22,12,22,12s0,3.7-0.5,5.5c-0.3,1-1,1.8-1.9,2 C17.9,20,12,20,12,20s-5.9,0-7.6-0.5c-0.9-0.3-1.7-1-1.9-2C2,15.7,2,12,2,12s0-3.7,0.5-5.5c0.3-1,1-1.8,1.9-2C6.1,4,12,4,12,4 s5.9,0,7.6,0.5C20.6,4.7,21.3,5.5,21.5,6.5z M10,15.5v-7l6,3.5L10,15.5z"></path> </g> </svg></a></li>
+    <li><a href="https://www.instagram.com/thoughtworks/" title="Follow Thoughtworks on Instagram"><svg id="instagram_icon" xmlns="http://www.w3.org/2000/svg" width="24.048" height="22.182" viewBox="0 0 24.048 23"> <g transform="scale(1.2)"> <defs> <clipPath> <rect id="Rectangle_6550" data-name="Rectangle 6550" width="18.109" height="18.182" fill="#bd4257"></rect> </clipPath> </defs> <g data-name="Group 61708" clip-path="url(#clip-path)"> <path data-name="Path 27349" d="M13.8,3.161a1.229,1.229,0,0,0-1.083,1.076,1.079,1.079,0,1,0,2.158,0A1.014,1.014,0,0,0,13.8,3.161M9.055,6.322a2.607,2.607,0,0,1,2.66,2.66,2.624,2.624,0,0,1-2.66,2.732,2.7,2.7,0,1,1,0-5.392m0-1.795a4.491,4.491,0,1,0,0,8.982,4.448,4.448,0,0,0,4.454-4.527A4.387,4.387,0,0,0,9.055,4.527m0-2.732a19.921,19.921,0,0,1,3.6.145,4.578,4.578,0,0,1,1.576.218,2.878,2.878,0,0,1,1.011.647,5.05,5.05,0,0,1,.646,1,4.6,4.6,0,0,1,.283,1.584c.073,1,.073,1.359.073,3.59,0,2.3,0,2.587-.073,3.589a5.464,5.464,0,0,1-.283,1.657,3.147,3.147,0,0,1-.646.93,3.737,3.737,0,0,1-1.011.646,3.229,3.229,0,0,1-1.576.291c-1.011.073-1.366.073-3.6.073s-2.587,0-3.589-.073A3.757,3.757,0,0,1,3.808,15.8a2.082,2.082,0,0,1-.929-.646,2.586,2.586,0,0,1-.647-.93,3.763,3.763,0,0,1-.291-1.657c-.073-1-.073-1.294-.073-3.589,0-2.231,0-2.587.073-3.59a3.25,3.25,0,0,1,.291-1.584,2.166,2.166,0,0,1,.647-1,6.429,6.429,0,0,1,.929-.647A5.379,5.379,0,0,1,5.465,1.94a20.767,20.767,0,0,1,3.589-.145M9.055,0A19.759,19.759,0,0,0,5.393.146,6.994,6.994,0,0,0,3.234.574,5.537,5.537,0,0,0,1.585,1.649,4.168,4.168,0,0,0,.5,3.234,5.507,5.507,0,0,0,.073,5.392C0,6.322,0,6.685,0,9.127,0,11.5.073,11.787.073,12.79A13.369,13.369,0,0,0,.5,14.948a6.084,6.084,0,0,0,1.083,1.576,3.192,3.192,0,0,0,1.649,1.083,4.174,4.174,0,0,0,2.158.5c.857.073,1.221.073,3.662.073s2.66-.073,3.662-.073a9.962,9.962,0,0,0,2.158-.5,6.686,6.686,0,0,0,1.658-1.083,4.155,4.155,0,0,0,1.075-1.576,5.359,5.359,0,0,0,.429-2.158c.073-.93.073-1.294.073-3.662,0-2.442-.073-2.733-.073-3.736a12.524,12.524,0,0,0-.429-2.158,6.456,6.456,0,0,0-1.075-1.584A3.946,3.946,0,0,0,14.875.574,4.173,4.173,0,0,0,12.717.146,19.285,19.285,0,0,0,9.055,0" transform="translate(0 0)" fill="#bd4257" fill-rule="evenodd"></path> </g> </g> </svg></a></li>
+  </ul>
+  <div class="site-footer__copyright">© 2026 Thoughtworks, Inc.</div>
+  <div class="wechat-modal" id="wechat-modal" role="dialog" aria-labelledby="wechat-title" hidden>
+    <div class="wechat-modal__dialog">
+      <div class="wechat-modal__header"><a class="wechat-modal__close" href="#" role="button">×</a> <span class="wechat-modal__title" id="wechat-title">WeChat</span></div>
+      <img src="../../prototypes/assets/media/wechat_qr_code.jpg" alt="QR code to Thoughtworks China WeChat subscription account" title="Thoughtworks China WeChat QR code" loading="lazy">
+    </div>
+  </div>
+</footer>
+</body>
+</html>

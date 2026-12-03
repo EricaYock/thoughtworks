@@ -1,0 +1,187 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-clients-porsche/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-clients-porsche/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3097,
+    "mode": "overlap"
+  },
+  "heightDelta": 50,
+  "differingPixels": 537362,
+  "pct": 6.78,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-clients-porsche/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 17.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 15.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 8.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3097,
+      "pct": 0.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.59,
+    "differingPixels": 450716,
+    "compared": {
+      "width": 2560,
+      "height": 3147,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2173,
+        "shift": -41,
+        "cumulative": -41
+      },
+      {
+        "y": 2994,
+        "shift": -9,
+        "cumulative": -50
+      }
+    ],
+    "maxOffset": 50,
+    "totalShift": 50,
+    "insertedRows": 0,
+    "deletedRows": 50,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 17.7,
+        "unaligned": 17.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 14.5,
+        "unaligned": 15.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.1,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3147,
+        "pct": 2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-clients-porsche/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 31,
+    "totalShift": 50,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 50px total — −41px at y=2173, −9px at y=2994 (bound 31px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/porsche",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/porsche",
+      "source": "https://www.thoughtworks.com/en-us/clients/porsche",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "ff52cf2b760a775d",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "a5076ccd456ae7f8",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "de1e978f66df0412",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block quote": "a85c0ad15ebbb700",
+      "block social-share": "a78be3166b5fc065",
+      "block story-banner": "f33dae21eb56bd0f",
+      "block story-body": "d7c38fa97a31a902",
+      "block story-cards": "4e8a02448f9547e7",
+      "block tags": "c75cdf2159cc16d8"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 68,
+          "controls": 53,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T10:29:37.281Z"
+  }
+}

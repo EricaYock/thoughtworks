@@ -1,0 +1,247 @@
+/* Case-study page layer (archetype en-us-clients-porsche). Cumulative: imports canon.css and the
+   industry layer (en-us-clients-retail-ecommerce.css: back-row, quote, story-cards, cta-band,
+   non-home chrome deltas) first; this file adds only the client-story modules.
+   Values lifted from the live clientlib-site stylesheet (css-rules.mjs) and the source-spec captures
+   stardust/replica/spec/en-us-clients-porsche-{1440,360}.json. */
+
+/* ---------- Client story banner (clientstorybanner): image stack + centred overlay ---------- */
+.story-banner {
+  display: grid;
+  grid-template-areas: "stack";
+  grid-template-columns: 1fr;
+  height: 300px;
+  background: #221d1f;
+  color: #fff;
+}
+
+.story-banner__media {
+  display: block;
+  grid-area: stack;
+  height: 100%;
+  overflow: hidden;
+}
+
+.story-banner__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.story-banner__overlay {
+  display: grid;
+  grid-area: stack;
+  align-self: center;
+  z-index: 1;
+  padding: 0 var(--wrap-pad);
+}
+
+.story-banner__client {
+  display: inline-block;
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 630;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.story-banner__title {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+@media (min-width: 576px) {
+  .story-banner__title { font-size: 32px; }
+}
+
+@media (min-width: 768px) {
+  .story-banner__inner { max-width: 76vw; }
+}
+
+@media (min-width: 992px) {
+  .story-banner { height: 460px; }
+  .story-banner__client { margin-bottom: 24px; font-size: 24px; }
+  .story-banner__title { font-size: 40px; }
+}
+
+@media (min-width: 1200px) {
+  .story-banner__overlay { width: 80%; max-width: 1624px; margin: 0 auto; padding: 0; }
+  .story-banner__inner { max-width: 56vw; }
+  .story-banner__title { font-size: 48px; }
+}
+
+@media (min-width: 1440px) {
+  .story-banner__title { font-size: 56px; }
+}
+
+/* ---------- Back row with social share (backNavigation in flow under the banner) ---------- */
+.back-nav--share { display: flow-root; background: var(--c-paper); }
+.back-row--share { position: relative; }
+
+.back-row--share .share {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  height: 60px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.share__btn {
+  display: flex;
+  align-items: center;
+  margin-right: 12px;
+  padding: 0 0 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.share__icon { width: 18px; height: 18px; }
+.share__btn:hover { border-bottom-color: #000; filter: brightness(0); }
+
+.share__panel {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  padding: 16px;
+  background: var(--c-paper);
+  box-shadow: 0 4px 8px -1px rgba(0, 0, 0, .2);
+}
+
+.share__list { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
+
+.share__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 36px;
+  border-bottom: 2px solid transparent;
+  color: var(--c-flamingo);
+  font-size: 20px;
+  font-weight: 700;
+  transition: border-bottom-color .2s ease-in-out;
+}
+
+.share__glyph { width: 20px; height: 20px; object-fit: contain; }
+.share__link:hover { border-bottom-color: #000; }
+.share__link:hover .share__glyph { filter: brightness(0); }
+.share__close { display: flex; padding: 8px; font-weight: 630; }
+
+@media (min-width: 768px) {
+  .back-row--share .share { right: 16px; }
+  .share__icon { width: 28px; height: 28px; }
+
+  .share__panel {
+    position: static;
+    flex-direction: row;
+    width: auto;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .share__panel.show { animation: slideFromRight .3s ease-in-out; }
+  .share__panel.show-hiding-animation { animation: slideFromLeft .3s ease-in-out; }
+
+  .share__close { display: none; }
+}
+
+@media (min-width: 992px) {
+  .back-row--share .share { right: 24px; width: 330px; height: 100%; }
+}
+
+@media (min-width: 1440px) {
+  .back-row--share .share { right: 58px; }
+}
+
+.share__btn.hide { display: none; }
+
+@keyframes slideFromRight {
+  from { opacity: 0; transform: translateX(100%); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes slideFromLeft {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateX(100%); }
+}
+
+/* Sticky state (live .backNavigation.sticky): fixed under the header once the banner scrolls by */
+.back-nav--share.sticky { position: fixed; top: 54px; left: 0; right: 0; z-index: 90;
+  transition: transform .2s ease-in-out, top .2s ease-in-out; }
+@media (min-width: 1200px) { .back-nav--share.sticky { top: 96px; } }
+
+/* ---------- Tags (cmp-tags): floated grey pills ---------- */
+.tags { padding: 16px var(--wrap-pad) 0; background: var(--c-paper); }
+.tags__list { display: flow-root; margin-top: 20px; }
+.tags__list li { display: contents; }
+
+.tags__link {
+  float: left;
+  max-width: 30ch;
+  margin: 0 20px 20px 0;
+  padding: 12px 16px;
+  overflow: hidden;
+  background: var(--c-mist);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tags__link:hover { background: rgba(0, 0, 0, .24); color: #000; }
+
+@media (min-width: 768px) {
+  .tags { padding-top: 24px; }
+  .tags__list { margin-top: 0; }
+  .tags__link { max-width: 80ch; }
+}
+
+@media (min-width: 992px) {
+  .tags { padding-top: 40px; }
+  .tags__link { max-width: 112ch; }
+}
+
+@media (min-width: 1200px) {
+  .tags__list { width: 80%; margin: 0 auto; }
+  .tags { padding-left: 0; padding-right: 0; }
+  .tags__link { max-width: 147ch; font-size: 16px; letter-spacing: .3px; }
+}
+
+/* ---------- Story body (textwithcta, text-typography): centred 80 % text block ---------- */
+.story-body { padding: 32px 0 var(--section-pad); }
+.story-body__inner { padding: 0 var(--wrap-pad); }
+
+.story-body__text {
+  color: #221d1f;
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 1.5;
+}
+
+.story-body__text h6 { font-size: 18px; font-weight: 360; line-height: 1.5; }
+
+@media (min-width: 992px) {
+  .story-body__text { width: 80%; max-width: 960px; margin: 0 auto; font-size: 18px; }
+  .story-body__text h6 { font-size: 24px; }
+}
+
+@media (min-width: 1200px) {
+  .story-body__inner { width: 80%; max-width: 1624px; margin: 0 auto; padding: 0; }
+}
+
+/* ---------- Sharing spacer (cmp-sharing: 2 rem white band, shown below 992 px only) ---------- */
+.story-sharing { padding-top: 32px; background: var(--c-paper); }
+@media (min-width: 992px) { .story-sharing { display: none; } }
+
+/* ---------- Related client stories: the industry story-cards without a heading ---------- */
+.story-cards--related .story-cards__inner { padding-top: 0; }

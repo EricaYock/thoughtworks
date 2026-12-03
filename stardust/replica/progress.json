@@ -1,0 +1,1740 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust replica (index archetype agent)",
+    "writtenAt": "2026-12-01T06:27:55.703Z"
+  },
+  "types": {
+    "index": {
+      "pageType": "landing",
+      "archetype": "index",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/index.css",
+        "stardust/prototypes/css/motion.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/chrome.js",
+        "stardust/prototypes/js/motion.js"
+      ],
+      "main": ".compensate-header-height--long",
+      "breakpoints": {
+        "360": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 0.13,
+              "heightDelta": 1,
+              "clipped": 3,
+              "contentDiff": {
+                "red": 181,
+                "nothingLostYellow": 151
+              },
+              "chromeParityDeltas": 14,
+              "units": "FAIL"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.12,
+              "heightDelta": 1,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0,
+                "accepted": 47
+              },
+              "chromeParity": "quiet",
+              "units": "FAIL (arrow spans) -> fixed"
+            },
+            {
+              "label": "iter3",
+              "full": true,
+              "postMotion": true,
+              "pixelPct": 0.11,
+              "heightDelta": 1,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0,
+                "accepted": 47
+              },
+              "visualDiff": "1 advisory, justified",
+              "chromeParity": "quiet (exit 0)",
+              "chromeCrops": {
+                "header": 100,
+                "footer": 98.25
+              },
+              "units": "PASS (14 compared, 0 off)",
+              "overflow": "ok",
+              "verdict": "PASS"
+            }
+          ],
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.11,
+            "heightDelta": 1,
+            "clipped": 0,
+            "pass": true
+          },
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "logo marquees and promo banner rows (912:76, 6832:56, 7192:216) masked by the frozen reference as self-varying",
+              "where": "logo rails, promo banner",
+              "restoreAtDelivery": "as at 1440 (js/motion.js)"
+            }
+          ]
+        },
+        "1440": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 5.53,
+              "heightDelta": -1,
+              "clipped": 3,
+              "contentDiff": {
+                "red": 175,
+                "nothingLostYellow": 151
+              },
+              "chromeParityDeltas": 17,
+              "units": "FAIL",
+              "hotBand": "y 5500–6000 64.1% (promo banner reveal state)"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.83,
+              "heightDelta": -1,
+              "clipped": 3,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0,
+                "accepted": 47
+              },
+              "chromeParity": "quiet",
+              "units": "FAIL (arrow spans) -> fixed"
+            },
+            {
+              "label": "iter3",
+              "full": true,
+              "postMotion": true,
+              "pixelPct": 0.8,
+              "heightDelta": -1,
+              "offsets": "within bound",
+              "clipped": 3,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0,
+                "accepted": 47
+              },
+              "visualDiff": "1 advisory, justified",
+              "chromeParity": "quiet (exit 0)",
+              "chromeCrops": {
+                "header": 99.86,
+                "footer": 99.18
+              },
+              "units": "PASS (15 compared, required families 0 off)",
+              "overflow": "ok"
+            }
+          ],
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.8,
+            "heightDelta": -1,
+            "clipped": 3,
+            "capProbe": "PASS at 2560 (16/16 rows)",
+            "pass": false,
+            "decision": "accept-residual (rounds.mjs, cap reached)"
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "47 accepted 🟢 (stardust/replica/accepted.json)",
+              "why": "loop-clone copies of the news carousel slides and both logo marquees carry text/aria on live; recreation-procedure § Carousels: clones are presentational (no text/href/aria). Flagged for owner review."
+            },
+            {
+              "probe": "visual",
+              "flag": "CONTENT GAP 31 vs 21 headings, main 6119 vs 6239 px",
+              "why": "10 headings are the live carousel's clone slides; main height differs by the 120 px header compensation the live puts on its root wrapper (prototype pads main)"
+            },
+            {
+              "probe": "source-spec compare",
+              "flag": "exit 2 with 0 section deltas, total offset 6 px",
+              "why": "remaining node deltas are widget state only: autoplay slide index, marquee offsets, scroll-revealed banner, the live service cards' empty background-image url(\"\") quirk, and the locale label box attribution (chrome-parity pairs it exactly)"
+            }
+          ],
+          "residuals": [
+            {
+              "probe": "clip-probe",
+              "count": 3,
+              "region": "promo banner (y 5455–6015)",
+              "pct": null,
+              "cause": "panel measured mid-reveal (scroll-triggered 0.9 s timeline lifted from the source); the live page's own clip-probe reports the same 3 findings on the same element",
+              "evidence": "run-bg log clip-live",
+              "flaggedFor": "user"
+            },
+            {
+              "band": "y 5500–6000",
+              "pct": 8.3,
+              "cause": "capture-state: promo banner reveal progress differs between the live capture (mid-animation, panel ~106 px down) and the build capture",
+              "flaggedFor": "delivery"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "client and partner logo marquees (rows 852:96, 5232:76 masked by the frozen reference as self-varying)",
+              "where": "logo rails",
+              "restoreAtDelivery": "rAF marquee 0.5 px/frame starting when the rail top crosses 70% of the viewport, loops at half track, pause on hover, pause/play toggle, prev/next steps 1 s ease-in-out (implemented in js/motion.js)"
+            },
+            {
+              "what": "news carousel held on slide 1 (timer hold)",
+              "where": "What's new? carousel",
+              "restoreAtDelivery": "auto-advance every 6 s after the section top crosses 70% of the viewport, transform 1 s ease-in-out, manual step/pause sets cmp-content-carousel--paused (implemented)"
+            },
+            {
+              "what": "promo banner reveal state",
+              "where": "Together let's be extraordinary banner",
+              "restoreAtDelivery": "panel slides up from y = panelH + (bannerH − panelH)/2 and background zooms 1.5→1 (desktop), 0.9 s power1.out, on the 22% line crossing viewport centre; reversed on leave/leave-back (implemented)"
+            }
+          ]
+        }
+      },
+      "status": "gated",
+      "approvedBy": null,
+      "rounds": {
+        "360": 3,
+        "1440": 3
+      },
+      "capProbe": {
+        "probeWidth": 2560,
+        "verdict": "PASS",
+        "rows": "16/16",
+        "evidence": "stardust/replica/gates/index-2560/cap-iter.json",
+        "fix": "home grid container model lifted: gutter 16/32/60 px then 10% at >=1800; text-with-CTA margins 0/91/77/227/252 px"
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/index-live.json — header hide-header (scroll down) / shrink-header 96 px (scroll up) state machine with compensate-header-height--long/--short, transitions 0.2 s; news carousel auto-advance 6 s + transform 1 s; logo marquee rAF + transform 1 s on step; cmp-content-carousel--paused / cmp-carousel-controls--paused; hovers: button bg, carousel control bg, nav link + arrow colour, footer link colour; lazy image opacity 0.6 s; promo banner GSAP reveal (source JS)",
+        "implemented": "js/chrome.js (header state machine, same class names), js/motion.js + css/motion.css (marquee, carousel, banner reveal, image fade), canon.css hovers (button, control, nav, footer only)",
+        "compare": "motion-compare: 16 parity, 4 missing (root margin-top transition with 0 px net compensation; lazysizes bookkeeping classes lazyloading/lazyloaded/ls-is-cached), 0 extra",
+        "dead": [
+          "hover .cmp-service-cards__card",
+          "hover .cmp-image-tile__wrapper",
+          "hover .cmp__link-with-arrow (source CSS underline rule never fired — removed)",
+          "next-click widget frames (sampler saw no track change; behaviour implemented from the recorded 1 s transform transitions + class mutations)"
+        ],
+        "pixelAfterMotion": {
+          "360": 0.11,
+          "1440": 0.8
+        }
+      },
+      "portations": [
+        "promo banner reveal timing lifted from source GSAP (not CSS-portation)",
+        "header search/locale/drawer JS per header contract"
+      ],
+      "notes": "Header mega-menu panels are mirrored in DOM (content parity) but stay closed: the header contract recorded no hover/click opening at 1440."
+    },
+    "en-us-what-we-do-software-engineering": {
+      "pageType": "program",
+      "archetype": "en-us-what-we-do-software-engineering",
+      "prototype": "stardust/prototypes/en-us-what-we-do-software-engineering-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/en-us-what-we-do-software-engineering.css",
+        "stardust/prototypes/css/motion.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/chrome.js",
+        "stardust/prototypes/js/motion.js",
+        "stardust/prototypes/js/en-us-what-we-do-software-engineering.js"
+      ],
+      "main": ".compensate-header-height--long",
+      "breakpoints": {
+        "360": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 4.29,
+              "heightDelta": 1,
+              "clipped": 1,
+              "contentDiff": {
+                "red": 11,
+                "nothingLostYellow": 11,
+                "accepted": 0
+              },
+              "hotBand": "y500-1000 live sticky back-nav seam; y3500-4000 insights track offset"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.67,
+              "heightDelta": -2,
+              "clipped": 1,
+              "contentDiff": {
+                "red": 7,
+                "nothingLostYellow": 5,
+                "accepted": 6
+              }
+            },
+            {
+              "label": "iter3",
+              "full": true,
+              "pixelPct": 0.67,
+              "heightDelta": -2,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0,
+                "accepted": 16
+              },
+              "chromeParity": "quiet",
+              "chromeCrops": {
+                "header": 100,
+                "footer": 100
+              },
+              "overflow": "ok",
+              "visualDiff": "1 advisory (CONTENT GAP: live loop-clone headings), justified",
+              "verdict": "PASS"
+            },
+            {
+              "label": "iter4",
+              "full": true,
+              "pixelPct": 0.67,
+              "heightDelta": -2,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0,
+                "accepted": 16
+              },
+              "postMotion": true,
+              "kind": "confirm",
+              "verdict": "PASS"
+            }
+          ],
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.67,
+            "heightDelta": -2,
+            "clipped": 0,
+            "pass": true
+          },
+          "residuals": []
+        },
+        "1440": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 4.08,
+              "heightDelta": 0,
+              "clipped": 1,
+              "contentDiff": {
+                "red": 11,
+                "nothingLostYellow": 11,
+                "accepted": 0
+              },
+              "hotBand": "y3000-3500 insights track offset; y7000-8000 cta-band bg overridden white"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.1,
+              "heightDelta": 0,
+              "clipped": 1,
+              "contentDiff": {
+                "red": 9,
+                "nothingLostYellow": 5,
+                "accepted": 6
+              }
+            },
+            {
+              "label": "iter3",
+              "full": true,
+              "pixelPct": 0.12,
+              "heightDelta": 0,
+              "clipped": 3,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0,
+                "accepted": 20
+              },
+              "postMotion": false,
+              "chromeParity": "quiet",
+              "chromeCrops": {
+                "header": 99.86,
+                "footer": 99.99
+              },
+              "overflow": "ok",
+              "visualDiff": "0 flags",
+              "units": "n/a (no family declared)"
+            }
+          ],
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.12,
+            "heightDelta": 0,
+            "clipped": 3,
+            "capProbe": "PASS at 2560 (3/3 rows)",
+            "pass": false,
+            "decision": "accept-residual (rounds.mjs, cap reached)"
+          },
+          "residuals": [
+            {
+              "probe": "clip-probe",
+              "count": 3,
+              "region": "promo banner (y 6828-7388)",
+              "pct": null,
+              "cause": "panel captured before its scroll-triggered reveal (shared js/motion.js 0.9 s timeline, same as index); live renders the same hidden panel",
+              "evidence": "stardust/replica/gates/en-us-what-we-do-software-engineering-1440/clip-iter3.txt",
+              "flaggedFor": "user"
+            }
+          ]
+        }
+      },
+      "status": "gated",
+      "approvedBy": "hands-off",
+      "rounds": {
+        "360": "3/3 + 1 confirmation",
+        "1440": "3/3 (accept-residual)"
+      },
+      "capProbe": {
+        "probeWidth": 2560,
+        "verdict": "PASS",
+        "rows": "3/3",
+        "evidence": "stardust/replica/gates/en-us-what-we-do-software-engineering-2560/cap-iter.json"
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/en-us-what-we-do-software-engineering-live.json",
+        "implemented": [
+          "hero video autoplay + pause toggle",
+          "content-cards carousel (middle-copy start, 70% trigger, 4000 ms pause + 1000 ms step by visible cards, hover pause, pause/play)",
+          "banner carousels manual 0.8 s slide",
+          "vertical tabs",
+          "icon-list carousel <1024",
+          "sticky back row on scroll",
+          "hover: story card body lift, image tile shift, icon-list cta fade"
+        ],
+        "compare": "13 parity, 4 missing (header margin-top compensation = shared chrome.js; lazyload classes), 1 extra removed (bounce)",
+        "dead": [
+          "vertical tab click",
+          "cards next",
+          "banner next (pokes not sampled on live)",
+          "story card hover (no measured diff on live)"
+        ],
+        "pixelAfterMotion": {
+          "360": 0.67
+        }
+      },
+      "portations": [],
+      "acceptedEntries": "7 entries in stardust/replica/accepted.json tagged page=en-us-what-we-do-software-engineering (duplicated mobile/desktop tab panels, malformed raw-<img> aria-labels on external cards, pop-out icon anchor)",
+      "notes": "Chrome identical to index but en-us links/locale, Scaleups mega item, active 'What we do'. Page-scoped chrome overrides: 24px gutters <576 (header, footer lists, back row), footer open list +10px bottom <768, cta-band title Inter + 10% padding >=1200, locale flag 24x16 / toggle 20px. Footer wrapped in .page-footer (relative) so the fixed hero cannot overlap it. Insight-card loop clones are presentational with CSS attr() text."
+    },
+    "en-us-clients-retail-ecommerce": {
+      "pageType": "industry",
+      "archetype": "en-us-clients-retail-ecommerce",
+      "prototype": "stardust/prototypes/en-us-clients-retail-ecommerce-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/en-us-clients-retail-ecommerce.css",
+        "stardust/prototypes/css/motion.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/chrome.js",
+        "stardust/prototypes/js/motion.js",
+        "stardust/prototypes/js/en-us-clients-retail-ecommerce.js"
+      ],
+      "assets": "stardust/prototypes/assets/media/en-us-clients-retail-ecommerce/",
+      "main": ".compensate-header-height--long",
+      "breakpoints": {
+        "360": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 0.07,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 15,
+                "nothingLostYellow": 10
+              },
+              "chromeParity": "quiet",
+              "units": "FAIL (1 off, 4 missing)"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.01,
+              "heightDelta": -1,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 6,
+                "nothingLostYellow": 0,
+                "accepted": 17
+              },
+              "chromeParity": "quiet",
+              "units": "PASS (9 compared)"
+            },
+            {
+              "label": "iter3",
+              "full": true,
+              "postMotion": true,
+              "pixelPct": 0.02,
+              "heightDelta": -1,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 6,
+                "nothingLostYellow": 0,
+                "accepted": 17
+              },
+              "units": "PASS",
+              "note": "same 6 arrow-icon findings → extend"
+            },
+            {
+              "label": "iter4",
+              "full": true,
+              "postMotion": true,
+              "pixelPct": 0.02,
+              "unalignedPct": 0.52,
+              "heightDelta": -1,
+              "offsets": "1 step, 1px",
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0,
+                "accepted": 17
+              },
+              "visualDiff": "1 advisory, justified",
+              "chromeParity": "quiet (exit 0)",
+              "chromeCrops": {
+                "header": 100,
+                "footer": 100
+              },
+              "units": "PASS (9 compared, 0 off)",
+              "overflow": "ok",
+              "verdict": "PASS"
+            }
+          ],
+          "iterations": 4,
+          "decision": "extend after iter3 (same evidence)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.02,
+            "heightDelta": -1,
+            "clipped": 0,
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "17 accepted 🟢",
+              "why": "as 1440 plus 2 lazy-placeholder icons of the hidden Recommended-reading cards 2-3 (source keeps them on a 1×1 gif below 768px)"
+            },
+            {
+              "probe": "visual",
+              "flag": "CONTENT GAP source 33 headings / 9 boxes / main 0px",
+              "why": "the live content root measures 0px (floated AEM grid) and counts hidden duplicate/hidden-state headings; content-diff pairs every visible heading (0 missing)"
+            },
+            {
+              "probe": "clip-probe",
+              "flag": "advisory horizontal 6",
+              "why": "client-story cards keep the source's minmax(342px) column (live scrollWidth 366 at 360); the build clips the overflow with overflow-x: clip on .story-cards — scrollWidth 360, no text clipped. Candidate inconsistency-register entry (live overflow not mirrored)"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "client-logo marquee rows masked by the frozen reference as self-varying (1440 3912:96, 360 6112:76)",
+              "where": "Our retail and e-commerce clients rail",
+              "restoreAtDelivery": "marquee from js/motion.js (.logo-rail), as on index"
+            }
+          ]
+        },
+        "1440": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 0.29,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 11,
+                "nothingLostYellow": 10
+              },
+              "chromeParity": "quiet",
+              "units": "FAIL (3 off, 6 missing)"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.31,
+              "heightDelta": -1,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 6,
+                "nothingLostYellow": 0,
+                "accepted": 13
+              },
+              "chromeParity": "quiet",
+              "units": "PASS (11 compared, 0 off)"
+            },
+            {
+              "label": "iter3",
+              "full": true,
+              "postMotion": true,
+              "pixelPct": 0.31,
+              "heightDelta": -1,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 6,
+                "nothingLostYellow": 0,
+                "accepted": 13
+              },
+              "units": "PASS",
+              "note": "6 red = story-card arrow MISSING ICON (content-diff ICON_CLASS keys on *-icon class names) → rounds.mjs decide extend"
+            },
+            {
+              "label": "iter4",
+              "full": true,
+              "postMotion": true,
+              "pixelPct": 0.31,
+              "unalignedPct": 1.2,
+              "heightDelta": -1,
+              "offsets": "4 steps, 5px total (bound 8)",
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0,
+                "accepted": 13
+              },
+              "visualDiff": "1 advisory, justified",
+              "chromeParity": "quiet (exit 0)",
+              "chromeCrops": {
+                "header": 99.86,
+                "footer": 99.16
+              },
+              "units": "PASS (11 compared, 0 off)",
+              "overflow": "ok",
+              "verdict": "PASS"
+            }
+          ],
+          "iterations": 4,
+          "decision": "extend after iter3 (rounds.mjs; evidence content-diff-iter3.txt + content-diff-probe-arrowfix.txt)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.31,
+            "heightDelta": -1,
+            "clipped": 0,
+            "capProbe": "PASS at 2560 (4/4 rows)",
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "13 accepted 🟢 (stardust/replica/accepted.json)",
+              "why": "10 logo loop-clone aria-labels (presentational clones), 3 responsive-duplicate intro nodes (source renders sideBySideTextWithCta twice, mobile+desktop DOM, one display:none)"
+            },
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE h1 40px vs 32px",
+              "why": "the 32px h1 is the source's hidden mobile duplicate of the intro; the visible desktop h1 is 40px Bitter (spec 1440) and matches"
+            },
+            {
+              "probe": "source-spec compare",
+              "flag": "exit 2 with 0 section deltas, total offset 2px",
+              "why": "node deltas are widget state only: logo marquee offset (motion running on both sides), and order-pairing of the content-card pictures (scene7 rendition names) — positions within 2px"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "client-logo marquee rows masked by the frozen reference as self-varying (1440 3912:96, 360 6112:76)",
+              "where": "Our retail and e-commerce clients rail",
+              "restoreAtDelivery": "marquee from js/motion.js (.logo-rail), as on index"
+            }
+          ]
+        }
+      },
+      "status": "gated",
+      "approvedBy": "hands-off",
+      "capProbe": {
+        "probeWidth": 2560,
+        "verdict": "PASS",
+        "rows": "4/4",
+        "evidence": "stardust/replica/gates/en-us-clients-retail-ecommerce-2560/cap-iter.json",
+        "fix": null
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/en-us-clients-retail-ecommerce-live.json",
+        "implemented": [
+          "header scroll morph (shared js/chrome.js)",
+          "back navigation follows header: translateY(-headerHeight) on scroll down, 0 on scroll up, transform .2s ease-in-out (site.js translateElementOnScroll)",
+          "client-logo marquee + pause/prev/next (shared js/motion.js)",
+          "story card text panel hover: translate(18px) + shadow 0 10px 64px rgba(0,0,0,.24), .6s/.4s (>=768)",
+          "content card hover: body translateY(-40px) .3s, CTA display + fadeIn .6s (>=1440)",
+          "partner tile hover: translateX(-.5rem) + shadow 16px, .6s (>=768)",
+          "button hovers (secondary fill flamingo / primary darken)",
+          "50/50 image lazy fade opacity .6s",
+          "Recommended reading View more / View less toggle (<768)"
+        ],
+        "compare": "stardust/replica/motion/en-us-clients-retail-ecommerce-compare.json — 14 parity, 4 missing, 0 extra",
+        "dead": [
+          "image-tile next click: no sampled track change on live (pause class parity only)",
+          "client-story link hover: no measured diff on the link itself",
+          "outcome card hover: no diff"
+        ],
+        "missingNotes": [
+          "main margin-top transition with compensate-header-height long/short: shared chrome (canon/chrome.js), not in this page layer",
+          "50/50 image opacity: Chrome native lazy-loading preloads within its distance threshold, so the fade rarely fires in the observer window",
+          "lazysizes lazyloading/lazyloaded classes: library bookkeeping, no visual"
+        ],
+        "pixelAfterMotion": {
+          "360": 0.02,
+          "1440": 0.31
+        }
+      },
+      "portations": [],
+      "sharedOverrides": [
+        "header padding 0 24px <576 and footer list/heading padding 24px + expanded list padding-bottom .6125rem <1200 (non-home templates; .home-page uses 16px) — back-port candidates for canon.css",
+        "locale toggle: us.svg flag 24x16, label 'United States | English', toggle height 20px",
+        "primary-nav active section (.is-active, flamingo at >=1200)",
+        "cta-band: Inter title, 80% grid at >=1200, 24px side padding below 992",
+        "back-row: fixed with static top + spacer (70/78/94/104), 24/32px side padding, 16/18px link"
+      ],
+      "notes": "Header/footer markup copied from index with en-us hrefs (locale links point at /<locale>/clients/retail-ecommerce, en-us mega menu adds Scaleups). Renditions served per breakpoint from scene7 (assets/media/<slug>/r<w>/)."
+    },
+    "en-us-clients-porsche": {
+      "pageType": "case-study",
+      "archetype": "en-us-clients-porsche",
+      "prototype": "stardust/prototypes/en-us-clients-porsche-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/en-us-clients-retail-ecommerce.css",
+        "stardust/prototypes/css/en-us-clients-porsche.css",
+        "stardust/prototypes/css/motion.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/chrome.js",
+        "stardust/prototypes/js/motion.js",
+        "stardust/prototypes/js/en-us-clients-retail-ecommerce.js",
+        "stardust/prototypes/js/en-us-clients-porsche.js"
+      ],
+      "assets": "stardust/prototypes/assets/media/en-us-clients-porsche/",
+      "main": ".compensate-header-height--long",
+      "sourceSpec": {
+        "360": "compare exit 0 (0 sections, 0 nodes off, 0 missing, 0 extra)",
+        "1440": "compare: 0 sections with Δh, offset 0, 1 node off (header locale label measured as its button on the build — same shared-chrome artifact as the gated industry archetype)"
+      },
+      "breakpoints": {
+        "360": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 1.35,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "postMotion": true,
+              "kind": "confirm",
+              "pixelPct": 1.35,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "visualDiff": "1 advisory, justified",
+              "chromeParity": "quiet",
+              "chromeCrops": {
+                "header": 100,
+                "footer": 100
+              },
+              "overflow": "ok",
+              "verdict": "PASS"
+            }
+          ],
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 1.35,
+            "heightDelta": 0,
+            "clipped": 0,
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/en-us-clients-porsche-360/",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "CONTENT GAP source 22 headings / 3 boxes / main 0px",
+              "why": "live content root measures 0px (floated AEM grid), as on the industry archetype"
+            },
+            {
+              "probe": "clip-probe",
+              "flag": "advisory horizontal 3",
+              "why": "related story cards keep the source minmax(342px) column (live scrollWidth 366); clipped with overflow-x: clip as register entry #1 (industry)"
+            }
+          ],
+          "residuals": [],
+          "captureState": []
+        },
+        "1440": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 3.13,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 7,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "note": "7 MISSING ICON: hidden shareaholic share-service glyphs → service icons added"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 3.13,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok"
+            },
+            {
+              "label": "iter3",
+              "full": true,
+              "postMotion": true,
+              "kind": "confirm",
+              "pixelPct": 3.13,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "visualDiff": "0 flags",
+              "chromeParity": "quiet",
+              "chromeCrops": {
+                "header": 99.86,
+                "footer": 99.99
+              },
+              "overflow": "ok",
+              "verdict": "PASS"
+            }
+          ],
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": 0,
+            "pixelPct": 3.13,
+            "heightDelta": 0,
+            "clipped": 0,
+            "capProbe": "PASS at 2560 (7/7 rows)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/en-us-clients-porsche-1440/",
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "back navigation turns fixed (.sticky) once the banner scrolls by; the stitched capture paints the scroll-triggered layer once at chunk 2 (live: 104 px white band y 900-1004 over the first h6; build: layer not painted there) — the 1440 hot band y 500-1000 19.8 %",
+              "where": "back navigation / story body top (1440)",
+              "restoreAtDelivery": "sticky back row from the page script; verified by motion-compare (class sticky parity)"
+            }
+          ]
+        }
+      },
+      "status": "gated",
+      "approvedBy": "hands-off",
+      "capProbe": {
+        "probeWidth": 2560,
+        "verdict": "PASS",
+        "rows": "7/7",
+        "evidence": "stardust/replica/gates/en-us-clients-porsche-2560/cap-iter.json",
+        "fix": "tags list 80 % uncapped (live full-bleed at 2560)"
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/en-us-clients-porsche-live.json",
+        "implemented": [
+          "header scroll morph (shared js/chrome.js)",
+          "back navigation sticky once the banner scrolls by (.sticky, fixed top 54/96) and follows the header (translateY(-headerHeight) down, 0 up, .2s)",
+          "share button: panel .show slideFromRight .3s, button .hide; close on scroll: .show-hiding-animation slideFromLeft then .hide",
+          "tag pill hover background rgba(0,0,0,.24)",
+          "story card text panel hover (industry layer)"
+        ],
+        "compare": "stardust/replica/motion/en-us-clients-porsche-compare.json — 16 parity, 3 missing, 0 extra",
+        "dead": [
+          "share button click: no sampled track change (class parity only)",
+          "story card link / share / back link hover: no measured diff on live"
+        ],
+        "missingNotes": [
+          "main margin-top transition (compensate-header-height long/short): shared chrome, as industry",
+          "lazysizes lazyloading/lazyloaded: library bookkeeping, no visual"
+        ],
+        "pixelAfterMotion": {
+          "360": 1.35,
+          "1440": 3.13
+        }
+      },
+      "portations": [],
+      "sharedOverrides": [
+        "reuses the industry layer whole (back-row, quote, story-cards, cta-band sans, non-home chrome deltas) via body.industry-page; page layer adds story-banner, back-row share, tags, story-body, sharing spacer"
+      ],
+      "notes": "Header/footer markup from the gated industry prototype (locale links → /clients/porsche). Content verbatim from stardust/current/pages/en-us-clients-porsche.json. Share-service icons authored as SVG (live: shareaholic icon font, hidden until the share button is used)."
+    },
+    "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control": {
+      "pageType": "article",
+      "archetype": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+      "prototype": "stardust/prototypes/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/en-us-clients-retail-ecommerce.css",
+        "stardust/prototypes/css/en-us-clients-porsche.css",
+        "stardust/prototypes/css/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.css",
+        "stardust/prototypes/css/motion.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/chrome.js",
+        "stardust/prototypes/js/motion.js",
+        "stardust/prototypes/js/en-us-clients-retail-ecommerce.js",
+        "stardust/prototypes/js/en-us-clients-porsche.js"
+      ],
+      "assets": "stardust/prototypes/assets/media/insights-articles-sovereign-ai/",
+      "main": ".compensate-header-height--long",
+      "sourceSpec": {
+        "360": "compare: 0 sections with Δh, total offset 0, 0 nodes off, 1 missing (the same empty url(\"\") hero background slot)",
+        "1440": "compare: 0 sections with Δh, total offset 0, 1 node off (header locale label measured as its button on the build — the shared-chrome artifact already recorded for the case-study archetype), 1 missing: live .hero-banner carries background-image url(\"\") (empty author slot, paints nothing; build paints the same navy #163c4d background)"
+      },
+      "breakpoints": {
+        "360": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 0.49,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "1 justified",
+              "chromeCrops": {
+                "header": 100,
+                "footer": 100
+              }
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.49,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "postMotion": true,
+              "kind": "confirm",
+              "visualDiff": "1 justified",
+              "verdict": "PASS"
+            }
+          ],
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.49,
+            "heightDelta": 0,
+            "clipped": 0,
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-360/",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "CONTENT GAP source 35 headings / 6 content-boxes / main 0px",
+              "why": "live content root measures 0px (floated AEM grid columns) — same instrument artifact as the case-study archetype; content-diff 0 red / 0 nothing-lost"
+            }
+          ],
+          "residuals": [],
+          "captureState": []
+        },
+        "1440": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 1.09,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "0 flags",
+              "chromeCrops": {
+                "header": 99.86,
+                "footer": 99.99
+              }
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 1.09,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "postMotion": true,
+              "kind": "confirm",
+              "visualDiff": "0 flags",
+              "verdict": "PASS",
+              "note": "after byline link underline + hover colour (motion-compare MISSING hover)"
+            }
+          ],
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": 0,
+            "pixelPct": 1.09,
+            "heightDelta": 0,
+            "clipped": 0,
+            "capProbe": "PASS at 2560 (8/8 rows)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-1440/",
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "back navigation turns fixed (.sticky) once the hero banner scrolls by; the stitched capture paints the scroll-triggered layer once at chunk 2 (live: 104 px white band y 900-1004 over the pull quote; build: layer not painted there) — the 1440 hot band y 500-1000 19.5 %",
+              "where": "back navigation / pull quote (1440)",
+              "restoreAtDelivery": "sticky back row from the page script; verified by motion-compare (class sticky parity)"
+            }
+          ]
+        }
+      },
+      "status": "gated",
+      "approvedBy": "hands-off",
+      "capProbe": {
+        "probeWidth": 2560,
+        "verdict": "PASS",
+        "rows": "8/8",
+        "evidence": "stardust/replica/gates/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-2560/cap-iter.json"
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-live.json",
+        "implemented": [
+          "header scroll morph (shared js/chrome.js)",
+          "back navigation sticky once the hero banner scrolls by (case-study js, banner selector extended to .hero-banner)",
+          "share button: panel .show slideFromRight / .show-hiding-animation slideFromLeft (case-study js)",
+          "tag pill hover background",
+          "related content card hover (industry layer)",
+          "body link hover colour #9b293c",
+          "byline author link hover colour #9b293c"
+        ],
+        "compare": "stardust/replica/motion/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-compare.json — 18 parity, 4 missing, 0 extra, 1 out of tolerance",
+        "dead": [
+          "share button click: no sampled track change (class parity only)",
+          "share button / back link hover: no measured diff on live"
+        ],
+        "missingNotes": [
+          "main margin-top transition (compensate-header-height long/short): shared chrome, as industry and case-study",
+          "lazysizes lazyloading/lazyloaded/ls-is-cached: library bookkeeping, no visual",
+          "header scroll-morph magnitude: live adds shrink-header together with hide-header while the header is translated off-screen, the shared chrome.js shrinks on reveal — invisible while hidden; shared canon, not changed for one archetype"
+        ],
+        "pixelAfterMotion": {
+          "360": 0.49,
+          "1440": 1.09
+        }
+      },
+      "portations": [],
+      "sharedOverrides": [
+        "js/en-us-clients-porsche.js: sticky back-row banner lookup extended to '.story-banner, .hero-banner' (no change on the case-study page)",
+        "units.json content-card family: article page and template added"
+      ],
+      "newModules": {
+        "hero-banner": "herobanner large-banner: image stack + vertically centred Bitter title (300 → 450 px at 992), optional subtitle (siblings)",
+        "byline": "authorAndDate: 'By <author link>' + published date on the 80 % text column",
+        "story-body--article": "textwithcta article variant: 2 rem top/bottom, h2/h3 scale, underlined inline links",
+        "inline-figure": "inlineimage: full text-column image between body blocks",
+        "content-cards--related": "relatedcontentcards: white section, mist card text, no heading, no View more",
+        "tags--flush": "tags without the case-study top padding",
+        "story-sharing.pad-b": "cmp-sharing with cmp__padding-bottom (92 px band below 992)"
+      },
+      "notes": "Header/footer markup from the gated home prototype (Worldwide locale, unprefixed hrefs; locale alternates → this article's paths; Insights active). Content verbatim from stardust/current/pages/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.json and its rendered main (text containers copied, empty <p>&nbsp;</p> / <h2>&nbsp;</h2> spacers kept). Siblings (marty-cagan, renting-the-frontier) add quote-with-image, side-by-side image+text, cta, video and disclaimer modules not authored here."
+    },
+    "insights": {
+      "pageType": "listing",
+      "archetype": "insights",
+      "prototype": "stardust/prototypes/insights-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/en-us-clients-retail-ecommerce.css",
+        "stardust/prototypes/css/index.css",
+        "stardust/prototypes/css/en-us-what-we-do-software-engineering.css",
+        "stardust/prototypes/css/insights.css",
+        "stardust/prototypes/css/motion.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/chrome.js",
+        "stardust/prototypes/js/motion.js",
+        "stardust/prototypes/js/en-us-what-we-do-software-engineering.js",
+        "stardust/prototypes/js/insights.js"
+      ],
+      "assets": "stardust/prototypes/assets/media/insights/",
+      "main": ".compensate-header-height--long",
+      "sourceSpec": {
+        "360": "compare: 0 sections with Δh, total offset 0, 6 nodes off, 11 missing, 0 extra — carousel track caught mid-transition on the live spec (slide nodes off by x), the 8 empty url('') service-card backgrounds",
+        "1440": "compare: 0 sections with Δh, total offset 0, 5 nodes off, 12 missing, 2 extra — all capture state or recorded artifacts: carousel slide nodes (live spec caught slide 2 after auto-advance; build at rest on slide 1, the gate hold state), the header locale label paired with its button (shared-chrome artifact, chrome-parity quiet), 8 service cards carrying inline background-image url('') on live (empty author slot, paints nothing; build paints the same #edf1f3)"
+      },
+      "breakpoints": {
+        "360": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 0.01,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 14,
+                "nothingLostYellow": 8
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "1 justified",
+              "chromeCrops": {
+                "header": 100,
+                "footer": 100
+              },
+              "note": "14 red / 8 nothing-lost = responsive duplicates and carousel loop clones (source DOM), no build loss"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.01,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 1,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "1 justified",
+              "postMotion": true,
+              "note": "after accepted.json entries (insights responsive duplicates + loop clones), service-card block parts, observed hover rules; 1 red ROLE SWAP \"Read more\" (surplus clone CTA paired with the Whitepapers card label)"
+            },
+            {
+              "label": "iter3",
+              "full": true,
+              "pixelPct": 0.01,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "1 justified",
+              "postMotion": true,
+              "kind": "confirm",
+              "verdict": "PASS",
+              "chromeCrops": {
+                "header": 100,
+                "footer": 100
+              }
+            }
+          ],
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "units": "PASS (stat-card, topic-link: 6 compared, 0 off)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/insights-360/",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "CONTENT GAP source 16/36 headings / 12 content-boxes",
+              "why": "the live DOM carries every content twice or three times (sideBySideTextWithCta mobile+desktop DOMs, vertical-tab mobile+desktop panels, 3 loop copies of each carousel slide); the build authors each once — content-diff 0 red / 0 nothing-lost with the accepted responsive-duplicate and loop-clone entries"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "content carousel held on slide 1 (gate timer hold); the source-spec capture caught the live track advanced (slide 2 at 1440, mid-transition at 360), so source-spec compare lists the carousel slide nodes as off/missing — capture state, not geometry (section heights 0 delta)",
+              "where": "What's new? carousel",
+              "restoreAtDelivery": "auto-advance every 6 s after the section top crosses 70% of the viewport, transform 1 s ease-in-out, manual step/pause sets cmp-content-carousel--paused (shared js/motion.js news carousel)"
+            }
+          ]
+        },
+        "1440": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 0.03,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 14,
+                "nothingLostYellow": 8
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "2 justified",
+              "chromeCrops": {
+                "header": 99.86,
+                "footer": 99.99
+              },
+              "note": "14 red / 8 nothing-lost = responsive duplicates and carousel loop clones (source DOM), no build loss"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.03,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 1,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "2 justified",
+              "postMotion": true,
+              "note": "after accepted.json entries (insights responsive duplicates + loop clones), service-card block parts, observed hover rules; 1 red ROLE SWAP \"Read more\" (surplus clone CTA paired with the Whitepapers card label)"
+            },
+            {
+              "label": "iter3",
+              "full": true,
+              "pixelPct": 0.03,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "2 justified",
+              "postMotion": true,
+              "kind": "confirm",
+              "verdict": "PASS",
+              "chromeCrops": {
+                "header": 99.86,
+                "footer": 99.99
+              }
+            }
+          ],
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "2 justified",
+            "pixelPct": 0.03,
+            "heightDelta": 0,
+            "clipped": 0,
+            "units": "PASS (stat-card, topic-link: 6 compared, 0 off)",
+            "capProbe": "PASS at 2560 (3/3 rows)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/insights-1440/",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "CONTENT GAP source 16/36 headings / 12 content-boxes",
+              "why": "the live DOM carries every content twice or three times (sideBySideTextWithCta mobile+desktop DOMs, vertical-tab mobile+desktop panels, 3 loop copies of each carousel slide); the build authors each once — content-diff 0 red / 0 nothing-lost with the accepted responsive-duplicate and loop-clone entries"
+            },
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE <h1> \"Unlock expert insights\" 40px build vs 32px source",
+              "why": "the source's first h1 is the display:none mobile copy of sideBySideTextWithCta (32 px rule); the visible desktop h1 is Bitter 40/48 400, matched by the build (source-spec compare: 0 node delta)"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "content carousel held on slide 1 (gate timer hold); the source-spec capture caught the live track advanced (slide 2 at 1440, mid-transition at 360), so source-spec compare lists the carousel slide nodes as off/missing — capture state, not geometry (section heights 0 delta)",
+              "where": "What's new? carousel",
+              "restoreAtDelivery": "auto-advance every 6 s after the section top crosses 70% of the viewport, transform 1 s ease-in-out, manual step/pause sets cmp-content-carousel--paused (shared js/motion.js news carousel)"
+            }
+          ]
+        }
+      },
+      "status": "gated",
+      "approvedBy": "hands-off",
+      "capProbe": {
+        "probeWidth": 2560,
+        "verdict": "PASS",
+        "rows": "3/3",
+        "evidence": "stardust/replica/gates/insights-2560/cap-iter.json"
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/insights-live.json",
+        "implemented": [
+          "header scroll morph (shared js/chrome.js)",
+          "content carousel auto-advance 6 s / 1 s transform, next/prev + pause (shared js/motion.js news carousel; cmp-content-carousel--paused parity)",
+          "topic index alphabet groups: click selects group + panel (js/insights.js; live class active ↔ build is-active)",
+          "service card hover: content background per nth-child (#e16a7c/#6b9e78/#cc850a/#634f7d) + white text, CTA arrow to black, .6 s ease-in-out",
+          "side-intro button hover background (industry layer)",
+          "carousel control hover background (canon)"
+        ],
+        "compare": "stardust/replica/motion/insights-compare.json — 15 parity, 4 missing, 0 extra, 1 advisory",
+        "dead": [
+          "topic link hover (source :hover underline rule, no measured diff) — not authored",
+          "alphabet group hover (source border rule, no measured diff) — not authored",
+          "vertical tab heading hover (no measured diff) — program layer underline neutralised for vtabs--media",
+          "carousel / vertical-tab CTA link hover (no measured diff)",
+          "carousel next, alphabet and vertical-tab clicks: no sampled track/box change (class parity only; the vertical-tab click switching is kept from the gated program layer)"
+        ],
+        "missingNotes": [
+          "main margin-top transition (compensate-header-height long/short): shared chrome, as every archetype",
+          "lazysizes lazyloading/lazyloaded: library bookkeeping, no visual",
+          "class active (live) ↔ is-active (build): same topic-group state, clean state-class name",
+          "header restore threshold reported \"build y≤0 vs live never\" on one sample: shared chrome.js, parity on the previous sample"
+        ],
+        "pixelAfterMotion": {
+          "360": 0.01,
+          "1440": 0.03
+        }
+      },
+      "portations": [],
+      "sharedOverrides": [
+        "stardust/replica/accepted.json: 17 insights entries (sideBySideTextWithCta responsive duplicate, vertical-tab mobile/desktop panels, carousel loop clones, the clone \"Read more\" role swap) — agent-written, flagged for owner review like the index entries",
+        "units.json: stat-card family + insights page; new topic-link family (listing)",
+        "css/insights.css .listing-page overrides of shared layers: locale toggle back to the canon 24 px (industry layer sets 20), hr.rule padding (program layer div.rule padding not part of the hr)"
+      ],
+      "newModules": {
+        "side-intro (h4 lead)": "sideBySideTextWithCta regular: industry side-intro plus the .text-typography h4 lead (18 → 24 px at 1200, b 900)",
+        "inline-media (picture)": "inlineimage: desktop/mobile renditions through <picture> (mobile below 992)",
+        "news-carousel--list": "contentCarousel list: Inter headings 24/32/40, peek padding 24/32/10 %, 1:1 image at 1440, flex-grow description, 20 px text margin",
+        "topic-index": "tagList: alphabet group tabs (A-C … R-Z) + three-column topic links, panels toggled by js/insights.js",
+        "vtabs--media": "verticalTabs with description + CTA + 2.3:1 image panel (program vtabs grid/sticky panel reused)",
+        "rule (hr)": "separator between publications and service cards (industry hr.rule)",
+        "stat-cards--titles": "servicecards size-8: heading, four title-only cards per row from 992, hover colour fill"
+      },
+      "notes": "Header/footer markup from the gated article prototype (Worldwide locale, locale alternates → /insights paths, Insights active). Content verbatim from stardust/current/pages/insights.json and its rendered main (topic links and hrefs extracted from the capture; <p>&nbsp;</p> spacers kept). Listing delivered document-first per stardust/dynamic-features.md § Listings contract: the captured cards are authored as-is (3 carousel slides, 5 topic groups / 56 topic links, 4 publications, 8 service cards); no client-side filter or load-more exists on this hub (the only filter-like control, alphabet groups, is a static tab switch)."
+    },
+    "en-us-about-us": {
+      "pageType": "static",
+      "archetype": "en-us-about-us",
+      "prototype": "stardust/prototypes/en-us-about-us-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/en-us-clients-retail-ecommerce.css",
+        "stardust/prototypes/css/index.css",
+        "stardust/prototypes/css/en-us-what-we-do-software-engineering.css",
+        "stardust/prototypes/css/insights.css",
+        "stardust/prototypes/css/en-us-about-us.css",
+        "stardust/prototypes/css/motion.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/chrome.js",
+        "stardust/prototypes/js/motion.js",
+        "stardust/prototypes/js/en-us-clients-retail-ecommerce.js",
+        "stardust/prototypes/js/en-us-what-we-do-software-engineering.js",
+        "stardust/prototypes/js/en-us-about-us.js"
+      ],
+      "assets": "stardust/prototypes/assets/media/en-us-about-us/",
+      "main": ".compensate-header-height--long",
+      "sourceSpec": {
+        "360": "compare: 0 sections with Δh, total offset 1px, 3 nodes off, 7 missing, 2 extra — partner marquee tiles mid-scroll, the books-banner zoom layer, slide-counter spans paired by order",
+        "1440": "compare: 0 sections with Δh, total offset 1px, 10 nodes off, 7 missing, 2 extra — capture state or pairing artefacts: partner marquee tiles caught mid-scroll (x offsets, DX/CYN vs Microsoft/AWS in view), the books-banner zoom layer (live 2 bg layers, build 1 at scale 1.5), the slide counters paired by order with the \"1/3\", \"3/6\" spans, the header locale label (shared chrome, chrome-parity quiet), the \"Meet all our leaders\" inline link box (20 vs 30 px line box, same text position in pixels)"
+      },
+      "breakpoints": {
+        "360": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 0.19,
+              "heightDelta": 0,
+              "clipped": 1,
+              "contentDiff": {
+                "red": 13,
+                "nothingLostYellow": 16
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "3 justified",
+              "chromeCrops": {
+                "header": 100,
+                "footer": 99.53
+              },
+              "note": "13 red / 16 nothing-lost = the same duplicates + lazy-load placeholders of the View-more-hidden cards; Clipped 1 = icon-list chevron overhanging the viewport by 2 px"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.19,
+              "heightDelta": 0,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "3 justified",
+              "postMotion": true,
+              "kind": "confirm",
+              "verdict": "PASS",
+              "chromeCrops": {
+                "header": 100,
+                "footer": 99.53
+              },
+              "units": "PASS (content-card: 1 compared, 0 off)",
+              "note": "after accepted.json entries (about-us responsive duplicates, loop clones, lazy placeholders), clamp box 113.5 px (+1.7 px title margin), icon-list viewport 2 px bottom padding, observed motion"
+            }
+          ],
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "3 justified",
+            "pixelPct": 0.19,
+            "unalignedPct": 0.37,
+            "offsets": "4 steps, 4px (bound 8)",
+            "heightDelta": 0,
+            "clipped": 0,
+            "units": "PASS (content-card: 1 compared, 0 off)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/en-us-about-us-360/",
+          "prototypeRow": "stardust/replica/gates/prototypes-360/en-us-about-us/ (gate-all --stage prototype: PASS)",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "CONTENT GAP source 32 headings / 12 content-boxes",
+              "why": "the live DOM carries content twice or three times (sideBySideTextWithCta mobile+desktop, vertical-tab mobile+desktop panels, 3 loop copies of each quote slide, partner-tile marquee copy); the build authors each once — content-diff 0 red / 0 nothing-lost with the accepted responsive-duplicate and loop-clone entries"
+            },
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE <h2> \"Who we are\" / \"Our impact\" 24px build vs 16px source",
+              "why": "pairing artefact: the 16 px source match is the header mega-menu label of the same text; the visible section h2s are Inter 24/35 700, matched by the build (source-spec compare @360: 0 section Δh, no node delta on either heading)"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "partner-tile marquee captured mid-scroll on the source-spec visit (tile x offsets) and masked as self-varying rows by the frozen reference (5412:76); the quote carousel and icon list rest on their first slide on both sides",
+              "where": "Our trusted partners image tiles",
+              "restoreAtDelivery": "marquee 0.5 px/frame from the rail top crossing 70 % of the viewport, pause/prev/next (shared js/motion.js logo rail)"
+            }
+          ]
+        },
+        "1440": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "full": true,
+              "pixelPct": 0.15,
+              "heightDelta": 1,
+              "clipped": 2,
+              "contentDiff": {
+                "red": 7,
+                "nothingLostYellow": 16
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "1 justified",
+              "chromeCrops": {
+                "header": 99.86,
+                "footer": 99.99
+              },
+              "note": "7 red / 16 nothing-lost = responsive duplicates (intro, vertical tabs, quote toolbar) and marquee loop clones (source DOM), no build loss; Clipped 2 = the two 5-line \"Recommended insights\" titles clamped to 4 lines exactly as live (live clip-probe reports the same 2), glyph boxes overhanging the clamp edge by ~1 px"
+            },
+            {
+              "label": "iter2",
+              "full": true,
+              "pixelPct": 0.15,
+              "heightDelta": 1,
+              "clipped": 0,
+              "contentDiff": {
+                "red": 0,
+                "nothingLostYellow": 0
+              },
+              "chromeParity": "quiet",
+              "overflow": "ok",
+              "visualDiff": "1 justified",
+              "postMotion": true,
+              "kind": "confirm",
+              "verdict": "PASS",
+              "chromeCrops": {
+                "header": 99.86,
+                "footer": 99.99
+              },
+              "units": "PASS (content-card: 1 compared, 0 off)",
+              "note": "after accepted.json entries (about-us responsive duplicates, loop clones, lazy placeholders), clamp box 113.5 px (+1.7 px title margin), icon-list viewport 2 px bottom padding, observed motion"
+            }
+          ],
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.15,
+            "unalignedPct": 0.22,
+            "offsets": "1 step, 1px (bound 8)",
+            "heightDelta": 1,
+            "clipped": 0,
+            "units": "PASS (content-card: 1 compared, 0 off)",
+            "pass": true,
+            "capProbe": "PASS at 2560 (3/3 rows)"
+          },
+          "evidence": "stardust/replica/gates/en-us-about-us-1440/",
+          "prototypeRow": "stardust/replica/gates/prototypes-1440/en-us-about-us/ (gate-all --stage prototype: PASS)",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE <h1> \"About us\" 40px build vs 32px source",
+              "why": "the source's first h1 is the display:none mobile copy of sideBySideTextWithCta (32 px rule); the visible desktop h1 is Bitter 40/48 400, matched by the build (source-spec compare: 0 node delta)"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "partner-tile marquee captured mid-scroll on the source-spec visit (tile x offsets) and masked as self-varying rows by the frozen reference (3792:76); the quote carousel and icon list rest on their first slide on both sides",
+              "where": "Our trusted partners image tiles",
+              "restoreAtDelivery": "marquee 0.5 px/frame from the rail top crossing 70 % of the viewport, pause/prev/next (shared js/motion.js logo rail)"
+            }
+          ]
+        }
+      },
+      "status": "gated",
+      "approvedBy": "hands-off",
+      "capProbe": {
+        "probeWidth": 2560,
+        "verdict": "PASS",
+        "rows": "3/3",
+        "evidence": "stardust/replica/gates/en-us-about-us-2560/cap-iter.json"
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/en-us-about-us-live.json",
+        "implemented": [
+          "header scroll morph (shared js/chrome.js)",
+          "quote carousel next/prev: track transform 0.5 s (live transition), counter follows, wraps (js/en-us-about-us.js) — verified on the build directly (translateX + counter 2); the build observer sample did not catch its transition event",
+          "icon list next/prev: track transform 0.5 s, counter = last visible card (3/6 at 1440) (js/en-us-about-us.js over the program layer list)",
+          "icon list card hover (>= 1200): image 74 → 58 px, title margin, CTA fadeIn .3 s (program layer; observed on live as width/height/margin-bottom transitions + fadeIn)",
+          "Latest news card hover (>= 1440): text lifts 20 px, CTA fadeIn, link padding-bottom 32 px (en-us-about-us.css)",
+          "Recommended insights card hover (>= 1440): text lifts 40 px, CTA fadeIn (industry layer)",
+          "books banner CTA hover: underline, text-decoration-color .3 s (en-us-about-us.css)",
+          "side-by-side CTA button hover background (canon .btn--primary)",
+          "partner-tile marquee (shared js/motion.js logo rail)",
+          "horizontal tabs click: selects tab + panel (js/en-us-about-us.js; no transition on live)",
+          "vertical tabs click (program layer script)"
+        ],
+        "compare": "stardust/replica/motion/en-us-about-us-compare.json — 12 parity, 6 missing, 0 extra, 1 advisory",
+        "dead": [
+          "horizontal tab hover (source :hover border rule, no measured diff) — not authored",
+          "quote carousel \"Meet all our leaders\" hover underline (no measured diff) — not authored",
+          "vertical tab heading hover (no measured diff) — vtabs--media neutralised",
+          "partner tile hover (no measured diff) — logo-rail has none",
+          "horizontal-tab CTA link hover (no measured diff)",
+          "htab / vtab / quote / icon-list clicks: no sampled track/box change on live frames (class/transition evidence only)"
+        ],
+        "missingNotes": [
+          "main margin-top transition (compensate-header-height long/short): shared chrome, as every archetype",
+          "header scroll-morph magnitude (live 24 px height change, build 0): shared js/chrome.js, unchanged across archetypes",
+          "lazysizes lazyloading/lazyloaded/ls-is-cached: library bookkeeping, no visual",
+          "icon-list image width / title margin-bottom transitions: implemented in the program layer (>= 1200 hover); the build observer hovered a card the preceding next-click had moved out of the viewport",
+          "quote track transform transition: implemented (0.5 s), not caught by the build observer sample"
+        ],
+        "pixelAfterMotion": {
+          "360": 0.19,
+          "1440": 0.15
+        }
+      },
+      "portations": [],
+      "sharedOverrides": [
+        "stardust/replica/accepted.json: 27 en-us-about-us entries (page-tagged: sideBySideTextWithCta responsive duplicate, vertical-tab mobile/desktop panels, quote toolbar/counter/CTA desktop+mobile duplicate, partner marquee loop clones, View-more lazy placeholders) — agent-written, flagged for owner review like the index and insights entries",
+        "units.json: en-us-about-us added to the content-card family",
+        "css/en-us-about-us.css .about-page overrides of shared layers: hr.rule padding (industry hr, not the program div.rule), logo-rail on the 80 % grid with white control buttons, View more/less blocks kept in flow at every width (32/24 px margins), side-intro last paragraph 24 px line below 1440, content-card title clamp (6 lines, 4 from 1440)"
+      ],
+      "newModules": {
+        "side-metrics": "sideBySideTextWithMetrics titled: Inter 24/28/34 heading, text + metrics table (program metrics cells, 4th colour #634f7d); --plain variant: black values, CTA (desktop/mobile) + italic caption",
+        "htabs": "horizontalTabs: mist pill tabs (navy selected), description 48/50 % + 2.3:1 image from 1024, panels toggled by js/en-us-about-us.js",
+        "quote-carousel": "quoteCarousel: 368 px portrait + Bitter quote mark + 28/36 quote at 1440, 88.8 % slides with 64 px gap, desktop toolbar with CTA + counter, mobile bordered CTA",
+        "icon-list--carousel": "iconListWithCTA with six cards: controls at every width, counter = last visible card",
+        "content-cards--news": "contentCards no-image: mist text panel, date, 12 px accent bar per nth-child (#634f7d/#cc850a/#47a1ad)",
+        "content-cards--white": "contentCards with 232 px images on white, 4-line clamp at 1440",
+        "promo-banner--books": "ctabanner large without description (books background, home/program promo-banner reveal)"
+      },
+      "notes": "Header/footer markup from the gated industry prototype (United States locale, locale alternates → /about-us paths, About active). Content verbatim from stardust/current/pages/en-us-about-us.json and its rendered main (<p>&nbsp;</p> spacers kept; the empty pop-out-icon spans kept on the card titles). Static archetype: no dynamic data; every widget (tabs, quote carousel, icon list, marquee) authored from the capture with its first state at rest. Prototype served from one local static server on port 8792 (8791 answered and was not ours), stopped by PID after the gate."
+    }
+  },
+  "siblings": {
+    "en-us": {
+      "archetype": "index",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/en-us/index.html"
+    },
+    "en-us-how-we-work": {
+      "archetype": "index",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/en-us/how-we-work/index.html"
+    },
+    "insights-articles-building-what-matters-with-marty-cagan": {
+      "archetype": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+      "variants": [
+        "story-banner hero small",
+        "quote image",
+        "media-text article",
+        "story-body video",
+        "content-cards related toggle gap-tb pad-t"
+      ],
+      "pixel": {},
+      "contentDiff": "312 (72 structural 🔴)",
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "delivery-lint",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/insights/articles/building-what-matters-with-marty-cagan/index.html"
+    },
+    "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast": {
+      "archetype": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+      "variants": [
+        "story-banner hero small",
+        "inline-media column",
+        "story-body article pad-b",
+        "media-text article mist img-link",
+        "content-cards paper gap-tb gap-disclaimer"
+      ],
+      "pixel": {},
+      "contentDiff": "352 (74 structural 🔴)",
+      "deliveryLint": "1 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast/index.html"
+    },
+    "en-us-insights": {
+      "archetype": "insights",
+      "variants": [
+        "lead art list media titles headed sans pad-t pad-b rule-t"
+      ],
+      "pixel": {},
+      "contentDiff": "386 (71 structural 🔴) — looks-same 🔴 71 · nothing-lost 🟡 163 · accepted 🟢 36 (owner 35, auto 1) · advisory 152",
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "variance-probe",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/en-us/insights/index.html"
+    },
+    "en-us-perspectives": {
+      "archetype": "insights",
+      "variants": [
+        "fixed intro pad-t pad-b navy sans image-left image-right paper fold-6 list quote"
+      ],
+      "pixel": {},
+      "contentDiff": "431 (143 structural 🔴) — looks-same 🔴 143 · nothing-lost 🟡 113 · accepted 🟢 0 (owner 0, auto 0) · advisory 175",
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "variance-probe",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/en-us/perspectives/index.html"
+    },
+    "insights-topic-machine-learning-and-ai": {
+      "archetype": "insights",
+      "variants": [
+        "hero small pad-t pad-b sans platform"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "variance-probe",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/insights/topic/machine-learning-and-ai/index.html"
+    }
+  }
+}

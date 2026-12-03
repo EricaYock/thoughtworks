@@ -1,0 +1,266 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-clients-automotive/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-clients-automotive/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 8108,
+    "mode": "overlap"
+  },
+  "heightDelta": -16,
+  "differingPixels": 2957415,
+  "pct": 14.25,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-clients-automotive/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 12.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 23.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 30.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 19.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 12.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 27.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 14.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 52.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 13.2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 5.6
+    },
+    {
+      "y0": 8000,
+      "y1": 8108,
+      "pct": 0.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 11.5,
+    "differingPixels": 2419593,
+    "compared": {
+      "width": 2560,
+      "height": 8222,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1380,
+        "shift": -53,
+        "cumulative": -53
+      },
+      {
+        "y": 4864,
+        "shift": -35,
+        "cumulative": -88
+      },
+      {
+        "y": 5501,
+        "shift": 32,
+        "cumulative": -56
+      },
+      {
+        "y": 5812,
+        "shift": 4,
+        "cumulative": -52
+      },
+      {
+        "y": 7305,
+        "shift": 78,
+        "cumulative": 26
+      },
+      {
+        "y": 7952,
+        "shift": -10,
+        "cumulative": 16
+      }
+    ],
+    "maxOffset": 88,
+    "totalShift": 212,
+    "insertedRows": 114,
+    "deletedRows": 98,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 12.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.5,
+        "unaligned": 12.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 9.2,
+        "unaligned": 23.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 19.9,
+        "unaligned": 30.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 18.2,
+        "unaligned": 19.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.3,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 9.5,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 18.8,
+        "unaligned": 27.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 4,
+        "unaligned": 14.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 7.7,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4,
+        "unaligned": 8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 45.5,
+        "unaligned": 52.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 25.4,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 2.9,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 8000,
+        "y1": 8108,
+        "pct": 0.1,
+        "unaligned": 0.6
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-clients-automotive/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 81,
+    "totalShift": 212,
+    "pass": false
+  },
+  "reason": "pixel aligned 11.5% (unaligned 14.25%) > 10%"
+}

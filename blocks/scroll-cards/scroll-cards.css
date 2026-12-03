@@ -1,0 +1,217 @@
+/* scroll-cards — source cmp-multi-card-auto-scroll (clientlib-site.css): heading 20 / 24 / 28 /
+   32 px bold, margin 32 px 0 55 px; cards 84.16vw / 44.27vw / 42.96vw / 21.66vw / 352 px wide,
+   472 px tall, gap 24 px; white text panel inset 16 / 24 px; the pin spacer adds the row's
+   overflow (--scroll-cards-run, set by the block: 1512 px at 1440, 2280 px at 360) */
+.scroll-cards {
+  --scroll-cards-inset: 24px;
+
+  /* the source spacer's 60 px margins as padding: they never collapse into a neighbour's */
+  padding: 60px 0 calc(60px + var(--scroll-cards-run, 1512px));
+  background-color: var(--c-paper);
+}
+
+.scroll-cards .scroll-cards-stage {
+  position: sticky;
+  top: var(--header-h);
+  overflow: hidden;
+}
+
+.scroll-cards .scroll-cards-head {
+  margin: 32px 0 55px;
+  padding: 0 var(--scroll-cards-inset);
+}
+
+.scroll-cards .scroll-cards-head :is(h2, h3) {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.scroll-cards .scroll-cards-viewport {
+  padding-left: var(--scroll-cards-inset);
+  overflow: hidden;
+}
+
+.scroll-cards .scroll-cards-track {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 24px;
+  will-change: transform;
+}
+
+.scroll-cards .scroll-cards-card {
+  position: relative;
+  display: flex;
+  flex-shrink: 0;
+  width: 84.16vw;
+  height: 472px;
+  overflow: hidden;
+}
+
+.scroll-cards .scroll-cards-media,
+.scroll-cards .scroll-cards-media p,
+.scroll-cards .scroll-cards-media picture {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+}
+
+.scroll-cards .scroll-cards-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scroll-cards .scroll-cards-body {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 16px;
+  padding: 16px;
+  background-color: var(--c-paper);
+}
+
+.scroll-cards .scroll-cards-body :is(h2, h3) {
+  display: -webkit-box;
+  padding-bottom: 16px;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 28px;
+  color: var(--c-ink);
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+}
+
+.scroll-cards .scroll-cards-body p {
+  margin: 0;
+}
+
+/* the panel is the link (source a.cmp-multi-card-auto-scroll__card__content); its label is
+   the source's cta-name + cta-arrow: 16 / 18 px semibold, 9 px flamingo chevron */
+.scroll-cards a.scroll-cards-body,
+.scroll-cards a.scroll-cards-body:hover {
+  color: var(--c-ink);
+  text-decoration: none;
+}
+
+.scroll-cards .scroll-cards-label {
+  font-size: 16px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.5;
+}
+
+.scroll-cards a.scroll-cards-body:hover .scroll-cards-label {
+  text-decoration: underline;
+  text-decoration-color: var(--c-flamingo);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+
+.scroll-cards .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px 8px;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+.scroll-cards .scroll-cards-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  max-width: 80%;
+  margin: 32px auto 0;
+}
+
+.scroll-cards .scroll-cards-indicator span {
+  width: 22px;
+  height: 4px;
+  background-color: #bfbfbf;
+}
+
+.scroll-cards .scroll-cards-indicator span.active {
+  background-color: var(--c-flamingo);
+}
+
+@media (width >= 768px) {
+  .scroll-cards .scroll-cards-card {
+    width: 44.27vw;
+  }
+
+  .scroll-cards .scroll-cards-body :is(h2, h3) {
+    padding-bottom: 32px;
+    font-size: 22px;
+  }
+}
+
+@media (width >= 992px) {
+  .scroll-cards .scroll-cards-label {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 992px) {
+  .scroll-cards .scroll-cards-head :is(h2, h3) {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1024px) {
+  .scroll-cards {
+    --scroll-cards-inset: 10%;
+  }
+
+  .scroll-cards .scroll-cards-card {
+    width: 42.96vw;
+  }
+
+  .scroll-cards .scroll-cards-body {
+    margin: 24px;
+    padding: 24px;
+  }
+
+  .scroll-cards .scroll-cards-body :is(h2, h3) {
+    padding-bottom: 60px;
+    font-size: 24px;
+    line-height: 30px;
+    -webkit-line-clamp: 3;
+  }
+}
+
+@media (width >= 1200px) {
+  .scroll-cards .scroll-cards-head :is(h2, h3) {
+    font-size: 28px;
+  }
+}
+
+@media (width >= 1440px) {
+  .scroll-cards .scroll-cards-head :is(h2, h3) {
+    font-size: 32px;
+  }
+
+  .scroll-cards .scroll-cards-card {
+    width: 21.66vw;
+  }
+
+  .scroll-cards .scroll-cards-body :is(h2, h3) {
+    font-size: 28px;
+    line-height: 34px;
+  }
+}
+
+@media (width >= 1800px) {
+  .scroll-cards .scroll-cards-card {
+    width: 352px;
+  }
+}

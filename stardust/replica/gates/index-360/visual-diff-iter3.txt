@@ -1,0 +1,2536 @@
+[live-session] waiting to pace live navigations to www.thoughtworks.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 733 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/index-360/vdiff-iter3/
+
+build red flags (advisory): 
+  • CONTENT GAP: source 51 headings / 12 content-boxes / main 0px vs build 21 / 12 / 7735px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": true,
+  "mainHeight": 0,
+  "textLen": 0,
+  "images": [
+   {
+    "src": "thoughtworks-logo.svg",
+    "natural": "300x48",
+    "rendered": "136x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_50-50_card_hero_mobile.jpg",
+    "natural": "1707x587",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_bosch.png",
+    "natural": "2666x1834",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_foxtel_group.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_latam.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_paypal.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_porsche.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_us_veterans_affairs.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "cs_image_tile_logo_bosch.png",
+    "natural": "2666x1834",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_foxtel_group.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_latam.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_paypal.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MD-3174_TW_Global%20CIO_Featured_Card_1280x880.jpg",
+    "natural": "1280x880",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_content_carousel_microsoft_badge.jpg",
+    "natural": "1333x1093",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_content_carousel_tr35.jpg",
+    "natural": "1000x820",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_50-50_card_tech_advisory_mobile.jpg",
+    "natural": "1707x587",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_com_mist_24px_test.jpg",
+    "natural": "1707x32",
+    "rendered": "328x6",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_com_mist_24px_test.jpg",
+    "natural": "1707x32",
+    "rendered": "328x6",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_com_mist_24px_test.jpg",
+    "natural": "1707x32",
+    "rendered": "328x6",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_50-50_card_ai_works_mobile.jpg",
+    "natural": "1707x1067",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_50-50_card_agent_works_mobile.jpg",
+    "natural": "1707x1067",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_microsoft.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_aws.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_googlecloud.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_databricks.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=1&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=1&event_id=5ba6ee35-f73d-4552-aa50-a818707900e8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=530ee7bc-ce42-4d40-b4b4-0795a864a160&tw_document_href=https%3A%2F%2Fwww.thoughtworks.com%2F&tw_engaged_ms=0&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796071006651-401161153&twpid=tw.1796071006651.856231478704629833&txn_id=nugd8&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=1&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=1&event_id=5ba6ee35-f73d-4552-aa50-a818707900e8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=530ee7bc-ce42-4d40-b4b4-0795a864a160&tw_document_href=https%3A%2F%2Fwww.thoughtworks.com%2F&tw_engaged_ms=0&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796071006651-401161153&twpid=tw.1796071006651.856231478704629833&txn_id=nugd8&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "464526.gif",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "thoughtworks_flamingo_wave.png",
+    "natural": "4000x650",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=307000746&Ver=2&mid=545e0e2c-2042-40b3-97d1-6e200f6b5c12&bo=1&sid=c34ac0b0ecfd11f19c33075ba6a5b9d0&vid=c34aff00ecfd11f1b5483d85bdaf62df&vids=0&msclkid=N&pi=918639831&lg=en-US&sw=360&sh=1000&sc=24&tl=Thoughtworks%3A%20A%20leading%20technology%20consultancy%20%7C%20Thoughtworks&kw=software%20development%20company,%20technology%20consultancy,%20thoughtworks,%20Thoughtworks%20&p=https%3A%2F%2Fwww.thoughtworks.com%2F&r=&lt=5688&evt=pageLoad&sv=2&cdb=AQER&rn=596348",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Capabilities",
+    "color": "rgb(113, 119, 125)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Industries",
+    "color": "rgb(113, 119, 125)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Featured topics",
+    "color": "rgb(113, 119, 125)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Publications and Tools",
+    "color": "rgb(113, 119, 125)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "All Insights",
+    "color": "rgb(113, 119, 125)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Who We Are",
+    "color": "rgb(113, 119, 125)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Our Impact",
+    "color": "rgb(113, 119, 125)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "News and Events",
+    "color": "rgb(113, 119, 125)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h1",
+    "text": "Change the economics of how your",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "AI that works",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Results we’ve achieved for banks",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "manufacturers and more",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "What's new?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Microsoft partner of the year fi",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "What’s earned a place on the lat",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Renting the frontier, owning the",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "A Visionary in Custom Software D",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Microsoft partner of the year fi",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "What’s earned a place on the lat",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Renting the frontier, owning the",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "A Visionary in Custom Software D",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Microsoft partner of the year fi",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "What’s earned a place on the lat",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Renting the frontier, owning the",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "A Visionary in Custom Software D",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Thoughtworks connects the value ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Three ways to change the busines",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Rebuild core systems",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Rewire for agents",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Reimagine for growth",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Decades of engineering IP and a ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Built around your stack",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Together let’s be extraordinary",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Bring us a problem. Let's work o",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Insights",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Site info",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Connect with us",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Privacy Preference Center",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Privacy Preference Center",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Your Privacy",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Strictly Necessary Cookies",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Performance Cookies",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Functional Cookies",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Targeting Cookies",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Cookie List",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "h2",
+    "text": "Microsoft partner of the yea",
+    "left": -1646
+   },
+   {
+    "tag": "h2",
+    "text": "What’s earned a place on the",
+    "left": -1310
+   },
+   {
+    "tag": "h2",
+    "text": "Renting the frontier, owning",
+    "left": -974
+   },
+   {
+    "tag": "h2",
+    "text": "A Visionary in Custom Softwa",
+    "left": -638
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "left": -302
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "image-and-text-5050__text__description",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "text-container",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-service-cards__card-content",
+    "width": 329,
+    "left": 15
+   },
+   {
+    "sel": "cmp-service-cards__card-content",
+    "width": 329,
+    "left": 15
+   },
+   {
+    "sel": "cmp-service-cards__card-content",
+    "width": 329,
+    "left": 15
+   },
+   {
+    "sel": "cmp-image-and-text__container__text",
+    "width": 320,
+    "left": -1664
+   },
+   {
+    "sel": "cmp-image-and-text__container__text",
+    "width": 320,
+    "left": -1328
+   },
+   {
+    "sel": "cmp-image-and-text__container__text",
+    "width": 320,
+    "left": -992
+   },
+   {
+    "sel": "cmp-image-and-text__container__text",
+    "width": 320,
+    "left": -656
+   },
+   {
+    "sel": "cmp-image-and-text__container__text",
+    "width": 320,
+    "left": -320
+   },
+   {
+    "sel": "cmp-image-and-text__container__text",
+    "width": 320,
+    "left": 16
+   },
+   {
+    "sel": "cmp-image-and-text__container__text",
+    "width": 320,
+    "left": 352
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 7735,
+  "textLen": 3912,
+  "images": [
+   {
+    "src": "logo.svg",
+    "natural": "300x48",
+    "rendered": "136x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "au.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "br.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ca.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cl.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cn.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ec.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "de.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sg.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "es.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "th.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gb.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "au.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "br.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ca.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cl.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cn.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ec.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "de.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sg.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "es.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "th.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gb.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_50-50_card_hero_mobile.jpg",
+    "natural": "1707x587",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_bosch.png",
+    "natural": "2666x1834",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_foxtel_group.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_latam.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_paypal.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_porsche.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_us_veterans_affairs.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_workflow_max.jpg",
+    "natural": "1777x1223",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_ritchie_bros.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_dkatalis.png",
+    "natural": "1777x1223",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_bosch.png",
+    "natural": "2666x1834",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_foxtel_group.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_latam.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_paypal.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_porsche.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_us_veterans_affairs.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_workflow_max.jpg",
+    "natural": "1777x1223",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_ritchie_bros.png",
+    "natural": "1333x917",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cs_image_tile_logo_dkatalis.png",
+    "natural": "1777x1223",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_content_carousel_microsoft_badge.jpg",
+    "natural": "1333x1093",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_content_carousel_tr35.jpg",
+    "natural": "1000x820",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tw_MD-330_IDC_Infobrief_Content_cards_640_x_440_1.jpg",
+    "natural": "640x440",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_feature_card_carousel_gartner_mq.jpg",
+    "natural": "1200x1000",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MD-3174_TW_Global_CIO_Featured_Card_1280x880.jpg",
+    "natural": "1280x880",
+    "rendered": "320x213",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_50-50_card_tech_advisory_mobile.jpg",
+    "natural": "1707x587",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_com_mist_24px_test.jpg",
+    "natural": "1707x32",
+    "rendered": "328x6",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_com_mist_24px_test.jpg",
+    "natural": "1707x32",
+    "rendered": "328x6",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_com_mist_24px_test.jpg",
+    "natural": "1707x32",
+    "rendered": "328x6",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_50-50_card_ai_works_mobile.jpg",
+    "natural": "1707x1067",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_50-50_card_agent_works_mobile.jpg",
+    "natural": "1707x1067",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_microsoft.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_aws.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_googlecloud.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_databricks.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_mechanical_orchard.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_snowflake.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_nvedia.png",
+    "natural": "211x148",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ab_image_tile_claude.png",
+    "natural": "1777x1223",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_microsoft.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_aws.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_googlecloud.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_databricks.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_mechanical_orchard.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_snowflake.png",
+    "natural": "2777x1910",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_image_tile_nvedia.png",
+    "natural": "211x148",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ab_image_tile_claude.png",
+    "natural": "1777x1223",
+    "rendered": "146x58",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "wechat_qr_code.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Change the economics of how your",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "AI that works",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Results we’ve achieved for banks",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "manufacturers and more",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "What's new?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Microsoft partner of the year fi",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "What’s earned a place on the lat",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Renting the frontier, owning the",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "A Visionary in Custom Software D",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Thoughtworks connects the value ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Three ways to change the busines",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Rebuild core systems",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Rewire for agents",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Reimagine for growth",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Decades of engineering IP and a ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Built around your stack",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Together let’s be extraordinary",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Bring us a problem. Let's work o",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "split__body",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "text-cta__inner",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "stat-card",
+    "width": 329,
+    "left": 15
+   },
+   {
+    "sel": "stat-card",
+    "width": 329,
+    "left": 15
+   },
+   {
+    "sel": "stat-card",
+    "width": 329,
+    "left": 15
+   },
+   {
+    "sel": "news-slide__text",
+    "width": 320,
+    "left": 16
+   },
+   {
+    "sel": "news-slide__text",
+    "width": 320,
+    "left": 352
+   },
+   {
+    "sel": "news-slide__text",
+    "width": 320,
+    "left": 688
+   },
+   {
+    "sel": "news-slide__text",
+    "width": 320,
+    "left": 1024
+   },
+   {
+    "sel": "news-slide__text",
+    "width": 320,
+    "left": 1360
+   },
+   {
+    "sel": "split__body",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "text-cta__inner",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ }
+}

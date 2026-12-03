@@ -1,0 +1,958 @@
+{
+  "url": "http://localhost:8793/insights-proposed.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "120px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "120px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "site-header hide-header",
+      "position": "fixed",
+      "height": "120px",
+      "transform": "matrix(1, 0, 0, 1, 0, -120)",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "site-header hide-header",
+      "position": "fixed",
+      "height": "120px",
+      "transform": "matrix(1, 0, 0, 1, 0, -120)",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2120,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96.3125px",
+      "transform": "matrix(1, 0, 0, 1, 0, -1.29983)",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 620,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "site-header shrink-header hide-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "matrix(1, 0, 0, 1, 0, -94.6964)",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "matrix(1, 0, 0, 1, 0, -5.39177)",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "site-header shrink-header",
+      "position": "fixed",
+      "height": "96px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "120px",
+      "transform": "none",
+      "transition": "height 0.2s ease-in-out, transform 0.2s ease-in-out",
+      "mainPadTop": "120px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".news-carousel .carousel-controls__buttons button:last-child",
+      "frames": [
+        {
+          "t": 9980.300000011921,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 10184.800000011921,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 10390,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 10593.399999976158,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#topic-group-1",
+      "frames": [
+        {
+          "t": 11614.600000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 11826.600000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 12034.100000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 12240.899999976158,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#vtab-1",
+      "frames": [
+        {
+          "t": 13258.399999976158,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 13464.100000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 13669.199999988079,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 13873.300000011921,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".stat-card",
+      "changed": [
+        "self.color",
+        "span.link-arrow.color",
+        "span.cta-arrow.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(237, 241, 243)",
+          "boxShadow": "rgba(34, 29, 31, 0.12) 0px 5px 24px 0px",
+          "opacity": "1",
+          "transition": "color 0.6s ease-in-out"
+        },
+        "subs": [
+          {
+            "el": "span.link-arrow",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "span.cta-arrow",
+            "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "border-top-color 0.6s ease-in-out, border-right-color 0.6s ease-in-out"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(140, 140, 140)",
+          "background": "rgb(237, 241, 243)",
+          "boxShadow": "rgba(34, 29, 31, 0.12) 0px 5px 24px 0px",
+          "opacity": "1",
+          "transition": "color 0.6s ease-in-out"
+        },
+        "subs": [
+          {
+            "el": "span.link-arrow",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "span.cta-arrow",
+            "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "border-top-color 0.6s ease-in-out, border-right-color 0.6s ease-in-out"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".topic-index__link",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".topic-index__group:not(.is-active)",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(237, 241, 243)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(237, 241, 243)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".vtabs__tab",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".side-intro__btn",
+      "changed": [
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(189, 66, 87)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(155, 41, 60)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".news-slide__cta .link-arrow",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "span.cta-arrow",
+            "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "span.cta-arrow",
+            "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".news-carousel .carousel-controls__buttons button:last-child",
+      "changed": [
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(237, 241, 243)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "opacity 0.2s, background-color 0.2s"
+        },
+        "subs": [
+          {
+            "el": "span.carousel-controls__icon.carousel-controls__icon--next",
+            "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(189, 66, 87)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "opacity 0.2s, background-color 0.2s"
+        },
+        "subs": [
+          {
+            "el": "span.carousel-controls__icon.carousel-controls__icon--next",
+            "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".vtabs__cta .link-arrow",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "span.cta-arrow",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "span.cta-arrow",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "transform",
+        "el": "html > body.industry-page.listing-page > header.site-header.hide-header",
+        "y": 400,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header",
+        "y": 2120,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "height",
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header",
+        "y": 2120,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "padding-top",
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header > div.site-header__bar > a.site-header__logo",
+        "y": 2120,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header.hide-header",
+        "y": 2400,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header",
+        "y": 1200,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "height",
+        "el": "html > body.industry-page.listing-page > header.site-header",
+        "y": 0,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "padding-top",
+        "el": "html > body.industry-page.listing-page > header.site-header > div.site-header__bar > a.site-header__logo",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.industry-page.listing-page > header.site-header.hide-header",
+        "y": 865,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.listing-body > section.news-carousel.news-carousel--list.pad-t > div.news-carousel__inner > div.news-carousel__viewport > ul.news-carousel__track",
+        "y": 865,
+        "dur": "1s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.stat-cards__grid > a.stat-card > div.stat-card__cta > span.link-arrow > span.cta-arrow",
+        "y": 2573,
+        "dur": "0.6s, 0.6s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div.stat-cards__grid > a.stat-card > div.stat-card__cta > span.link-arrow > span.cta-arrow",
+        "y": 2573,
+        "dur": "0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "main.compensate-header-height--long > div.listing-body > section.stat-cards.stat-cards--titles > div.stat-cards__grid > a.stat-card",
+        "y": 2573,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.listing-body > section.stat-cards.stat-cards--titles > div.stat-cards__grid > a.stat-card > div.stat-card__body",
+        "y": 2573,
+        "dur": "0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div.listing-body > section.stat-cards.stat-cards--titles > div.stat-cards__grid > a.stat-card > div.stat-card__body",
+        "y": 2573,
+        "dur": "0.6s, 0.6s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.stat-cards__grid > a.stat-card > div.stat-card__cta > span.link-arrow > span.cta-arrow",
+        "y": 2573,
+        "dur": "0.6s, 0.6s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div.stat-cards__grid > a.stat-card > div.stat-card__cta > span.link-arrow > span.cta-arrow",
+        "y": 2573,
+        "dur": "0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "main.compensate-header-height--long > div.listing-body > section.stat-cards.stat-cards--titles > div.stat-cards__grid > a.stat-card",
+        "y": 2573,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.listing-body > section.stat-cards.stat-cards--titles > div.stat-cards__grid > a.stat-card > div.stat-card__body",
+        "y": 2573,
+        "dur": "0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div.listing-body > section.stat-cards.stat-cards--titles > div.stat-cards__grid > a.stat-card > div.stat-card__body",
+        "y": 2573,
+        "dur": "0.6s, 0.6s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header",
+        "y": 1117,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "height",
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header",
+        "y": 1117,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "padding-top",
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header > div.site-header__bar > a.site-header__logo",
+        "y": 1117,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header.hide-header",
+        "y": 1735,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.industry-page.listing-page > header.site-header",
+        "y": 0,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "height",
+        "el": "html > body.industry-page.listing-page > header.site-header",
+        "y": 0,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "padding-top",
+        "el": "html > body.industry-page.listing-page > header.site-header > div.site-header__bar > a.site-header__logo",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.industry-page.listing-page > header.site-header.hide-header",
+        "y": 762,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.news-carousel__inner > div.carousel-controls.carousel-controls--counter > div.carousel-controls__nav > div.carousel-controls__buttons > button.carousel-controls__btn",
+        "y": 865,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.news-carousel__inner > div.carousel-controls.carousel-controls--counter > div.carousel-controls__nav > div.carousel-controls__buttons > button.carousel-controls__btn",
+        "y": 865,
+        "dur": "0.2s, 0.2s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "hide-header"
+        ],
+        "el": "html > body.industry-page.listing-page > header.site-header.hide-header",
+        "y": 400
+      },
+      {
+        "added": [
+          "shrink-header"
+        ],
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header",
+        "y": 2120
+      },
+      {
+        "added": [
+          "shrink-header"
+        ],
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header",
+        "y": 2120
+      },
+      {
+        "added": [
+          "compensate-header-height--short"
+        ],
+        "el": "html > body.industry-page.listing-page > main.compensate-header-height--short",
+        "y": 2120
+      },
+      {
+        "added": [
+          "hide-header"
+        ],
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header.hide-header",
+        "y": 2400
+      },
+      {
+        "added": [
+          "compensate-header-height--long"
+        ],
+        "el": "html > body.industry-page.listing-page > main.compensate-header-height--long",
+        "y": 0
+      },
+      {
+        "added": [
+          "compensate-header-height--long"
+        ],
+        "el": "html > body.industry-page.listing-page > main.compensate-header-height--long",
+        "y": 0
+      },
+      {
+        "added": [
+          "hide-header"
+        ],
+        "el": "html > body.industry-page.listing-page > header.site-header.hide-header",
+        "y": 865
+      },
+      {
+        "added": [
+          "cmp-content-carousel--paused"
+        ],
+        "el": "html > body.industry-page.listing-page > main.compensate-header-height--long > div.listing-body > section.news-carousel.news-carousel--list.pad-t",
+        "y": 865
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "div.listing-body > section.topic-index.pad-b > div.topic-index__inner > div.topic-index__groups > button.topic-index__group.is-active",
+        "y": 1117
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "main.compensate-header-height--long > div.listing-body > section.topic-index.pad-b > div.topic-index__inner > div.topic-index__panel.is-active",
+        "y": 1117
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "div.listing-body > section.vtabs.vtabs--media.pad-t > div.rgrid > div.vtabs__grid > div.vtabs__panel.is-active",
+        "y": 1810
+      },
+      {
+        "added": [
+          "shrink-header"
+        ],
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header",
+        "y": 1117
+      },
+      {
+        "added": [
+          "shrink-header"
+        ],
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header",
+        "y": 1117
+      },
+      {
+        "added": [
+          "compensate-header-height--short"
+        ],
+        "el": "html > body.industry-page.listing-page > main.compensate-header-height--short",
+        "y": 1117
+      },
+      {
+        "added": [
+          "hide-header"
+        ],
+        "el": "html > body.industry-page.listing-page > header.site-header.shrink-header.hide-header",
+        "y": 1735
+      },
+      {
+        "added": [
+          "compensate-header-height--long"
+        ],
+        "el": "html > body.industry-page.listing-page > main.compensate-header-height--long",
+        "y": 0
+      },
+      {
+        "added": [
+          "compensate-header-height--long"
+        ],
+        "el": "html > body.industry-page.listing-page > main.compensate-header-height--long",
+        "y": 0
+      },
+      {
+        "added": [
+          "hide-header"
+        ],
+        "el": "html > body.industry-page.listing-page > header.site-header.hide-header",
+        "y": 762
+      }
+    ]
+  }
+}

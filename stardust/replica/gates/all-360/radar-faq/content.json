@@ -1,0 +1,3834 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T10:11:04.644Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/radar/faq",
+  "at": "2026-12-01T10:11:03.363Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5940,
+  "root": "main.compensate-header-height--short",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__logo-section > a.cmp-header__logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo-section > a.cmp-header__logo > img#tw-logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "file": "thoughtworks-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__icon > a#cmp-header__icon__button--open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__icon > a#cmp-header__icon__button--open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "label": "trigger",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-subheader__container.aem-responsive-grid > div.cmp-subheader__container__logo > p",
+    "x": 24,
+    "y": 78,
+    "w": 217,
+    "h": 27,
+    "text": "Technology Radar Vol 35"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-subheader__container.aem-responsive-grid > div.cta-container > a.ce-module-tracking.cmp-text-wcta__link",
+    "x": 24,
+    "y": 113,
+    "w": 116,
+    "h": 45,
+    "text": "download",
+    "href": "/radar/faq"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__container > div.hero-banner__image--mobile.play-pause-show-hide > img.lazyloaded",
+    "x": 0,
+    "y": 174,
+    "w": 360,
+    "h": 300,
+    "text": "",
+    "file": "in_banner_tr35_mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__overlay__container.aem-Grid > div.aem-GridColumn.aem-GridColumn--12 > h1.hero-banner__overlay__container__title",
+    "x": 24,
+    "y": 278,
+    "w": 312,
+    "h": 29,
+    "level": 1,
+    "text": "faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-GridColumn.aem-GridColumn--12 > h1.hero-banner__overlay__container__title > span",
+    "x": 24,
+    "y": 278,
+    "w": 46,
+    "h": 28,
+    "text": "FAQ"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__overlay.aem-responsive-grid > div.hero-banner__overlay__container.aem-Grid > a.hero-banner__overlay__container__cta.cmp__link-btn--default",
+    "x": 24,
+    "y": 322,
+    "w": 126,
+    "h": 48,
+    "text": "subscribe",
+    "href": "/radar"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-navigation.aem-Grid > div.back-navigation__navigation > a.ce-module-tracking.back-navigation__link",
+    "x": 24,
+    "y": 489,
+    "w": 58,
+    "h": 24,
+    "text": "back",
+    "href": "/radar"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#sub-nav > div#cmp-sub-navigation__mob > button",
+    "x": 131,
+    "y": 490,
+    "w": 89,
+    "h": 22,
+    "text": "explore"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 24,
+    "y": 576,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 634,
+    "w": 312,
+    "h": 168,
+    "text": "Thoughtworks Technology Radar is a twice-yearly snapshot of tools, techniques, p"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid.new_grid > div.grid__cell.grid__cell--no-padding > h2.new-heading__section.center-align",
+    "x": 24,
+    "y": 2059,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "faq"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper.expand > button.module__accordion__section-title",
+    "x": 24,
+    "y": 2111,
+    "w": 297,
+    "h": 67,
+    "text": "what is the thoughtworks technology radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper.expand > button.module__accordion__section-title",
+    "x": 24,
+    "y": 2111,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "what is the thoughtworks technology radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.faq-item-wrapper.expand > div.module__accordion__section-content.text-typography > p",
+    "x": 24,
+    "y": 2203,
+    "w": 297,
+    "h": 264,
+    "text": "The Radar captures the experiences and learnings from Thoughtworkers based on th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.faq-item-wrapper.expand > div.module__accordion__section-content.text-typography > p",
+    "x": 24,
+    "y": 2491,
+    "w": 297,
+    "h": 192,
+    "text": "We don’t publish the Radar to secure revenue, nor do we accept vendor requests t"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 2756,
+    "w": 297,
+    "h": 89,
+    "text": "who is the thoughtworks technology advisory board (tab)?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 2756,
+    "w": 297,
+    "h": 89,
+    "label": "trigger",
+    "value": "who is the thoughtworks technology advisory board (tab)?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 2869,
+    "w": 297,
+    "h": 67,
+    "text": "what's the structure of the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 2869,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "what's the structure of the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 2962,
+    "w": 297,
+    "h": 46,
+    "text": "what counts as a blip?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 2962,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "what counts as a blip?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3033,
+    "w": 297,
+    "h": 46,
+    "text": "what are the quadrants?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3033,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "what are the quadrants?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3104,
+    "w": 297,
+    "h": 46,
+    "text": "what are the rings?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3104,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "what are the rings?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3175,
+    "w": 297,
+    "h": 89,
+    "text": "what significance is there to the position of a blip inside its quadrant and rin"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3175,
+    "w": 297,
+    "h": 89,
+    "label": "trigger",
+    "value": "what significance is there to the position of a blip inside ",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3288,
+    "w": 297,
+    "h": 89,
+    "text": "why is <some-cool-technology> not on the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3288,
+    "w": 297,
+    "h": 89,
+    "label": "trigger",
+    "value": "why is <some-cool-technology> not on the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3402,
+    "w": 297,
+    "h": 67,
+    "text": "why do blips disappear between radars?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3402,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "why do blips disappear between radars?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3494,
+    "w": 297,
+    "h": 46,
+    "text": "how do blips change?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3494,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "how do blips change?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3565,
+    "w": 297,
+    "h": 67,
+    "text": "what's the criteria for getting a blip on the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3565,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "what's the criteria for getting a blip on the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3657,
+    "w": 297,
+    "h": 89,
+    "text": "is the radar a list of thoughtworks approved technologies?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3657,
+    "w": 297,
+    "h": 89,
+    "label": "trigger",
+    "value": "is the radar a list of thoughtworks approved technologies?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3771,
+    "w": 297,
+    "h": 46,
+    "text": "how do we build the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3771,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "how do we build the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3842,
+    "w": 297,
+    "h": 67,
+    "text": "what formats is the radar published in?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3842,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "what formats is the radar published in?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3934,
+    "w": 297,
+    "h": 46,
+    "text": "can i build my own radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 3934,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "can i build my own radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 4005,
+    "w": 297,
+    "h": 67,
+    "text": "how can i get my product on the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 4005,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "how can i get my product on the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 4098,
+    "w": 297,
+    "h": 67,
+    "text": "can i get someone to give a talk about the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 4098,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "can i get someone to give a talk about the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 4190,
+    "w": 297,
+    "h": 67,
+    "text": "who has worked on the radar in the past?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 4190,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "who has worked on the radar in the past?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 4282,
+    "w": 297,
+    "h": 67,
+    "text": "this is so much stuff. how can i keep up?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-item.module__accordion__section > li.faq-item-wrapper > button.module__accordion__section-title",
+    "x": 24,
+    "y": 4282,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "this is so much stuff. how can i keep up?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-collection-of-media__card__text > div.cmp-collection-of-media__card__text__description.text-typography > h3",
+    "x": 24,
+    "y": 4520,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "download the pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-collection-of-media__card__text__description.text-typography > p > a",
+    "x": 108,
+    "y": 4618,
+    "w": 53,
+    "h": 21,
+    "text": "english",
+    "href": "/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-collection-of-media__card__text__description.text-typography > p > a",
+    "x": 175,
+    "y": 4618,
+    "w": 77,
+    "h": 21,
+    "text": "português",
+    "href": "/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-collection-of-media__card__text > div.cmp-collection-of-media__card__text__description.text-typography > h3",
+    "x": 24,
+    "y": 4693,
+    "w": 312,
+    "h": 48,
+    "level": 3,
+    "text": "sign up for the technology radar newsletter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-collection-of-media__card__text__description.text-typography > p > a",
+    "x": 125,
+    "y": 4791,
+    "w": 111,
+    "h": 21,
+    "text": "subscribe now",
+    "href": "/radar"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10 > h2.cta-banner__title.aem-GridColumn",
+    "x": 24,
+    "y": 4893,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "visit our archive to read previous volumes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--large--10 > div.cta-banner__cta.aem-GridColumn > a.cta-banner__cta__button.ce-module-tracking",
+    "x": 105,
+    "y": 5011,
+    "w": 150,
+    "h": 48,
+    "text": "go to archive",
+    "href": "/radar/archive"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 5124,
+    "w": 360,
+    "h": 73,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5196,
+    "w": 67,
+    "h": 20,
+    "text": "about us",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5235,
+    "w": 89,
+    "h": 20,
+    "text": "what we do",
+    "href": "/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5274,
+    "w": 94,
+    "h": 20,
+    "text": "partnerships",
+    "href": "/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5313,
+    "w": 137,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5353,
+    "w": 74,
+    "h": 20,
+    "text": "ai/works™",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5392,
+    "w": 104,
+    "h": 20,
+    "text": "agent/works™",
+    "href": "/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5431,
+    "w": 55,
+    "h": 20,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5470,
+    "w": 43,
+    "h": 20,
+    "text": "news",
+    "href": "/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5509,
+    "w": 223,
+    "h": 20,
+    "text": "diversity, equity and inclusion",
+    "href": "/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5549,
+    "w": 58,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 5588,
+    "w": 82,
+    "h": 20,
+    "text": "contact us",
+    "href": "/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 5639,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 5712,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > h2.footer__connect-with-us",
+    "x": 0,
+    "y": 5801,
+    "w": 360,
+    "h": 24,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#linkedin-link",
+    "x": 77,
+    "y": 5850,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#facebook-link",
+    "x": 114,
+    "y": 5851,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#twitter-link",
+    "x": 139,
+    "y": 5851,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#wechat-link",
+    "x": 177,
+    "y": 5851,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#youtube-link",
+    "x": 219,
+    "y": 5851,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#instagram-link",
+    "x": 259,
+    "y": 5851,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > div.footer__copyright",
+    "x": 0,
+    "y": 5882,
+    "w": 360,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 63,
+    "controls": 69,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/radar/faq",
+  "at": "2026-12-01T10:11:04.570Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5966,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a.site-header-logo",
+    "x": 16,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-header-logo > picture > img",
+    "x": 16,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "file": "media_1f9e7a6f48da36daf529922db036050137"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a#menu-open",
+    "x": 282,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a#menu-open",
+    "x": 282,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "label": "trigger",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sub-header-inner > div.sub-header-title > p",
+    "x": 24,
+    "y": 78,
+    "w": 312,
+    "h": 27,
+    "text": "Technology Radar Vol 35"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sub-header-cta > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 113,
+    "w": 116,
+    "h": 45,
+    "text": "download",
+    "href": "/radar/faq"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-hero-mobile > picture > img",
+    "x": 0,
+    "y": 174,
+    "w": 360,
+    "h": 300,
+    "text": "",
+    "file": "media_153c83525ee85abb64740fabcdf94bac52"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-hero-inner > div.campaign-hero-title > h1#faq",
+    "x": 24,
+    "y": 278,
+    "w": 312,
+    "h": 29,
+    "level": 1,
+    "text": "faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-hero-cta > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 322,
+    "w": 126,
+    "h": 48,
+    "text": "subscribe",
+    "href": "/radar"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-row-inner > p > a",
+    "x": 24,
+    "y": 489,
+    "w": 58,
+    "h": 24,
+    "text": "back",
+    "href": "/radar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-row-inner > nav.back-row-subnav > span.back-row-subnav-current",
+    "x": 106,
+    "y": 492,
+    "w": 55,
+    "h": 18,
+    "text": "Explore"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#faq-1",
+    "x": 24,
+    "y": 576,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "faq"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#-1",
+    "x": 24,
+    "y": 605,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "​"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 634,
+    "w": 312,
+    "h": 168,
+    "text": "Thoughtworks Technology Radar is a twice-yearly snapshot of tools, techniques, p"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-inner > div.faq-heading > h2#faq-2",
+    "x": 24,
+    "y": 2122,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "faq"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item.expand > div.faq-question",
+    "x": 24,
+    "y": 2174,
+    "w": 297,
+    "h": 67,
+    "text": "what is the thoughtworks technology radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item.expand > div.faq-question",
+    "x": 24,
+    "y": 2174,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "what is the thoughtworks technology radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.faq-item.expand > div#faq-1 > p",
+    "x": 24,
+    "y": 2266,
+    "w": 297,
+    "h": 264,
+    "text": "The Radar captures the experiences and learnings from Thoughtworkers based on th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.faq-item.expand > div#faq-1 > p",
+    "x": 24,
+    "y": 2554,
+    "w": 297,
+    "h": 192,
+    "text": "We don’t publish the Radar to secure revenue, nor do we accept vendor requests t"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 2819,
+    "w": 297,
+    "h": 89,
+    "text": "who is the thoughtworks technology advisory board (tab)?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 2819,
+    "w": 297,
+    "h": 89,
+    "label": "trigger",
+    "value": "who is the thoughtworks technology advisory board (tab)?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 2932,
+    "w": 297,
+    "h": 67,
+    "text": "what's the structure of the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 2932,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "what's the structure of the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3025,
+    "w": 297,
+    "h": 46,
+    "text": "what counts as a blip?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3025,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "what counts as a blip?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3096,
+    "w": 297,
+    "h": 46,
+    "text": "what are the quadrants?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3096,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "what are the quadrants?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3167,
+    "w": 297,
+    "h": 46,
+    "text": "what are the rings?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3167,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "what are the rings?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3238,
+    "w": 297,
+    "h": 89,
+    "text": "what significance is there to the position of a blip inside its quadrant and rin"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3238,
+    "w": 297,
+    "h": 89,
+    "label": "trigger",
+    "value": "what significance is there to the position of a blip inside ",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3351,
+    "w": 297,
+    "h": 89,
+    "text": "why is <some-cool-technology> not on the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3351,
+    "w": 297,
+    "h": 89,
+    "label": "trigger",
+    "value": "why is <some-cool-technology> not on the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3465,
+    "w": 297,
+    "h": 67,
+    "text": "why do blips disappear between radars?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3465,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "why do blips disappear between radars?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3557,
+    "w": 297,
+    "h": 46,
+    "text": "how do blips change?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3557,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "how do blips change?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3628,
+    "w": 297,
+    "h": 67,
+    "text": "what's the criteria for getting a blip on the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3628,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "what's the criteria for getting a blip on the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3720,
+    "w": 297,
+    "h": 89,
+    "text": "is the radar a list of thoughtworks approved technologies?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3720,
+    "w": 297,
+    "h": 89,
+    "label": "trigger",
+    "value": "is the radar a list of thoughtworks approved technologies?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3834,
+    "w": 297,
+    "h": 46,
+    "text": "how do we build the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3834,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "how do we build the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3905,
+    "w": 297,
+    "h": 67,
+    "text": "what formats is the radar published in?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3905,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "what formats is the radar published in?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3997,
+    "w": 297,
+    "h": 46,
+    "text": "can i build my own radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 3997,
+    "w": 297,
+    "h": 46,
+    "label": "trigger",
+    "value": "can i build my own radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 4068,
+    "w": 297,
+    "h": 67,
+    "text": "how can i get my product on the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 4068,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "how can i get my product on the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 4161,
+    "w": 297,
+    "h": 67,
+    "text": "can i get someone to give a talk about the radar?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 4161,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "can i get someone to give a talk about the radar?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 4253,
+    "w": 297,
+    "h": 67,
+    "text": "who has worked on the radar in the past?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 4253,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "who has worked on the radar in the past?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 4345,
+    "w": 297,
+    "h": 67,
+    "text": "this is so much stuff. how can i keep up?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.faq-items > li.faq-item > div.faq-question",
+    "x": 24,
+    "y": 4345,
+    "w": 297,
+    "h": 67,
+    "label": "trigger",
+    "value": "this is so much stuff. how can i keep up?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-card > div.media-card-title > h3#download-the-pdf",
+    "x": 24,
+    "y": 4571,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "download the pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-card-desc > p > a",
+    "x": 24,
+    "y": 4669,
+    "w": 53,
+    "h": 20,
+    "text": "english",
+    "href": "/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-card-desc > p > a",
+    "x": 91,
+    "y": 4669,
+    "w": 77,
+    "h": 20,
+    "text": "português",
+    "href": "/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-card > div.media-card-title > h3#sign-up-for-the-technology-radar-newsletter",
+    "x": 24,
+    "y": 4733,
+    "w": 312,
+    "h": 48,
+    "level": 3,
+    "text": "sign up for the technology radar newsletter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-card-cta > p > a",
+    "x": 24,
+    "y": 4844,
+    "w": 111,
+    "h": 20,
+    "text": "subscribe now",
+    "href": "/radar"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-inner > div.cta-band-title > h2#visit-our-archive-to-read-previous-volumes",
+    "x": 24,
+    "y": 4928,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "visit our archive to read previous volumes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-cta > p.button-wrapper > a.button.primary",
+    "x": 105,
+    "y": 5046,
+    "w": 150,
+    "h": 48,
+    "text": "go to archive",
+    "href": "/radar/archive"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list.is-open > h2#company",
+    "x": 0,
+    "y": 5159,
+    "w": 360,
+    "h": 73,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5231,
+    "w": 67,
+    "h": 20,
+    "text": "about us",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5270,
+    "w": 89,
+    "h": 20,
+    "text": "what we do",
+    "href": "/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5309,
+    "w": 94,
+    "h": 20,
+    "text": "partnerships",
+    "href": "/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5349,
+    "w": 137,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5388,
+    "w": 74,
+    "h": 20,
+    "text": "ai/works™",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5427,
+    "w": 104,
+    "h": 20,
+    "text": "agent/works™",
+    "href": "/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5466,
+    "w": 55,
+    "h": 20,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5505,
+    "w": 43,
+    "h": 20,
+    "text": "news",
+    "href": "/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5544,
+    "w": 223,
+    "h": 20,
+    "text": "diversity, equity and inclusion",
+    "href": "/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5584,
+    "w": 58,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 5623,
+    "w": 82,
+    "h": 20,
+    "text": "contact us",
+    "href": "/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#insights",
+    "x": 0,
+    "y": 5664,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#site-info",
+    "x": 0,
+    "y": 5737,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer > h2#connect-with-us",
+    "x": 0,
+    "y": 5826,
+    "w": 360,
+    "h": 24,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 77,
+    "y": 5875,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-linkedin > img",
+    "x": 77,
+    "y": 5866,
+    "w": 21,
+    "h": 21,
+    "text": "",
+    "file": "social-linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 114,
+    "y": 5876,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 139,
+    "y": 5876,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-twitter > img",
+    "x": 139,
+    "y": 5866,
+    "w": 22,
+    "h": 22,
+    "text": "",
+    "file": "social-twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a.js-wechat",
+    "x": 177,
+    "y": 5876,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": "/radar/faq"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.js-wechat > span.icon.icon-social-wechat > img",
+    "x": 177,
+    "y": 5866,
+    "w": 26,
+    "h": 22,
+    "text": "",
+    "file": "social-wechat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 219,
+    "y": 5876,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-youtube > img",
+    "x": 219,
+    "y": 5866,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 259,
+    "y": 5876,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-instagram > img",
+    "x": 259,
+    "y": 5866,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-instagram"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.site-footer-copyright > p",
+    "x": 0,
+    "y": 5908,
+    "w": 360,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 63,
+    "controls": 68,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "faq",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 1,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "faq",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "faq",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 19,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 19,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "download the pdf",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "sign up for the technology radar newsletter",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "visit our archive to read previous volumes",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"explore\" in band \"faq\" (origin y 490) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "explore"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"​\" (y 605) has no origin heading",
+   "text": "​"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 1,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 1,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 2,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 274,
+    "y": 18,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 81,
+    "w": 217,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 127,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 278,
+    "w": 46,
+    "h": 28
+   },
+   {
+    "x": 48,
+    "y": 336,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 491,
+    "w": 38,
+    "h": 20
+   },
+   {
+    "x": 131,
+    "y": 489,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 575,
+    "w": 47,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 636,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 660,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 684,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 708,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 732,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 756,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 780,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2058,
+    "w": 47,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2123,
+    "w": 230,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2145,
+    "w": 167,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2205,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2229,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2253,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2277,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2301,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2325,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2349,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2373,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2397,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2421,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2445,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2493,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2517,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2541,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2565,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2589,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2613,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2637,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2661,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2768,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2789,
+    "w": 240,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2811,
+    "w": 59,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2881,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2903,
+    "w": 61,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2974,
+    "w": 196,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3045,
+    "w": 215,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3116,
+    "w": 170,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3187,
+    "w": 248,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3208,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3230,
+    "w": 190,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3300,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3322,
+    "w": 203,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3344,
+    "w": 61,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3414,
+    "w": 204,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3436,
+    "w": 151,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3507,
+    "w": 191,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3577,
+    "w": 189,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3599,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3669,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3691,
+    "w": 214,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3713,
+    "w": 123,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3783,
+    "w": 242,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3854,
+    "w": 226,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3876,
+    "w": 116,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3947,
+    "w": 229,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4017,
+    "w": 248,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4039,
+    "w": 94,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4110,
+    "w": 240,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4131,
+    "w": 185,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4202,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4223,
+    "w": 157,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4294,
+    "w": 228,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4316,
+    "w": 124,
+    "h": 21
+   },
+   {
+    "x": 91,
+    "y": 4520,
+    "w": 178,
+    "h": 24
+   },
+   {
+    "x": 108,
+    "y": 4618,
+    "w": 53,
+    "h": 20
+   },
+   {
+    "x": 161,
+    "y": 4618,
+    "w": 14,
+    "h": 20
+   },
+   {
+    "x": 175,
+    "y": 4618,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4693,
+    "w": 260,
+    "h": 24
+   },
+   {
+    "x": 97,
+    "y": 4717,
+    "w": 165,
+    "h": 24
+   },
+   {
+    "x": 125,
+    "y": 4791,
+    "w": 111,
+    "h": 20
+   },
+   {
+    "x": 42,
+    "y": 4892,
+    "w": 276,
+    "h": 29
+   },
+   {
+    "x": 78,
+    "y": 4921,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 129,
+    "y": 5025,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5150,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5196,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5235,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5274,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5313,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5353,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5392,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5431,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5470,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5509,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5549,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5588,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5665,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5738,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 117,
+    "y": 5803,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 5883,
+    "w": 154,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 282,
+    "y": 18,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 81,
+    "w": 217,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 127,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 278,
+    "w": 46,
+    "h": 28
+   },
+   {
+    "x": 48,
+    "y": 336,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 491,
+    "w": 38,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 491,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 575,
+    "w": 47,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 636,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 660,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 684,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 708,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 732,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 756,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 780,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2121,
+    "w": 47,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2186,
+    "w": 230,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2208,
+    "w": 167,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2268,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2292,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2316,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2340,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2364,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2388,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2412,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2436,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2460,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2484,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2508,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2556,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2580,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2604,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2628,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2652,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2676,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2700,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2724,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2831,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2852,
+    "w": 240,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2874,
+    "w": 59,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2944,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2966,
+    "w": 61,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3037,
+    "w": 196,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3108,
+    "w": 215,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3179,
+    "w": 170,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3250,
+    "w": 248,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3271,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3293,
+    "w": 190,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3363,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3385,
+    "w": 203,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3407,
+    "w": 61,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3477,
+    "w": 204,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3499,
+    "w": 151,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3570,
+    "w": 191,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3640,
+    "w": 189,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3662,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3732,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3754,
+    "w": 214,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3776,
+    "w": 123,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3846,
+    "w": 242,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3917,
+    "w": 226,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3939,
+    "w": 116,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4010,
+    "w": 229,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4080,
+    "w": 248,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4102,
+    "w": 94,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4173,
+    "w": 240,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4194,
+    "w": 185,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4265,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4286,
+    "w": 157,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4357,
+    "w": 228,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4379,
+    "w": 124,
+    "h": 21
+   },
+   {
+    "x": 91,
+    "y": 4571,
+    "w": 178,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4669,
+    "w": 53,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 4669,
+    "w": 14,
+    "h": 20
+   },
+   {
+    "x": 91,
+    "y": 4669,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4733,
+    "w": 260,
+    "h": 24
+   },
+   {
+    "x": 97,
+    "y": 4757,
+    "w": 165,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4844,
+    "w": 111,
+    "h": 20
+   },
+   {
+    "x": 42,
+    "y": 4927,
+    "w": 276,
+    "h": 29
+   },
+   {
+    "x": 78,
+    "y": 4956,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 129,
+    "y": 5060,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5185,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5231,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5270,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5309,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5349,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5388,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5427,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5466,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5505,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5544,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5584,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5623,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5690,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5763,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 117,
+    "y": 5828,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 5909,
+    "w": 154,
+    "h": 15
+   }
+  ]
+ }
+}

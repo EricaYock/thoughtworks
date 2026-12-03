@@ -1,0 +1,380 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Vertical tabs (accordion below 1440, tabs + sticky panel from 1440) ---------- */
+.vtabs .vtabs-heading {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 35px;
+  color: #151314;
+}
+
+.vtabs .vtabs-grid {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.vtabs .vtabs-tab {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 2px;
+  padding: 24px 12px 24px 0;
+  border-bottom: 1px solid hsl(0deg 0% 44% / 14.5%);
+  text-align: inherit;
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 1.5;
+}
+
+.vtabs .vtabs-tab::after {
+  content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M11 11V5H13V11H19V13H13V19H11V13H5V11H11Z' fill='%23BD4257'%3E%3C/path%3E%3C/svg%3E");
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  line-height: 0;
+}
+
+.vtabs .vtabs-tab[aria-selected="true"] {
+  margin-bottom: 0;
+  border-bottom: 3px solid #bb4256;
+  font-weight: 700;
+}
+
+.vtabs .vtabs-tab[aria-selected="true"]::after {
+  content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 11V13H19V11H5Z' fill='%23BD4257'%3E%3C/path%3E%3C/svg%3E");
+}
+
+.vtabs .vtabs-tab:hover {
+  margin-bottom: 0;
+  border-bottom: 3px solid #bb4256;
+}
+
+.vtabs .vtabs-label {
+  display: inline-block;
+  width: 90%;
+  overflow-wrap: break-word;
+  font-size: 18px;
+  line-height: 24px;
+  color: #151314;
+}
+
+.vtabs .vtabs-panel {
+  padding: 32px 0 0;
+  margin-bottom: 16px;
+}
+
+.vtabs .vtabs-panel:not(.is-active) {
+  display: none;
+}
+
+.vtabs .vtabs-desc {
+  margin-bottom: 16px;
+  font-size: 18px;
+  line-height: 32px;
+}
+
+.vtabs .vtabs-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--c-mist);
+}
+
+.vtabs .vtabs-card-image {
+  height: 180px;
+  object-fit: cover;
+}
+
+.vtabs .vtabs-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 26px 20px 26px 26px;
+}
+
+.vtabs .vtabs-card-tag {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  height: 24px;
+  padding: 0 8px;
+  border: .5px solid #000;
+  font-size: 16px;
+}
+
+.vtabs .vtabs-card-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 96px;
+  max-height: 96px;
+  margin-top: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  text-overflow: ellipsis;
+}
+
+.vtabs .vtabs-card-client {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-height: 56px;
+  margin-top: 65px;
+  font-size: 18px;
+  line-height: 28px;
+  text-transform: capitalize;
+  text-overflow: ellipsis;
+}
+
+.vtabs .vtabs-card-cta {
+  margin-top: 24px;
+}
+
+.vtabs .vtabs-card-cta a.button {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+@media (width >= 768px) {
+  .vtabs .vtabs-heading {
+  font-size: 28px;
+}
+
+.vtabs .vtabs-card {
+  flex-direction: row-reverse;
+  height: 310px;
+}
+
+.vtabs .vtabs-card-image,
+.vtabs .vtabs-card-content {
+  width: 50%;
+  height: 100%;
+}
+
+.vtabs .vtabs-card-client {
+  margin-top: 0;
+}
+
+}
+
+@media (width >= 1024px) {
+  .vtabs .vtabs-heading {
+  font-size: 40px;
+  line-height: 50px;
+}
+
+.vtabs .vtabs-grid {
+  margin-top: 32px;
+}
+
+.vtabs .vtabs-label {
+  font-size: 20px;
+  line-height: 50px;
+}
+
+.vtabs .vtabs-card {
+  height: 362px;
+}
+
+.vtabs .vtabs-card-title {
+  -webkit-line-clamp: 4;
+  height: 136px;
+  max-height: 136px;
+  font-size: 28px;
+  line-height: 34px;
+}
+
+}
+
+@media (width >= 1440px) {
+  .vtabs .vtabs-grid {
+  display: grid;
+  grid-template-columns: 33% calc(67% - 98px);
+  grid-template-rows: repeat(5, auto) 1fr;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.vtabs .vtabs-tab {
+  grid-column: 1;
+}
+
+.vtabs .vtabs-tab::after {
+  display: none;
+}
+
+.vtabs .vtabs-tab[aria-selected="true"]::after {
+  display: block;
+  content: "";
+  width: 16px;
+  height: 16px;
+  margin-right: 20px;
+  border: 0;
+  border-right: 3px solid #bd4257;
+  border-bottom: 3px solid #bd4257;
+  transform: rotate(315deg);
+}
+
+.vtabs .vtabs-label {
+  line-height: 24px;
+}
+
+.vtabs .vtabs-panel {
+  grid-column: 2;
+  grid-row: 1 / span 6;
+  position: sticky;
+  top: 134px;
+  margin: 18px 0 0;
+  padding: 0;
+}
+
+.vtabs .vtabs-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.vtabs .vtabs-card {
+  height: 360px;
+}
+
+.vtabs .vtabs-card-title {
+  height: 112px;
+  max-height: 112px;
+  font-size: 24px;
+  line-height: 28px;
+}
+
+}
+
+
+
+.vtabs .rgrid {
+  padding: 0 24px;
+}
+
+.vtabs.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.vtabs.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.vtabs .vtabs-tab {
+  cursor: pointer;
+}
+
+.vtabs :is(.vtabs-heading, .vtabs-label, .vtabs-desc, .vtabs-card-tag, .vtabs-card-title, .vtabs-card-client) :is(h2, h3, h4, p) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.vtabs .vtabs-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vtabs a.button.secondary::after {
+  content: none;
+}
+
+.vtabs .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px calc(0.5rem + 4.5px);
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+@media (width >= 576px) {
+  .vtabs .rgrid {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .vtabs .rgrid {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+/* ---------- variant `media` (listing archetype insights; prototype insights.css "Vertical tabs,
+   media variant"): description + arrow link + 2.3 : 1 image instead of a story card ---------- */
+.vtabs.media .vtabs-desc p {
+  font-weight: 400;
+}
+
+.vtabs.media .vtabs-cta {
+  margin: 16px 0 30px;
+}
+
+.vtabs.media .vtabs-cta p {
+  margin: 0;
+}
+
+.vtabs.media .vtabs-media {
+  aspect-ratio: 2.3 / 1;
+}
+
+.vtabs.media .vtabs-media p {
+  display: contents;
+}
+
+.vtabs.media .vtabs-media picture {
+  display: contents;
+}
+
+/* inline: the source image box keeps its 4 px descender gap */
+.vtabs.media .vtabs-media img {
+  display: inline;
+  vertical-align: baseline;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* tab heading hover measured dead on this template (motion-observe) */
+.vtabs.media .vtabs-tab:not([aria-selected="true"]):hover {
+  margin-bottom: 2px;
+  border-bottom: 1px solid hsl(0deg 0% 44% / 14.5%);
+}
+
+@media (width >= 768px) {
+  .vtabs.media .vtabs-cta {
+    margin: 0 0 28px;
+  }
+
+  .vtabs.media .vtabs-cta a.button {
+    font-size: 18px;
+    line-height: 24px;
+  }
+}
+
+/* `many` (set by the block for more than six tabs; cluster-static-hubs /en-us/clients): one
+   auto row per tab plus the closing 1fr row, the sticky panel spanning them all */
+@media (width >= 1440px) {
+  .vtabs.many .vtabs-grid {
+    grid-template-rows: repeat(var(--vtabs-rows), auto) 1fr;
+  }
+
+  .vtabs.many .vtabs-panel {
+    grid-row: 1 / -1;
+  }
+}

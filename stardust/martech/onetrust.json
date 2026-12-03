@@ -1,0 +1,358 @@
+[
+ {
+  "domainScript": "0672e960-ebfc-4d35-9282-95d501a3a4c1",
+  "version": "202606.2.0",
+  "ruleSets": [
+   {
+    "name": "Opt-in Rule - Connecticut",
+    "type": "GDPR",
+    "countries": 0,
+    "default": false,
+    "gpc": false,
+    "consentModel": "opt-in",
+    "banner": true,
+    "languages": 5,
+    "groups": [
+     {
+      "id": "C0001",
+      "name": "Strictly Necessary Cookies",
+      "status": "always active",
+      "hosts": [
+       "199-qde-291.mktoweb.com",
+       "199-qde-291.mktoresp.com"
+      ]
+     },
+     {
+      "id": "C0002",
+      "name": "Performance Cookies",
+      "status": "inactive",
+      "hosts": [
+       "everesttech.net"
+      ]
+     },
+     {
+      "id": "C0003",
+      "name": "Functional Cookies",
+      "status": "inactive",
+      "hosts": [
+       "vimeo.com",
+       "www.slideshare.net"
+      ]
+     },
+     {
+      "id": "C0005",
+      "name": "Social Media Cookies",
+      "status": "inactive",
+      "hosts": []
+     },
+     {
+      "id": "C0004",
+      "name": "Targeting Cookies",
+      "status": "inactive",
+      "hosts": [
+       "demdex.net",
+       "tracking.contanuity.com",
+       "liadm.com",
+       "linkedin.com",
+       "bing.com",
+       "doubleclick.net",
+       "cdn.jsdelivr.net",
+       "track.aws.vaudit.com",
+       "pixel.tracking.vaudit.com",
+       "dpm.demdex.net",
+       "slideshare.net",
+       "id.digitalzoneadops.com",
+       "twitter.com",
+       "youtube.com",
+       "company-target.com",
+       "bidr.io",
+       "tremorhub.com",
+       "t.co",
+       "casalemedia.com"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Opt-in Rule - California",
+    "type": "GDPR",
+    "countries": 0,
+    "default": false,
+    "gpc": false,
+    "consentModel": "opt-in",
+    "banner": true,
+    "languages": 5,
+    "groups": [
+     {
+      "id": "C0001",
+      "name": "Strictly Necessary Cookies",
+      "status": "always active",
+      "hosts": [
+       "199-qde-291.mktoweb.com",
+       "199-qde-291.mktoresp.com"
+      ]
+     },
+     {
+      "id": "C0002",
+      "name": "Performance Cookies",
+      "status": "inactive",
+      "hosts": [
+       "everesttech.net"
+      ]
+     },
+     {
+      "id": "C0003",
+      "name": "Functional Cookies",
+      "status": "inactive",
+      "hosts": [
+       "vimeo.com",
+       "www.slideshare.net"
+      ]
+     },
+     {
+      "id": "C0005",
+      "name": "Social Media Cookies",
+      "status": "inactive",
+      "hosts": []
+     },
+     {
+      "id": "C0004",
+      "name": "Targeting Cookies",
+      "status": "inactive",
+      "hosts": [
+       "demdex.net",
+       "tracking.contanuity.com",
+       "liadm.com",
+       "linkedin.com",
+       "bing.com",
+       "doubleclick.net",
+       "cdn.jsdelivr.net",
+       "track.aws.vaudit.com",
+       "pixel.tracking.vaudit.com",
+       "dpm.demdex.net",
+       "slideshare.net",
+       "id.digitalzoneadops.com",
+       "twitter.com",
+       "youtube.com",
+       "company-target.com",
+       "bidr.io",
+       "tremorhub.com",
+       "t.co",
+       "casalemedia.com"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CPRA Opt-out Rule - US",
+    "type": "CPRA",
+    "countries": 1,
+    "default": false,
+    "gpc": false,
+    "consentModel": "opt-out",
+    "banner": true,
+    "languages": 5,
+    "groups": [
+     {
+      "id": "C0001",
+      "name": "Strictly Necessary Cookies",
+      "status": "always active",
+      "hosts": [
+       "199-qde-291.mktoweb.com",
+       "199-qde-291.mktoresp.com"
+      ]
+     },
+     {
+      "id": "C0002",
+      "name": "Performance Cookies",
+      "status": "active",
+      "hosts": [
+       "everesttech.net"
+      ]
+     },
+     {
+      "id": "C0003",
+      "name": "Functional Cookies",
+      "status": "active",
+      "hosts": [
+       "vimeo.com",
+       "www.slideshare.net"
+      ]
+     },
+     {
+      "id": "C0005",
+      "name": "Social Media Cookies",
+      "status": "active",
+      "hosts": []
+     },
+     {
+      "id": "C0004",
+      "name": "Targeting Cookies",
+      "status": "active",
+      "hosts": [
+       "demdex.net",
+       "tracking.contanuity.com",
+       "liadm.com",
+       "linkedin.com",
+       "bing.com",
+       "doubleclick.net",
+       "cdn.jsdelivr.net",
+       "track.aws.vaudit.com",
+       "pixel.tracking.vaudit.com",
+       "dpm.demdex.net",
+       "slideshare.net",
+       "id.digitalzoneadops.com",
+       "twitter.com",
+       "youtube.com",
+       "company-target.com",
+       "bidr.io",
+       "tremorhub.com",
+       "t.co",
+       "casalemedia.com"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Global",
+    "type": "GDPR",
+    "countries": 209,
+    "default": true,
+    "gpc": false,
+    "consentModel": "opt-in",
+    "banner": true,
+    "languages": 5,
+    "groups": [
+     {
+      "id": "C0001",
+      "name": "Strictly Necessary Cookies",
+      "status": "always active",
+      "hosts": [
+       "199-qde-291.mktoweb.com",
+       "199-qde-291.mktoresp.com"
+      ]
+     },
+     {
+      "id": "C0002",
+      "name": "Performance Cookies",
+      "status": "inactive",
+      "hosts": [
+       "everesttech.net"
+      ]
+     },
+     {
+      "id": "C0003",
+      "name": "Functional Cookies",
+      "status": "inactive",
+      "hosts": [
+       "vimeo.com",
+       "www.slideshare.net"
+      ]
+     },
+     {
+      "id": "C0005",
+      "name": "Social Media Cookies",
+      "status": "inactive",
+      "hosts": []
+     },
+     {
+      "id": "C0004",
+      "name": "Targeting Cookies",
+      "status": "inactive",
+      "hosts": [
+       "demdex.net",
+       "tracking.contanuity.com",
+       "liadm.com",
+       "linkedin.com",
+       "bing.com",
+       "doubleclick.net",
+       "cdn.jsdelivr.net",
+       "track.aws.vaudit.com",
+       "pixel.tracking.vaudit.com",
+       "dpm.demdex.net",
+       "slideshare.net",
+       "id.digitalzoneadops.com",
+       "twitter.com",
+       "youtube.com",
+       "company-target.com",
+       "bidr.io",
+       "tremorhub.com",
+       "t.co",
+       "casalemedia.com"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CPRA Opt-out Rule - Australia",
+    "type": "CPRA",
+    "countries": 1,
+    "default": false,
+    "gpc": false,
+    "consentModel": "opt-out",
+    "banner": true,
+    "languages": 5,
+    "groups": [
+     {
+      "id": "C0001",
+      "name": "Strictly Necessary Cookies",
+      "status": "always active",
+      "hosts": [
+       "199-qde-291.mktoweb.com",
+       "199-qde-291.mktoresp.com"
+      ]
+     },
+     {
+      "id": "C0002",
+      "name": "Performance Cookies",
+      "status": "active",
+      "hosts": [
+       "everesttech.net"
+      ]
+     },
+     {
+      "id": "C0003",
+      "name": "Functional Cookies",
+      "status": "active",
+      "hosts": [
+       "vimeo.com",
+       "www.slideshare.net"
+      ]
+     },
+     {
+      "id": "C0005",
+      "name": "Social Media Cookies",
+      "status": "active",
+      "hosts": []
+     },
+     {
+      "id": "C0004",
+      "name": "Targeting Cookies",
+      "status": "active",
+      "hosts": [
+       "demdex.net",
+       "tracking.contanuity.com",
+       "liadm.com",
+       "linkedin.com",
+       "bing.com",
+       "doubleclick.net",
+       "cdn.jsdelivr.net",
+       "track.aws.vaudit.com",
+       "pixel.tracking.vaudit.com",
+       "dpm.demdex.net",
+       "slideshare.net",
+       "id.digitalzoneadops.com",
+       "twitter.com",
+       "youtube.com",
+       "company-target.com",
+       "bidr.io",
+       "tremorhub.com",
+       "t.co",
+       "casalemedia.com"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,396 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Side-by-side intro (prototype en-us-clients-retail-ecommerce.css) ---------- */
+.side-intro {
+  --wrap-pad: 24px;
+}
+
+.side-intro.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.side-intro .side-intro-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: var(--wrap-pad);
+  padding-right: var(--wrap-pad);
+}
+
+.side-intro .side-intro-title {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.side-intro .side-intro-desc {
+  margin-top: 20px;
+  line-height: 27px;
+}
+
+.side-intro .side-intro-desc p {
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 1.5;
+}
+
+.side-intro .side-intro-desc p:last-of-type {
+  display: inline;
+  line-height: inherit;
+}
+
+.side-intro .side-intro-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.side-intro .side-intro-ctas a.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 20px 16px;
+  white-space: nowrap;
+  font-size: 16px;
+  font-weight: 630;
+  line-height: 1.5;
+  border: 2px solid var(--c-flamingo);
+}
+
+.side-intro .side-intro-ctas a.button.secondary {
+  background: var(--c-paper);
+  color: var(--c-ink);
+}
+
+.side-intro .side-intro-ctas a.button.secondary::after {
+  content: none;
+}
+
+.side-intro .side-intro-ctas a.button.secondary:hover {
+  background: var(--c-flamingo);
+  color: #fff;
+}
+
+.side-intro .side-intro-ctas a.button.primary:hover {
+  border-color: var(--c-flamingo-dark);
+}
+
+@media (width >= 576px) {
+  .side-intro {
+    --wrap-pad: 32px;
+  }
+}
+
+@media (width >= 768px) {
+  .side-intro .side-intro-ctas {
+    flex-direction: row;
+    gap: 18px;
+  }
+
+  .side-intro .side-intro-ctas a.button {
+    width: auto;
+  }
+}
+
+@media (width >= 992px) {
+  .side-intro .side-intro-ctas a.button {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+}
+
+@media (width >= 1024px) {
+  .side-intro .side-intro-ctas {
+    gap: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .side-intro .side-intro-inner {
+    width: 80%;
+    max-width: 1624px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .side-intro .side-intro-title {
+    font-size: 40px;
+  }
+}
+
+@media (width >= 1440px) {
+  .side-intro .side-intro-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 0 20px;
+  }
+
+  .side-intro .side-intro-title {
+    grid-column: 1;
+    grid-row: 1;
+    font-weight: 400;
+    margin-bottom: 60px;
+  }
+
+  .side-intro .side-intro-ctas {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: end;
+  }
+
+  .side-intro .side-intro-desc {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    margin-top: 0;
+  }
+
+  .side-intro .side-intro-desc p {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1800px) {
+  .side-intro .side-intro-inner {
+    grid-template-columns: 2fr 3fr;
+    gap: 0 24px;
+  }
+}
+
+/* ---------- Chrome deltas of the non-home templates, scoped to pages carrying this block
+   (prototype .industry-page overrides; live keeps the 1.5 rem gutters off the home page).
+   Foundation is frozen: stardust/rollout/foundation-requests.md (archetype-industry). ---------- */
+body:has(.side-intro) header .site-header {
+  padding: 0 24px;
+}
+
+body:has(.side-intro) footer .site-footer-heading {
+  padding: 24px;
+}
+
+body:has(.side-intro) footer .site-footer-list ul {
+  padding: 0 24px;
+}
+
+body:has(.side-intro) footer .site-footer-list.is-open ul {
+  padding-bottom: 0.6125rem;
+}
+
+@media (width >= 576px) {
+  body:has(.side-intro) header .site-header {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.side-intro) footer .site-footer-heading {
+    padding: 0;
+  }
+
+  body:has(.side-intro) footer .site-footer-list ul,
+  body:has(.side-intro) footer .site-footer-list.is-open ul {
+    padding: 30px 0 0;
+  }
+}
+
+@media (width >= 1440px) {
+  body:has(.side-intro) header .site-header {
+    padding: 0 60px;
+  }
+}
+
+/* ---------- listing archetype (insights): `pad-t`, variant `lead` (prototype insights.css:
+   side-intro h4 lead, the lead paragraph's 16 / 24 px (18 / 27 px from 1440) line box) ---------- */
+.side-intro.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.side-intro.lead .side-intro-desc h4 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.side-intro.lead .side-intro-desc h4 strong {
+  font-weight: 900;
+}
+
+.side-intro.lead .side-intro-desc p:last-of-type {
+  line-height: 24px;
+}
+
+@media (width >= 1200px) {
+  .side-intro.lead .side-intro-desc h4 {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1440px) {
+  .side-intro.lead .side-intro-desc p:last-of-type {
+    line-height: 27px;
+  }
+}
+
+/* variant follow (cluster-static-hubs, /en-us/engineering — source card sideBySideTextWithCta):
+   32 px above and below, h2 title 24 / 40 px bold, arrow links stacked beside "Follow us"
+   (18 px bold) over 20 px social icons, 16 px apart */
+.side-intro.follow {
+  padding: 32px 0;
+}
+
+.side-intro.follow .side-intro-title :is(h2, h3) {
+  margin: 0;
+  font: inherit;
+  font-weight: 700;
+}
+
+.side-intro.follow .side-intro-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 60px;
+  margin-top: 28px;
+}
+
+.side-intro.follow .side-intro-links {
+  display: flex;
+  flex-direction: column;
+  gap: 31px;
+}
+
+.side-intro.follow .side-intro-links a.button.secondary {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.side-intro.follow .side-intro-follow p {
+  display: block;
+  margin: 0;
+}
+
+.side-intro.follow .side-intro-follow p:first-child {
+  margin-bottom: 17px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 21.6px;
+}
+
+.side-intro.follow .side-intro-follow p + p {
+  display: flex;
+  gap: 16px;
+}
+
+.side-intro.follow .side-intro-follow .icon img {
+  width: 20px;
+  height: 20px;
+}
+
+@media (width >= 1440px) {
+  .side-intro.follow .side-intro-inner {
+    grid-template-columns: 36.37% 1fr;
+    column-gap: 12.85%;
+  }
+
+  .side-intro.follow .side-intro-title {
+    font-weight: 700;
+    margin-bottom: 42px;
+  }
+
+  .side-intro.follow .side-intro-desc {
+    padding-top: 26px;
+  }
+}
+
+.side-intro.follow .side-intro-links a.button.secondary::after {
+  content: none;
+}
+
+.side-intro.follow .side-intro-icon {
+  margin-left: 4px;
+  font-family: var(--font-icons);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--c-flamingo);
+  vertical-align: middle;
+}
+
+.side-intro.follow .side-intro-popout {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 6px;
+  background: url("/icons/popout-icon-black.svg") no-repeat center / contain;
+}
+
+/* `follow` below 1024 px (source cmp-sidebyside-text-wcta-mobile): 16 px above and below, the
+   title in the sans 28 / 33.6 bold, the CTA 34 px under it (12 / 24 padding, 18 / 27), then the
+   copy, links and "Follow us" in a 20 px mist panel 24 px under the CTA; links 12 px apart,
+   socials 8 px under their label */
+@media (width < 1024px) {
+  .side-intro.follow {
+    padding: 16px 0;
+  }
+
+  .side-intro.follow .side-intro-inner {
+    gap: 0;
+  }
+
+  .side-intro.follow .side-intro-title {
+    font-family: var(--font-sans);
+    font-size: 28px;
+    line-height: 33.6px;
+  }
+
+  .side-intro.follow .side-intro-ctas {
+    order: 1;
+    margin-top: 34px;
+  }
+
+  .side-intro.follow .side-intro-ctas a.button {
+    padding: 12px 24px;
+    font-size: 18px;
+    line-height: 27px;
+    border: 0;
+  }
+
+  .side-intro.follow .side-intro-desc {
+    order: 2;
+    margin-top: 24px;
+    padding: 20px;
+    background: var(--c-mist);
+  }
+
+  .side-intro.follow .side-intro-desc > p:last-of-type {
+    display: block;
+    line-height: 24px;
+  }
+
+  .side-intro.follow .side-intro-more {
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 24px;
+  }
+
+  .side-intro.follow .side-intro-links {
+    gap: 12px;
+  }
+
+  .side-intro.follow .side-intro-links p.button-wrapper {
+    margin: 0;
+    line-height: 27px;
+  }
+
+  .side-intro.follow .side-intro-links a.button.secondary {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 27px;
+  }
+
+  .side-intro.follow .side-intro-follow p:first-child {
+    margin-bottom: 8px;
+  }
+}

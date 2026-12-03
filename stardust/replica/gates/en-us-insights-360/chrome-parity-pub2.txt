@@ -1,0 +1,17 @@
+[live-session] waiting to pace live navigations to main--16f1e0b7--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 632 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.thoughtworks.com/en-us/insights
+  build: https://main--16f1e0b7--aemcoder.aem.page/en-us/insights
+
+■ header: 1 delta(s) — 1 paired of 1/1 texts, 1/1 icons
+  region live:  header.cmp-header.sticky-header — outermost <header>, box 0,0 360×54; selector body > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div > div > div > div > header
+  region build: header.header-wrapper — outermost <header>, box 0,0 360×54; selector body > header
+  REGION STYLE position fixed → static (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+
+■ footer: 2 delta(s) — 16 paired of 16/16 texts, 6/6 icons
+  region live:  footer.footer__container — outermost <footer>, box 0,5506 360×817; selector body > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > div > div > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,5506 360×817; selector body > footer
+  ICON         ".st0 { fill: #bd4257; }"  icon #4 near ".st0 { fill: #bd4257; }": signature "viewBox=0 0 24.048 20.182 paths=1" → "social-youtube.svg"
+  ICON         icon #5: signature "viewBox=0 0 24.048 23 paths=2" → "social-instagram.svg"
+
+✗ 3 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

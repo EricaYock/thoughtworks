@@ -1,0 +1,134 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T10:43:43.509Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 7,
+   "horizontal": 12,
+   "offPage": 46,
+   "textNodes": 212,
+   "controls": 111,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 7,
+    "clipper": "ul#facet-1-1",
+    "path": "ul#facet-1-1 > li > label.facet-option > span",
+    "text": "iot",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+    "text": "blog agentic ai at work: real use cases, real results",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+    "text": "agentic ai at work: real use cases, real results",
+    "cutMin": 0,
+    "cutMax": 330
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+    "text": "white paper",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card.clone > a.insight-card-link",
+    "text": "blog renting the frontier, owning the core ip",
+    "cutMin": 637,
+    "cutMax": 637
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+    "text": "blog",
+    "cutMin": 9,
+    "cutMax": 9
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+    "text": "renting the frontier, owning the core ip",
+    "cutMin": 423,
+    "cutMax": 423
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.banner-carousel-track",
+    "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#the-proven-impact",
+    "text": "the proven impact",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.banner-carousel-track",
+    "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+    "text": "see how pioneers like bayer and siemens are achieving real-w",
+    "cutMin": 565,
+    "cutMax": 565
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+    "text": "learn more",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+    "text": "thoughtworks awarded a 2025 aws partner award",
+    "cutMin": 0,
+    "cutMax": 0
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

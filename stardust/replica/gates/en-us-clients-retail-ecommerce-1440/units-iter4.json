@@ -1,0 +1,2409 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-30T22:08:30.632Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/clients/retail-ecommerce",
+  "at": "2026-11-30T21:51:16.523Z",
+  "docH": 6149
+ },
+ "eds": {
+  "url": "http://localhost:8793/en-us-clients-retail-ecommerce-proposed.html",
+  "at": "2026-11-30T22:08:30.483Z",
+  "docH": 6150
+ },
+ "results": [
+  {
+   "sel": ".cmp-related-client-stories__card=.story-card",
+   "family": "story-card",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards__inner > ul.story-cards__grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:user experience coles group limited: per",
+       "role": "link",
+       "text": "user experience coles group limited: personalizing the custo",
+       "edsText": "user experience coles group limited: personalizing the custo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444,
+        "sel": "a.story-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture.story-card__media",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img.story-card__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:user experience",
+       "role": "text",
+       "text": "user experience",
+       "edsText": "user experience",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 159,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 159,
+        "h": 33,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card__text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:coles group limited: personalizing the c",
+       "role": "text",
+       "text": "coles group limited: personalizing the customer profile to o",
+       "edsText": "coles group limited: personalizing the customer profile to o",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 173
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 173,
+        "sel": "div.story-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card__cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 2337,
+       "w": 384,
+       "h": 444
+      },
+      "eds": {
+       "x": 144,
+       "y": 2336,
+       "w": 384,
+       "h": 444
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards__inner > ul.story-cards__grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:customer experience kroger: omnichannel ",
+       "role": "link",
+       "text": "customer experience kroger: omnichannel customer engagement ",
+       "edsText": "customer experience kroger: omnichannel customer engagement ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444,
+        "sel": "a.story-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture.story-card__media",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img.story-card__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:customer experience",
+       "role": "text",
+       "text": "customer experience",
+       "edsText": "customer experience",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 194,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 194,
+        "h": 33,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card__text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:kroger: omnichannel customer engagement",
+       "role": "text",
+       "text": "kroger: omnichannel customer engagement",
+       "edsText": "kroger: omnichannel customer engagement",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 128
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 128,
+        "sel": "div.story-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card__cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 528,
+       "y": 2337,
+       "w": 384,
+       "h": 444
+      },
+      "eds": {
+       "x": 528,
+       "y": 2336,
+       "w": 384,
+       "h": 444
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards__inner > ul.story-cards__grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:platforms natura: building a platform to",
+       "role": "link",
+       "text": "platforms natura: building a platform to enhance digital ope",
+       "edsText": "platforms natura: building a platform to enhance digital ope",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444,
+        "sel": "a.story-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture.story-card__media",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img.story-card__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:platforms",
+       "role": "text",
+       "text": "platforms",
+       "edsText": "platforms",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 113,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 113,
+        "h": 33,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card__text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:natura: building a platform to enhance d",
+       "role": "text",
+       "text": "natura: building a platform to enhance digital operations an",
+       "edsText": "natura: building a platform to enhance digital operations an",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 128
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 128,
+        "sel": "div.story-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card__cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 912,
+       "y": 2337,
+       "w": 384,
+       "h": 444
+      },
+      "eds": {
+       "x": 912,
+       "y": 2336,
+       "w": 384,
+       "h": 444
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-content-cards .cmp-content-card=.content-card",
+   "family": "content-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards__inner > ul.content-cards__grid > li.content-card"
+     },
+     "rows": [
+      {
+       "key": "link:e-book retail insights 2026: practical a",
+       "role": "link",
+       "text": "e-book retail insights 2026: practical actions for retail le",
+       "edsText": "e-book retail insights 2026: practical actions for retail le",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 448
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 447,
+        "sel": "a.content-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215,
+        "sel": "div.content-card__text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207,
+        "sel": "div.content-card__body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:e-book",
+       "role": "text",
+       "text": "e-book",
+       "edsText": "e-book",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:retail insights 2026: practical actions ",
+       "role": "text",
+       "text": "retail insights 2026: practical actions for retail leaders",
+       "edsText": "retail insights 2026: practical actions for retail leaders",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86,
+        "sel": "div.content-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 4267,
+       "w": 365,
+       "h": 448
+      },
+      "eds": {
+       "x": 144,
+       "y": 4265,
+       "w": 365,
+       "h": 447
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards__inner > ul.content-cards__grid > li.content-card"
+     },
+     "rows": [
+      {
+       "key": "link:news and stories thoughtworks achieves a",
+       "role": "link",
+       "text": "news and stories thoughtworks achieves aws agentic ai specia",
+       "edsText": "news and stories thoughtworks achieves aws agentic ai specia",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 448
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 447,
+        "sel": "a.content-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215,
+        "sel": "div.content-card__text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207,
+        "sel": "div.content-card__body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:news and stories",
+       "role": "text",
+       "text": "news and stories",
+       "edsText": "news and stories",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 146,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 146,
+        "h": 21,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:thoughtworks achieves aws agentic ai spe",
+       "role": "text",
+       "text": "thoughtworks achieves aws agentic ai specialization",
+       "edsText": "thoughtworks achieves aws agentic ai specialization",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86,
+        "sel": "div.content-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 537,
+       "y": 4267,
+       "w": 365,
+       "h": 448
+      },
+      "eds": {
+       "x": 537,
+       "y": 4265,
+       "w": 365,
+       "h": 447
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards__inner > ul.content-cards__grid > li.content-card"
+     },
+     "rows": [
+      {
+       "key": "link:e-book agentic ai and the new dynamics o",
+       "role": "link",
+       "text": "e-book agentic ai and the new dynamics of retail",
+       "edsText": "e-book agentic ai and the new dynamics of retail",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 448
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 447,
+        "sel": "a.content-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:agentic ai and the new dynamics of retai",
+       "role": "image",
+       "text": "agentic ai and the new dynamics of retail",
+       "edsText": "agentic ai and the new dynamics of retail",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 215,
+        "sel": "div.content-card__text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 207,
+        "sel": "div.content-card__body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:e-book",
+       "role": "text",
+       "text": "e-book",
+       "edsText": "e-book",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 931,
+       "y": 4267,
+       "w": 365,
+       "h": 448
+      },
+      "eds": {
+       "x": 931,
+       "y": 4265,
+       "w": 365,
+       "h": 447
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-outcome-cards-container__card=.outcome-card",
+   "family": "outcome-card",
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.outcomecards.aem-responsive-grid > div#outcomecards_container > div.cmp-outcome-cards-container__card"
+     },
+     "eds": {
+      "path": "div.outcome-cards__inner > div.outcome-cards__grid > article.outcome-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-outcome-cards-container__card-content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 564,
+        "h": 421
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 564,
+        "h": 421,
+        "sel": "div.outcome-card__body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "heading:digital commerce",
+       "role": "heading",
+       "text": "digital commerce",
+       "edsText": "digital commerce",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 40,
+        "w": 484,
+        "h": 48
+       },
+       "eds": {
+        "x": 40,
+        "y": 40,
+        "w": 484,
+        "h": 48,
+        "sel": "h2",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/48/700",
+        "eds": "40/48/700"
+       }
+      },
+      {
+       "key": "heading:h2#2",
+       "role": "heading",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 88,
+        "w": 484,
+        "h": 48
+       },
+       "eds": {
+        "x": 40,
+        "y": 88,
+        "w": 484,
+        "h": 48,
+        "sel": "h2",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/48/700",
+        "eds": "40/48/700"
+       }
+      },
+      {
+       "key": "text:we offer solutions to maximize digital c",
+       "role": "text",
+       "text": "we offer solutions to maximize digital commerce by integrati",
+       "edsText": "we offer solutions to maximize digital commerce by integrati",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 136,
+        "w": 484,
+        "h": 189
+       },
+       "eds": {
+        "x": 40,
+        "y": 136,
+        "w": 484,
+        "h": 189,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1237,
+       "w": 564,
+       "h": 421
+      },
+      "eds": {
+       "x": 144,
+       "y": 1237,
+       "w": 564,
+       "h": 421
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.outcomecards.aem-responsive-grid > div#outcomecards_container > div.cmp-outcome-cards-container__card"
+     },
+     "eds": {
+      "path": "div.outcome-cards__inner > div.outcome-cards__grid > article.outcome-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-outcome-cards-container__card-content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 564,
+        "h": 421
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 564,
+        "h": 421,
+        "sel": "div.outcome-card__body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "heading:supply chain",
+       "role": "heading",
+       "text": "supply chain",
+       "edsText": "supply chain",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 40,
+        "w": 484,
+        "h": 48
+       },
+       "eds": {
+        "x": 40,
+        "y": 40,
+        "w": 484,
+        "h": 48,
+        "sel": "h2",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/48/700",
+        "eds": "40/48/700"
+       }
+      },
+      {
+       "key": "heading:h2#2",
+       "role": "heading",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 88,
+        "w": 484,
+        "h": 48
+       },
+       "eds": {
+        "x": 40,
+        "y": 88,
+        "w": 484,
+        "h": 48,
+        "sel": "h2",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/48/700",
+        "eds": "40/48/700"
+       }
+      },
+      {
+       "key": "text:we offer solutions to maximize digital c",
+       "role": "text",
+       "text": "we offer solutions to maximize digital commerce by integrati",
+       "edsText": "we offer solutions to maximize digital commerce by integrati",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 136,
+        "w": 484,
+        "h": 189
+       },
+       "eds": {
+        "x": 40,
+        "y": 136,
+        "w": 484,
+        "h": 189,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/360",
+        "eds": "18/27/360"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 732,
+       "y": 1237,
+       "w": 564,
+       "h": 421
+      },
+      "eds": {
+       "x": 732,
+       "y": 1237,
+       "w": 564,
+       "h": 421
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".default-image-tiles .cmp-image-tile-item=.image-tiles__grid li",
+   "family": "partner-tile",
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.image-tiles__inner > ul.image-tiles__grid > li"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a.image-tile__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:aws partner badge",
+       "role": "image",
+       "text": "aws partner badge",
+       "edsText": "aws partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 4887,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 144,
+       "y": 4888,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.image-tiles__inner > ul.image-tiles__grid > li"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a.image-tile__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:microsoft solution partner badge",
+       "role": "image",
+       "text": "microsoft solution partner badge",
+       "edsText": "microsoft solution partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 340,
+       "y": 4887,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 340,
+       "y": 4888,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.image-tiles__inner > ul.image-tiles__grid > li"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a.image-tile__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:google cloud partner badge",
+       "role": "image",
+       "text": "google cloud partner badge",
+       "edsText": "google cloud partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 536,
+       "y": 4887,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 536,
+       "y": 4888,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 61,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

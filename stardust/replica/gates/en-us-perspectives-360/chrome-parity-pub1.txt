@@ -1,0 +1,38 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.thoughtworks.com/en-us/perspectives
+  build: https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives
+
+■ header: 2 delta(s) — 1 paired of 1/1 texts, 1/1 icons
+  region live:  header.cmp-header.sticky-header — outermost <header>, box 0,0 360×54; selector body > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div > div > div > div > header
+  region build: header.header-wrapper — outermost <header>, box 0,0 360×54; selector body > header
+  REGION STYLE position fixed → static (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+  PAIR         "Menu"  Δx +8px (274→282)
+
+■ footer: 22 delta(s) — 16 paired of 16/16 texts, 6/6 icons
+  region live:  footer.footer__container — outermost <footer>, box 0,4643 360×817; selector body > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > div > div > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,4686 360×808; selector body > footer
+  REGION BOX   Δh -9px (817→808)
+  advisory     REGION OFFSET: page Δy +43px (4643→4686) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  PAIR         "Company"  paddingRight 24px → 16px; paddingLeft 24px → 16px
+  PAIR         "About us"  Δx -8px (24→16)
+  PAIR         "What we do"  Δx -8px (24→16)
+  PAIR         "Partnerships"  Δx -8px (24→16)
+  PAIR         "Who we work with"  Δx -8px (24→16)
+  PAIR         "AI/works™"  Δx -8px (24→16)
+  PAIR         "Agent/works™"  Δx -8px (24→16)
+  PAIR         "AI Labs"  Δx -8px (24→16)
+  PAIR         "News"  Δx -8px (24→16)
+  PAIR         "Diversity, Equity and Inclusion"  Δx -8px (24→16)
+  PAIR         "Careers"  Δx -8px (24→16)
+  PAIR         "Contact us"  Δx -8px (24→16)
+  PAIR         "Insights"  paddingRight 24px → 16px; paddingLeft 24px → 16px; Δy -9px (516→507)
+  PAIR         "Site info"  paddingRight 24px → 16px; paddingLeft 24px → 16px; Δy -9px (589→580)
+  PAIR         "Connect with us"  Δy -9px (678→669)
+  PAIR         "© 2026 Thoughtworks, Inc."  tag <div> → <p>; Δy -10px (760→750)
+  ICON         icon #1: signature "viewBox=0 0 8.585 18 paths=1" → "social-facebook.svg"
+  ICON         icon #2: signature "viewBox=0 0 18.642 17.001 paths=1" → "social-twitter.svg"
+  ICON         ".st0 { fill: #bd4257; }"  icon #3 near ".st0 { fill: #bd4257; }": signature "viewBox=0 0 24 20 paths=1" → "social-wechat.svg"
+  ICON         ".st0 { fill: #bd4257; }"  icon #4 near ".st0 { fill: #bd4257; }": signature "viewBox=0 0 24.048 20.182 paths=1" → "social-youtube.svg"
+  ICON         icon #5: signature "viewBox=0 0 24.048 23 paths=2" → "social-instagram.svg"
+
+✗ 24 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

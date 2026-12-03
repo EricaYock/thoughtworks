@@ -1,0 +1,2101 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T09:50:07.899Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/clients/media-publishing",
+  "at": "2026-12-01T01:21:16.837Z",
+  "docH": 5060
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/media-publishing",
+  "at": "2026-12-01T09:50:07.824Z",
+  "docH": 5059
+ },
+ "results": [
+  {
+   "sel": ".cmp-related-client-stories__card=.story-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:ai and ml alma media: producing the next",
+       "role": "link",
+       "text": "ai and ml alma media: producing the next journalistic master",
+       "edsText": "ai and ml alma media: producing the next journalistic master",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444,
+        "sel": "a.story-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:ai and ml",
+       "role": "text",
+       "text": "ai and ml",
+       "edsText": "ai and ml",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 115,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 115,
+        "h": 33,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:alma media: producing the next journalis",
+       "role": "text",
+       "text": "alma media: producing the next journalistic masterpieces wit",
+       "edsText": "alma media: producing the next journalistic masterpieces wit",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card-cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1639,
+       "w": 384,
+       "h": 444
+      },
+      "eds": {
+       "x": 144,
+       "y": 1635,
+       "w": 384,
+       "h": 444
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:digital innovation globo.com: premiere: ",
+       "role": "link",
+       "text": "digital innovation globo.com: premiere: partnership and agil",
+       "edsText": "digital innovation globo.com: premiere: partnership and agil",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444,
+        "sel": "a.story-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:digital innovation",
+       "role": "text",
+       "text": "digital innovation",
+       "edsText": "digital innovation",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 166,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 166,
+        "h": 33,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:globo.com: premiere: partnership and agi",
+       "role": "text",
+       "text": "globo.com: premiere: partnership and agility to evolve a pro",
+       "edsText": "globo.com: premiere: partnership and agility to evolve a pro",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 173
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 173,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card-cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 528,
+       "y": 1639,
+       "w": 384,
+       "h": 444
+      },
+      "eds": {
+       "x": 528,
+       "y": 1635,
+       "w": 384,
+       "h": 444
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-related-client-stories__card-collection.aem-responsive-grid > ul.cards-collection.aem-Grid--small--12 > li.cmp-related-client-stories__card"
+     },
+     "eds": {
+      "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:platforms exterionmedia: digital strateg",
+       "role": "link",
+       "text": "platforms exterionmedia: digital strategy streamlines custom",
+       "edsText": "platforms exterionmedia: digital strategy streamlines custom",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 444,
+        "sel": "a.story-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture.foundation-collection-item-thumbnail#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.foundation-collection-item-thumbnail.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 315,
+        "h": 206,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:platforms",
+       "role": "text",
+       "text": "platforms",
+       "edsText": "platforms",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 112,
+        "w": 113,
+        "h": 33
+       },
+       "eds": {
+        "x": 24,
+        "y": 112,
+        "w": 113,
+        "h": 33,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/630",
+        "eds": "14/21/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-related-client-stories__card__text-container#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298
+       },
+       "eds": {
+        "x": 48,
+        "y": 130,
+        "w": 307,
+        "h": 298,
+        "sel": "div.story-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:exterionmedia: digital strategy streamli",
+       "role": "text",
+       "text": "exterionmedia: digital strategy streamlines customer engagem",
+       "edsText": "exterionmedia: digital strategy streamlines customer engagem",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144
+       },
+       "eds": {
+        "x": 80,
+        "y": 170,
+        "w": 243,
+        "h": 144,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21
+       },
+       "eds": {
+        "x": 80,
+        "y": 364,
+        "w": 98,
+        "h": 21,
+        "sel": "span.story-card-cta-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/630",
+        "eds": "18/27/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 188,
+        "y": 369,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 188,
+        "y": 367,
+        "w": 16,
+        "h": 16,
+        "sel": "span.cta-arrow.cta-arrow-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "18/27/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 912,
+       "y": 1639,
+       "w": 384,
+       "h": 444
+      },
+      "eds": {
+       "x": 912,
+       "y": 1635,
+       "w": 384,
+       "h": 444
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-content-cards .cmp-content-card=.content-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card"
+     },
+     "rows": [
+      {
+       "key": "link:podcast unlocking business value with th",
+       "role": "link",
+       "text": "podcast unlocking business value with the itv data mesh play",
+       "edsText": "podcast unlocking business value with the itv data mesh play",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 477
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 476,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 244
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 244,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 236
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 236,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:podcast",
+       "role": "text",
+       "text": "podcast",
+       "edsText": "podcast",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 69,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 69,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:unlocking business value with the itv da",
+       "role": "text",
+       "text": "unlocking business value with the itv data mesh playbook",
+       "edsText": "unlocking business value with the itv data mesh playbook",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 3267,
+       "w": 365,
+       "h": 477
+      },
+      "eds": {
+       "x": 144,
+       "y": 3263,
+       "w": 365,
+       "h": 476
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card.extra"
+     },
+     "rows": [
+      {
+       "key": "link:blog thinking outside the mobile box: un",
+       "role": "link",
+       "text": "blog thinking outside the mobile box: unique key points for ",
+       "edsText": "blog thinking outside the mobile box: unique key points for ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 477
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 476,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 244
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 244,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 236
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 236,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:blog",
+       "role": "text",
+       "text": "blog",
+       "edsText": "blog",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 37,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 37,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:thinking outside the mobile box: unique ",
+       "role": "text",
+       "text": "thinking outside the mobile box: unique key points for tv de",
+       "edsText": "thinking outside the mobile box: unique key points for tv de",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 115
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 115,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 537,
+       "y": 3267,
+       "w": 365,
+       "h": 477
+      },
+      "eds": {
+       "x": 537,
+       "y": 3263,
+       "w": 365,
+       "h": 476
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card.extra"
+     },
+     "rows": [
+      {
+       "key": "link:webinar looking forward on media, tech, ",
+       "role": "link",
+       "text": "webinar looking forward on media, tech, and digital business",
+       "edsText": "webinar looking forward on media, tech, and digital business",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 477
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 476,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 365,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 244
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 244,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 236
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 365,
+        "h": 236,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:webinar",
+       "role": "text",
+       "text": "webinar",
+       "edsText": "webinar",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 68,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 68,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:looking forward on media, tech, and digi",
+       "role": "text",
+       "text": "looking forward on media, tech, and digital business trends",
+       "edsText": "looking forward on media, tech, and digital business trends",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 307,
+        "h": 86,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 931,
+       "y": 3267,
+       "w": 365,
+       "h": 477
+      },
+      "eds": {
+       "x": 931,
+       "y": 3263,
+       "w": 365,
+       "h": 476
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".default-image-tiles .cmp-image-tile-item=.image-tiles__grid li, .image-tiles-grid li",
+   "family": null,
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:aws partner badge",
+       "role": "image",
+       "text": "aws partner badge",
+       "edsText": "aws partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 2677,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 144,
+       "y": 2673,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:microsoft solution partner badge",
+       "role": "image",
+       "text": "microsoft solution partner badge",
+       "edsText": "microsoft solution partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 340,
+       "y": 2677,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 340,
+       "y": 2673,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:google cloud partner badge",
+       "role": "image",
+       "text": "google cloud partner badge",
+       "edsText": "google cloud partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 115,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 536,
+       "y": 2677,
+       "w": 172,
+       "h": 115
+      },
+      "eds": {
+       "x": 536,
+       "y": 2673,
+       "w": 172,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 54,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

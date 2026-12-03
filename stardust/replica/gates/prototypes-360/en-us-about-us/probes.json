@@ -1,0 +1,107 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T06:27:02.818Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 29,
+   "textNodes": 110,
+   "controls": 63,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.logo-rail__viewport",
+    "path": "div.logo-rail__viewport > ul.logo-rail__track > li > a",
+    "text": "google cloud partner badge",
+    "cutMin": 51,
+    "cutMax": 116
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.quote-carousel__viewport",
+    "path": "li.quote-slide > div.quote-slide__content > blockquote.quote-slide__quote > q",
+    "text": "the secret sauce of what makes thoughtworks so great is how ",
+    "cutMin": 287,
+    "cutMax": 287
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.quote-carousel__viewport",
+    "path": "li.quote-slide > div.quote-slide__content > div.quote-slide__leader > div.quote-slide__name",
+    "text": "rachel laycock",
+    "cutMin": 111,
+    "cutMax": 111
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.quote-carousel__viewport",
+    "path": "li.quote-slide > div.quote-slide__content > div.quote-slide__leader > div.quote-slide__position",
+    "text": "chief technology officer",
+    "cutMin": 185,
+    "cutMax": 185
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list__viewport",
+    "path": "ul.icon-list__cards > li.icon-list__card > div.icon-list__wrap > a.icon-list__link",
+    "text": "learn more",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list__viewport",
+    "path": "ul.icon-list__cards > li.icon-list__card > div.icon-list__wrap > div.icon-list__title",
+    "text": "thoughtworks recognized as an ai-first consulting firm by co",
+    "cutMin": 271,
+    "cutMax": 271
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list__viewport",
+    "path": "li.icon-list__card > div.icon-list__wrap > div.icon-list__cta > span.icon-list__cta-name",
+    "text": "learn more",
+    "cutMin": 90,
+    "cutMax": 90
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 1,
+   "within": 8,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

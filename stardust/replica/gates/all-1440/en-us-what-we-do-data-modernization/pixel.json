@@ -1,0 +1,433 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-us-what-we-do-data-modernization/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-us-what-we-do-data-modernization/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7594,
+    "mode": "overlap"
+  },
+  "heightDelta": 11,
+  "differingPixels": 96180,
+  "pct": 0.9,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/en-us-what-we-do-data-modernization/diff.png",
+  "masks": [
+    {
+      "yA": 6312,
+      "h": 36,
+      "yB": 6312
+    },
+    {
+      "yA": 6572,
+      "h": 136,
+      "yB": 6572
+    }
+  ],
+  "maskedRows": 172,
+  "textPct": 1.99,
+  "textBoxes": 229,
+  "textPixels": 1033847,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 3.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 6.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 1.7
+    },
+    {
+      "y0": 7500,
+      "y1": 7594,
+      "pct": 1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.56,
+    "differingPixels": 59914,
+    "compared": {
+      "width": 1440,
+      "height": 7433,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6731,
+        "shift": -11,
+        "cumulative": -11
+      }
+    ],
+    "maxOffset": 11,
+    "totalShift": 11,
+    "insertedRows": 0,
+    "deletedRows": 11,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 4.6,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 7500,
+        "y1": 7605,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/en-us-what-we-do-data-modernization/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 76,
+    "totalShift": 11,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.03%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/data-modernization",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/data-modernization",
+      "source": "https://www.thoughtworks.com/en-us/what-we-do/data-modernization",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "8070c529aea386f8",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "3d9077f3a599574b",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "322778004210c585",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "4a4fd019a2e29c5b",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block banner-carousel": "45ea20e4f415c903",
+      "block client-stories": "3ca2243f23c45a6f",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block hero-video": "f30b83ae1e82d0f6",
+      "block icon-list": "1ce808d125df5e0d",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block insight-cards": "9c63c1e8a2f6c77e",
+      "block metrics": "946fb354c7fa9fbc",
+      "block promo-banner": "41d3072507552efc",
+      "block text-cta": "81483b98abf9c6bf",
+      "block vtabs": "0a3167a560427d08"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 4,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 6,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 18,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 15,
+          "horizontal": 8,
+          "offPage": 43,
+          "textNodes": 216,
+          "controls": 110,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 12,
+            "clipper": "ul#facet-1-1",
+            "path": "ul#facet-1-1 > li > label.facet-option > span",
+            "text": "diversity, equity and inclusion",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "report modernizing data with strategic purpose",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.facet-crumbs",
+            "path": "div.client-stories-filters > ul.facet-crumbs > li > button.facet-crumbs-item",
+            "text": "data strategy",
+            "cutMin": 5,
+            "cutMax": 5
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+            "text": "webinar",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+            "text": "unlock the power of data modernization",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card.clone > a.insight-card-link",
+            "text": "blog renting the frontier, owning the core ip",
+            "cutMin": 338,
+            "cutMax": 338
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+            "text": "renting the frontier, owning the core ip",
+            "cutMin": 282,
+            "cutMax": 282
+          },
+          {
+            "kind": "TEXT SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.facet-crumbs",
+            "path": "div.client-stories-filters > ul.facet-crumbs > li > button.facet-crumbs-item",
+            "text": "legacy modernization",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#inside-youll-discover-1",
+            "text": "inside you'll discover:",
+            "cutMin": 114,
+            "cutMax": 114
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+            "text": "why modern platforms, infrastructure and practices turn mode",
+            "cutMin": 588,
+            "cutMax": 588
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 2,
+          "controlHidden": 1,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 15,
+          "horizontal": 9,
+          "offPage": 44,
+          "textNodes": 219,
+          "controls": 114,
+          "total": 3
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T09:41:22.032Z"
+  }
+}

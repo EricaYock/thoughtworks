@@ -1,0 +1,93 @@
+/* cta-band — canon "Navy closing CTA band" */
+.cta-band {
+  padding: 64px 0;
+  background-color: var(--c-navy);
+  text-align: center;
+}
+
+.cta-band .cta-band-inner {
+  padding: 0 16px;
+}
+
+.cta-band .cta-band-title {
+  color: var(--c-paper);
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.cta-band .cta-band-title :is(h2, h3, p) {
+  font: inherit;
+  color: inherit;
+}
+
+.cta-band .cta-band-cta {
+  margin-top: 60px;
+}
+
+.cta-band .cta-band-cta a.button {
+  font-weight: var(--fw-semibold);
+}
+
+@media (width >= 992px) {
+  .cta-band {
+    padding-right: var(--gutter);
+    padding-left: var(--gutter);
+    text-align: left;
+  }
+
+  .cta-band .cta-band-inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 0;
+  }
+
+  .cta-band .cta-band-title {
+    width: 70%;
+    font-size: 32px;
+  }
+
+  .cta-band .cta-band-cta {
+    margin-top: 0;
+  }
+}
+
+@media (width >= 1200px) {
+  .cta-band .cta-band-title {
+    font-size: 40px;
+  }
+}
+
+/* variant sans — program template: Inter statement, 24 px inset below 992, 80 % grid from 1200 */
+.cta-band.sans .cta-band-title {
+  font-family: var(--font-sans);
+}
+
+.cta-band.sans .cta-band-inner {
+  padding: 0 24px;
+}
+
+@media (width >= 992px) {
+  .cta-band.sans .cta-band-inner {
+    padding: 0;
+  }
+}
+
+@media (width >= 1200px) {
+  .cta-band.sans {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+}
+
+/* mar-t / mar-b (cluster-static-hubs hubs): the source's cmp__margin-top / cmp__margin-bottom —
+   3.75 rem of page white above / below the band */
+.cta-band.mar-t {
+  margin-top: 60px;
+}
+
+.cta-band.mar-b {
+  margin-bottom: 60px;
+}

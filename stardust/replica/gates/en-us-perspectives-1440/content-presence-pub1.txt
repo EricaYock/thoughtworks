@@ -1,0 +1,16 @@
+[live-session] waiting to pace live navigations to www.thoughtworks.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+content-presence @ 1440px (chrome) — origin https://www.thoughtworks.com/en-us/perspectives (docH 4890, 103 items, HTTP 200) vs served https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives (docH 4954, 109 items, HTTP 200)
+scope: main.compensate-header-height--long vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 1/1 | 0/0 | 0/0 | 0/0 | - |
+| 1 | perspectives | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 2 | prepare for the future of tech | 1/1 | 0/0 | 3/3 | 1/1 | - |
+| 3 | a question of trust: developing an agent | 9/9 | 0/0 | 1/1 | 7/7 | - |
+| 4 | "the reality is any organization that wa | 1/1 | 3/3 | 0/1 | 1/1 | - |
+| 5 | ready to gain your edge? | 1/1 | 0/0 | 0/1 | 0/0 | - |
+| 6 | subscribe to perspectives to stay ahead  | 1/1 | 1/1 | 10/9 | 0/0 | - |
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 0 hidden 0 / moved 0 extra 0 / count deltas 0
+Findings: none — every visible origin heading and link is visible on the served page
+Clipped (served side): 0 — origin side 1
+json → stardust/replica/gates/en-us-perspectives-1440/content-presence-pub1.json

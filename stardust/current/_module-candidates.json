@@ -1,0 +1,3905 @@
+{
+  "_provenance": {
+    "generatedBy": "stardust extract --prep §3 (module candidate detection)",
+    "generatedAt": "2026-11-30T20:23:58.854Z",
+    "site": "https://www.thoughtworks.com/",
+    "pagesScanned": 43,
+    "inputs": [
+      "current/pages/<slug>.json (headings, ctas, media.cssBackgrounds)",
+      "current/pages/<slug>.html (rendered DOM AEM component wrapper classes)"
+    ],
+    "notes": [
+      "forms[] absent from all page JSON (signal 4 unavailable); Marketo forms detected from rendered DOM",
+      "components.componentsByLandmark absent (signal 5 unavailable); AEM component wrapper classes used as structural signal",
+      "confidence: high = component class on >=3 pages AND a heading/CTA text repeated on >=3 pages; medium = class on >=3 pages only; speculative = <3 pages"
+    ]
+  },
+  "modules": [
+    {
+      "id": "candidate-f819d7d",
+      "name": "Site header (logo, mega-menu nav, locale switcher, search, Ask Tai)",
+      "confidence": "high",
+      "chrome": true,
+      "pageTypes": {
+        "static": 13,
+        "industry": 8,
+        "case-study": 2,
+        "landing": 3,
+        "listing": 4,
+        "program": 9,
+        "article": 3
+      },
+      "signals": [
+        {
+          "source": "ctas",
+          "value": "What we do",
+          "pages": 41
+        },
+        {
+          "source": "ctas",
+          "value": "Who we work with",
+          "pages": 41
+        },
+        {
+          "source": "ctas",
+          "value": "Search",
+          "pages": 41
+        },
+        {
+          "source": "ctas",
+          "value": "Ask Tai",
+          "pages": 41
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".cmp-experiencefragment--header",
+          "pages": 42,
+          "instances": 42
+        }
+      ],
+      "slots": [
+        {
+          "name": "logo",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "primary-nav",
+          "type": "list<link>",
+          "required": true
+        },
+        {
+          "name": "mega-menu-groups",
+          "type": "list<group>",
+          "required": false
+        },
+        {
+          "name": "locale-switcher",
+          "type": "list<link>",
+          "required": false
+        },
+        {
+          "name": "search",
+          "type": "form",
+          "required": false
+        },
+        {
+          "name": "contact-cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-alumni",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-engineering-research",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-porsche",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-sf-express",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-contact-us",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-engineering",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-insights",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-perspectives",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "en-us",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "index",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "insights-topic-machine-learning-and-ai",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "insights",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "profiles-service-line-leads-joe-murray",
+          "selector": ".cmp-experiencefragment--header"
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".cmp-experiencefragment--header"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-a928d4c",
+      "name": "Site footer (link columns, social icons, legal)",
+      "confidence": "high",
+      "chrome": true,
+      "pageTypes": {
+        "static": 14,
+        "industry": 8,
+        "case-study": 2,
+        "landing": 3,
+        "listing": 4,
+        "program": 9,
+        "article": 3
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: Company",
+          "pages": 41
+        },
+        {
+          "source": "headings",
+          "value": "h2: Site info",
+          "pages": 41
+        },
+        {
+          "source": "headings",
+          "value": "h2: Connect with us",
+          "pages": 41
+        },
+        {
+          "source": "ctas",
+          "value": "Modern slavery statement",
+          "pages": 41
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".footer__container",
+          "pages": 43,
+          "instances": 43
+        }
+      ],
+      "slots": [
+        {
+          "name": "link-columns",
+          "type": "list<{heading,links[]}>",
+          "required": true
+        },
+        {
+          "name": "social-links",
+          "type": "list<link>",
+          "required": false
+        },
+        {
+          "name": "legal-links",
+          "type": "list<link>",
+          "required": true
+        },
+        {
+          "name": "copyright",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-ai-works",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-alumni",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-engineering-research",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-porsche",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-sf-express",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-contact-us",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-engineering",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-insights",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-perspectives",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "en-us",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "index",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "insights-topic-machine-learning-and-ai",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "insights",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "profiles-service-line-leads-joe-murray",
+          "selector": ".footer__container"
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".footer__container"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-fdbf706",
+      "name": "Closing CTA band, navy ('Let's talk…' + Get in touch)",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 8,
+        "industry": 8,
+        "case-study": 2,
+        "landing": 3,
+        "listing": 3,
+        "program": 9,
+        "article": 3
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: Let's talk about your next project",
+          "pages": 3
+        },
+        {
+          "source": "ctas",
+          "value": "Get in touch",
+          "pages": 26
+        },
+        {
+          "source": "ctas",
+          "value": "Contact us",
+          "pages": 41
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".ctabanner",
+          "pages": 36,
+          "instances": 36
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-alumni",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-porsche",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-sf-express",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-insights",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "index",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "insights-topic-machine-learning-and-ai",
+          "selector": ".ctabanner:has(.cta-banner.regular)",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".ctabanner:has(.cta-banner.regular)"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-33d1fe5",
+      "name": "Image-backed promo banner (AI/works, Agent/works, careers)",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 3,
+        "landing": 3,
+        "program": 8,
+        "listing": 1
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: AI/works™. The breakthrough in how we deliver.",
+          "pages": 9
+        },
+        {
+          "source": "headings",
+          "value": "h2: Together let’s be extraordinary",
+          "pages": 3
+        },
+        {
+          "source": "media.cssBackgrounds",
+          "value": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/parallax/what-we-do/CTA_Platform_banner_4%20stock.jpg",
+          "pages": 5
+        },
+        {
+          "source": "media.cssBackgrounds",
+          "value": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/parallax/what-we-do/CTA_Platform_banner_1.jpg",
+          "pages": 2
+        },
+        {
+          "source": "media.cssBackgrounds",
+          "value": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/parallax/what-we-do/CTA_Platform_banner_3.jpg",
+          "pages": 3
+        },
+        {
+          "source": "media.cssBackgrounds",
+          "value": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/cta-banner/homepage/hp_cta_banner_large_careers%20(2",
+          "pages": 3
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".ctabanner",
+          "pages": 15,
+          "instances": 15
+        }
+      ],
+      "slots": [
+        {
+          "name": "background-image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "index",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights-topic-machine-learning-and-ai",
+          "selector": ".ctabanner:has(.cta-banner.large)",
+          "occurrence": 0
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-7678d39",
+      "name": "Hero banner, large (title + subtitle, Lottie animation on service pages)",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "static": 4,
+        "program": 8,
+        "article": 1
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".herobanner",
+          "pages": 13,
+          "instances": 13
+        }
+      ],
+      "slots": [
+        {
+          "name": "headline",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "subheadline",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "animation-or-image",
+          "type": "image|lottie",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-alumni",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".herobanner:has(.large-banner)"
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".herobanner:has(.large-banner)"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-bcd48c3",
+      "name": "Hero banner, small (article/topic title band)",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "article": 2,
+        "listing": 1,
+        "static": 1
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".herobanner",
+          "pages": 4,
+          "instances": 4
+        }
+      ],
+      "slots": [
+        {
+          "name": "headline",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "subheadline",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".herobanner:has(.small-banner)"
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".herobanner:has(.small-banner)"
+        },
+        {
+          "slug": "insights-topic-machine-learning-and-ai",
+          "selector": ".herobanner:has(.small-banner)"
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".herobanner:has(.small-banner)"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-d207b9a",
+      "name": "Split intro hero (title + text + CTA, side-by-side)",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "static": 4,
+        "industry": 8,
+        "listing": 2,
+        "program": 1
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".sideBySideTextWithCta",
+          "pages": 15,
+          "instances": 16
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "headline",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-engineering",
+          "selector": ".sideBySideTextWithCta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-engineering",
+          "selector": ".sideBySideTextWithCta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-insights",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".sideBySideTextWithCta"
+        },
+        {
+          "slug": "insights",
+          "selector": ".sideBySideTextWithCta"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-71f7193",
+      "name": "Client-story hero banner (client name + headline over image)",
+      "confidence": "speculative",
+      "chrome": false,
+      "pageTypes": {
+        "case-study": 2
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".clientstorybanner",
+          "pages": 2,
+          "instances": 2
+        }
+      ],
+      "slots": [
+        {
+          "name": "client-name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "headline",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-clients-porsche",
+          "selector": ".clientstorybanner"
+        },
+        {
+          "slug": "en-us-clients-sf-express",
+          "selector": ".clientstorybanner"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-a946f7c",
+      "name": "Image + text 50/50 band (home hero and feature bands)",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 2,
+        "industry": 7,
+        "landing": 3,
+        "listing": 1,
+        "program": 1
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h1: Change the economics of how your business runs and grows",
+          "pages": 3
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".imageandtext5050",
+          "pages": 14,
+          "instances": 25
+        }
+      ],
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-careers",
+          "selector": ".imageandtext5050",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".imageandtext5050",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".imageandtext5050"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".imageandtext5050"
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".imageandtext5050"
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".imageandtext5050"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".imageandtext5050"
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".imageandtext5050"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".imageandtext5050"
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".imageandtext5050",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".imageandtext5050",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".imageandtext5050",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".imageandtext5050",
+          "occurrence": 3
+        },
+        {
+          "slug": "en-us-perspectives",
+          "selector": ".imageandtext5050",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-perspectives",
+          "selector": ".imageandtext5050",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".imageandtext5050"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".imageandtext5050"
+        },
+        {
+          "slug": "en-us",
+          "selector": ".imageandtext5050",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us",
+          "selector": ".imageandtext5050",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us",
+          "selector": ".imageandtext5050",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us",
+          "selector": ".imageandtext5050",
+          "occurrence": 3
+        },
+        {
+          "slug": "index",
+          "selector": ".imageandtext5050",
+          "occurrence": 0
+        },
+        {
+          "slug": "index",
+          "selector": ".imageandtext5050",
+          "occurrence": 1
+        },
+        {
+          "slug": "index",
+          "selector": ".imageandtext5050",
+          "occurrence": 2
+        },
+        {
+          "slug": "index",
+          "selector": ".imageandtext5050",
+          "occurrence": 3
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-4a2db70",
+      "name": "Intro text with metric/stat columns",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "static": 1,
+        "program": 8
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".sideBySideTextWithMetrics",
+          "pages": 9,
+          "instances": 10
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "metrics",
+          "type": "list<{value,label}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".sideBySideTextWithMetrics",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-about-us",
+          "selector": ".sideBySideTextWithMetrics",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".sideBySideTextWithMetrics"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".sideBySideTextWithMetrics"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".sideBySideTextWithMetrics"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".sideBySideTextWithMetrics"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".sideBySideTextWithMetrics"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".sideBySideTextWithMetrics"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".sideBySideTextWithMetrics"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".sideBySideTextWithMetrics"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-6f2f77d",
+      "name": "Vertical tabs / accordion (\"How can we help you?\")",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 4,
+        "listing": 2,
+        "program": 8
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: How can we help you?",
+          "pages": 8
+        },
+        {
+          "source": "ctas",
+          "value": "How can we help you?",
+          "pages": 6
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".verticalTabs",
+          "pages": 14,
+          "instances": 14
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "tabs",
+          "type": "list<{label,heading,body,cta,image}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-insights",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".verticalTabs"
+        },
+        {
+          "slug": "insights",
+          "selector": ".verticalTabs"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-6031e4f",
+      "name": "Partner / client logo tiles",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 3,
+        "industry": 8,
+        "landing": 3,
+        "program": 9
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: Our trusted partners",
+          "pages": 11
+        },
+        {
+          "source": "headings",
+          "value": "h2: Our partnerships",
+          "pages": 5
+        },
+        {
+          "source": "headings",
+          "value": "h2: Our clients include",
+          "pages": 3
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".imageTiles",
+          "pages": 23,
+          "instances": 32
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "logos",
+          "type": "list<image>",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".imageTiles",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".imageTiles",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".imageTiles",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".imageTiles",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".imageTiles",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".imageTiles",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".imageTiles",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".imageTiles",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".imageTiles",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".imageTiles",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".imageTiles",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".imageTiles",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".imageTiles",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".imageTiles",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".imageTiles"
+        },
+        {
+          "slug": "en-us",
+          "selector": ".imageTiles",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us",
+          "selector": ".imageTiles",
+          "occurrence": 1
+        },
+        {
+          "slug": "index",
+          "selector": ".imageTiles",
+          "occurrence": 0
+        },
+        {
+          "slug": "index",
+          "selector": ".imageTiles",
+          "occurrence": 1
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-ed79e76",
+      "name": "Recommended-insights card grid (tag, image, title, CTA)",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 2,
+        "industry": 8,
+        "listing": 1,
+        "program": 1,
+        "article": 1
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: Recommended insights",
+          "pages": 5
+        },
+        {
+          "source": "ctas",
+          "value": "Read now",
+          "pages": 6
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".contentCards",
+          "pages": 13,
+          "instances": 15
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards",
+          "type": "list<{tag,image,title,link}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".contentCards",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-about-us",
+          "selector": ".contentCards",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".contentCards",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".contentCards",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "en-us-perspectives",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".contentCards"
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".contentCards"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-b606898",
+      "name": "Service / expertise card grid",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 2,
+        "industry": 4,
+        "landing": 3,
+        "listing": 2,
+        "program": 1
+      },
+      "signals": [
+        {
+          "source": "ctas",
+          "value": "Find out more",
+          "pages": 15
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".servicecards",
+          "pages": 12,
+          "instances": 13
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards",
+          "type": "list<{title,body,link}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-alumni",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "en-us-insights",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".servicecards",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".servicecards",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "index",
+          "selector": ".servicecards"
+        },
+        {
+          "slug": "insights",
+          "selector": ".servicecards"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-f717525",
+      "name": "\"Latest insights\" animated card row",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "program": 8
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: Latest insights",
+          "pages": 9
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".contentCardsWithAnimation",
+          "pages": 8,
+          "instances": 8
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "intro",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards",
+          "type": "list<{type,title,link}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".contentCardsWithAnimation"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".contentCardsWithAnimation"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".contentCardsWithAnimation"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".contentCardsWithAnimation"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".contentCardsWithAnimation"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".contentCardsWithAnimation"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".contentCardsWithAnimation"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".contentCardsWithAnimation"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-8eca7d2",
+      "name": "Insights / news carousel (\"What's new?\")",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 2,
+        "landing": 3,
+        "listing": 3
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: What's new?",
+          "pages": 5
+        },
+        {
+          "source": "ctas",
+          "value": "Previous",
+          "pages": 11
+        },
+        {
+          "source": "ctas",
+          "value": "Next",
+          "pages": 11
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".contentCarousel",
+          "pages": 8,
+          "instances": 8
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "slides",
+          "type": "list<{type,title,body,link,image}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-careers",
+          "selector": ".contentCarousel"
+        },
+        {
+          "slug": "en-us-engineering",
+          "selector": ".contentCarousel"
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".contentCarousel"
+        },
+        {
+          "slug": "en-us-insights",
+          "selector": ".contentCarousel"
+        },
+        {
+          "slug": "en-us-perspectives",
+          "selector": ".contentCarousel"
+        },
+        {
+          "slug": "en-us",
+          "selector": ".contentCarousel"
+        },
+        {
+          "slug": "index",
+          "selector": ".contentCarousel"
+        },
+        {
+          "slug": "insights",
+          "selector": ".contentCarousel"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-11d4dc3",
+      "name": "\"Featured content\" carousel with CTA banner",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "program": 5
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: Featured content",
+          "pages": 7
+        },
+        {
+          "source": "ctas",
+          "value": "Read now",
+          "pages": 6
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".contentCarouselWithCtaAndBanner",
+          "pages": 5,
+          "instances": 7
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "slides",
+          "type": "list<{title,body,link,image}>",
+          "required": true
+        },
+        {
+          "name": "banner-cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".contentCarouselWithCtaAndBanner"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".contentCarouselWithCtaAndBanner"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".contentCarouselWithCtaAndBanner",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".contentCarouselWithCtaAndBanner",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".contentCarouselWithCtaAndBanner"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".contentCarouselWithCtaAndBanner",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".contentCarouselWithCtaAndBanner",
+          "occurrence": 1
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-9e5f4d1",
+      "name": "Filterable client-story grid (\"Explore our client stories\")",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 1,
+        "program": 8
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: Explore our client stories",
+          "pages": 9
+        },
+        {
+          "source": "ctas",
+          "value": "Clear",
+          "pages": 8
+        },
+        {
+          "source": "ctas",
+          "value": "Industry",
+          "pages": 9
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".industryFilter",
+          "pages": 9,
+          "instances": 9
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "filters",
+          "type": "list<{facet,options[]}>",
+          "required": true
+        },
+        {
+          "name": "cards",
+          "type": "list<{tag,title,link,image}>",
+          "required": true
+        },
+        {
+          "name": "pagination",
+          "type": "control",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-clients",
+          "selector": ".industryFilter"
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".industryFilter"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".industryFilter"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".industryFilter"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".industryFilter"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".industryFilter"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".industryFilter"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".industryFilter"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".industryFilter"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-3fb66b6",
+      "name": "Related client stories carousel",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "industry": 6,
+        "case-study": 2
+      },
+      "signals": [
+        {
+          "source": "ctas",
+          "value": "Read this client story",
+          "pages": 10
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".relatedclientstories",
+          "pages": 8,
+          "instances": 9
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "stories",
+          "type": "list<{tag,title,link,image}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".relatedclientstories"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".relatedclientstories"
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".relatedclientstories"
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".relatedclientstories"
+        },
+        {
+          "slug": "en-us-clients-porsche",
+          "selector": ".relatedclientstories"
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".relatedclientstories"
+        },
+        {
+          "slug": "en-us-clients-sf-express",
+          "selector": ".relatedclientstories"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".relatedclientstories",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".relatedclientstories",
+          "occurrence": 1
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-f5d98dd",
+      "name": "Client quote / pull-quote",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "industry": 8,
+        "case-study": 1,
+        "article": 2
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".quote",
+          "pages": 11,
+          "instances": 13
+        }
+      ],
+      "slots": [
+        {
+          "name": "quote",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "attribution-name",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "attribution-role",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".quote"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".quote"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".quote"
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".quote"
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".quote"
+        },
+        {
+          "slug": "en-us-clients-porsche",
+          "selector": ".quote"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".quote"
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".quote"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".quote"
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".quote",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".quote",
+          "occurrence": 1
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".quote",
+          "occurrence": 2
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".quote"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-ddbbfbd",
+      "name": "\"Awards and news\" icon list with links",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "static": 1,
+        "program": 6
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: Awards and news",
+          "pages": 6
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".iconListWithCTA",
+          "pages": 7,
+          "instances": 7
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "items",
+          "type": "list<{icon,title,link}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".iconListWithCTA"
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".iconListWithCTA"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".iconListWithCTA"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".iconListWithCTA"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".iconListWithCTA"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".iconListWithCTA"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".iconListWithCTA"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-3c6eaf5",
+      "name": "Media collection (video/image card set)",
+      "confidence": "high",
+      "chrome": false,
+      "pageTypes": {
+        "industry": 3,
+        "landing": 3,
+        "static": 4
+      },
+      "signals": [
+        {
+          "source": "headings",
+          "value": "h2: Rebuild core systems",
+          "pages": 3
+        },
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".collectionOfMedia",
+          "pages": 10,
+          "instances": 16
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list<{media,title,body,link}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".collectionOfMedia"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".collectionOfMedia",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".collectionOfMedia",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".collectionOfMedia"
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".collectionOfMedia"
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".collectionOfMedia",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".collectionOfMedia",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".collectionOfMedia",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".collectionOfMedia"
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".collectionOfMedia",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".collectionOfMedia",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us",
+          "selector": ".collectionOfMedia"
+        },
+        {
+          "slug": "index",
+          "selector": ".collectionOfMedia"
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".collectionOfMedia",
+          "occurrence": 0
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".collectionOfMedia",
+          "occurrence": 1
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".collectionOfMedia",
+          "occurrence": 2
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-58f8126",
+      "name": "Text with CTA (rich-text section)",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "static": 8,
+        "industry": 8,
+        "case-study": 2,
+        "landing": 3,
+        "listing": 1,
+        "program": 9,
+        "article": 3
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".textwithcta",
+          "pages": 34,
+          "instances": 95
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-alumni",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-porsche",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".textwithcta",
+          "occurrence": 3
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-sf-express",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-how-we-work",
+          "selector": ".textwithcta",
+          "occurrence": 3
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-perspectives",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".textwithcta",
+          "occurrence": 3
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".textwithcta",
+          "occurrence": 3
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".textwithcta"
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us",
+          "selector": ".textwithcta",
+          "occurrence": 3
+        },
+        {
+          "slug": "index",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "index",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "index",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "index",
+          "selector": ".textwithcta",
+          "occurrence": 3
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 3
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 4
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 5
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 6
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 7
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 8
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 9
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 10
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 11
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 12
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 13
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".textwithcta",
+          "occurrence": 14
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".textwithcta",
+          "occurrence": 3
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 1
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 2
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 3
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 4
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 5
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 6
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 7
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 8
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 9
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 10
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".textwithcta",
+          "occurrence": 11
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".textwithcta"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-c03f876",
+      "name": "Side-by-side image and text",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "static": 4,
+        "industry": 3,
+        "program": 1,
+        "article": 2
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".sidebysideimageandtext",
+          "pages": 10,
+          "instances": 20
+        }
+      ],
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-careers",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".sidebysideimageandtext"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".sidebysideimageandtext"
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 3
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 3
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 4
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".sidebysideimageandtext",
+          "occurrence": 5
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".sidebysideimageandtext"
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".sidebysideimageandtext"
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".sidebysideimageandtext"
+        },
+        {
+          "slug": "profiles-service-line-leads-joe-murray",
+          "selector": ".sidebysideimageandtext"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-2119f6d",
+      "name": "Inline image / animated media (play-pause)",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "static": 4,
+        "industry": 7,
+        "listing": 2,
+        "program": 1,
+        "article": 2
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".inlineimage",
+          "pages": 16,
+          "instances": 23
+        }
+      ],
+      "slots": [
+        {
+          "name": "image-desktop",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "image-mobile",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "caption",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-about-us",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-alumni",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-alumni",
+          "selector": ".inlineimage",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-careers",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-insights",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".inlineimage",
+          "occurrence": 1
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".inlineimage",
+          "occurrence": 2
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".inlineimage",
+          "occurrence": 1
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".inlineimage",
+          "occurrence": 2
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".inlineimage",
+          "occurrence": 3
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".inlineimage",
+          "occurrence": 4
+        },
+        {
+          "slug": "insights",
+          "selector": ".inlineimage",
+          "occurrence": 0
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-ffbaf58",
+      "name": "Video player",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "static": 7,
+        "case-study": 1,
+        "article": 1
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".videocomponent",
+          "pages": 9,
+          "instances": 20
+        }
+      ],
+      "slots": [
+        {
+          "name": "video",
+          "type": "video",
+          "required": true
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-careers",
+          "selector": ".videocomponent"
+        },
+        {
+          "slug": "en-us-clients-sf-express",
+          "selector": ".videocomponent"
+        },
+        {
+          "slug": "en-us-clients",
+          "selector": ".videocomponent"
+        },
+        {
+          "slug": "en-us-engineering",
+          "selector": ".videocomponent"
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".videocomponent",
+          "occurrence": 0
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".videocomponent",
+          "occurrence": 1
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".videocomponent",
+          "occurrence": 2
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".videocomponent",
+          "occurrence": 3
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".videocomponent",
+          "occurrence": 4
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".videocomponent",
+          "occurrence": 5
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".videocomponent",
+          "occurrence": 6
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".videocomponent",
+          "occurrence": 7
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".videocomponent",
+          "occurrence": 8
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".videocomponent"
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".videocomponent"
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".videocomponent"
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".videocomponent",
+          "occurrence": 0
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".videocomponent",
+          "occurrence": 1
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".videocomponent",
+          "occurrence": 2
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".videocomponent",
+          "occurrence": 3
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-db5d7af",
+      "name": "Sticky back-navigation / anchor bar",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "static": 7,
+        "industry": 8,
+        "case-study": 2,
+        "listing": 2,
+        "program": 9,
+        "article": 3
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".backNavigation",
+          "pages": 31,
+          "instances": 31
+        }
+      ],
+      "slots": [
+        {
+          "name": "back-link",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "anchors",
+          "type": "list<link>",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-careers",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-automotive",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-cleantech-energy-utilities",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-financial-services",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-media-publishing",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-not-for-profit",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-porsche",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-public-sector",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-retail-ecommerce",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-sf-express",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-clients-travel-transport",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-paradigmshift",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-perspectives",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do-customer-experience",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do-data-modernization",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do-enterprise-ai",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do-legacy-modernization",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do-managed-services",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do-product-development",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do-software-defined-vehicles",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do-software-engineering",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do-technology-advisory-services",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "en-us-what-we-do",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "insights-topic-machine-learning-and-ai",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "profiles-service-line-leads-joe-murray",
+          "selector": ".backNavigation"
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".backNavigation"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-a940fbc",
+      "name": "Article meta strip (tags, AI summary, author/date, sharing)",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "case-study": 2,
+        "article": 3
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".tags",
+          "pages": 5,
+          "instances": 5
+        }
+      ],
+      "slots": [
+        {
+          "name": "tags",
+          "type": "list<link>",
+          "required": true
+        },
+        {
+          "name": "ai-summary",
+          "type": "control",
+          "required": false
+        },
+        {
+          "name": "byline",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "date",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "share-links",
+          "type": "list<link>",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-clients-porsche",
+          "selector": ".tags"
+        },
+        {
+          "slug": "en-us-clients-sf-express",
+          "selector": ".tags"
+        },
+        {
+          "slug": "insights-articles-building-what-matters-with-marty-cagan",
+          "selector": ".tags"
+        },
+        {
+          "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+          "selector": ".tags"
+        },
+        {
+          "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "selector": ".tags"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-8238e38",
+      "name": "Marketo form (subscribe / contact)",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "static": 3,
+        "listing": 1
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".marketoform",
+          "pages": 4,
+          "instances": 4
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "intro",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "form",
+          "type": "form",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-contact-us",
+          "selector": ".marketoform"
+        },
+        {
+          "slug": "en-us-perspectives",
+          "selector": ".marketoform"
+        },
+        {
+          "slug": "en-us-radar",
+          "selector": ".marketoform"
+        },
+        {
+          "slug": "en-us-reinvent",
+          "selector": ".marketoform"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-bf59c6f",
+      "name": "A–Z topic tag index",
+      "confidence": "medium",
+      "chrome": false,
+      "pageTypes": {
+        "listing": 3
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".tagList",
+          "pages": 3,
+          "instances": 3
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "letter-filters",
+          "type": "list<control>",
+          "required": true
+        },
+        {
+          "name": "tags",
+          "type": "list<link>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-insights",
+          "selector": ".tagList"
+        },
+        {
+          "slug": "insights-topic-machine-learning-and-ai",
+          "selector": ".tagList"
+        },
+        {
+          "slug": "insights",
+          "selector": ".tagList"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-e75bc04",
+      "name": "FAQ accordion",
+      "confidence": "speculative",
+      "chrome": false,
+      "pageTypes": {
+        "static": 2
+      },
+      "signals": [
+        {
+          "source": "renderedHtml.componentClass",
+          "value": ".faqcomponent",
+          "pages": 2,
+          "instances": 2
+        }
+      ],
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list<{question,answer}>",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-us-alumni",
+          "selector": ".faqcomponent"
+        },
+        {
+          "slug": "radar-faq",
+          "selector": ".faqcomponent"
+        }
+      ],
+      "status": "candidate"
+    }
+  ]
+}

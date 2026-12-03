@@ -1,0 +1,867 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-11-30T20:37:09.281Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.thoughtworks.com"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "OneTrust",
+   "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+   "attrs": {
+    "data-domain-script": "0672e960-ebfc-4d35-9282-95d501a3a4c1"
+   },
+   "groups": "OnetrustActiveGroups",
+   "event": "OneTrustGroupsUpdated",
+   "viaTagManager": false,
+   "enabled": false
+  },
+  "model": "per-tag",
+  "categories": [
+   {
+    "id": "C0001",
+    "name": "Strictly Necessary Cookies",
+    "status": "always active"
+   },
+   {
+    "id": "C0002",
+    "name": "Performance Cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "C0003",
+    "name": "Functional Cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "C0005",
+    "name": "Social Media Cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "C0004",
+    "name": "Targeting Cookies",
+    "status": "inactive"
+   }
+  ],
+  "ruleSets": 5,
+  "consentMode": null
+ },
+ "routes": [
+  {
+   "id": "adobe-launch",
+   "vendor": "Adobe Launch",
+   "src": "https://assets.adobedtm.com/84cc8abb68ee/66379ea41ec7/launch-05a268c45e15.min.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager-1",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-P97X8B",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager-2",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-5FFKSW68",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: Google Analytics / Ads",
+  "analytics: session replay",
+  "marketing: Marketo Munchkin",
+  "marketing: ad / retargeting pixel"
+ ],
+ "tagManagers": [
+  "Adobe Launch",
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "adobeDataLayer",
+  "dataLayer",
+  "digitalData"
+ ],
+ "tagNotes": {},
+ "rewrite": {
+  "rules": [
+   {
+    "id": "RL0ff0219fba814126b68b8f0d3f0d94e1",
+    "name": "Third Party|Custom Code|DW - GAds - Xconf Singapore Clicks _update",
+    "paths": [],
+    "selectors": [
+     "#aboutxconf > div > div > div.cmp-image-and-text__container__text > div.cta.aem-GridColumn.aem-GridColumn--medium--3 > a > span"
+    ]
+   },
+   {
+    "id": "RL1a5cae63fcd744f5ad369215f778082c",
+    "name": "Third Party|Custom Code|Linkedin|Radar PDF Download ",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RL5c56b2656b6f4266a775cc726bbec29a",
+    "name": "Splash|linkclick",
+    "paths": [],
+    "selectors": [
+     ".button-link.custom-button"
+    ]
+   },
+   {
+    "id": "RL82a495cdf6d9464fb59a474e9afca016",
+    "name": "Prefill marketo fields",
+    "paths": [],
+    "selectors": [
+     "form",
+     "form"
+    ]
+   },
+   {
+    "id": "RLe0d12997be2f4c4eb056e41e4e4c3132",
+    "name": "Third Party|Custom Code|Facebook|DW - FB - Vapasi (Register Your Interest)",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RLf08f893ebf0d4510927bfa575565508a",
+    "name": "Third Party|Custom Code|DW - FB - Xconf Singapore|DW - Linkedin - Xconf Singapore|DW - GAds - Xconf Singapore Clicks copy",
+    "paths": [],
+    "selectors": [
+     "#aboutxconf > div > div > div.cmp-image-and-text__container__text > div.cta.aem-GridColumn.aem-GridColumn--medium--3 > a > span"
+    ]
+   }
+  ],
+  "dataElements": [],
+  "library": "Adobe Launch",
+  "dataLayer": [
+   {
+    "id": "RL03e1ad3666d94324a8d8fe3ecb583a9f",
+    "name": "Third Party|Custom Code|Facebook lead code|Career Access form fill",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL042c35a7cf604a67b2aa74376a1d5cec",
+    "name": "Third Party|Custom Code|Vatic AI Video 60s pixel",
+    "events": [
+     "video 60 seconds"
+    ]
+   },
+   {
+    "id": "RL063bba9b804f4328999b1b2a441bf050",
+    "name": "Third Party|Custom Code| Vatic AI Google Adwords | All Pdfs View",
+    "events": [
+     "link click"
+    ]
+   },
+   {
+    "id": "RL0811fa84153f4399a0ef534b08579317",
+    "name": "Rule: Third Party|Custom Code|Google Adwords Conversion DE - Submit a Contact Us Form Test 3",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL0aade6d6d12e4a49b0c9395a6cef8258",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Event Sign Up",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL0ae98763f4054f78bb257b72a54c0376",
+    "name": "Third Party|Custom Code| Vatic AI PDF download form submit pixel",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL0b3730b6fd6940e6ab41182961336e39",
+    "name": "Third Party| Custom Code| Facebook Jobs Submit Application - Thailand",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL0e294d316e994f69a51f9d0d3de881e1",
+    "name": "Third Party|Custom Code|Google Adwords Conversion PT - Submit Lead Form - Ebooks",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL0eb5c743a6cc4179a9168fcf3015d359",
+    "name": "AA|ACDL|Animation Interaction",
+    "events": [
+     "animation interaction"
+    ]
+   },
+   {
+    "id": "RL14dbc04c2e1e4532b82f24c44ed6fb77",
+    "name": "Third Party|Custom Code|Google Adwords Conversion PT - Event Sign Up",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL19d04619cd6047d6b1135c9b14d70469",
+    "name": "AA|ACDL|Social Media Interactions",
+    "events": [
+     "social media click"
+    ]
+   },
+   {
+    "id": "RL1b42be3eb8354654a63a640c5d748c9e",
+    "name": "AA|ACDL|Search Results",
+    "events": [
+     "search results"
+    ]
+   },
+   {
+    "id": "RL1b8de079323040b0a53f159112bdd327",
+    "name": "AA|ACDL|Office Location",
+    "events": [
+     "office location view"
+    ]
+   },
+   {
+    "id": "RL2213759ca6bc47f4a2cc339ab789986e",
+    "name": "Third Party|Custom Code|Google Adwords Conversion PT - Subscribe - Access Thoughtworks",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL22eaf44cca7148adb37343ab8607e166",
+    "name": "Rule: Third Party|Custom Code|Google Adwords Conversion ZH - Submit a Contact Us Form",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL269a53404d594af5966450c8e58af5d2",
+    "name": "Rule: Third Party|Custom Code|Google Adwords Conversion ES - Submit a Contact Us Form",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL2b2d664ade764fb8bba461c3e44adf6d",
+    "name": "AA|ACDL|Radar Interactions",
+    "events": [
+     "radar interaction"
+    ]
+   },
+   {
+    "id": "RL2bfff557f02340b998c20a194f7449d5",
+    "name": "Third Party|Custom Code|Linkedin|Xandr|Twitter|FormFills(except jobs/access)",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL2ec377ad43b8455c9ac73b3ac6596157",
+    "name": "Third Party|Custom Code| Vatic AI Google Ads Conversion DV 360  Jul 25 - subscribe podcast",
+    "events": [
+     "link click"
+    ]
+   },
+   {
+    "id": "RL3449dcc7e8164c78af2deac5344f3fc9",
+    "name": "AA|ACDL|Form Submit",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL3477721f9c10421aa27bcf4bc2bcfcfa",
+    "name": "Third Party|Custom Code|Facebook|DW - FB - Contact ",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL34789b6683e34072987b6c9dcf38f542",
+    "name": "Third Party| Custom Code| Google Jobs Submit Application",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL3678590f51674dd6839e62527e91cc36",
+    "name": "AA|ACDL|DFM Step",
+    "events": [
+     "dfm step"
+    ]
+   },
+   {
+    "id": "RL391d5d9f362242338537f693e991b186",
+    "name": "Rule: Third Party|Custom Code|Google Adwords Conversion India - XConf India 2024 Form",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL39bdef4d2b004390941d3a3bed453677",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Subscribe - Access Thoughtworks",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL3a190c4240b74a8abcb7f24fb9cfcef9",
+    "name": "Third Party|Custom Code|Facebook|DW - FB - Subscribe",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL3b64701f89754e7399a1e2572f17b2be",
+    "name": "Third Party|Custom Code|Facebook lead code|Career form submit",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL3c55c98cb4944aebae49435ffc878128",
+    "name": "AA|Plugins|Initialize",
+    "events": [
+     "initializePlugins"
+    ]
+   },
+   {
+    "id": "RL3e059a27e5dd4722b4a833e49c8fb263",
+    "name": "Third Party|Custom Code|Google Adwords Conversion PT - Submit Lead Form - Reports",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL427c608d0b4a4fbe891db64c808d5296",
+    "name": "AA|ACDL|Looking Glass Interactions",
+    "events": [
+     "looking glass interaction"
+    ]
+   },
+   {
+    "id": "RL44fffe08f2f143dd8bd8f068e1e06520",
+    "name": "AA|ACDL|Video 25",
+    "events": [
+     "video 25"
+    ]
+   },
+   {
+    "id": "RL46385ac1a47a4c07bf007b4e13ac0370",
+    "name": "Third Party|Custom Code| Vatic AI Google Ads Conversion Jul 25 - Order Book (Amazon)",
+    "events": [
+     "link click"
+    ]
+   },
+   {
+    "id": "RL4f080ae7953d483faac0996b9c1f7513",
+    "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format | All Pdfs View",
+    "events": [
+     "link click"
+    ]
+   },
+   {
+    "id": "RL53328e8499b346a6a23e19d2129eccc1",
+    "name": "Third Party| Custom Code| LinkedIn Jobs Submit Application - Brazil | Facebook Jobs Submit Application - Brazil",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL58349045854d4df5aaa83966cc44baa3",
+    "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format Conversion video view or start ",
+    "events": [
+     "video start"
+    ]
+   },
+   {
+    "id": "RL5b43a1fcb5a94b70a79f7492fb953230",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit Lead Form - Ebooks",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL5cf0a98e7ef14471b4eb5f86433755d1",
+    "name": "Third Party| Custom Code| LinkedIn Jobs Submit Application - India",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL5f825d35f7dd4202998db6aeb8d37ba7",
+    "name": "Third Party|Custom Code|Google Adwords Conversion ES - Subscribe - Technology Radar",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL61b7d176c88f4dbdac5da2a4668e346c",
+    "name": "AA|ACDL|Navigation Interaction",
+    "events": [
+     "navigation interaction"
+    ]
+   },
+   {
+    "id": "RL61dac66b26e54d4087cf48da3d1bcfe3",
+    "name": "Third Party|Custom Code|Facebook|DW - FB - FormFill ",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL61f16ead2a47479cb04857e8d183fc6b",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Subscribe - XConf Newsletter",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL64d8031824ed447a9a31d1bfc58a91b8",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit a Contact Us Form Test 3",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL6989604842634844845da6bfd1ec4831",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Tech Horizon 2024 Individual Registration",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL6afad022c31a4a8b9b44f2b0e7ceb5dd",
+    "name": "AA|ACDL|Popular Search Results",
+    "events": [
+     "popular search results"
+    ]
+   },
+   {
+    "id": "RL6d425ca1e8fd44a8beb6be0181492ecb",
+    "name": "AA|ACDL|Content View",
+    "events": [
+     "content view"
+    ]
+   },
+   {
+    "id": "RL76975f15373e49f48fe912306f2c40ef",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit Lead Form - Interactive Tool - Digital Fluency",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL76e09a17cb0f44dbbf69f96b53ab264c",
+    "name": "AA|ACDL|Search Selection",
+    "events": [
+     "global organic result",
+     "search selection"
+    ]
+   },
+   {
+    "id": "RL78f98e5ca23a4a5fa6c0adb1716c19b0",
+    "name": "Third Party|Custom Code|Google Adwords Conversion PT - Subscribe - Perspectives",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL7c78c78626e44b0099a724f2466d9d70",
+    "name": "AA|ACDL|Video 75",
+    "events": [
+     "video 75"
+    ]
+   },
+   {
+    "id": "RL7e83096ab08240539580196066d4c564",
+    "name": "Third Party|Custom Code|DW - LinkedIn - FormFill-2|",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL8099d3db1edf40708ad6f323984d7141",
+    "name": "Third Party|Custom Code|DW - LinkedIn - Vapasi BA",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL80ea3a48c0014422aa541e9173945bff",
+    "name": "AA|ACDL|DFM Start",
+    "events": [
+     "dfm start"
+    ]
+   },
+   {
+    "id": "RL87b3099631504c8a822a92c79de8a210",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Subscribe - Perspectives",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL8f4ab043cb6e4241bd6efa7d8e9280b7",
+    "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format Conversion Jul 25 - Order Book (Amazon)",
+    "events": [
+     "link click"
+    ]
+   },
+   {
+    "id": "RL8fa9da49e1044463b95e904e128a1731",
+    "name": "AA|ACDL|Form Start",
+    "events": [
+     "form start"
+    ]
+   },
+   {
+    "id": "RL8ff1081509f941f396708c6c73a31846",
+    "name": "AA|ACDL|Video Complete",
+    "events": [
+     "video complete"
+    ]
+   },
+   {
+    "id": "RL91f6c517ed434df3ad9724605c9ebcf6",
+    "name": "AA|ACDL|Video Start",
+    "events": [
+     "video start"
+    ]
+   },
+   {
+    "id": "RL9509f3986a5d45798a316fe1fb5249ff",
+    "name": "AA|ACDL|Most Searched Results",
+    "events": [
+     "most searched results"
+    ]
+   },
+   {
+    "id": "RL9b349cf3ab9d4d60acb5f5408517133c",
+    "name": "Third Party|Custom Code|Google Adwords Conversion DE - Subscribe - Perspectives",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL9bc879938f9048e5b66cb59ef689ed46",
+    "name": "AA|ACDL|DFM Complete",
+    "events": [
+     "dfm complete"
+    ]
+   },
+   {
+    "id": "RL9c1e50fbbb5d4a44a32f020e237924f7",
+    "name": "Rule: Third Party|Custom Code|Google Adwords Conversion India - google-cloud next us 2025Form",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RL9cc5766b392f41f7bc0bbbd560b9e3ac",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Subscribe - Technology Radar",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLa013b71284524f0d8b43092d9ff2e2bb",
+    "name": "Third Party|Custom Code|DW - LinkedIn - XConf India Lead|DW - GAds - XConf India Lead",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLa46b345ed72f4b008845d659d34a759f",
+    "name": "AA|ACDL|Page View",
+    "events": [
+     "page view"
+    ]
+   },
+   {
+    "id": "RLa877ea9591bb48a1a688cc447a469658",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit Lead Form - Reports",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLa934e85996fa471ea13bde11607c572e",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Submit Lead Form - Whitepapers",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLac642ccbf29541679df5c782dafc88a8",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Event Sign Up (with dietary restrictions)",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLb1d7408cd6834fc78e816a7127018388",
+    "name": "Third Party|Custom Code| Vatic AI Google Adwords Conversion video view or start",
+    "events": [
+     "video start"
+    ]
+   },
+   {
+    "id": "RLb43804ca2699428886c852317cc98178",
+    "name": "Third Party| Custom Code| Linkedin Jobs Submit Application",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLb5118fd34eef4dd483bdb49c81f3903b",
+    "name": "Third Party|Custom Code| Vatic AI DV360 Activity Format Submit a Contact Us Form",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLb63120a5867b48d68eb77b807a35ae1d",
+    "name": "Third Party|Custom Code|Forrester Webinar Google Conversions|Forrester Webinar LinkedIn Conversion",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLb790f2121c47422289b8dea446a4d1b0",
+    "name": "Third Party|Custom Code|Google Adwords Conversion PT - Submit Lead Form - Whitepapers",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLb7c33b5a09ef479b80f0bc130b1c3026",
+    "name": "Third Party|Custom Code|Facebook|DW - FB - Submit Application",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLbf8aa78744e4481b85cd209e2062ca64",
+    "name": "AA|ACDL|Form Error",
+    "events": [
+     "form error"
+    ]
+   },
+   {
+    "id": "RLc032c70433054ec8a1b0b23608221915",
+    "name": "Third Party|Custom Code|Google Adwords Conversion PT - Subscribe - XConf Newsletter",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLc243e32cbc1a41f58d6165132814fbb4",
+    "name": "Third Party|Custom Code| Vatic AI Google Adwords Conversion Submit a Contact Us Form",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLc2af14f564194fb2915d70094ad764c4",
+    "name": "Third Party|Custom Code|Google Adwords Conversion - Career Access (En & ES)",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLc31e65b0942f454f85efd1acf89c000c",
+    "name": "Third Party|Custom Code|Google Adwords Conversion PT - Subscribe - Technology Radar",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLca7aa02bb3094ebeb431cea62d10efdd",
+    "name": "Third Party|Custom Code|Google Adwords Conversion EN - Signup Form",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLcd29b8a1b7df49218e4c797e26cad66b",
+    "name": "Third Party|Custom Code|Google Adwords Conversion PT - Submit a Contact Us Form",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLd67095f36bcb41b68e6bdf6d19cd8fb7",
+    "name": "AA|ACDL|Slider Interaction",
+    "events": [
+     "slider interaction"
+    ]
+   },
+   {
+    "id": "RLdd79ad58c8514e62883c8181255c646d",
+    "name": "AA|ACDL|Video 50",
+    "events": [
+     "video 50"
+    ]
+   },
+   {
+    "id": "RLe222730eff9d497a8586b71b1da1b234",
+    "name": "Third Party|Custom Code|LinkedIn Conversion - Career Access (En & ES)|Facebook lead code (Career Access Form Fills)|Twitter Conversion - Career Access (En & ES)",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLf30130254c384a2b8c085268829a5a6a",
+    "name": "AA|ACDL|Click Tracking",
+    "events": [
+     "link click"
+    ]
+   },
+   {
+    "id": "RLf62a4b91235940d68a612017f96f3f08",
+    "name": "Third Party|Custom Code|DW - LinkedIn - FormFill",
+    "events": [
+     "form submit"
+    ]
+   },
+   {
+    "id": "RLf7b3f03174a749c3aba7e16dbcee7279",
+    "name": "AA|ACDL|Search Filter",
+    "events": [
+     "global search by filter",
+     "search filter"
+    ]
+   },
+   {
+    "id": "RLf8b1d7aeae1348858e589dc6e47f9429",
+    "name": "Third Party|Custom Code| Google Adwords | All Pdfs",
+    "events": [
+     "link click"
+    ]
+   },
+   {
+    "id": "RLf8db5b30612b411fbc7605d301656489",
+    "name": "Third Party|Custom Code|DW - LinkedIn - XConf Thailand Lead|DW - GAds - XConf Thailand Lead",
+    "events": [
+     "form submit"
+    ]
+   }
+  ],
+  "dataLayerPaths": [
+   "search.num_results",
+   "formDetails.keyword",
+   "lookingGlassDetails.prevalence",
+   "socialMedia.actionType",
+   "contentDetails.persona",
+   "page.errorDetails.error404",
+   "videoDetails.videoDuration",
+   "eventAction",
+   "search.resultName",
+   "contentDetails.title",
+   "dfmDetails.fluencyLevel",
+   "search.filterCity",
+   "blipDetail.blipPublishedDate",
+   "radarDetails.blipTopic",
+   "page.category.pageTemplateType",
+   "search.term",
+   "page.pageInfo.country",
+   "formDetails.formTeamField",
+   "formDetails.formLocationField",
+   "content.eventAction",
+   "content.interactionType",
+   "search.filterRole",
+   "contentDetails.primaryTopic",
+   "dfmDetails.stepNumber",
+   "blipDetail.blipRing",
+   "search.resultType",
+   "page.category.sitesection3",
+   "radarDetails.quadrant",
+   "content.journeyStage",
+   "formDetails.formErrorFields",
+   "search.type",
+   "search.filterCountry",
+   "contentDetails.publishDate",
+   "page.errorDetails.errorCode",
+   "content.eventDestination",
+   "lookingGlassDetails.volume",
+   "officeDetails.locationRegion",
+   "search.filterName",
+   "lookingGlassDetails.trendName",
+   "search.resultNumOther",
+   "videoDetails.videoName",
+   "page.pageInfo.server",
+   "videoDetails.videoType",
+   "dfmDetails.stepName",
+   "dfmDetails.dfmReport",
+   "eventDestination",
+   "contentDetails.industry",
+   "page.category.sitesection1",
+   "formDetails.formType",
+   "eventLabel",
+   "blipDetail.blipUpdatedDate",
+   "lookingGlassDetails.strategicResponse",
+   "radarDetails.contentDate",
+   "contentDetails.secondaryTopic",
+   "radarDetails.interactionType",
+   "page.category.serviceLine",
+   "search.resultLink",
+   "search.searchText",
+   "page.category.sitesection2",
+   "page.pageInfo.pageName",
+   "search.filterValue",
+   "page.errorDetails.errorName",
+   "content.eventCategory",
+   "page.category.subServiceLine",
+   "socialMedia.platformName",
+   "search.numOfResults",
+   "blipDetail.blipName",
+   "radarDetails.ring",
+   "officeDetails.locationType",
+   "lookingGlassDetails.lensName",
+   "page.pageInfo.language",
+   "contentDetails.contentFreshness",
+   "blipDetail.blipQuadrant",
+   "contentDetails.authorName",
+   "radarDetails.parentBlipTopic",
+   "lookingGlassDetails.interactionType",
+   "search.resultPosition",
+   "search.nullResult",
+   "eventCategory",
+   "content.eventLabel",
+   "contentDetails.region",
+   "contentDetails.contentType"
+  ]
+ },
+ "aemMartech": null,
+ "target": {
+  "atjs": {
+   "from": "launch",
+   "extension": "adobe-target-v2"
+  },
+  "webSdk": null,
+  "enabled": false
+ }
+}

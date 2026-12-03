@@ -1,0 +1,2349 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us",
+ "at": "2026-12-01T14:37:20.483Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "390": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div:nth-of-type(1)>a:nth-of-type(1)",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us",
+     "expanded": null,
+     "rect": [
+      16,
+      17,
+      136,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Menu",
+     "key": "menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#menu-open",
+     "expanded": "false",
+     "rect": [
+      312,
+      1,
+      62,
+      52
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "Ask Tai",
+          "href": "https://www.thoughtworks.com/en-us/tai"
+         },
+         {
+          "text": "What we do",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do"
+         },
+         {
+          "text": "How we work",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/how-we-work"
+         },
+         {
+          "text": "Who we work with",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients"
+         },
+         {
+          "text": "Insights",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/insights"
+         },
+         {
+          "text": "Engineering",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering"
+         },
+         {
+          "text": "Careers",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/careers"
+         },
+         {
+          "text": "About",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/about-us"
+         },
+         {
+          "text": "Contact",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/contact-us"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Close",
+         "Search",
+         "United States | English",
+         "What we do",
+         "How we work",
+         "Who we work with",
+         "Insights",
+         "Careers",
+         "About"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         22,
+         390,
+         715
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "div.site-header"
+        }
+       ],
+       "shot": "390-001-Menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "Ask Tai",
+          "href": "https://www.thoughtworks.com/en-us/tai"
+         },
+         {
+          "text": "What we do",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do"
+         },
+         {
+          "text": "How we work",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/how-we-work"
+         },
+         {
+          "text": "Who we work with",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients"
+         },
+         {
+          "text": "Insights",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/insights"
+         },
+         {
+          "text": "Engineering",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering"
+         },
+         {
+          "text": "Careers",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/careers"
+         },
+         {
+          "text": "About",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/about-us"
+         },
+         {
+          "text": "Contact",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/contact-us"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Close",
+         "Search",
+         "United States | English",
+         "What we do",
+         "How we work",
+         "Who we work with",
+         "Insights",
+         "Careers",
+         "About"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         22,
+         390,
+         715
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "div.site-header"
+        }
+       ],
+       "shot": "390-002-Menu-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Close",
+       "key": "close",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#menu-close",
+       "expanded": "true",
+       "rect": [
+        305,
+        22,
+        61,
+        17
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 14,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Menu"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           390,
+           54
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "div.site-header"
+          }
+         ],
+         "shot": "390-003-Close-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 14,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Menu"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           390,
+           54
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "div.site-header"
+          }
+         ],
+         "shot": "390-004-Close-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Type to search...",
+       "key": "type to search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#site-search-mobile>div>input",
+       "expanded": null,
+       "rect": [
+        0,
+        49,
+        325,
+        48
+       ],
+       "actions": {},
+       "search": {
+        "probe": "united",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.thoughtworks.com/en-us/search?q={q}"
+       }
+      },
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#site-search-mobile>div>button",
+       "expanded": null,
+       "rect": [
+        325,
+        49,
+        65,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.thoughtworks.com/en-us/search?q="
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.thoughtworks.com/en-us/search?q="
+        }
+       }
+      },
+      {
+       "name": "United States | English",
+       "key": "united states english",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#site-nav>div:nth-of-type(2)>div>div",
+       "expanded": "false",
+       "rect": [
+        0,
+        177,
+        390,
+        60
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-au"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-br"
+           },
+           {
+            "text": "Português",
+            "href": "https://www.thoughtworks.com/pt-br"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-ca"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-cl"
+           },
+           {
+            "text": "Español",
+            "href": "https://www.thoughtworks.com/es-cl"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-cn"
+           },
+           {
+            "text": "Chinese",
+            "href": "https://www.thoughtworks.com/zh-cn"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-ec"
+           },
+           {
+            "text": "Español",
+            "href": "https://www.thoughtworks.com/es-ec"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-de"
+           },
+           {
+            "text": "Deutsch",
+            "href": "https://www.thoughtworks.com/de-de"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-in"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-sg"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-es"
+           },
+           {
+            "text": "Español",
+            "href": "https://www.thoughtworks.com/es-es"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-th"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-gb"
+           },
+           {
+            "text": "English",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us"
+           },
+           {
+            "text": "English",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/"
+           }
+          ],
+          "headings": [],
+          "images": 14,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           237,
+           390,
+           607
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-005-United-States-English-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-au"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-br"
+           },
+           {
+            "text": "Português",
+            "href": "https://www.thoughtworks.com/pt-br"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-ca"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-cl"
+           },
+           {
+            "text": "Español",
+            "href": "https://www.thoughtworks.com/es-cl"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-cn"
+           },
+           {
+            "text": "Chinese",
+            "href": "https://www.thoughtworks.com/zh-cn"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-ec"
+           },
+           {
+            "text": "Español",
+            "href": "https://www.thoughtworks.com/es-ec"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-de"
+           },
+           {
+            "text": "Deutsch",
+            "href": "https://www.thoughtworks.com/de-de"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-in"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-sg"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-es"
+           },
+           {
+            "text": "Español",
+            "href": "https://www.thoughtworks.com/es-es"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-th"
+           },
+           {
+            "text": "English",
+            "href": "https://www.thoughtworks.com/en-gb"
+           },
+           {
+            "text": "English",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us"
+           },
+           {
+            "text": "English",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/"
+           }
+          ],
+          "headings": [],
+          "images": 14,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           237,
+           390,
+           607
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-006-United-States-English-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "What we do",
+       "key": "what we do",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#site-nav>nav>ul>li:nth-of-type(1)>a",
+       "expanded": "false",
+       "rect": [
+        24,
+        258,
+        342,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do"
+           },
+           {
+            "text": "Legacy Modernization",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/legacy-modernization"
+           },
+           {
+            "text": "Customer Experience",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/customer-experience"
+           },
+           {
+            "text": "Software Engineering",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/software-engineering"
+           },
+           {
+            "text": "Data Modernization",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/data-modernization"
+           },
+           {
+            "text": "Product Development",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/product-development"
+           },
+           {
+            "text": "Technology Advisory",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/technology-advisory-services"
+           },
+           {
+            "text": "Enterprise AI",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/enterprise-ai"
+           },
+           {
+            "text": "Managed Services",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/managed-services"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           298,
+           390,
+           545
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-007-What-we-do-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do"
+           },
+           {
+            "text": "Legacy Modernization",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/legacy-modernization"
+           },
+           {
+            "text": "Customer Experience",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/customer-experience"
+           },
+           {
+            "text": "Software Engineering",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/software-engineering"
+           },
+           {
+            "text": "Data Modernization",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/data-modernization"
+           },
+           {
+            "text": "Product Development",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/product-development"
+           },
+           {
+            "text": "Technology Advisory",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/technology-advisory-services"
+           },
+           {
+            "text": "Enterprise AI",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/enterprise-ai"
+           },
+           {
+            "text": "Managed Services",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/managed-services"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           298,
+           390,
+           545
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-008-What-we-do-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "How we work",
+       "key": "how we work",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#site-nav>nav>ul>li:nth-of-type(2)>a",
+       "expanded": "false",
+       "rect": [
+        24,
+        323,
+        342,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/how-we-work"
+           },
+           {
+            "text": "AI/works™",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/ai/works"
+           },
+           {
+            "text": "Agent/works™",
+            "href": "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           363,
+           390,
+           172
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-009-How-we-work-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/how-we-work"
+           },
+           {
+            "text": "AI/works™",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/ai/works"
+           },
+           {
+            "text": "Agent/works™",
+            "href": "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           363,
+           390,
+           172
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-010-How-we-work-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Who we work with",
+       "key": "who we work with",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#site-nav>nav>ul>li:nth-of-type(3)>a",
+       "expanded": "false",
+       "rect": [
+        24,
+        388,
+        342,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients"
+           },
+           {
+            "text": "Automotive",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/automotive"
+           },
+           {
+            "text": "Public Sector",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/public-sector"
+           },
+           {
+            "text": "Energy",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/cleantech-energy-utilities"
+           },
+           {
+            "text": "Media and Publishing",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/media-publishing"
+           },
+           {
+            "text": "Retail and E-commerce",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/retail-ecommerce"
+           },
+           {
+            "text": "Financial Services",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/financial-services"
+           },
+           {
+            "text": "Not-for-profit",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/not-for-profit"
+           },
+           {
+            "text": "Travel and Transport",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/travel-transport"
+           },
+           {
+            "text": "Utilities",
+            "href": "https://www.thoughtworks.com/en-us/clients/power-and-utilities"
+           },
+           {
+            "text": "Manufacturing and Engineering",
+            "href": "https://www.thoughtworks.com/en-us/clients/manufacturing-and-engineering"
+           },
+           {
+            "text": "Life Sciences and Medtech",
+            "href": "https://www.thoughtworks.com/en-us/clients/life-sciences-and-medtech"
+           },
+           {
+            "text": "Scaleups",
+            "href": "https://www.thoughtworks.com/en-us/clients/scaleups"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           428,
+           390,
+           416
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-011-Who-we-work-with-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients"
+           },
+           {
+            "text": "Automotive",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/automotive"
+           },
+           {
+            "text": "Public Sector",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/public-sector"
+           },
+           {
+            "text": "Energy",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/cleantech-energy-utilities"
+           },
+           {
+            "text": "Media and Publishing",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/media-publishing"
+           },
+           {
+            "text": "Retail and E-commerce",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/retail-ecommerce"
+           },
+           {
+            "text": "Financial Services",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/financial-services"
+           },
+           {
+            "text": "Not-for-profit",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/not-for-profit"
+           },
+           {
+            "text": "Travel and Transport",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/travel-transport"
+           },
+           {
+            "text": "Utilities",
+            "href": "https://www.thoughtworks.com/en-us/clients/power-and-utilities"
+           },
+           {
+            "text": "Manufacturing and Engineering",
+            "href": "https://www.thoughtworks.com/en-us/clients/manufacturing-and-engineering"
+           },
+           {
+            "text": "Life Sciences and Medtech",
+            "href": "https://www.thoughtworks.com/en-us/clients/life-sciences-and-medtech"
+           },
+           {
+            "text": "Scaleups",
+            "href": "https://www.thoughtworks.com/en-us/clients/scaleups"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           428,
+           390,
+           416
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-012-Who-we-work-with-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Insights",
+       "key": "insights",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#site-nav>nav>ul>li:nth-of-type(4)>a",
+       "expanded": "false",
+       "rect": [
+        24,
+        453,
+        342,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/insights"
+           },
+           {
+            "text": "AI",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/machine-learning-and-ai"
+           },
+           {
+            "text": "Cloud",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/cloud"
+           },
+           {
+            "text": "Customer Experience",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/customer-experience"
+           },
+           {
+            "text": "Legacy Modernization",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/legacy-modernization"
+           },
+           {
+            "text": "Platforms",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/platforms"
+           },
+           {
+            "text": "Technology Radar An opinionated guide to today's technology landscape",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/radar"
+           },
+           {
+            "text": "Perspectives A no-nonsense publication for digital leaders",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/perspectives"
+           },
+           {
+            "text": "Decoder The business execs' A-Z guide to technology",
+            "href": "https://www.thoughtworks.com/en-us/insights/decoder"
+           },
+           {
+            "text": "Looking Glass Bringing the tech-led business changes into focus",
+            "href": "https://www.thoughtworks.com/en-us/insights/looking-glass"
+           },
+           {
+            "text": "Articles In-depth insights to help your business grow",
+            "href": "https://www.thoughtworks.com/en-us/insights/articles"
+           },
+           {
+            "text": "Blogs Expert advice on design, engineering, AI and careers",
+            "href": "https://www.thoughtworks.com/en-us/insights/blog"
+           },
+           {
+            "text": "Books Explore our extensive library to keep learning",
+            "href": "https://www.thoughtworks.com/en-us/insights/books"
+           },
+           {
+            "text": "Podcasts Conversations on the latest in business and tech",
+            "href": "https://www.thoughtworks.com/en-us/insights/podcasts"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           24,
+           499,
+           342,
+           345
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-013-Insights-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/insights"
+           },
+           {
+            "text": "AI",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/machine-learning-and-ai"
+           },
+           {
+            "text": "Cloud",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/cloud"
+           },
+           {
+            "text": "Customer Experience",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/customer-experience"
+           },
+           {
+            "text": "Legacy Modernization",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/legacy-modernization"
+           },
+           {
+            "text": "Platforms",
+            "href": "https://www.thoughtworks.com/en-us/insights/topic/platforms"
+           },
+           {
+            "text": "Technology Radar An opinionated guide to today's technology landscape",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/radar"
+           },
+           {
+            "text": "Perspectives A no-nonsense publication for digital leaders",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/perspectives"
+           },
+           {
+            "text": "Decoder The business execs' A-Z guide to technology",
+            "href": "https://www.thoughtworks.com/en-us/insights/decoder"
+           },
+           {
+            "text": "Looking Glass Bringing the tech-led business changes into focus",
+            "href": "https://www.thoughtworks.com/en-us/insights/looking-glass"
+           },
+           {
+            "text": "Articles In-depth insights to help your business grow",
+            "href": "https://www.thoughtworks.com/en-us/insights/articles"
+           },
+           {
+            "text": "Blogs Expert advice on design, engineering, AI and careers",
+            "href": "https://www.thoughtworks.com/en-us/insights/blog"
+           },
+           {
+            "text": "Books Explore our extensive library to keep learning",
+            "href": "https://www.thoughtworks.com/en-us/insights/books"
+           },
+           {
+            "text": "Podcasts Conversations on the latest in business and tech",
+            "href": "https://www.thoughtworks.com/en-us/insights/podcasts"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           24,
+           499,
+           342,
+           345
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-014-Insights-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Careers",
+       "key": "careers",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#site-nav>nav>ul>li:nth-of-type(6)>a",
+       "expanded": "false",
+       "rect": [
+        24,
+        583,
+        342,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/careers"
+           },
+           {
+            "text": "Application Process What to expect as you interview with us",
+            "href": "https://www.thoughtworks.com/en-us/careers/our-process"
+           },
+           {
+            "text": "Graduates and Career Changers Thoughtworks University: Preparing future leaders",
+            "href": "https://www.thoughtworks.com/en-us/careers/graduates"
+           },
+           {
+            "text": "Search Jobs Find open positions in your region",
+            "href": "https://www.thoughtworks.com/en-us/careers/jobs"
+           },
+           {
+            "text": "Stay Connected Sign up for our monthly newsletter",
+            "href": "https://www.thoughtworks.com/en-us/careers/access"
+           },
+           {
+            "text": "Learning and Development Explore how we support career growth",
+            "href": "https://www.thoughtworks.com/en-us/careers/learning-and-development"
+           },
+           {
+            "text": "Benefits See how we take care of our people",
+            "href": "https://www.thoughtworks.com/en-us/careers/benefits"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           623,
+           390,
+           221
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-015-Careers-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/careers"
+           },
+           {
+            "text": "Application Process What to expect as you interview with us",
+            "href": "https://www.thoughtworks.com/en-us/careers/our-process"
+           },
+           {
+            "text": "Graduates and Career Changers Thoughtworks University: Preparing future leaders",
+            "href": "https://www.thoughtworks.com/en-us/careers/graduates"
+           },
+           {
+            "text": "Search Jobs Find open positions in your region",
+            "href": "https://www.thoughtworks.com/en-us/careers/jobs"
+           },
+           {
+            "text": "Stay Connected Sign up for our monthly newsletter",
+            "href": "https://www.thoughtworks.com/en-us/careers/access"
+           },
+           {
+            "text": "Learning and Development Explore how we support career growth",
+            "href": "https://www.thoughtworks.com/en-us/careers/learning-and-development"
+           },
+           {
+            "text": "Benefits See how we take care of our people",
+            "href": "https://www.thoughtworks.com/en-us/careers/benefits"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           623,
+           390,
+           221
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-016-Careers-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "About",
+       "key": "about",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#site-nav>nav>ul>li:nth-of-type(7)>a",
+       "expanded": "false",
+       "rect": [
+        24,
+        648,
+        342,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/about-us"
+           },
+           {
+            "text": "AI Labs",
+            "href": "https://research.thoughtworks.com/"
+           },
+           {
+            "text": "Partnerships",
+            "href": "https://www.thoughtworks.com/en-us/about-us/partnerships"
+           },
+           {
+            "text": "History",
+            "href": "https://www.thoughtworks.com/en-us/about-us/history"
+           },
+           {
+            "text": "Purpose",
+            "href": "https://www.thoughtworks.com/en-us/about-us/our-purpose"
+           },
+           {
+            "text": "Leaders",
+            "href": "https://www.thoughtworks.com/en-us/about-us/leaders"
+           },
+           {
+            "text": "Diversity, Equity and Inclusion",
+            "href": "https://www.thoughtworks.com/en-us/about-us/diversity-and-inclusion"
+           },
+           {
+            "text": "Social Change",
+            "href": "https://www.thoughtworks.com/en-us/about-us/social-change"
+           },
+           {
+            "text": "Sustainability",
+            "href": "https://www.thoughtworks.com/en-us/about-us/sustainability"
+           },
+           {
+            "text": "News",
+            "href": "https://www.thoughtworks.com/en-us/about-us/news"
+           },
+           {
+            "text": "Events and Conferences",
+            "href": "https://www.thoughtworks.com/en-us/about-us/events"
+           },
+           {
+            "text": "Media Resources",
+            "href": "https://www.thoughtworks.com/en-us/about-us/news/media-resources"
+           },
+           {
+            "text": "Awards",
+            "href": "https://www.thoughtworks.com/en-us/about-us/awards-recognition"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           24,
+           694,
+           342,
+           150
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-017-About-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Go to overview",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/about-us"
+           },
+           {
+            "text": "AI Labs",
+            "href": "https://research.thoughtworks.com/"
+           },
+           {
+            "text": "Partnerships",
+            "href": "https://www.thoughtworks.com/en-us/about-us/partnerships"
+           },
+           {
+            "text": "History",
+            "href": "https://www.thoughtworks.com/en-us/about-us/history"
+           },
+           {
+            "text": "Purpose",
+            "href": "https://www.thoughtworks.com/en-us/about-us/our-purpose"
+           },
+           {
+            "text": "Leaders",
+            "href": "https://www.thoughtworks.com/en-us/about-us/leaders"
+           },
+           {
+            "text": "Diversity, Equity and Inclusion",
+            "href": "https://www.thoughtworks.com/en-us/about-us/diversity-and-inclusion"
+           },
+           {
+            "text": "Social Change",
+            "href": "https://www.thoughtworks.com/en-us/about-us/social-change"
+           },
+           {
+            "text": "Sustainability",
+            "href": "https://www.thoughtworks.com/en-us/about-us/sustainability"
+           },
+           {
+            "text": "News",
+            "href": "https://www.thoughtworks.com/en-us/about-us/news"
+           },
+           {
+            "text": "Events and Conferences",
+            "href": "https://www.thoughtworks.com/en-us/about-us/events"
+           },
+           {
+            "text": "Media Resources",
+            "href": "https://www.thoughtworks.com/en-us/about-us/news/media-resources"
+           },
+           {
+            "text": "Awards",
+            "href": "https://www.thoughtworks.com/en-us/about-us/awards-recognition"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           24,
+           694,
+           342,
+           150
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-018-About-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": []
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 54,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -54,
+     "height": 54,
+     "position": "fixed",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 54,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 54,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 18,
+   "truncated": null,
+   "loads": 52,
+   "requests": 3863,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div:nth-of-type(1)>a:nth-of-type(1)",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us",
+     "expanded": null,
+     "rect": [
+      60,
+      0,
+      136,
+      44
+     ],
+     "actions": {}
+    },
+    {
+     "name": "United States | English",
+     "key": "united states english",
+     "role": "toggle",
+     "kind": "locale",
+     "sel": "body>header>div>div>div:nth-of-type(1)>div>div>div",
+     "expanded": "false",
+     "rect": [
+      1160,
+      20,
+      220,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-au"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-br"
+         },
+         {
+          "text": "Português",
+          "href": "https://www.thoughtworks.com/pt-br"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-ca"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-cl"
+         },
+         {
+          "text": "Español",
+          "href": "https://www.thoughtworks.com/es-cl"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-cn"
+         },
+         {
+          "text": "Chinese",
+          "href": "https://www.thoughtworks.com/zh-cn"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-ec"
+         },
+         {
+          "text": "Español",
+          "href": "https://www.thoughtworks.com/es-ec"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-de"
+         },
+         {
+          "text": "Deutsch",
+          "href": "https://www.thoughtworks.com/de-de"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-in"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-sg"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-es"
+         },
+         {
+          "text": "Español",
+          "href": "https://www.thoughtworks.com/es-es"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-th"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-gb"
+         },
+         {
+          "text": "English",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us"
+         },
+         {
+          "text": "English",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/"
+         }
+        ],
+        "headings": [],
+        "images": 14,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         1130,
+         56,
+         250,
+         844
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-United-States-English-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-au"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-br"
+         },
+         {
+          "text": "Português",
+          "href": "https://www.thoughtworks.com/pt-br"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-ca"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-cl"
+         },
+         {
+          "text": "Español",
+          "href": "https://www.thoughtworks.com/es-cl"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-cn"
+         },
+         {
+          "text": "Chinese",
+          "href": "https://www.thoughtworks.com/zh-cn"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-ec"
+         },
+         {
+          "text": "Español",
+          "href": "https://www.thoughtworks.com/es-ec"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-de"
+         },
+         {
+          "text": "Deutsch",
+          "href": "https://www.thoughtworks.com/de-de"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-in"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-sg"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-es"
+         },
+         {
+          "text": "Español",
+          "href": "https://www.thoughtworks.com/es-es"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-th"
+         },
+         {
+          "text": "English",
+          "href": "https://www.thoughtworks.com/en-gb"
+         },
+         {
+          "text": "English",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us"
+         },
+         {
+          "text": "English",
+          "href": "https://main--16f1e0b7--aemcoder.aem.live/"
+         }
+        ],
+        "headings": [],
+        "images": 14,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         1130,
+         56,
+         250,
+         844
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-United-States-English-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": true
+     },
+     "children": []
+    },
+    {
+     "name": "What we do",
+     "key": "what we do",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-nav>nav>ul>li:nth-of-type(1)>a",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do",
+     "expanded": null,
+     "rect": [
+      60,
+      72,
+      92,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "How we work",
+     "key": "how we work",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-nav>nav>ul>li:nth-of-type(2)>a",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/how-we-work",
+     "expanded": null,
+     "rect": [
+      176,
+      72,
+      104,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Who we work with",
+     "key": "who we work with",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-nav>nav>ul>li:nth-of-type(3)>a",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients",
+     "expanded": null,
+     "rect": [
+      304,
+      72,
+      142,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Insights",
+     "key": "insights",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-nav>nav>ul>li:nth-of-type(4)>a",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/insights",
+     "expanded": null,
+     "rect": [
+      471,
+      72,
+      62,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Engineering",
+     "key": "engineering",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-nav>nav>ul>li:nth-of-type(5)>a",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering",
+     "expanded": null,
+     "rect": [
+      557,
+      72,
+      93,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-nav>nav>ul>li:nth-of-type(6)>a",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/careers",
+     "expanded": null,
+     "rect": [
+      674,
+      72,
+      61,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "About",
+     "key": "about",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-nav>nav>ul>li:nth-of-type(7)>a",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/about-us",
+     "expanded": null,
+     "rect": [
+      760,
+      72,
+      47,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Contact",
+     "key": "contact",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-nav>nav>ul>li:nth-of-type(8)>a",
+     "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/contact-us",
+     "expanded": null,
+     "rect": [
+      832,
+      72,
+      62,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#site-nav>div:nth-of-type(3)>a:nth-of-type(1)",
+     "expanded": "false",
+     "rect": [
+      1198,
+      72,
+      78,
+      20
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 9,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Search",
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         60,
+         48,
+         1092,
+         67
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in",
+         "target": "div.site-search-box"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in",
+         "target": "button.site-search-close"
+        },
+        {
+         "kind": "animation",
+         "prop": "expand-sides",
+         "ms": 200,
+         "delay": 0,
+         "easing": "linear",
+         "target": "form.site-search"
+        }
+       ],
+       "shot": "1440-003-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 9,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Search",
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         60,
+         48,
+         1092,
+         67
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in",
+         "target": "div.site-search-box"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in",
+         "target": "button.site-search-close"
+        },
+        {
+         "kind": "animation",
+         "prop": "expand-sides",
+         "ms": 200,
+         "delay": 0,
+         "easing": "linear",
+         "target": "form.site-search"
+        }
+       ],
+       "shot": "1440-004-Search-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Type to search...",
+       "key": "type to search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#site-search>div>input",
+       "expanded": null,
+       "rect": [
+        60,
+        57,
+        935,
+        48
+       ],
+       "actions": {},
+       "search": {
+        "probe": "united",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.thoughtworks.com/en-us/search?q={q}"
+       }
+      },
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#site-search>div>button",
+       "expanded": null,
+       "rect": [
+        935,
+        59,
+        113,
+        44
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.thoughtworks.com/en-us/search?q="
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.thoughtworks.com/en-us/search?q="
+        }
+       }
+      },
+      {
+       "name": "Close",
+       "key": "close",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#site-search>button",
+       "expanded": null,
+       "rect": [
+        1080,
+        70,
+        68,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "What we do",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do"
+           },
+           {
+            "text": "How we work",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/how-we-work"
+           },
+           {
+            "text": "Who we work with",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients"
+           },
+           {
+            "text": "Insights",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/insights"
+           },
+           {
+            "text": "Engineering",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering"
+           },
+           {
+            "text": "Careers",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/careers"
+           },
+           {
+            "text": "About",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/about-us"
+           },
+           {
+            "text": "Contact",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/contact-us"
+           },
+           {
+            "text": "Search",
+            "href": "https://www.thoughtworks.com/en-us/search"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Search"
+          ],
+          "options": 0,
+          "rect": [
+           60,
+           68,
+           1320,
+           28
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease-in",
+           "target": "button.site-search-close"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease-in",
+           "target": "div.site-search-box"
+          }
+         ],
+         "shot": "1440-005-Close-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "What we do",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do"
+           },
+           {
+            "text": "How we work",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/how-we-work"
+           },
+           {
+            "text": "Who we work with",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients"
+           },
+           {
+            "text": "Insights",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/insights"
+           },
+           {
+            "text": "Engineering",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering"
+           },
+           {
+            "text": "Careers",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/careers"
+           },
+           {
+            "text": "About",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/about-us"
+           },
+           {
+            "text": "Contact",
+            "href": "https://main--16f1e0b7--aemcoder.aem.live/en-us/contact-us"
+           },
+           {
+            "text": "Search",
+            "href": "https://www.thoughtworks.com/en-us/search"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Search"
+          ],
+          "options": 0,
+          "rect": [
+           60,
+           68,
+           1320,
+           28
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease-in",
+           "target": "button.site-search-close"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease-in",
+           "target": "div.site-search-box"
+          }
+         ],
+         "shot": "1440-006-Close-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "Ask Tai",
+     "key": "ask tai",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-nav>div:nth-of-type(3)>a:nth-of-type(2)",
+     "href": "https://www.thoughtworks.com/en-us/tai",
+     "expanded": null,
+     "rect": [
+      1296,
+      65,
+      84,
+      32
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 120,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -120,
+     "height": 120,
+     "position": "fixed",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 96,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 120,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 6,
+   "truncated": null,
+   "loads": 12,
+   "requests": 917,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "united"
+}

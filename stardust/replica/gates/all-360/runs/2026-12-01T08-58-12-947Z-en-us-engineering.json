@@ -1,0 +1,192 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-01T08:58:12.947Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.thoughtworks.com",
+    "eds": "https://main--16f1e0b7--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "en-us-engineering"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "en-us-engineering",
+      "path": "/en-us/engineering",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.52,
+      "textPct": 11.58,
+      "heightDelta": 19,
+      "originH": 8978,
+      "edsH": 8959,
+      "alignedPct": 1.85,
+      "alignedUsed": true,
+      "totalShift": 71,
+      "steps": [
+        {
+          "y": 1512,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 2213,
+          "shift": -13,
+          "cumulative": -15
+        },
+        {
+          "y": 2831,
+          "shift": 14,
+          "cumulative": -1
+        },
+        {
+          "y": 6414,
+          "shift": -12,
+          "cumulative": -13
+        },
+        {
+          "y": 6565,
+          "shift": 4,
+          "cumulative": -9
+        },
+        {
+          "y": 6622,
+          "shift": 1,
+          "cumulative": -8
+        },
+        {
+          "y": 6659,
+          "shift": -1,
+          "cumulative": -9
+        },
+        {
+          "y": 6706,
+          "shift": -1,
+          "cumulative": -10
+        },
+        {
+          "y": 7210,
+          "shift": 4,
+          "cumulative": -6
+        },
+        {
+          "y": 7554,
+          "shift": -16,
+          "cumulative": -22
+        },
+        {
+          "y": 8238,
+          "shift": 3,
+          "cumulative": -19
+        }
+      ],
+      "offsetBound": 90,
+      "offsetTolerance": 448,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 2 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "accepted (capture-state) — owner review",
+        "reason": "static sibling (cluster-static-hubs): the \"Featured content\" news-carousel (6 s auto-advance; the shared news-carousel mechanism of the index / insights / careers entries) shows a different slide at probe time on each side — h2 \"on the psychology of software teams\" + its \"listen now\" link (HIDDEN at 1440, MISSING at 360) are in the delivered .plain.html with the source href, in the source slide order. Waives only content; pixel/height/clip/units/fonts still judged.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/en-us-engineering",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7500-8000:15.9%"
+      ],
+      "error": null
+    }
+  ]
+}

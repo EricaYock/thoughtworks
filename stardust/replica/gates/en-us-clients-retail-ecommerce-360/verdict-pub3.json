@@ -1,0 +1,57 @@
+{
+  "round": "pub3",
+  "width": 360,
+  "stage": "local-build",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/en-us-clients-retail-ecommerce-360/diff-pub3.png",
+    "json": "stardust/replica/gates/en-us-clients-retail-ecommerce-360/pixel-pub3.json",
+    "pct": 0.59,
+    "alignedPct": 0.09,
+    "alignedUsed": true,
+    "totalShift": 1,
+    "steps": [
+      {
+        "y": 6863,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 76,
+    "noiseFloor": 0.11,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-11-30T21:49:41.418Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "6112:76"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-clients-retail-ecommerce-360/content-diff-pub3.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-clients-retail-ecommerce-360/visual-diff-pub3.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/en-us-clients-retail-ecommerce-360/chrome-parity-pub3.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-clients-retail-ecommerce-360/clip-pub3.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-clients-retail-ecommerce-360/units-pub3.txt"
+    }
+  },
+  "structural": 78,
+  "nothingLost": 108,
+  "at": "2026-11-30T23:42:42.063Z"
+}

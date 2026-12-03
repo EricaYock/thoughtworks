@@ -1,0 +1,183 @@
+{
+  "a": "stardust/replica/gates/all-360/profiles-service-line-leads-joe-murray/origin.png",
+  "b": "stardust/replica/gates/all-360/profiles-service-line-leads-joe-murray/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1833,
+    "mode": "overlap"
+  },
+  "heightDelta": 10,
+  "differingPixels": 24330,
+  "pct": 3.69,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/profiles-service-line-leads-joe-murray/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 14.38,
+  "textBoxes": 39,
+  "textPixels": 130599,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 7.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.1
+    },
+    {
+      "y0": 1500,
+      "y1": 1833,
+      "pct": 4.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.5,
+    "differingPixels": 16678,
+    "compared": {
+      "width": 360,
+      "height": 1853,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 504,
+        "shift": -20,
+        "cumulative": -20
+      },
+      {
+        "y": 1531,
+        "shift": 10,
+        "cumulative": -10
+      }
+    ],
+    "maxOffset": 20,
+    "totalShift": 30,
+    "insertedRows": 10,
+    "deletedRows": 20,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 1500,
+        "y1": 1843,
+        "pct": 3.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/profiles-service-line-leads-joe-murray/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 18,
+    "totalShift": 30,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 30px total — −20px at y=504, +10px at y=1531 (bound 18px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/profiles/service-line-leads/joe-murray",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/profiles/service-line-leads/joe-murray",
+      "source": "https://www.thoughtworks.com/profiles/service-line-leads/joe-murray",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "bd488e3bf20ddae7",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "f71221464bcec533",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "a9e4fc97c71069a3",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block media-text": "49464cad24e959ac"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 21,
+          "controls": 19,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 21,
+          "controls": 19,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T10:10:41.739Z"
+  }
+}

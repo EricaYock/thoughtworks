@@ -1,0 +1,499 @@
+{
+  "a": "stardust/replica/gates/all-360/en-us-clients-automotive/origin.png",
+  "b": "stardust/replica/gates/all-360/en-us-clients-automotive/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 12872,
+    "mode": "overlap"
+  },
+  "heightDelta": -24,
+  "differingPixels": 622302,
+  "pct": 13.43,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-us-clients-automotive/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.15,
+  "textBoxes": 210,
+  "textPixels": 868832,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 10
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 33.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 12.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 24.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 23.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 18.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 25.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 15.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 8.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 27.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 13.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 26.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 5.3
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 6.4
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 8.7
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 16
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 13
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 11.9
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 11.8
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 11.8
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 7.7
+    },
+    {
+      "y0": 12500,
+      "y1": 12872,
+      "pct": 4.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.5,
+    "differingPixels": 69929,
+    "compared": {
+      "width": 360,
+      "height": 12930,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1423,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 5923,
+        "shift": 4,
+        "cumulative": -20
+      },
+      {
+        "y": 7987,
+        "shift": 1,
+        "cumulative": -19
+      },
+      {
+        "y": 9197,
+        "shift": 10,
+        "cumulative": -9
+      },
+      {
+        "y": 10141,
+        "shift": 14,
+        "cumulative": 5
+      },
+      {
+        "y": 10698,
+        "shift": -9,
+        "cumulative": -4
+      },
+      {
+        "y": 11246,
+        "shift": 14,
+        "cumulative": 10
+      },
+      {
+        "y": 11761,
+        "shift": 14,
+        "cumulative": 24
+      },
+      {
+        "y": 12522,
+        "shift": -1,
+        "cumulative": 23
+      },
+      {
+        "y": 12817,
+        "shift": 1,
+        "cumulative": 24
+      }
+    ],
+    "maxOffset": 24,
+    "totalShift": 92,
+    "insertedRows": 58,
+    "deletedRows": 34,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 10
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.6,
+        "unaligned": 33.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 24.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 23.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.3,
+        "unaligned": 18.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 25.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.9,
+        "unaligned": 15.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.3,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.4,
+        "unaligned": 27.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.1,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 11,
+        "unaligned": 26.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.9,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 2.8,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.8,
+        "unaligned": 16
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 3.8,
+        "unaligned": 13
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 3.2,
+        "unaligned": 11.9
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 4,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 3.6,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0.1,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 12500,
+        "y1": 12872,
+        "pct": 0.6,
+        "unaligned": 4.1
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-us-clients-automotive/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 129,
+    "totalShift": 92,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/automotive",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/automotive",
+      "source": "https://www.thoughtworks.com/en-us/clients/automotive",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "014d58b34e4cc7e1",
+      "options": "bf5047b0a5c65691",
+      "reference": "410acd98088ebf76",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "3b272dd1c17c4d9a",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "22f545dde296b891",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block content-cards": "cacbebb4fb396d4c",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block inline-media": "6fba5a0dba02340e",
+      "block media-cards": "b537d0d9797a7f76",
+      "block media-text": "49464cad24e959ac",
+      "block quote": "a85c0ad15ebbb700",
+      "block side-intro": "a21f8e564c2a85f1",
+      "block stat-cards": "c19c8b3a0ad7e722",
+      "block statement": "3b39b7f948c5f8ec",
+      "block story-cards": "4e8a02448f9547e7"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 6,
+          "offPage": 0,
+          "textNodes": 95,
+          "controls": 51,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 6,
+            "clipper": "div.story-cards.pad-t",
+            "path": "div.story-cards-inner > ul.story-cards-grid > li.story-card > a.story-card-link",
+            "text": "ai and mlbmw group: bringing connected ai to life at a leadi",
+            "cutMin": 6,
+            "cutMax": 6
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 95,
+          "controls": 51,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 42,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-01T09:57:09.458Z"
+  }
+}

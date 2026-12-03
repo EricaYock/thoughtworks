@@ -1,0 +1,19 @@
+{
+  "runtime": "vanilla-eds",
+  "source": "scripts/scripts.js + scripts/aem.js (read 2026-11-30, C0 foundation)",
+  "blockWrapperClass": "block",
+  "blockScoping": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container; scope block CSS under .<name>",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonMarks": "strong = primary (prototype .btn--primary), em = secondary (prototype .link-arrow), strong+em = accent (prototype .link-arrow--lg)",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": false,
+  "chrome": {
+    "header": "blocks/header — loads metadata `nav`, else /<locale>/nav for /xx-yy/… paths, else /nav",
+    "footer": "blocks/footer — loads metadata `footer`, else /<locale>/footer for /xx-yy/… paths, else /footer",
+    "navHeight": "--nav-height = --header-h: 54px, 120px at >= 1200px (fixed header inside an in-flow reserved <header>)"
+  },
+  "fonts": "styles/fonts.css (Inter 300/600 + italics, Bitter 700, Material Symbols Outlined, FontAwesome); fallbacks inter-fallback / bitter-fallback in styles.css",
+  "martech": "scripts/martech.js loaded by loadEager (loadConsent), scripts/consent-check.js by loadDelayed — all parts disabled",
+  "breakpoints": "mobile-first; source steps 576 / 768 / 992 / 1024 / 1200 / 1440 / 1800 (no target set in DESIGN.json)"
+}

@@ -1,0 +1,109 @@
+/* image-grid — source .cmp-image-grid-with-cta (main-section--wave, no-cta), measured on
+   /en-us/engineering: 60 px above and below; 1440 — 4 × 288 px squares from x 144, the panel
+   864 × 288 (#003d4f, 68 px inset, title 34 / 40.8 Inter bold, vertically centred); 360 —
+   3 × 104 px squares, panel 312 × 166 (#163c4d, 24 px inset, title 22 / 26 centred) */
+.image-grid {
+  padding: 60px 24px;
+}
+
+.image-grid .image-grid-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.image-grid .image-grid-item {
+  order: 2;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.image-grid .image-grid-item.image-grid-lead {
+  order: 0;
+}
+
+.image-grid .image-grid-item :is(p, picture) {
+  display: block;
+  height: 100%;
+  margin: 0;
+}
+
+.image-grid .image-grid-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-grid .image-grid-panel {
+  order: 1;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 166px;
+  box-sizing: border-box;
+  padding: 24px;
+  background-color: var(--c-navy);
+  color: var(--c-paper);
+}
+
+.image-grid .image-grid-panel :is(h2, h3) {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 22px;
+  font-weight: var(--fw-bold);
+  line-height: 26px;
+  text-align: center;
+}
+
+@media (width >= 576px) {
+  .image-grid {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 768px) {
+  .image-grid .image-grid-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .image-grid .image-grid-panel {
+    order: 0;
+    grid-column: 1 / span 3;
+    padding: 56px 68px;
+    background-color: #003d4f;
+  }
+
+  .image-grid .image-grid-item,
+  .image-grid .image-grid-item.image-grid-lead {
+    order: 1;
+  }
+
+  .image-grid .image-grid-panel :is(h2, h3) {
+    font-size: 24px;
+    line-height: 28.8px;
+    text-align: left;
+  }
+}
+
+@media (width >= 992px) {
+  .image-grid .image-grid-panel :is(h2, h3) {
+    font-size: 28px;
+    line-height: 34px;
+  }
+}
+
+@media (width >= 1200px) {
+  .image-grid {
+    padding-right: max(10%, (100% - 1624px) / 2);
+    padding-left: max(10%, (100% - 1624px) / 2);
+  }
+}
+
+@media (width >= 1440px) {
+  .image-grid .image-grid-panel :is(h2, h3) {
+    font-size: 34px;
+    line-height: 40.8px;
+  }
+}

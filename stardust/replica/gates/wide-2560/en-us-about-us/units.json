@@ -1,0 +1,267 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T10:17:31.516Z",
+  "tol": 4,
+  "n": 1,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/about-us",
+  "at": "2026-12-01T10:17:06.679Z",
+  "docH": 7366
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/about-us",
+  "at": "2026-12-01T10:17:31.334Z",
+  "docH": 7332
+ },
+ "results": [
+  {
+   "sel": ".cmp-content-cards .cmp-content-card=.content-card",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card"
+     },
+     "rows": [
+      {
+       "key": "link:news and stories thoughtworks joins anth",
+       "role": "link",
+       "text": "news and stories thoughtworks joins anthropic’s claude netwo",
+       "edsText": "news and stories thoughtworks joins anthropic’s claude netwo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 277
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 277,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-mist#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 265
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 265,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-mist#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 257
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 257,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:news and stories",
+       "role": "text",
+       "text": "news and stories",
+       "edsText": "news and stories",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 146,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 146,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:thoughtworks joins anthropic’s claude ne",
+       "role": "text",
+       "text": "thoughtworks joins anthropic’s claude network as a select-ti",
+       "edsText": "thoughtworks joins anthropic’s claude network as a select-ti",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 60,
+        "w": 465,
+        "h": 86
+       },
+       "eds": {
+        "x": 26,
+        "y": 60,
+        "w": 465,
+        "h": 86,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      },
+      {
+       "key": "text:august 19, 2026",
+       "role": "text",
+       "text": "august 19, 2026",
+       "edsText": "august 19, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 186,
+        "w": 465,
+        "h": 22
+       },
+       "eds": {
+        "x": 26,
+        "y": 186,
+        "w": 465,
+        "h": 22,
+        "sel": "div.content-card-date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 468,
+       "y": 5587,
+       "w": 523,
+       "h": 277
+      },
+      "eds": {
+       "x": 468,
+       "y": 5562,
+       "w": 523,
+       "h": 277
+      },
+      "dx": 0,
+      "dy": -25,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 1,
+  "within": 6,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-30T21:51:34.084Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-30T21:57:55.100Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-30T22:05:33.701Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-11-30T22:08:39.325Z",
+          "verdict": "pass",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "content-diff-iter3.txt: the only remaining 🔴 were 6 MISSING ICON on the story-card arrows — the build carried the same 13×13 arrow box but content-diff's ICON_CLASS heuristic keys on the class name (*-icon); the source class name was mirrored (cta-arrow-icon), confirmed 0 🔴 by stardust/replica/gates/en-us-clients-retail-ecommerce-1440/content-diff-probe-arrowfix.txt. Pixel/height/clip/units already PASS in iter3.",
+          "at": "2026-11-30T22:07:36.790Z",
+          "counted": 3
+        }
+      ]
+    },
+    "local-build": {
+      "rounds": [
+        {
+          "label": "pub1",
+          "at": "2026-11-30T23:32:08.673Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "pub2",
+          "at": "2026-11-30T23:38:43.157Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "pub3",
+          "at": "2026-11-30T23:43:43.677Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pub3: pixel aligned 0.39% Δh -2px, units PASS, clipped 0, main content 0 red; residual reds are frozen header/footer chrome (MISSING ICON/ROLE SWAP in header/footer, locale flag 24x16, active-section colour) — foundation requests",
+          "at": "2026-11-30T23:43:57.587Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-30T23-44-03-969Z",
+          "at": "2026-11-30T23:45:14.536Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-30T23-58-23-480Z",
+          "at": "2026-11-30T23:59:45.427Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-01T01-05-01-473Z",
+          "at": "2026-12-01T01:06:08.782Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-01T01-50-27-235Z",
+          "at": "2026-12-01T01:52:25.728Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-01T09-29-29-972Z",
+          "at": "2026-12-01T09:37:22.719Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-01T11-06-38-131Z",
+          "at": "2026-12-01T11:08:27.719Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-01T14-41-26-899Z",
+          "at": "2026-12-01T14:43:43.944Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

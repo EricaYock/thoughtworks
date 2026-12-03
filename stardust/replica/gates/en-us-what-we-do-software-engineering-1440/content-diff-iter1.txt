@@ -1,0 +1,174 @@
+
+Content diff @ 1440px (profile "generic", roots: .compensate-header-height--long, header, footer)
+root ".compensate-header-height--long"
+  source: 242 text nodes — 16 headings, 0 eyebrows, 16 CTAs, 210 body; 44 img
+  build: 168 text nodes — 16 headings, 0 eyebrows, 25 CTAs, 127 body; 39 img
+  editable texts (outermost h*/p/ul/ol): source 44 / build 34
+  attributes (placeholder/aria-label/title): source 143 / build 118; icons: source 18 / build 14
+root "header"
+  source: 171 text nodes — 8 headings, 0 eyebrows, 111 CTAs, 52 body; 31 img
+  build: 170 text nodes — 8 headings, 0 eyebrows, 111 CTAs, 51 body; 31 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 195 / build 195; icons: source 62 / build 66
+root "footer"
+  source: 33 text nodes — 4 headings, 0 eyebrows, 27 CTAs, 2 body; 1 img
+  build: 33 text nodes — 4 headings, 0 eyebrows, 27 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 8 / build 7
+  attributes (placeholder/aria-label/title): source 9 / build 9; icons: source 7 / build 7
+
+Findings: 154 (11 structural 🔴)
+Tiers: looks-same 🔴 11 · nothing-lost 🟡 11 · accepted 🟢 0 (owner 0, auto 0) · advisory 132
+  🔴 MISSING CTA [.compensate-header-height--long]: source cta "Read this client story" → https://www.thoughtworks.com/en-us/clients/otto-consumer-interactions-improving-engineering-effectiveness has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.compensate-header-height--long]: source cta "Listen now" → https://www.thoughtworks.com/en-us/insights/podcasts/pragmatism-in-practice/measuring-what-matters-in-the-age-of-ai has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.compensate-header-height--long]: source cta "Read this client story" → https://www.thoughtworks.com/en-us/clients/financial-services-ai-assisted-software-delivery has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.compensate-header-height--long]: source cta "Read now" → https://www.thoughtworks.com/en-us/insights/blog/platforms/the-evolution-of-platform-engineering--lessons-from-the-trenches has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.compensate-header-height--long]: source cta "Read now" → https://www.thoughtworks.com/en-us/insights/reports/the-2025-dora-report has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (27×29) at "<img alt='' title='' src="/content/dam/t" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (27×29) at "<img alt='' title='' src="/content/dam/t" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (27×29) at "<img alt='' title='' src="/content/dam/t" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (27×29) at "<img alt='' title='' src="/content/dam/t" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (27×29) at "<img alt='' title='' src="/content/dam/t" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.compensate-header-height--long]: source empty icon box (27×29) at "<img alt='' title='' src="/content/dam/t" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Article The 2025 DORA Report: An engineering lea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Article The future of software development: AI s" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Webinar Insights to impact with Google and Thoug" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Event Software engineering: Metrics that matter" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Webinar Beyond DORA: Metrics, AI and the future " has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Generative AI Empowering a financial services gi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "AI and ML Using AI to unleash the potential of p" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Generative AI Unlocking a projected 429% ROI wit" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "AI and ML Accelerating mainframe modernization w" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Platforms Cloud platform to accelerate business " has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "AI and ML Transforming legacy insurance systems " has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "AI and ML Building a cybersecurity data platform" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Platforms Delivering a value-driven, tiered loya" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.compensate-header-height--long]: build cta "Platforms Building an audiobook haven for visual" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Unlock the strategic value of your engineering t"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Improving engineering effectiveness to support i"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "OTTO Consumer Interactions"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Stop operating your engineering organization as "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Measuring what matters in the age of AI"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Podcast"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Maximize time spent on innovation rather than op"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Level up your developer experience: Five practic"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Blog"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Ready to modernize your delivery for the AI era?"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Empowering a financial services giant to adopt A"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Top 10 US Bank"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Build a scalable foundation for innovation by tr"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "The evolution of platform engineering: Lessons f"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Blog"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Article"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "The 2025 DORA Report: An engineering leadership "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Article"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "The future of software development: AI speed, hu"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Webinar"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Insights to impact with Google and Thoughtworks"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Event"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Software engineering: Metrics that matter"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Webinar"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Beyond DORA: Metrics, AI and the future of platf"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Article"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "The 2025 DORA Report: An engineering leadership "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Article"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "The future of software development: AI speed, hu"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Webinar"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Insights to impact with Google and Thoughtworks"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Event"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Software engineering: Metrics that matter"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Webinar"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Beyond DORA: Metrics, AI and the future of platf"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Article"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "The 2025 DORA Report: An engineering leadership "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Article"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "The future of software development: AI speed, hu"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Webinar"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Insights to impact with Google and Thoughtworks"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Event"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Software engineering: Metrics that matter"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Webinar"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Beyond DORA: Metrics, AI and the future of platf"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Engineering effectiveness"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "AI and ML"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Engineering effectiveness"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Generative AI"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Platforms"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Generative AI"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Empowering a financial services giant to adopt A"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Top 10 US Bank"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "AI and ML"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Using AI to unleash the potential of preclinical"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Bayer AG"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Generative AI"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Unlocking a projected 429% ROI with agentic AI"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Splio"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Read more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "AI and ML"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Accelerating mainframe modernization with AWS an"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "A leading manufacturer"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Read more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Platforms"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Cloud platform to accelerate business capabiliti"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Mercedes-Benz"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Read more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "AI and ML"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Transforming legacy insurance systems with AI/wo"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Financial services firm"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Read more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "AI and ML"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Building a cybersecurity data platform to protec"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Leading global retailer"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Read more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Platforms"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Delivering a value-driven, tiered loyalty progra"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Otto"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Read more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Platforms"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Building an audiobook haven for visually impaire"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Vietnam And Friends"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Read more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Read more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.compensate-header-height--long]: source body "Read more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [.compensate-header-height--long]: build body "Navigate using the next button to view all 5 car" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.compensate-header-height--long]: build body "Filter results" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.compensate-header-height--long]: build body "6 filter(s) applied" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [.compensate-header-height--long]: build has 34 outermost editable element(s) vs 44 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="Read this client story" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="Listen now" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="Read this client story" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="Read now" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="The 2025 DORA Report: An engineering leadership " has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="The future of software development: AI speed, hu" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="<img alt='' title='' src="/content/dam/thoughtwo" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Insights to impact with Google and Thoughtworks" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Software engineering: Metrics that matter" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="<img alt='' title='' src="/content/dam/thoughtwo" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Beyond DORA: Metrics, AI and the future of platf" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="The 2025 DORA Report: An engineering leadership " has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="The future of software development: AI speed, hu" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="<img alt='' title='' src="/content/dam/thoughtwo" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Insights to impact with Google and Thoughtworks" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Software engineering: Metrics that matter" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="<img alt='' title='' src="/content/dam/thoughtwo" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Beyond DORA: Metrics, AI and the future of platf" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="The 2025 DORA Report: An engineering leadership " has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="The future of software development: AI speed, hu" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="<img alt='' title='' src="/content/dam/thoughtwo" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Insights to impact with Google and Thoughtworks" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Software engineering: Metrics that matter" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="<img alt='' title='' src="/content/dam/thoughtwo" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <div> title="Beyond DORA: Metrics, AI and the future of platf" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.compensate-header-height--long]: source <a> aria-label="Read now" has no build <a> with that aria-label (build <a> aria-labels: "What we do", "Read this client story", "Listen now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.compensate-header-height--long]: source <img> title="DX partner badge" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [.compensate-header-height--long]: build <a> aria-label="Webinar Insights to impact with Google and Thoug" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.compensate-header-height--long]: build <a> aria-label="Webinar Beyond DORA: Metrics, AI and the future " has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [.compensate-header-height--long]: build css icon bg:popout-icon-black.svg (0×0) at "webinar insights to impact with google a" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.compensate-header-height--long]: build css icon bg:popout-icon-black.svg (0×0) at "webinar beyond dora: metrics, ai and the" has no source source. Build-only icon — confirm it is intended.
+  🟡 MISSING BODY [header]: source body "Search"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon bg:popout-icon-black.svg (0×0) at "ask tai, the thoughtworks ai assistant". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F00D (FontAwesome, 0×0) at "close" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image global.svg (24×24) at "worldwide" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build css icon bg:popout-icon-black.svg (0×0) at "ask tai, the thoughtworks ai assistant" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image global.svg (24×24) at "worldwide" has no source source. Build-only icon — confirm it is intended.
+  🟡 EDITABLE COUNT [footer]: build has 7 outermost editable element(s) vs 8 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 ICON KIND [footer]: source empty icon box (27×21) vs build css icon bg:popout-icon-black.svg (16×16) at "integrity helpline. this is an external ". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.

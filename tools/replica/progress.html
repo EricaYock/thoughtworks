@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-3:checked ~ table .bp-page-3 { display: table-row-group; }
+  #bp-3:checked ~ .pager .bp-range-3 { display: inline; }
+  #bp-3:checked ~ .pager label[for="bp-3"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-4:checked ~ table .bp-page-4 { display: table-row-group; }
+  #bp-4:checked ~ .pager .bp-range-4 { display: inline; }
+  #bp-4:checked ~ .pager label[for="bp-4"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-5:checked ~ table .bp-page-5 { display: table-row-group; }
+  #bp-5:checked ~ .pager .bp-range-5 { display: inline; }
+  #bp-5:checked ~ .pager label[for="bp-5"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-6:checked ~ table .bp-page-6 { display: table-row-group; }
+  #bp-6:checked ~ .pager .bp-range-6 { display: inline; }
+  #bp-6:checked ~ .pager label[for="bp-6"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-7:checked ~ table .bp-page-7 { display: table-row-group; }
+  #bp-7:checked ~ .pager .bp-range-7 { display: inline; }
+  #bp-7:checked ~ .pager label[for="bp-7"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-8:checked ~ table .bp-page-8 { display: table-row-group; }
+  #bp-8:checked ~ .pager .bp-range-8 { display: inline; }
+  #bp-8:checked ~ .pager label[for="bp-8"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-9:checked ~ table .bp-page-9 { display: table-row-group; }
+  #bp-9:checked ~ .pager .bp-range-9 { display: inline; }
+  #bp-9:checked ~ .pager label[for="bp-9"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-10:checked ~ table .bp-page-10 { display: table-row-group; }
+  #bp-10:checked ~ .pager .bp-range-10 { display: inline; }
+  #bp-10:checked ~ .pager label[for="bp-10"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-11:checked ~ table .bp-page-11 { display: table-row-group; }
+  #bp-11:checked ~ .pager .bp-range-11 { display: inline; }
+  #bp-11:checked ~ .pager label[for="bp-11"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-12:checked ~ table .bp-page-12 { display: table-row-group; }
+  #bp-12:checked ~ .pager .bp-range-12 { display: inline; }
+  #bp-12:checked ~ .pager label[for="bp-12"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://www.thoughtworks.com/" target="_blank" rel="noopener">https://www.thoughtworks.com/</a><br>Preview site: <a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--16f1e0b7--aemcoder.aem.page/</a><br>Finished: 2026-12-01 14:50 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>All 43 pages are live and match the current site on desktop and mobile. The site header now behaves exactly like today&#39;s: it tucks away as visitors scroll down, returns as they scroll up, and its mobile menu, country picker and search open the same way.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>A final completeness check, then the site is handed over.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+        <li><strong>Switch on analytics and tags</strong> when you are ready: see <em>Before you switch them on</em> under Analytics and tags.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 43 pages. 43 of 43 are published on the preview site; 43 have passed the side-by-side check against the original.</p>
+      <details>
+        <summary>43 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://www.thoughtworks.com/" target="_blank" rel="noopener">https://www.thoughtworks.com/</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/radar/faq" target="_blank" rel="noopener">https://www.thoughtworks.com/radar/faq</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/radar/faq" target="_blank" rel="noopener">FAQ | Thoughtworks</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/insights/topic/machine-learning-and-ai" target="_blank" rel="noopener">https://www.thoughtworks.com/insights/topic/machine-learning-and-ai</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai" target="_blank" rel="noopener">Artificial Intelligence | Thoughtworks</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/profiles/service-line-leads/joe-murray" target="_blank" rel="noopener">https://www.thoughtworks.com/profiles/service-line-leads/joe-murray</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/profiles/service-line-leads/joe-murray" target="_blank" rel="noopener">Joe Murray | Thoughtworks</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">https://www.thoughtworks.com/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast" target="_blank" rel="noopener">https://www.thoughtworks.com/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/insights" target="_blank" rel="noopener">https://www.thoughtworks.com/insights</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights" target="_blank" rel="noopener">Insights | Thoughtworks</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/how-we-work" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/how-we-work</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients" target="_blank" rel="noopener">Who we work with | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/insights" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/insights</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/insights" target="_blank" rel="noopener">Insights | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/radar" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/radar</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/perspectives" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/perspectives</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives" target="_blank" rel="noopener">Perspectives | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/engineering" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/engineering</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering" target="_blank" rel="noopener">Engineering | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/careers" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/careers</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/about-us" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/about-us</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/reinvent" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/reinvent</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/paradigmshift" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/paradigmshift</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift" target="_blank" rel="noopener">ParadigmShift | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/contact-us" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/contact-us</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/contact-us" target="_blank" rel="noopener">Contact us | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/alumni" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/alumni</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/alumni" target="_blank" rel="noopener">Afterworks: The Thoughtworks alumni network | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do/software-defined-vehicles</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do/software-engineering</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do/customer-experience</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do/data-modernization</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do/legacy-modernization</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do/product-development" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do/product-development</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do/managed-services" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do/managed-services</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/what-we-do/technology-advisory-services</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/ai/works" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/ai/works</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works" target="_blank" rel="noopener">Agentic Development Platform | AI/works™| Thoughtworks</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/engineering-research" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/engineering-research</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/engineering-research" target="_blank" rel="noopener">Thoughtworks AI Labs | Research for reliable AI in critical systems at scale</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/automotive" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/automotive</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/public-sector" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/public-sector</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/cleantech-energy-utilities</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/media-publishing" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/media-publishing</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/retail-ecommerce</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/financial-services" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/financial-services</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/not-for-profit" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/not-for-profit</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/travel-transport" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/travel-transport</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/sf-express" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/sf-express</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/sf-express" target="_blank" rel="noopener">SF Express | Transforming Logistics | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.thoughtworks.com/en-us/clients/porsche" target="_blank" rel="noopener">https://www.thoughtworks.com/en-us/clients/porsche</a></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche" target="_blank" rel="noopener">Porsche | Thoughtworks | Thoughtworks United States</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Insights articles</td><td>3</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Client stories</td><td>2</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Industry pages</td><td>9</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Home page</td><td>3</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Insights hubs</td><td>4</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Service pages</td><td>8</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Company and one-off pages</td><td>14</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>57 blocks in 208 variants across 43 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-3" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-4" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-5" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-6" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-7" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-8" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-9" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-10" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-11" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-12" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block" rowspan="3">cta-band<span class="block-pages">36 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">sans</span></td><td><button class="more" popovertarget="blocks-pages-0-1">View 32 pages</button></td></tr>
+          <tr><td><span class="variant">sans</span><span class="variant">mar-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">back-row<span class="block-pages">31 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-1-0">View 19 pages</button></td></tr>
+          <tr><td><span class="variant">fixed</span></td><td><button class="more" popovertarget="blocks-pages-1-1">View 11 pages</button></td></tr>
+          <tr><td><span class="variant">fixed</span><span class="variant">flush</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="8">image-tiles<span class="block-pages">17 pages</span></td><td><span class="variant">badges</span><span class="variant">pad-t</span></td><td><button class="more" popovertarget="blocks-pages-2-0">View 6 pages</button></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><button class="more" popovertarget="blocks-pages-2-1">View 6 pages</button></td></tr>
+          <tr><td><span class="variant">badges</span><span class="variant">rule-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">awards</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">badges</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">badges</span><span class="variant">four</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">badges</span><span class="variant">four</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="9">inline-media<span class="block-pages">16 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-3-0">View 7 pages</button></td></tr>
+          <tr><td><span class="variant">art</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights" target="_blank" rel="noopener">Insights | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/insights" target="_blank" rel="noopener">Insights | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">column</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a> <span class="blocks-count">×3</span>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a> <span class="blocks-count">×4</span></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">art</span><span class="variant">bleed</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift" target="_blank" rel="noopener">ParadigmShift | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">bleed</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/alumni" target="_blank" rel="noopener">Afterworks: The Thoughtworks alumni network | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">bleed</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/alumni" target="_blank" rel="noopener">Afterworks: The Thoughtworks alumni network | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">column</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="14">text-cta<span class="block-pages">16 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">pad-t</span></td><td><button class="more" popovertarget="blocks-pages-4-1">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><button class="more" popovertarget="blocks-pages-4-2">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a> <span class="blocks-count">×2</span>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a> <span class="blocks-count">×2</span>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a> <span class="blocks-count">×2</span></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">column</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">column</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">column</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients" target="_blank" rel="noopener">Who we work with | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">column</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">intro</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives" target="_blank" rel="noopener">Perspectives | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">left</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">wide</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/alumni" target="_blank" rel="noopener">Afterworks: The Thoughtworks alumni network | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">spaced</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients" target="_blank" rel="noopener">Who we work with | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">wide</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block" rowspan="12">content-cards<span class="block-pages">15 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><button class="more" popovertarget="blocks-pages-5-1">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">fold-3</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">fold-3</span><span class="variant">rule-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">paper</span><span class="variant">fold-6</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives" target="_blank" rel="noopener">Perspectives | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">paper</span><span class="variant">gap-tb</span><span class="variant">gap-disclaimer</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">related</span><span class="variant">toggle</span><span class="variant">gap-tb</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">related</span><span class="variant">gap-tb</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">news</span><span class="variant">rule-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">paper</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">white</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="5">promo-banner<span class="block-pages">15 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">platform</span></td><td><button class="more" popovertarget="blocks-pages-6-1">View 9 pages</button></td></tr>
+          <tr><td><span class="variant">books</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">platform</span><span class="variant">mar-t</span><span class="variant">mar-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">platform</span><span class="variant">mar-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients" target="_blank" rel="noopener">Who we work with | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="6">side-intro<span class="block-pages">15 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-b</span></td><td><button class="more" popovertarget="blocks-pages-7-1">View 7 pages</button></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients" target="_blank" rel="noopener">Who we work with | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">lead</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights" target="_blank" rel="noopener">Insights | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/insights" target="_blank" rel="noopener">Insights | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">follow</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering" target="_blank" rel="noopener">Engineering | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering" target="_blank" rel="noopener">Engineering | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="17">media-text<span class="block-pages">14 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-8-0">View 7 pages</button></td></tr>
+          <tr><td><span class="variant">boxed</span><span class="variant">image-right</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">article</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">article</span><span class="variant">mist</span><span class="variant">image-right</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a> <span class="blocks-count">×2</span></td></tr>
+          <tr><td><span class="variant">article</span><span class="variant">mist</span><span class="variant">img-link</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">article</span><span class="variant">mist</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">article</span><span class="variant">mist</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">article</span><span class="variant">video</span><span class="variant">mist</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">boxed</span><span class="variant">event</span><span class="variant">mist</span><span class="variant">image-right</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">boxed</span><span class="variant">event</span><span class="variant">mist</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a> <span class="blocks-count">×4</span></td></tr>
+          <tr><td><span class="variant">boxed</span><span class="variant">image-right</span><span class="variant">img-link</span><span class="variant">subtitle</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">boxed</span><span class="variant">image-right</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">boxed</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">boxed</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">video</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">paper</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">profile</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/profiles/service-line-leads/joe-murray" target="_blank" rel="noopener">Joe Murray | Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">vtabs<span class="block-pages">14 pages</span></td><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><button class="more" popovertarget="blocks-pages-9-0">View 8 pages</button></td></tr>
+          <tr><td><span class="variant">media</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><button class="more" popovertarget="blocks-pages-9-1">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-3">
+          <tr class="group"><td class="block" rowspan="9">stat-cards<span class="block-pages">12 pages</span></td><td><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">cols-4</span><span class="variant">service</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/alumni" target="_blank" rel="noopener">Afterworks: The Thoughtworks alumni network | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">titles</span><span class="variant">headed</span><span class="variant">rule-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights" target="_blank" rel="noopener">Insights | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/insights" target="_blank" rel="noopener">Insights | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">paper</span><span class="variant">cols-2</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">paper</span><span class="variant">cols-3</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">paper</span><span class="variant">cols-3</span><span class="variant">rule-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">paper</span><span class="variant">cols-4</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">paper</span><span class="variant">cols-4</span><span class="variant">rule-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">paper</span><span class="variant">cols-4</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="5">quote<span class="block-pages">11 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a> <span class="blocks-count">×2</span>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-b</span></td><td><button class="more" popovertarget="blocks-pages-11-1">View 5 pages</button></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">image</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">rule-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">client-stories<span class="block-pages">10 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering" target="_blank" rel="noopener">Engineering | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><button class="more" popovertarget="blocks-pages-12-1">View 8 pages</button></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">hero-video<span class="block-pages">10 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">plain</span></td><td><button class="more" popovertarget="blocks-pages-13-1">View 6 pages</button></td></tr>
+          <tr><td><span class="variant">eyebrow</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="12">media-cards<span class="block-pages">10 pages</span></td><td><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">collection</span><span class="variant">desc-head</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/radar/faq" target="_blank" rel="noopener">FAQ | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">collection</span><span class="variant">headed</span><span class="variant">mist</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift" target="_blank" rel="noopener">ParadigmShift | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">collection</span><span class="variant">headed</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">collection</span><span class="variant">mist</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift" target="_blank" rel="noopener">ParadigmShift | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">collection</span><span class="variant">mist</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift" target="_blank" rel="noopener">ParadigmShift | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">collection</span><span class="variant">mist</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/radar/faq" target="_blank" rel="noopener">FAQ | Thoughtworks</a> <span class="blocks-count">×2</span></td></tr>
+          <tr><td><span class="variant">collection</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">cols-6</span><span class="variant">pad-t</span><span class="variant">img-link</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">pad-t</span><span class="variant">img-link</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">rule-t</span><span class="variant">pad-t</span><span class="variant">img-link</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-4">
+          <tr class="group"><td class="block" rowspan="5">logo-rail<span class="block-pages">9 pages</span></td><td><span class="variant">pad-b</span></td><td><button class="more" popovertarget="blocks-pages-15-0">View 6 pages</button></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">rule-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">headed</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">inset</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">metrics<span class="block-pages">9 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-16-0">View 6 pages</button></td></tr>
+          <tr><td><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">titled</span><span class="variant">plain</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">titled</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="5">statement<span class="block-pages">9 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-17-0">View 7 pages</button></td></tr>
+          <tr><td><span class="variant">pad-b</span></td><td><button class="more" popovertarget="blocks-pages-17-1">View 6 pages</button></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><button class="more" popovertarget="blocks-pages-17-2">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">center</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">flush</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="10">story-body<span class="block-pages">9 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/sf-express" target="_blank" rel="noopener">SF Express | Transforming Logistics | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche" target="_blank" rel="noopener">Porsche | Thoughtworks | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">article</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a> <span class="blocks-count">×4</span>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a> <span class="blocks-count">×11</span>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a> <span class="blocks-count">×15</span></td></tr>
+          <tr><td><span class="variant">text</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/radar/faq" target="_blank" rel="noopener">FAQ | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a> <span class="blocks-count">×2</span></td></tr>
+          <tr><td><span class="variant">article</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">text</span><span class="variant">black</span><span class="variant">center-head</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">text</span><span class="variant">navy</span><span class="variant">center-head</span><span class="variant">cta-center</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">text</span><span class="variant">mist</span><span class="variant">center-head</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">text</span><span class="variant">center-head</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a> <span class="blocks-count">×2</span></td></tr>
+          <tr><td><span class="variant">text</span><span class="variant">mist</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">text</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift" target="_blank" rel="noopener">ParadigmShift | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">insight-cards<span class="block-pages">8 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">rule-t</span></td><td><button class="more" popovertarget="blocks-pages-19-1">View 5 pages</button></td></tr>
+          <tr><td><span class="variant">rule-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-5">
+          <tr class="group"><td class="block" rowspan="5">news-carousel<span class="block-pages">8 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">list</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights" target="_blank" rel="noopener">Insights | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/insights" target="_blank" rel="noopener">Insights | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">list</span><span class="variant">quote</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives" target="_blank" rel="noopener">Perspectives | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">list</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">list</span><span class="variant">pad-t</span><span class="variant">rule-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering" target="_blank" rel="noopener">Engineering | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">social-share<span class="block-pages">8 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-21-0">View 8 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="3">story-cards<span class="block-pages">8 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><button class="more" popovertarget="blocks-pages-22-1">View 5 pages</button></td></tr>
+          <tr><td><span class="variant">gap-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/sf-express" target="_blank" rel="noopener">SF Express | Transforming Logistics | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche" target="_blank" rel="noopener">Porsche | Thoughtworks | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="5">icon-list<span class="block-pages">7 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">carousel</span><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="8">split<span class="block-pages">7 pages</span></td><td><span class="variant">mist</span><span class="variant">image-right</span><span class="variant">hero</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">mist</span><span class="variant">image-left</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">mist</span><span class="variant">image-left</span><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">mist</span><span class="variant">image-right</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">navy</span><span class="variant">sans</span><span class="variant">image-left</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives" target="_blank" rel="noopener">Perspectives | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">mist</span><span class="variant">sans</span><span class="variant">image-right</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">navy</span><span class="variant">sans</span><span class="variant">image-right</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives" target="_blank" rel="noopener">Perspectives | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">image-right</span><span class="variant">sans</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-6">
+          <tr class="group"><td class="block" rowspan="4">story-banner<span class="block-pages">7 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/sf-express" target="_blank" rel="noopener">SF Express | Transforming Logistics | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche" target="_blank" rel="noopener">Porsche | Thoughtworks | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">hero</span><span class="variant">small</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai" target="_blank" rel="noopener">Artificial Intelligence | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">hero</span><span class="variant">cta</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/alumni" target="_blank" rel="noopener">Afterworks: The Thoughtworks alumni network | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">hero</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">banner-carousel<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">tags<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/sf-express" target="_blank" rel="noopener">SF Express | Transforming Logistics | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche" target="_blank" rel="noopener">Porsche | Thoughtworks | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">flush</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">marketo-form<span class="block-pages">4 pages</span></td><td><span class="variant">aiworks</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works" target="_blank" rel="noopener">Agentic Development Platform | AI/works™| Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">center</span><span class="variant">pad-t</span><span class="variant">pad-b</span><span class="variant">share-gap</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">center</span><span class="variant">share-gap</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives" target="_blank" rel="noopener">Perspectives | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">byline<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-7">
+          <tr class="group"><td class="block">sub-header<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/radar/faq" target="_blank" rel="noopener">FAQ | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift" target="_blank" rel="noopener">ParadigmShift | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">topic-index<span class="block-pages">3 pages</span></td><td><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai" target="_blank" rel="noopener">Artificial Intelligence | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/insights" target="_blank" rel="noopener">Insights | Thoughtworks</a>, <a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/insights" target="_blank" rel="noopener">Insights | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">campaign-hero<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">small</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/radar/faq" target="_blank" rel="noopener">FAQ | Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">faq<span class="block-pages">2 pages</span></td><td><span class="variant">first-open</span><span class="variant">copy-lg</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/radar/faq" target="_blank" rel="noopener">FAQ | Thoughtworks</a></td></tr>
+          <tr><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/alumni" target="_blank" rel="noopener">Afterworks: The Thoughtworks alumni network | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">featured-card<span class="block-pages">2 pages</span></td><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering" target="_blank" rel="noopener">Engineering | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai" target="_blank" rel="noopener">Artificial Intelligence | Thoughtworks</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-8">
+          <tr class="group"><td class="block" rowspan="2">outcome-cards<span class="block-pages">2 pages</span></td><td><span class="variant">cols-3</span><span class="variant">rule-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></td></tr>
+          <tr><td><span class="variant">rule-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">aiw-faq<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works" target="_blank" rel="noopener">Agentic Development Platform | AI/works™| Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block">aiw-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works" target="_blank" rel="noopener">Agentic Development Platform | AI/works™| Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block">aiw-logos<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works" target="_blank" rel="noopener">Agentic Development Platform | AI/works™| Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block">aiw-milestones<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works" target="_blank" rel="noopener">Agentic Development Platform | AI/works™| Thoughtworks</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-9">
+          <tr class="group"><td class="block">aiw-resources<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works" target="_blank" rel="noopener">Agentic Development Platform | AI/works™| Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block">aiw-stories<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/ai/works" target="_blank" rel="noopener">Agentic Development Platform | AI/works™| Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block">contact-us<span class="block-pages">1 page</span></td><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/contact-us" target="_blank" rel="noopener">Contact us | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">htabs<span class="block-pages">1 page</span></td><td><span class="variant">rule-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">image-grid<span class="block-pages">1 page</span></td><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering" target="_blank" rel="noopener">Engineering | Thoughtworks United States</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-10">
+          <tr class="group"><td class="block">magazine<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering" target="_blank" rel="noopener">Engineering | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">menu-list<span class="block-pages">1 page</span></td><td><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">profiles<span class="block-pages">1 page</span></td><td><span class="variant">pad-t</span><span class="variant">pad-b</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">quote-carousel<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">radar<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-11">
+          <tr class="group"><td class="block">result-cards<span class="block-pages">1 page</span></td><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai" target="_blank" rel="noopener">Artificial Intelligence | Thoughtworks</a></td></tr>
+          <tr class="group"><td class="block">rl-cards<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/engineering-research" target="_blank" rel="noopener">Thoughtworks AI Labs | Research for reliable AI in critical systems at scale</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">rl-columns<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/engineering-research" target="_blank" rel="noopener">Thoughtworks AI Labs | Research for reliable AI in critical systems at scale</a></td></tr>
+          <tr><td><span class="variant">dark</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/engineering-research" target="_blank" rel="noopener">Thoughtworks AI Labs | Research for reliable AI in critical systems at scale</a></td></tr>
+          <tr class="group"><td class="block">rl-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/engineering-research" target="_blank" rel="noopener">Thoughtworks AI Labs | Research for reliable AI in critical systems at scale</a></td></tr>
+          <tr class="group"><td class="block">rl-pubs<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/engineering-research" target="_blank" rel="noopener">Thoughtworks AI Labs | Research for reliable AI in critical systems at scale</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-12">
+          <tr class="group"><td class="block">scroll-cards<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a></td></tr>
+          <tr class="group"><td class="block">tab-cards<span class="block-pages">1 page</span></td><td><span class="variant">pad-t</span></td><td><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/engineering" target="_blank" rel="noopener">Engineering | Thoughtworks United States</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 57</span><span class="bp-range bp-range-2">Blocks 6–10 of 57</span><span class="bp-range bp-range-3">Blocks 11–15 of 57</span><span class="bp-range bp-range-4">Blocks 16–20 of 57</span><span class="bp-range bp-range-5">Blocks 21–25 of 57</span><span class="bp-range bp-range-6">Blocks 26–30 of 57</span><span class="bp-range bp-range-7">Blocks 31–35 of 57</span><span class="bp-range bp-range-8">Blocks 36–40 of 57</span><span class="bp-range bp-range-9">Blocks 41–45 of 57</span><span class="bp-range bp-range-10">Blocks 46–50 of 57</span><span class="bp-range bp-range-11">Blocks 51–55 of 57</span><span class="bp-range bp-range-12">Blocks 56–57 of 57</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label><label for="bp-3" class="spectrum-button spectrum-button--quiet">3</label><label for="bp-4" class="spectrum-button spectrum-button--quiet">4</label><label for="bp-5" class="spectrum-button spectrum-button--quiet">5</label><label for="bp-6" class="spectrum-button spectrum-button--quiet">6</label><label for="bp-7" class="spectrum-button spectrum-button--quiet">7</label><label for="bp-8" class="spectrum-button spectrum-button--quiet">8</label><label for="bp-9" class="spectrum-button spectrum-button--quiet">9</label><label for="bp-10" class="spectrum-button spectrum-button--quiet">10</label><label for="bp-11" class="spectrum-button spectrum-button--quiet">11</label><label for="bp-12" class="spectrum-button spectrum-button--quiet">12</label></div></nav>
+      <div popover id="blocks-pages-0-1" class="blocks-popover" aria-labelledby="blocks-pages-0-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-1-title">cta-band <span class="variant-inline">sans</span></h3>
+            <p class="blocks-count">Used on 32 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/radar/faq" target="_blank" rel="noopener">FAQ | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai" target="_blank" rel="noopener">Artificial Intelligence | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights" target="_blank" rel="noopener">Insights | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients" target="_blank" rel="noopener">Who we work with | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/insights" target="_blank" rel="noopener">Insights | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift" target="_blank" rel="noopener">ParadigmShift | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/alumni" target="_blank" rel="noopener">Afterworks: The Thoughtworks alumni network | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/sf-express" target="_blank" rel="noopener">SF Express | Transforming Logistics | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche" target="_blank" rel="noopener">Porsche | Thoughtworks | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-0" class="blocks-popover" aria-labelledby="blocks-pages-1-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-0-title">back-row <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 19 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/radar/faq" target="_blank" rel="noopener">FAQ | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai" target="_blank" rel="noopener">Artificial Intelligence | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/paradigmshift" target="_blank" rel="noopener">ParadigmShift | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/sf-express" target="_blank" rel="noopener">SF Express | Transforming Logistics | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche" target="_blank" rel="noopener">Porsche | Thoughtworks | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-1" class="blocks-popover" aria-labelledby="blocks-pages-1-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-1-title">back-row <span class="variant-inline">fixed</span></h3>
+            <p class="blocks-count">Used on 11 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/profiles/service-line-leads/joe-murray" target="_blank" rel="noopener">Joe Murray | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/perspectives" target="_blank" rel="noopener">Perspectives | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-0" class="blocks-popover" aria-labelledby="blocks-pages-2-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-0-title">image-tiles <span class="variant-inline">badges pad-t</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-1" class="blocks-popover" aria-labelledby="blocks-pages-2-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-1-title">image-tiles <span class="variant-inline">pad-t</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-3-0" class="blocks-popover" aria-labelledby="blocks-pages-3-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-3-0-title">inline-media <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-3-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-4-1" class="blocks-popover" aria-labelledby="blocks-pages-4-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-4-1-title">text-cta <span class="variant-inline">left pad-t</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-4-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-4-2" class="blocks-popover" aria-labelledby="blocks-pages-4-2-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-4-2-title">text-cta <span class="variant-inline">pad-t pad-b</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-4-2" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-5-1" class="blocks-popover" aria-labelledby="blocks-pages-5-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-5-1-title">content-cards <span class="variant-inline">pad-t</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-5-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-6-1" class="blocks-popover" aria-labelledby="blocks-pages-6-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-6-1-title">promo-banner <span class="variant-inline">platform</span></h3>
+            <p class="blocks-count">Used on 9 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-6-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai" target="_blank" rel="noopener">Artificial Intelligence | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-7-1" class="blocks-popover" aria-labelledby="blocks-pages-7-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-7-1-title">side-intro <span class="variant-inline">pad-b</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-7-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-8-0" class="blocks-popover" aria-labelledby="blocks-pages-8-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-8-0-title">media-text <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-8-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-9-0" class="blocks-popover" aria-labelledby="blocks-pages-9-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-9-0-title">vtabs <span class="variant-inline">pad-t pad-b</span></h3>
+            <p class="blocks-count">Used on 8 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-9-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients" target="_blank" rel="noopener">Who we work with | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-9-1" class="blocks-popover" aria-labelledby="blocks-pages-9-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-9-1-title">vtabs <span class="variant-inline">media pad-t pad-b</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-9-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights" target="_blank" rel="noopener">Insights | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/insights" target="_blank" rel="noopener">Insights | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/about-us" target="_blank" rel="noopener">About us | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-11-1" class="blocks-popover" aria-labelledby="blocks-pages-11-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-11-1-title">quote <span class="variant-inline">pad-b</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-11-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche" target="_blank" rel="noopener">Porsche | Thoughtworks | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-12-1" class="blocks-popover" aria-labelledby="blocks-pages-12-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-12-1-title">client-stories <span class="variant-inline">pad-t</span></h3>
+            <p class="blocks-count">Used on 8 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-12-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients" target="_blank" rel="noopener">Who we work with | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-13-1" class="blocks-popover" aria-labelledby="blocks-pages-13-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-13-1-title">hero-video <span class="variant-inline">plain</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-13-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do" target="_blank" rel="noopener">What we do | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/legacy-modernization" target="_blank" rel="noopener">Legacy Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-15-0" class="blocks-popover" aria-labelledby="blocks-pages-15-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-15-0-title">logo-rail <span class="variant-inline">pad-b</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-15-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/how-we-work" target="_blank" rel="noopener">Thoughtworks: A leading technology consultancy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients" target="_blank" rel="noopener">Who we work with | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-16-0" class="blocks-popover" aria-labelledby="blocks-pages-16-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-16-0-title">metrics <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-16-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/managed-services" target="_blank" rel="noopener">Managed Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/technology-advisory-services" target="_blank" rel="noopener">Technology Advisory Services | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-17-0" class="blocks-popover" aria-labelledby="blocks-pages-17-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-17-0-title">statement <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-17-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/retail-ecommerce" target="_blank" rel="noopener">Retail and E-commerce | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-17-1" class="blocks-popover" aria-labelledby="blocks-pages-17-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-17-1-title">statement <span class="variant-inline">pad-b</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-17-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/financial-services" target="_blank" rel="noopener">Financial Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a> <span class="blocks-count">×2</span></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-17-2" class="blocks-popover" aria-labelledby="blocks-pages-17-2-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-17-2-title">statement <span class="variant-inline">pad-t</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-17-2" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-defined-vehicles" target="_blank" rel="noopener">Software-defined Vehicles | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/public-sector" target="_blank" rel="noopener">Public Sector | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-19-1" class="blocks-popover" aria-labelledby="blocks-pages-19-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-19-1-title">insight-cards <span class="variant-inline">rule-t</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-19-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/software-engineering" target="_blank" rel="noopener">Software Engineering Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/customer-experience" target="_blank" rel="noopener">Customer Experience Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/data-modernization" target="_blank" rel="noopener">Data Modernization Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/product-development" target="_blank" rel="noopener">Product Development Services | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/what-we-do/enterprise-ai" target="_blank" rel="noopener">Enterprise AI Services | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-21-0" class="blocks-popover" aria-labelledby="blocks-pages-21-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-21-0-title">social-share <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 8 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-21-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control" target="_blank" rel="noopener">Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/blog/generative-ai/renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast" target="_blank" rel="noopener">How we cut AI forecast costs by 72% with Crusoe | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/radar" target="_blank" rel="noopener">Technology Radar | Guide to technology landscape | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/careers" target="_blank" rel="noopener">Careers | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/reinvent" target="_blank" rel="noopener">re:Invent | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/sf-express" target="_blank" rel="noopener">SF Express | Transforming Logistics | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/porsche" target="_blank" rel="noopener">Porsche | Thoughtworks | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-22-1" class="blocks-popover" aria-labelledby="blocks-pages-22-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-22-1-title">story-cards <span class="variant-inline">pad-t</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-22-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/automotive" target="_blank" rel="noopener">Automotive | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/cleantech-energy-utilities" target="_blank" rel="noopener">Energy | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/media-publishing" target="_blank" rel="noopener">Media and Publishing | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/not-for-profit" target="_blank" rel="noopener">Not-for-profit | Thoughtworks United States</a></li>
+          <li><a href="https://main--16f1e0b7--aemcoder.aem.page/en-us/clients/travel-transport" target="_blank" rel="noopener">Travel and Transport | Thoughtworks United States</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Analytics and tags</h2><span class="spectrum-badge">Switched off</span></summary>
+    <div class="panel-body">
+      <p>We carried over 3 tags and OneTrust, <strong>switched off</strong>: nothing loads on the new site until you turn it on.</p>
+      <table>
+        <thead><tr><th>Found on www.thoughtworks.com</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Adobe Launch</td><td><code>launch-05a268c45e15.min.js</code></td></tr>
+          <tr><td>Google Tag Manager</td><td><code>GTM-P97X8B</code>, <code>GTM-5FFKSW68</code></td></tr>
+          <tr><td>Consent manager</td><td>OneTrust, 5 cookie categories</td></tr>
+          <tr><td>Data layers</td><td><code>adobeDataLayer</code>, <code>dataLayer</code>, <code>digitalData</code></td></tr>
+          <tr><td>Adobe Target</td><td>at.js from your tag setup</td></tr>
+          <tr><td>Loaded by your tags</td><td>Google Analytics / Ads, session replay, Marketo Munchkin, ad / retargeting pixel</td></tr>
+        </tbody>
+      </table>
+      <p>We read the Adobe Launch library (82 data-layer fields used).</p>
+      <h3>Before you switch them on</h3>
+      <ol class="todo">
+        <li><strong>Check 6 rules that target the old page structure</strong> (CSS selectors or URLs), for example <code>Third Party|Custom Code|DW - GAds - Xconf Singapore Clicks _update</code>, <code>Third Party|Custom Code|Linkedin|Radar PDF Download</code>, <code>Splash|linkclick</code> and 3 more.
+          <details><summary>Show all 6</summary><ul class="all"><li><code>Third Party|Custom Code|DW - GAds - Xconf Singapore Clicks _update</code></li><li><code>Third Party|Custom Code|Linkedin|Radar PDF Download</code></li><li><code>Splash|linkclick</code></li><li><code>Prefill marketo fields</code></li><li><code>Third Party|Custom Code|Facebook|DW - FB - Vapasi (Register Your Interest)</code></li><li><code>Third Party|Custom Code|DW - FB - Xconf Singapore|DW - Linkedin - Xconf Singapore|DW - GAds - Xconf Singapore Clicks copy</code></li></ul></details></li>
+        <li><strong>Send 30 data-layer events from the new pages</strong> so the tags fire, for example <code>form submit</code>, <code>video 60 seconds</code>, <code>link click</code> and 27 more.
+          <details><summary>Show all 30</summary><ul class="all"><li><code>form submit</code></li><li><code>video 60 seconds</code></li><li><code>link click</code></li><li><code>animation interaction</code></li><li><code>social media click</code></li><li><code>search results</code></li><li><code>office location view</code></li><li><code>radar interaction</code></li><li><code>dfm step</code></li><li><code>initializePlugins</code></li><li><code>looking glass interaction</code></li><li><code>video 25</code></li><li><code>video start</code></li><li><code>navigation interaction</code></li><li><code>popular search results</code></li><li><code>content view</code></li><li><code>global organic result</code></li><li><code>search selection</code></li><li><code>video 75</code></li><li><code>dfm start</code></li><li><code>form start</code></li><li><code>video complete</code></li><li><code>most searched results</code></li><li><code>dfm complete</code></li><li><code>page view</code></li><li><code>form error</code></li><li><code>slider interaction</code></li><li><code>video 50</code></li><li><code>global search by filter</code></li><li><code>search filter</code></li></ul></details></li>
+        <li><strong>Switch on OneTrust together with the tags.</strong></li>
+        <li><strong>Move your Adobe Target activities to the Web SDK.</strong> at.js loads late on the new site, so activities apply late or flicker; only Web SDK personalization can be switched on.</li>
+        <li><strong>Share the setup of Google Tag Manager.</strong> We could not read its rules.</li>
+      </ol>
+      <p class="meta">Full details for your developers: <code>stardust/martech-handoff.md</code> in the repository.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

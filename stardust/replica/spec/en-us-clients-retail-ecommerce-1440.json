@@ -1,0 +1,441 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-30T21:31:28.966Z",
+  "url": "https://www.thoughtworks.com/en-us/clients/retail-ecommerce",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.thoughtworks.com/en-us/clients/retail-ecommerce",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 6149,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Inter, \"Noto Sans SC\", sans-serif",
+    "n": 93
+   },
+   {
+    "stack": "Bitter, \"Noto Serif SC\", serif",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "Inter 300 normal",
+   "Inter 600 normal",
+   "Bitter 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "18/21.6 360 Inter",
+    "fontSize": 18,
+    "lineHeight": 21.6,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 26,
+    "roles": {
+     "link": 26
+    },
+    "sample": "About us"
+   },
+   {
+    "key": "18/27 630 Inter",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "link": 9,
+     "h2": 4
+    },
+    "sample": "Who we work with"
+   },
+   {
+    "key": "40/48 700 Inter",
+    "fontSize": 40,
+    "lineHeight": 48,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "h2": 9
+    },
+    "sample": "Our industry expertise"
+   },
+   {
+    "key": "24/28.8 700 Inter",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "link": 9
+    },
+    "sample": "Coles Group Limited: Personalizing the customer profile to offer a better shopp…"
+   },
+   {
+    "key": "16/normal 700 Inter",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "What we do"
+   },
+   {
+    "key": "18/27 360 Inter",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "p": 5,
+     "div": 1
+    },
+    "sample": "We empower our retail and e-commerce clients to forge strong customer connectio…"
+   },
+   {
+    "key": "14/21 630 Inter",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 6
+    },
+    "sample": "User experience"
+   },
+   {
+    "key": "20/24 630 Inter",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "How can we help you?"
+   },
+   {
+    "key": "18/21.6 400 Inter",
+    "fontSize": 18,
+    "lineHeight": 21.6,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "E-Book"
+   },
+   {
+    "key": "24/36 360 Inter",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h6": 2
+    },
+    "sample": "By modernizing its data platform with Thoughtworks, Casas Bahia, one of Brazil'…"
+   },
+   {
+    "key": "20/30 630 Inter",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Read the story"
+   },
+   {
+    "key": "40/48 400 Bitter",
+    "fontSize": 40,
+    "lineHeight": 48,
+    "fontWeight": "400",
+    "fontFamily": "Bitter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Retail and e-commerce"
+   },
+   {
+    "key": "32/38.4 700 Inter",
+    "fontSize": 32,
+    "lineHeight": 38.4,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "blockquote": 1
+    },
+    "sample": "Thoughtworks acted as a strategic partner that guided us in answering many ques…"
+   },
+   {
+    "key": "24/36 630 Inter",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Renata Gonçalves Mota"
+   },
+   {
+    "key": "16/20 700 Inter",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   },
+   {
+    "key": "16/19.2 630 Inter",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Ask Tai"
+   },
+   {
+    "key": "14/20 600 Inter",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "600",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "United States | English"
+   },
+   {
+    "key": "12/18 360 Inter",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 81
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 12
+   },
+   {
+    "color": "rgb(189, 66, 87)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 84,
+   "right": 144,
+   "content": 1212,
+   "leftCommon": {
+    "x": 144,
+    "n": 10
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":120,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"header.cmp-header.sticky-header","firstText":"United States | English"},
+  {"i":1,"region":"main","y":120,"h":104,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid","firstText":"Who we work with"},
+  {"i":2,"region":"main","y":224,"h":5065,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Retail and e-commerce"},
+  {"i":3,"region":"main","y":5289,"h":224,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container_1897470330.responsivegrid","firstText":"Let us help you transform your customer experience"},
+  {"i":4,"region":"footer","y":5513,"h":635,"background":"none","paddingTop":16,"paddingBottom":24,"selectorHint":"footer.footer__container","firstText":"Company"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Thoughtworks","x":60,"y":20,"w":136,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,48],"src":"https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/thoughtworks-logo.svg","href":"https://www.thoughtworks.com/en-us","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"button","text":"","x":1170,"y":22,"w":24,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[225,150],"src":"https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/us.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"United States | English","x":1202,"y":20,"w":153,"h":20,"fontFamily":"Inter","fontSize":14,"lineHeight":20,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"What we do","x":60,"y":72,"w":92,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"How we work","x":176,"y":72,"w":104,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/how-we-work","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Who we work with","x":304,"y":72,"w":142,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(189, 66, 87)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Insights","x":471,"y":72,"w":62,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Engineering","x":557,"y":72,"w":93,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/engineering","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":674,"y":72,"w":61,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/careers","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"About","x":760,"y":72,"w":47,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Contact","x":832,"y":72,"w":62,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/contact-us","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Search","x":1198,"y":72,"w":78,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Ask Tai","x":1296,"y":65,"w":84,"h":32,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/tai","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Who we work with","x":84,"y":139,"w":160,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients","scroll":"fixed 120"},
+  {"section":2,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Retail and e-commerce","x":144,"y":224,"w":566,"h":48,"fontFamily":"Bitter","fontSize":40,"lineHeight":48,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"How can we help you?","x":144,"y":404,"w":251,"h":68,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/contact-us"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Our services","x":419,"y":404,"w":159,"h":68,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We empower our retail and e-commerce clients to forge strong customer connectio…","x":730,"y":224,"w":566,"h":81,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Our end-to-end retail expertise spans large-scale commerce and marketplace tran…","x":730,"y":335,"w":550,"h":133,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":144,"y":532,"w":1152,"h":324,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[5333,1500],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/inline-image/clients/cs_inline_retail_and_ecommerce.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"h6","role":"h6","text":"By modernizing its data platform with Thoughtworks, Casas Bahia, one of Brazil'…","x":144,"y":888,"w":898,"h":108,"fontFamily":"Inter","fontSize":24,"lineHeight":36,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Read the story","x":1066,"y":888,"w":230,"h":70,"fontFamily":"Inter","fontSize":20,"lineHeight":30,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/casas-bahia"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our industry expertise","x":144,"y":1141,"w":1152,"h":96,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Digital commerce","x":184,"y":1277,"w":484,"h":48,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We offer solutions to maximize digital commerce by integrating customer behavio…","x":184,"y":1373,"w":484,"h":189,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":7},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Supply chain","x":772,"y":1277,"w":484,"h":48,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We offer solutions to maximize digital commerce by integrating customer behavio…","x":772,"y":1373,"w":484,"h":189,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":7},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":1750,"w":720,"h":499,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1280,880],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/side-by-side/what-we-do/side_by_side_GenAI_in_retail_banner_image_2.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Bringing the transformative power of generative AI to retail","x":785,"y":1791,"w":508,"h":144,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Explore how Generative AI revolutionizes retail by empowering teams, streamlini…","x":785,"y":1959,"w":508,"h":135,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Read this white paper","x":785,"y":2142,"w":253,"h":67,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/whitepapers/ai-in-retail"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Client stories","x":144,"y":2249,"w":1152,"h":48,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":144,"y":2337,"w":315,"h":206,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[424,280],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_coles:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0","href":"https://www.thoughtworks.com/en-us/clients/coles"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"User experience","x":168,"y":2451,"w":240,"h":27,"fontFamily":"Inter","fontSize":14,"lineHeight":21,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/coles"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Coles Group Limited: Personalizing the customer profile to offer a better shopp…","x":224,"y":2507,"w":243,"h":173,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":6,"href":"https://www.thoughtworks.com/en-us/clients/coles"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Learn more","x":224,"y":2698,"w":243,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/coles"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":528,"y":2337,"w":315,"h":206,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[424,280],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_kroger_omnichannel:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0","href":"https://www.thoughtworks.com/en-us/clients/kroger-omnichannel-customer-engagement"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Customer experience","x":552,"y":2451,"w":240,"h":27,"fontFamily":"Inter","fontSize":14,"lineHeight":21,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/kroger-omnichannel-customer-engagement"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Kroger: Omnichannel customer engagement","x":608,"y":2507,"w":243,"h":128,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"href":"https://www.thoughtworks.com/en-us/clients/kroger-omnichannel-customer-engagement"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Learn more","x":608,"y":2698,"w":243,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/kroger-omnichannel-customer-engagement"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":912,"y":2337,"w":315,"h":206,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[424,280],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_natura:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0","href":"https://www.thoughtworks.com/en-us/clients/natura"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Platforms","x":936,"y":2451,"w":240,"h":27,"fontFamily":"Inter","fontSize":14,"lineHeight":21,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/natura"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Natura: Building a platform to enhance digital operations and drive growth","x":992,"y":2507,"w":243,"h":128,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"href":"https://www.thoughtworks.com/en-us/clients/natura"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Learn more","x":992,"y":2698,"w":243,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/natura"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":144,"y":2845,"w":315,"h":206,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[424,280],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_sonic:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0&fmt=png-alpha","href":"https://www.thoughtworks.com/en-us/clients/sonic"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Platforms","x":168,"y":2960,"w":240,"h":27,"fontFamily":"Inter","fontSize":14,"lineHeight":21,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/sonic"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Sonic: Flexible digital platform paves the way for customer connection and inno…","x":224,"y":3016,"w":243,"h":173,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":6,"href":"https://www.thoughtworks.com/en-us/clients/sonic"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Learn more","x":224,"y":3207,"w":243,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/sonic"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":528,"y":2845,"w":315,"h":206,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[424,280],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_otto:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0","href":"https://www.thoughtworks.com/en-us/clients/otto"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Platforms","x":552,"y":2960,"w":240,"h":27,"fontFamily":"Inter","fontSize":14,"lineHeight":21,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/otto"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"OTTO: Fast and flexible platforms ignite OTTO's digital transformation","x":608,"y":3016,"w":243,"h":128,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"href":"https://www.thoughtworks.com/en-us/clients/otto"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Learn more","x":608,"y":3207,"w":243,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/otto"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":912,"y":2845,"w":315,"h":206,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[424,280],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_target_australia:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0","href":"https://www.thoughtworks.com/en-us/clients/target_australia"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Experience design","x":936,"y":2960,"w":240,"h":27,"fontFamily":"Inter","fontSize":14,"lineHeight":21,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/target_australia"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Target: A mobile-first approach to creating an engaging shopper experience","x":992,"y":3016,"w":243,"h":144,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5,"href":"https://www.thoughtworks.com/en-us/clients/target_australia"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Learn more","x":992,"y":3207,"w":243,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/target_australia"},
+  {"section":2,"region":"main","kind":"text","tag":"blockquote","role":null,"text":"Thoughtworks acted as a strategic partner that guided us in answering many ques…","x":364,"y":3354,"w":712,"h":192,"fontFamily":"Inter","fontSize":32,"lineHeight":38.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Renata Gonçalves Mota","x":388,"y":3573,"w":274,"h":29,"fontFamily":"Inter","fontSize":24,"lineHeight":36,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Innovation and Technology Executive, Vivara","x":388,"y":3606,"w":688,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Read this client story","x":388,"y":3660,"w":206,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/retail-ecommerce/vivara"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our retail and e-commerce clients","x":144,"y":3825,"w":1152,"h":48,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Logo Hipages","x":11,"y":3921,"w":175,"h":70,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1333,917],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/who-we-work-with/cs_image_tile_hipages.png"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Logo Otto","x":206,"y":3921,"w":175,"h":70,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1333,917],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/who-we-work-with/cs_image_tile_otto.png"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Logo Total Wine","x":401,"y":3921,"w":175,"h":70,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1333,917],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/who-we-work-with/cs_image_tile_total_wine.png"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Logo Payback","x":597,"y":3921,"w":175,"h":70,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1333,917],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/who-we-work-with/cs_image_tile_payback.png"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Logo Reece group","x":792,"y":3921,"w":175,"h":70,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1333,917],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/who-we-work-with/cs_image_tile_reece_group.png"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Logo Metro","x":987,"y":3921,"w":175,"h":70,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1333,917],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/who-we-work-with/cs_image_tile_metro.png"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Logo Walmart Chile","x":1183,"y":3921,"w":175,"h":70,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1333,917],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/who-we-work-with/cs_image_tile_walmart_chile.png"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Recommended reading","x":144,"y":4171,"w":1152,"h":48,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":144,"y":4267,"w":365,"h":232,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[336,222],"src":"https://s7d1.scene7.com/is/image/thoughtworks/rep_content_card_retail_Insights_2026:1440?wid=336&hei=222&qlt=95%2C1","href":"https://www.thoughtworks.com/en-us/insights/e-books/retail-insights-2026"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"E-Book","x":170,"y":4525,"w":307,"h":22,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/e-books/retail-insights-2026"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Retail insights 2026: Practical actions for retail leaders","x":170,"y":4558,"w":307,"h":86,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.thoughtworks.com/en-us/insights/e-books/retail-insights-2026"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":537,"y":4267,"w":365,"h":232,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[662,474],"src":"https://s7d1.scene7.com/is/image/thoughtworks/ab_featured_card_aws_agentic_ai_specialization:1440?wid=662&hei=474&qlt=95%2C1","href":"/about-us/news/2025/aws-agentic-ai-specialization"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"News and stories","x":563,"y":4525,"w":307,"h":22,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/about-us/news/2025/aws-agentic-ai-specialization"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Thoughtworks achieves AWS agentic AI specialization","x":563,"y":4558,"w":307,"h":86,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"/about-us/news/2025/aws-agentic-ai-specialization"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Agentic AI and the new dynamics of retail","x":931,"y":4267,"w":365,"h":232,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[336,222],"src":"https://s7d1.scene7.com/is/image/thoughtworks/in_content_card_agentic_ai_in_retail:1440?wid=336&hei=222&qlt=95%2C1","href":"https://www.thoughtworks.com/en-us/insights/e-books/agentic-ai-and-the-new-dynamics-of-retail"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"E-Book","x":957,"y":4525,"w":307,"h":22,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/e-books/agentic-ai-and-the-new-dynamics-of-retail"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Agentic AI and the new dynamics of retail","x":957,"y":4558,"w":307,"h":58,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.thoughtworks.com/en-us/insights/e-books/agentic-ai-and-the-new-dynamics-of-retail"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our trusted partners","x":144,"y":4807,"w":1152,"h":48,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"AWS partner badge","x":144,"y":4887,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/what-we-do/sl_image_tile_aws_partner_logo.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/cloud/aws"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Microsoft Solution Partner badge","x":340,"y":4887,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/what-we-do/sl_image_tile_microsoft_solutions_partner_logo.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/cloud/microsoft"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Google Cloud Partner Badge","x":536,"y":4887,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/what-we-do/sl_image_tile_google_cloud_partner_logo.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/cloud/google-cloud"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Databricks logo","x":732,"y":4887,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/what-we-do/sl_image_tile_databricks_partner_logo.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/technology/databricks"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Stripe","x":928,"y":4887,"w":172,"h":115,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,440],"src":"https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/image-tile/what-we-do/sl_image_tile_stripe_partner.jpg","href":"https://www.thoughtworks.com/en-us/about-us/partnerships/technology/stripe"},
+  {"section":2,"region":"main","kind":"text","tag":"h6","role":"h6","text":"We take a customer-centric approach to everything we do, including our partners…","x":144,"y":5049,"w":898,"h":180,"fontFamily":"Inter","fontSize":24,"lineHeight":36,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Find out more","x":1066,"y":5049,"w":230,"h":70,"fontFamily":"Inter","fontSize":20,"lineHeight":30,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/partnerships"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Let us help you transform your customer experience","x":144,"y":5353,"w":806,"h":96,"fontFamily":"Inter","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Get in touch","x":1114,"y":5353,"w":182,"h":64,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/contact-us"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Company","x":374,"y":5562,"w":230,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"About us","x":374,"y":5619,"w":75,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"What we do","x":374,"y":5650,"w":100,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Partnerships","x":374,"y":5680,"w":106,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/partnerships"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Who we work with","x":374,"y":5711,"w":154,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"AI/works™","x":374,"y":5742,"w":83,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/ai/works"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Agent/works™","x":374,"y":5772,"w":117,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"AI Labs","x":374,"y":5803,"w":62,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://research.thoughtworks.com/"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"News","x":374,"y":5833,"w":48,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/news"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Diversity, Equity and Inclusion","x":374,"y":5864,"w":171,"h":43,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.thoughtworks.com/en-us/about-us/diversity-and-inclusion"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":374,"y":5916,"w":66,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/careers"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":374,"y":5947,"w":92,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/contact-us"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Insights","x":605,"y":5562,"w":230,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Preference center","x":605,"y":5619,"w":151,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/preference-center"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Articles","x":605,"y":5650,"w":63,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/articles"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Blogs","x":605,"y":5680,"w":46,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/blog"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Books","x":605,"y":5711,"w":52,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/books"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Podcasts","x":605,"y":5742,"w":78,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/insights/podcasts"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Site info","x":835,"y":5562,"w":230,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy policy and cookie settings","x":835,"y":5619,"w":213,"h":43,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.thoughtworks.com/en-us/about-us/privacy-policy"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility statement","x":835,"y":5671,"w":195,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/accessibility"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Modern slavery statement","x":835,"y":5702,"w":220,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Code of conduct","x":835,"y":5733,"w":141,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Integrity helpline","x":835,"y":5763,"w":167,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sustainable procurement policy","x":835,"y":5794,"w":210,"h":43,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2,"href":"/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Speak up policy","x":835,"y":5846,"w":133,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Anti-bribery and anti-corruption policy","x":835,"y":5877,"w":182,"h":43,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2,"href":"content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fraud advisory note","x":835,"y":5929,"w":168,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/about-us/fraud-advisory-notice"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Security and trust","x":835,"y":5959,"w":150,"h":21,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/about-us/compliance"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Connect with us","x":0,"y":6006,"w":1440,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":617,"y":6049,"w":21,"h":21,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/thoughtworks/"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":654,"y":6049,"w":10,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/Thoughtworks"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":679,"y":6049,"w":22,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://x.com/thoughtworks/"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":717,"y":6049,"w":26,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"javascript:"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":759,"y":6049,"w":24,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/user/thoughtworks"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":799,"y":6049,"w":24,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/thoughtworks/"},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"© 2026 Thoughtworks, Inc.","x":0,"y":6091,"w":1440,"h":18,"fontFamily":"Inter","fontSize":12,"lineHeight":18,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1}
+ ]
+}

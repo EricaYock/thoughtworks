@@ -1,0 +1,107 @@
+{
+ "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering",
+ "at": "2026-12-01T10:01:13.520Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 7,
+  "offPage": 19,
+  "textNodes": 123,
+  "controls": 72,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.tab-cards.pad-t",
+   "path": "div.tab-cards-row > div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card",
+   "text": "blogmin-p sampling for llms",
+   "cutMin": 218,
+   "cutMax": 218
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.tab-cards.pad-t",
+   "path": "div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card > p",
+   "text": "blog",
+   "cutMin": 12,
+   "cutMax": 12
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.tab-cards.pad-t",
+   "path": "div.tab-cards-viewport > div.tab-cards-track > a.tab-cards-card > h3#min-p-sampling-for-llms",
+   "text": "min-p sampling for llms",
+   "cutMin": 162,
+   "cutMax": 162
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.magazine-list",
+   "path": "div.magazine-side > div.magazine-list > div.magazine-item > p",
+   "text": "article",
+   "cutMin": 44,
+   "cutMax": 44
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.magazine-list",
+   "path": "div.magazine-side > div.magazine-list > div.magazine-item > h4#the-orchestrators-tax",
+   "text": "the orchestrator's tax",
+   "cutMin": 188,
+   "cutMax": 188
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.magazine-list",
+   "path": "div.magazine-list > div.magazine-item > p.button-wrapper > a.button.secondary",
+   "text": "read now",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.magazine-list",
+   "path": "div.magazine-list > div.magazine-item > p.button-wrapper > a.button.secondary",
+   "text": "read now",
+   "cutMin": 72,
+   "cutMax": 72
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 1,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 60,
+   "textNodes": 149,
+   "controls": 93,
+   "total": 0
+  }
+ }
+}

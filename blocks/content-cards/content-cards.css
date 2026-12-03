@@ -1,0 +1,627 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Content cards, Recommended reading (prototype en-us-clients-retail-ecommerce.css) ---------- */
+.content-cards {
+  background: var(--c-mist);
+}
+
+.content-cards .content-cards-inner {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.content-cards .content-cards-heading {
+  margin-bottom: 32px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.content-cards .content-cards-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(332px, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.content-cards .content-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.content-cards .content-card-link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: var(--c-ink);
+}
+
+.content-cards .content-card-media {
+  height: 232px;
+}
+
+.content-cards .content-card-media img {
+  display: inline;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left;
+}
+
+.content-cards .content-card-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  background: var(--c-paper);
+  font-weight: 630;
+}
+
+.content-cards .content-card-text p {
+  display: contents;
+}
+
+.content-cards .content-card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 24px 24px 0;
+  background: var(--c-paper);
+  border-bottom: 1px solid var(--c-paper);
+  transition: transform 0.3s ease-in-out;
+}
+
+.content-cards .content-card-tag {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.content-cards .content-card-tag em {
+  font-style: normal;
+}
+
+.content-cards .content-card-title {
+  display: block;
+  margin-bottom: 28px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.content-cards .content-card-title strong {
+  display: block;
+  font-weight: inherit;
+}
+
+.content-cards .content-card-cta {
+  display: block;
+  padding: 0 24px 24px;
+  font-size: 18px;
+  font-weight: 630;
+  line-height: 1.5;
+}
+
+/* the source's .cta-arrow is content-box — 9 px + 2 px borders = 13 px box */
+.content-cards .cta-arrow {
+  display: inline-block;
+  box-sizing: content-box;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px 0.5rem;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+.content-cards .content-cards-more,
+.content-cards .content-cards-less {
+  display: none;
+  margin: 34px 0 32px;
+  text-align: center;
+}
+
+.content-cards .content-cards-toggle {
+  display: inline-block;
+  font-weight: 630;
+  color: var(--c-ink);
+}
+
+.content-cards .content-cards-more-text {
+  display: block;
+}
+
+.content-cards .content-cards-more-icon {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 0 1px 0.5rem;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(135deg);
+}
+
+.content-cards .content-cards-more-icon.up {
+  transform: rotate(-45deg);
+}
+
+/* below 768 px one card shows; View more / View less toggles the rest */
+.content-cards:not(.is-expanded) .content-card.extra {
+  display: none;
+}
+
+.content-cards .content-cards-more {
+  display: block;
+}
+
+.content-cards.is-expanded .content-cards-more {
+  display: none;
+}
+
+.content-cards.is-expanded .content-cards-less {
+  display: block;
+}
+
+@media (width >= 576px) {
+  .content-cards .content-cards-inner {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .content-cards .content-card-title {
+    margin-bottom: 16px;
+  }
+}
+
+@media (width >= 768px) {
+  .content-cards:not(.is-expanded) .content-card.extra {
+    display: flex;
+  }
+
+  .content-cards .content-cards-more,
+  .content-cards.is-expanded .content-cards-less {
+    display: none;
+  }
+
+  .content-cards .content-cards-grid {
+    gap: 24px;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  }
+
+  .content-cards .content-card-tag {
+    font-size: 18px;
+  }
+
+  .content-cards .content-card-title {
+    font-size: 24px;
+    margin-bottom: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .content-cards .content-cards-heading {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .content-cards .content-cards-grid {
+    gap: 38px;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  }
+
+  .content-cards .content-card-body {
+    padding: 26px 32px 0 26px;
+  }
+
+  .content-cards .content-card-title {
+    margin-bottom: 60px;
+  }
+
+  .content-cards .content-card-cta {
+    padding: 0 26px 26px;
+  }
+}
+
+@media (width >= 1200px) {
+  .content-cards .content-cards-inner {
+    width: 80%;
+    max-width: 1624px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 32px 0 0;
+  }
+
+  .content-cards .content-cards-heading {
+    font-size: 40px;
+  }
+}
+
+@media (width >= 1440px) {
+  .content-cards .content-cards-grid {
+    gap: 28px;
+    grid-template-columns: repeat(auto-fit, minmax(356px, 1fr));
+    margin-top: 48px;
+  }
+
+  .content-cards .content-card-cta {
+    position: absolute;
+    bottom: 0;
+    display: none;
+    animation: content-cards-fade-in 0.6s;
+  }
+
+  .content-cards .content-cards-inner {
+    padding-bottom: 36px;
+  }
+
+  .content-cards .content-card-link:hover .content-card-body,
+  .content-cards .content-card-link:focus-visible .content-card-body {
+    transform: translateY(-40px);
+  }
+
+  .content-cards .content-card-link:hover .content-card-cta,
+  .content-cards .content-card-link:focus-visible .content-card-cta {
+    display: block;
+  }
+}
+
+@keyframes content-cards-fade-in {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* ---------- industry siblings (cluster-industry): `pad-t` / `pad-b` section spacing inside
+   the mist band (source padding on the band); `rule-t` separator rule above it ---------- */
+.content-cards.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.content-cards.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.content-cards.rule-t::before {
+  content: "";
+  display: block;
+  box-sizing: content-box;
+  height: 1px;
+  padding: 16px 24px;
+  background: linear-gradient(var(--c-rule), var(--c-rule)) content-box, var(--c-paper);
+}
+
+@media (width >= 576px) {
+  .content-cards.rule-t::before {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .content-cards.rule-t::before {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .content-cards.rule-t::before {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding: 40px 0;
+  }
+}
+
+/* ---------- variant `fold-3` (industry siblings with more than 6 cards): from 768 px three
+   cards show and View more / View less toggles the rest, as below 768 px ---------- */
+@media (width >= 768px) {
+  .content-cards.fold-3:not(.is-expanded) .content-card.extra:nth-child(n + 4) {
+    display: none;
+  }
+
+  .content-cards.fold-3 .content-cards-more {
+    display: block;
+  }
+
+  .content-cards.fold-3.is-expanded .content-cards-more {
+    display: none;
+  }
+
+  .content-cards.fold-3.is-expanded .content-cards-less {
+    display: block;
+  }
+}
+
+/* ---------- variant `fold-6` (listing sibling perspectives, 38 edition cards): from 768 px
+   six cards show and View more / View less toggles the rest, as below 768 px ---------- */
+@media (width >= 768px) {
+  .content-cards.fold-6:not(.is-expanded) .content-card.extra:nth-child(n + 7) {
+    display: none;
+  }
+
+  .content-cards.fold-6 .content-cards-more {
+    display: block;
+  }
+
+  .content-cards.fold-6.is-expanded .content-cards-more {
+    display: none;
+  }
+
+  .content-cards.fold-6.is-expanded .content-cards-less {
+    display: block;
+  }
+
+  /* the source list closes 24 px under the toggle (+ its 9 px hidden less-box) */
+  .content-cards.fold-6 .content-cards-inner {
+    padding-bottom: 0;
+  }
+
+  .content-cards.fold-6 :is(.content-cards-more, .content-cards-less) {
+    margin-bottom: 33px;
+  }
+}
+
+/* heading row copy under the h2 (industry siblings: source content-cards description) */
+.content-cards .content-cards-heading p {
+  margin-top: 32px;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+@media (width >= 992px) {
+  .content-cards .content-cards-heading p {
+    font-size: 18px;
+  }
+}
+
+/* ---------- variant `related` (archetype-article, source relatedcontentcards): white band,
+   mist card text, no heading, every card at every width (prototype .content-cards--related) */
+.content-cards.related {
+  background: var(--c-paper);
+}
+
+.content-cards.related .content-cards-inner {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.content-cards.related .content-cards-grid {
+  margin-top: 0;
+}
+
+.content-cards.related .content-card-text,
+.content-cards.related .content-card-body {
+  background: var(--c-mist);
+  border-bottom-color: var(--c-mist);
+}
+
+.content-cards.related .content-card-link {
+  border-bottom: 1px solid transparent;
+}
+
+/* the picture boxes the image (the source img is the media box itself) */
+.content-cards.related .content-card-media picture {
+  display: block;
+  height: 100%;
+}
+
+.content-cards.related .content-card.extra {
+  display: flex;
+}
+
+@media (width >= 1440px) {
+  .content-cards.related .content-cards-inner {
+    padding-top: 48px;
+  }
+}
+
+/* `gap-t` / `gap-tb`: the source's empty sharing band above the cards (cmp-sharing 2 rem,
+   + the band's section padding for gap-tb), shown below 992 px only */
+.content-cards.gap-t {
+  padding-top: 32px;
+}
+
+.content-cards.gap-tb {
+  padding-top: calc(32px + var(--section-pad));
+}
+
+@media (width >= 992px) {
+  .content-cards.gap-t,
+  .content-cards.gap-tb {
+    padding-top: 0;
+  }
+}
+
+/* ---------- cluster-article siblings ----------
+   `paper` (source contentCards list on an article): white band, mist card text; heading,
+   spacing and View more as the base block */
+.content-cards.paper {
+  background: var(--c-paper);
+}
+
+.content-cards.paper .content-card-text,
+.content-cards.paper .content-card-body {
+  background: var(--c-mist);
+  border-bottom-color: var(--c-mist);
+}
+
+/* `pad-t` with `gap-t` / `gap-tb`: the section padding adds to the sharing band below 992 px */
+.content-cards.pad-t.gap-t {
+  padding-top: calc(32px + var(--section-pad));
+}
+
+.content-cards.pad-t.gap-tb {
+  padding-top: calc(32px + 2 * var(--section-pad));
+}
+
+/* `gap-disclaimer`: the source's empty disclaimer band above (2 rem top, 2 rem / 64 px bottom) */
+.content-cards.gap-disclaimer {
+  margin-top: 64px;
+}
+
+/* related with a heading row (source relatedcontentcards heading): 48 px to the grid >= 1440 */
+@media (width >= 992px) {
+  .content-cards.pad-t.gap-t,
+  .content-cards.pad-t.gap-tb {
+    padding-top: var(--section-pad);
+  }
+
+  .content-cards.gap-disclaimer {
+    margin-top: 96px;
+  }
+}
+
+@media (width >= 1440px) {
+  .content-cards.related .content-cards-heading + .content-cards-grid {
+    margin-top: 48px;
+  }
+
+  .content-cards.related .content-cards-inner:has(.content-cards-heading) {
+    padding-top: 0;
+  }
+}
+
+/* `toggle` with `related`: one card and View more / View less below 768 px (base behaviour) */
+.content-cards.related.toggle:not(.is-expanded) .content-card.extra {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .content-cards.related.toggle:not(.is-expanded) .content-card.extra {
+    display: flex;
+  }
+}
+
+/* ---------- static archetype en-us-about-us (prototype css/en-us-about-us.css "Content cards
+   on white"): `news` (no image, mist text, accent bar, date) and `white` (image cards) ---------- */
+.content-cards:is(.news, .white) {
+  background: var(--c-paper);
+}
+
+.content-cards.news .content-card-text,
+.content-cards.news .content-card-body {
+  background: var(--c-mist);
+}
+
+.content-cards.news .content-card-body {
+  border-bottom-color: var(--c-mist);
+}
+
+.content-cards.news .content-card:nth-child(6n+1) .content-card-link {
+  border-bottom: 12px solid #634f7d;
+}
+
+.content-cards.news .content-card:nth-child(6n+2) .content-card-link {
+  border-bottom: 12px solid #cc850a;
+}
+
+.content-cards.news .content-card:nth-child(6n+3) .content-card-link {
+  border-bottom: 12px solid #47a1ad;
+}
+
+.content-cards.news .content-card-title {
+  margin-bottom: 40px;
+}
+
+.content-cards .content-card-date {
+  display: block;
+  margin-bottom: 32px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.content-cards:is(.news, .white) .content-card-title strong {
+  display: -webkit-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+}
+
+/* View more / View less: both blocks stay in flow (32 / 24 px margins, collapsing) at every
+   width; only the applicable one shows its link (below 768) */
+.content-cards:is(.news, .white) .content-cards-more,
+.content-cards:is(.news, .white) .content-cards-less,
+.content-cards.is-expanded:is(.news, .white) .content-cards-more,
+.content-cards.is-expanded:is(.news, .white) .content-cards-less {
+  display: block;
+  margin: 32px 0 24px;
+}
+
+.content-cards:is(.news, .white):not(.is-expanded) .content-cards-less > *,
+.content-cards.is-expanded:is(.news, .white) .content-cards-more > * {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .content-cards:is(.news, .white) .content-cards-more > *,
+  .content-cards:is(.news, .white) .content-cards-less > * {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  .content-cards .content-card-date {
+    margin-bottom: 48px;
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1024px) {
+  .content-cards.news .content-card-title {
+    margin-bottom: 40px;
+  }
+}
+
+@media (width >= 1200px) {
+  .content-cards.news .content-card-date {
+    margin-top: auto;
+  }
+}
+
+@media (width >= 1440px) {
+  .content-cards:is(.news, .white) .content-card-title strong {
+    -webkit-line-clamp: 4;
+  }
+
+  /* 4 × 28.8 less the 1.7 px the glyph boxes overhang the line boxes: the 5th line sits
+     wholly outside the box; the margin gives the 1.7 px back */
+  .content-cards.white .content-card-title strong {
+    max-height: 113.5px;
+  }
+
+  .content-cards.white .content-card-title {
+    margin-bottom: 61.7px;
+  }
+
+  .content-cards:is(.news, .white) .content-cards-inner {
+    padding-bottom: 0;
+  }
+
+  /* Latest news card: text lifts 20 px, CTA fades in with 32 px below it */
+  .content-cards.news .content-card-link:hover .content-card-body,
+  .content-cards.news .content-card-link:focus-visible .content-card-body {
+    transform: translateY(-20px);
+  }
+
+  .content-cards.news .content-card-link:hover .content-card-cta,
+  .content-cards.news .content-card-link:focus-visible .content-card-cta {
+    padding-bottom: 32px;
+  }
+}

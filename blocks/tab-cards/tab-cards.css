@@ -1,0 +1,184 @@
+/* tab-cards — source .horizontal-tabs-with-cards (measured on /en-us/engineering at 1440):
+   60 px section top, heading 34 / 40 px bold, pills 18 / 27 px bold 13 × 14 px padding (navy
+   active, mist idle, 20 px apart), 634 px copy 18 / 27 px light, cards 461 × 134 mist, 24 px
+   gap, 26 px inset, type 18 px, title 24 / 28 px bold; the row peeks past the right edge */
+.tab-cards {
+  padding: 60px 0 0;
+  overflow: hidden;
+}
+
+.tab-cards .tab-cards-inner {
+  padding: 0 24px;
+}
+
+.tab-cards .tab-cards-head :is(h2, h3) {
+  margin: 18px 0 26px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.tab-cards .tab-cards-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-bottom: 24px;
+}
+
+.tab-cards .tab-cards-tab {
+  padding: 13px 14px;
+  border-bottom: 2px solid var(--c-mist);
+  background-color: var(--c-mist);
+  cursor: pointer;
+}
+
+.tab-cards .tab-cards-tab p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: var(--fw-bold);
+  line-height: 27px;
+}
+
+.tab-cards .tab-cards-tab[aria-selected="true"] {
+  border-bottom-color: var(--c-navy);
+  background-color: var(--c-navy);
+  color: var(--c-paper);
+}
+
+.tab-cards .tab-cards-desc p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.tab-cards .tab-cards-desc p.button-wrapper {
+  margin-top: 27px;
+}
+
+.tab-cards .tab-cards-row {
+  margin-top: 61px;
+}
+
+.tab-cards .tab-cards-track {
+  display: flex;
+  gap: 24px;
+  transition: transform 0.5s ease-in-out;
+}
+
+.tab-cards .tab-cards-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 85%;
+  min-height: 134px;
+  padding: 20px 26px;
+  background-color: var(--c-mist);
+  color: var(--c-ink);
+  text-decoration: none;
+}
+
+.tab-cards .tab-cards-card p {
+  margin: 0 0 11px;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.tab-cards .tab-cards-card :is(h2, h3, h4) {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.tab-cards .tab-cards-card:hover :is(h2, h3, h4) {
+  text-decoration: underline;
+  text-decoration-color: var(--c-flamingo);
+}
+
+.tab-cards .tab-cards-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 23px;
+}
+
+.tab-cards .tab-cards-nav button {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--c-mist);
+  cursor: pointer;
+}
+
+.tab-cards .tab-cards-nav button::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border: 2px solid var(--c-ink);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(225deg);
+}
+
+.tab-cards .tab-cards-nav .tab-cards-next::before {
+  transform: rotate(45deg);
+}
+
+@media (width >= 576px) {
+  .tab-cards .tab-cards-inner {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .tab-cards .tab-cards-head :is(h2, h3) {
+    font-size: 28px;
+  }
+
+  .tab-cards .tab-cards-desc {
+    max-width: 634px;
+  }
+
+  .tab-cards .tab-cards-desc p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .tab-cards .tab-cards-card {
+    width: 461px;
+  }
+
+  .tab-cards .tab-cards-card p {
+    font-size: 18px;
+  }
+
+  .tab-cards .tab-cards-card :is(h2, h3, h4) {
+    font-size: 24px;
+    line-height: 28px;
+  }
+}
+
+@media (width >= 1200px) {
+  .tab-cards .tab-cards-inner {
+    padding: 0 0 0 10%;
+  }
+
+  .tab-cards .tab-cards-nav {
+    margin-right: calc(100% / 9);
+  }
+}
+
+@media (width >= 1440px) {
+  .tab-cards .tab-cards-head :is(h2, h3) {
+    font-size: 34px;
+    line-height: 40px;
+  }
+}

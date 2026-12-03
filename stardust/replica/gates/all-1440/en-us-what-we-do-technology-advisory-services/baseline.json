@@ -1,0 +1,79 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-01T00:06:38.920Z",
+  "url": "https://www.thoughtworks.com/en-us/what-we-do/technology-advisory-services",
+  "width": 1440,
+  "vh": 900,
+  "height": 7837,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 46,
+    "intervals": 14,
+    "chains": 32,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      10000,
+      19998,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7837,
+    "pct": 0.06,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7837,
+    7837
+  ],
+  "noiseFloor": 0.03,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 6232,
+      "h": 76,
+      "pct": 8
+    }
+  ],
+  "variableShare": 0.97,
+  "maskArg": "6232:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-01T00:07:31.669Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

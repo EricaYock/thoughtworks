@@ -1,0 +1,1225 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T10:21:39.229Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/en-us/clients/financial-services",
+  "at": "2026-12-01T10:21:17.382Z",
+  "docH": 6191
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/en-us/clients/financial-services",
+  "at": "2026-12-01T10:21:39.124Z",
+  "docH": 6033
+ },
+ "results": [
+  {
+   "sel": ".cmp-content-cards .cmp-content-card=.content-card",
+   "family": null,
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card"
+     },
+     "rows": [
+      {
+       "key": "link:e-book the genai guide to financial indu",
+       "role": "link",
+       "text": "e-book the genai guide to financial industry excellence",
+       "edsText": "e-book the genai guide to financial industry excellence",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 419
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 418,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 523,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 523,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-mist#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 186,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-mist#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 178
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 178,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:e-book",
+       "role": "text",
+       "text": "e-book",
+       "edsText": "e-book",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:the genai guide to financial industry ex",
+       "role": "text",
+       "text": "the genai guide to financial industry excellence",
+       "edsText": "the genai guide to financial industry excellence",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 465,
+        "h": 58
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 465,
+        "h": 58,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 468,
+       "y": 3879,
+       "w": 523,
+       "h": 419
+      },
+      "eds": {
+       "x": 468,
+       "y": 3709,
+       "w": 523,
+       "h": 418
+      },
+      "dx": 0,
+      "dy": -170,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card.extra"
+     },
+     "rows": [
+      {
+       "key": "link:e-book cloud economics for banks: the pr",
+       "role": "link",
+       "text": "e-book cloud economics for banks: the practical 3-6-9-3 fram",
+       "edsText": "e-book cloud economics for banks: the practical 3-6-9-3 fram",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 419
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 418,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 523,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 523,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-mist#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 186,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-mist#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 178
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 178,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:e-book",
+       "role": "text",
+       "text": "e-book",
+       "edsText": "e-book",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:cloud economics for banks: the practical",
+       "role": "text",
+       "text": "cloud economics for banks: the practical 3-6-9-3 framework",
+       "edsText": "cloud economics for banks: the practical 3-6-9-3 framework",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 465,
+        "h": 58
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 465,
+        "h": 58,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1019,
+       "y": 3879,
+       "w": 523,
+       "h": 419
+      },
+      "eds": {
+       "x": 1019,
+       "y": 3709,
+       "w": 523,
+       "h": 418
+      },
+      "dx": 0,
+      "dy": -170,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-content-cards__container.aem-responsive-grid > ul.card-collection.aem-Grid--small--12 > li.cmp-content-card"
+     },
+     "eds": {
+      "path": "div.content-cards-inner > ul.content-cards-grid > li.content-card.extra"
+     },
+     "rows": [
+      {
+       "key": "link:e-book digital banking platform journey:",
+       "role": "link",
+       "text": "e-book digital banking platform journey: the 5ws (and an h)",
+       "edsText": "e-book digital banking platform journey: the 5ws (and an h)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 419
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 418,
+        "sel": "a.content-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 232
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 523,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 216,
+        "w": 523,
+        "h": 20,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text.card-bg-mist#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 186,
+        "sel": "div.content-card-text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:div.cmp-content-card__text-content.card-bg-mist#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 178
+       },
+       "eds": {
+        "x": 0,
+        "y": 232,
+        "w": 523,
+        "h": 178,
+        "sel": "div.content-card-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/630",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:e-book",
+       "role": "text",
+       "text": "e-book",
+       "edsText": "e-book",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21
+       },
+       "eds": {
+        "x": 26,
+        "y": 258,
+        "w": 61,
+        "h": 21,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:digital banking platform journey: the 5w",
+       "role": "text",
+       "text": "digital banking platform journey: the 5ws (and an h)",
+       "edsText": "digital banking platform journey: the 5ws (and an h)",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 292,
+        "w": 465,
+        "h": 58
+       },
+       "eds": {
+        "x": 26,
+        "y": 292,
+        "w": 465,
+        "h": 58,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/29/700",
+        "eds": "24/29/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1569,
+       "y": 3879,
+       "w": 523,
+       "h": 419
+      },
+      "eds": {
+       "x": 1569,
+       "y": 3709,
+       "w": 523,
+       "h": 418
+      },
+      "dx": 0,
+      "dy": -170,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".default-image-tiles .cmp-image-tile-item=.image-tiles__grid li, .image-tiles-grid li",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 164
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 251,
+        "h": 167,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 5,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 164
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 251,
+        "h": 167,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 5,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:aws partner badge",
+       "role": "image",
+       "text": "aws partner badge",
+       "edsText": "aws partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 164
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 251,
+        "h": 167,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 5,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 468,
+       "y": 4481,
+       "w": 246,
+       "h": 164
+      },
+      "eds": {
+       "x": 468,
+       "y": 4348,
+       "w": 251,
+       "h": 167
+      },
+      "dx": 0,
+      "dy": -133,
+      "dw": 5,
+      "dh": 3
+     },
+     "summary": {
+      "elements": 3,
+      "within": 0,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 164
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 251,
+        "h": 167,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 5,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 164
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 251,
+        "h": 167,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 5,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:microsoft solution partner badge",
+       "role": "image",
+       "text": "microsoft solution partner badge",
+       "edsText": "microsoft solution partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 164
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 251,
+        "h": 167,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 5,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 744,
+       "y": 4481,
+       "w": 246,
+       "h": 164
+      },
+      "eds": {
+       "x": 743,
+       "y": 4348,
+       "w": 251,
+       "h": 167
+      },
+      "dx": -1,
+      "dy": -133,
+      "dw": 5,
+      "dh": 3
+     },
+     "summary": {
+      "elements": 3,
+      "within": 0,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.default-image-tiles > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.rgrid > ul.image-tiles-grid > li.image-tiles-item"
+     },
+     "rows": [
+      {
+       "key": "box:div.cmp-image-tile__wrapper.link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 164
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 251,
+        "h": 167,
+        "sel": "div.image-tiles-tile",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 5,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 164
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 251,
+        "h": 167,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 5,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:google cloud partner badge",
+       "role": "image",
+       "text": "google cloud partner badge",
+       "edsText": "google cloud partner badge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 164
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 251,
+        "h": 167,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 5,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1019,
+       "y": 4481,
+       "w": 246,
+       "h": 164
+      },
+      "eds": {
+       "x": 1017,
+       "y": 4348,
+       "w": 251,
+       "h": 167
+      },
+      "dx": -2,
+      "dy": -133,
+      "dw": 5,
+      "dh": 3
+     },
+     "summary": {
+      "elements": 3,
+      "within": 0,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 21,
+  "off": 9,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 9
+ }
+}

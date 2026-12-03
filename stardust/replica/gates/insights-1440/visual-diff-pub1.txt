@@ -1,0 +1,1442 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/insights-1440/vdiff-pub1/
+
+build red flags (advisory): 
+  • BLANK RENDER: the build page is hidden/empty (main height 0px, text 0 chars). NOT a pass. The build render is hidden/empty — a load failure or an unsatisfied visibility gate. Fix before trusting any other result.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3365,
+  "textLen": 5309,
+  "images": [
+   {
+    "src": "thoughtworks-logo.svg",
+    "natural": "300x48",
+    "rendered": "136x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_inline_insights_overview_april_2026_desktop.jpg",
+    "natural": "2560x720",
+    "rendered": "1152x324",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MD-3174_TW_Global%20CIO_Featured_Card_1280x880.jpg",
+    "natural": "1280x880",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MD-2143%20ContentCard_AWS%20Transform%20blog_640x440.jpg",
+    "natural": "640x440",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MD-3174_TW_Global%20CIO_Featured_Card_1280x880.jpg",
+    "natural": "1280x880",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MD-2143%20ContentCard_AWS%20Transform%20blog_640x440.jpg",
+    "natural": "640x440",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MD-3174_TW_Global%20CIO_Featured_Card_1280x880.jpg",
+    "natural": "1280x880",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MD-2143%20ContentCard_AWS%20Transform%20blog_640x440.jpg",
+    "natural": "640x440",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "pause-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "play-icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_vertical_tab_tr35.jpg",
+    "natural": "1280x530",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_vertical_tab_insights_overview_perspectives.jpg",
+    "natural": "2667x1104",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_vertical_tab_insights_overview_looking_glass.jpg",
+    "natural": "2667x1104",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_vertical_tab_insights_overview_decoder.jpg",
+    "natural": "2667x1104",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_vertical_tab_tr35.jpg",
+    "natural": "1280x530",
+    "rendered": "674x293",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_vertical_tab_insights_overview_perspectives.jpg",
+    "natural": "2667x1104",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_vertical_tab_insights_overview_looking_glass.jpg",
+    "natural": "2667x1104",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "in_vertical_tab_insights_overview_decoder.jpg",
+    "natural": "2667x1104",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "thoughtworks_flamingo_wave.png",
+    "natural": "4000x650",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=1&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=1&event_id=f76311f8-2313-4094-b762-090164e7d890&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=37d7f7d8-1a27-4a1a-9e5e-94774e814596&tw_document_href=https%3A%2F%2Fwww.thoughtworks.com%2Finsights&tw_engaged_ms=0&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=4&tw_session_id=1796096135013-980608741&twpid=tw.1796074118511.782046386862875600&txn_id=nugd8&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=1&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=1&event_id=f76311f8-2313-4094-b762-090164e7d890&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=37d7f7d8-1a27-4a1a-9e5e-94774e814596&tw_document_href=https%3A%2F%2Fwww.thoughtworks.com%2Finsights&tw_engaged_ms=0&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=4&tw_session_id=1796096135013-980608741&twpid=tw.1796074118511.782046386862875600&txn_id=nugd8&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "464526.gif",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=307000746&Ver=2&mid=88c77b99-394f-451f-8865-4e993ae2b60d&bo=1&sid=02247ae0ed0511f1a79e67442d042447&vid=0224c200ed0511f1805cabf02597d2fe&vids=0&msclkid=N&pi=918639831&lg=en-US&sw=1440&sh=1000&sc=24&tl=Insights%20%7C%20Thoughtworks&p=https%3A%2F%2Fwww.thoughtworks.com%2Finsights&r=&lt=2227&evt=pageLoad&sv=2&cdb=AQER&rn=980662",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Unlock expert insights",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h1",
+    "text": "Unlock expert insights",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "What's new?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "How Thoughtworks combines AI/wor",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Modernization is no longer a pro",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "How Thoughtworks combines AI/wor",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Modernization is no longer a pro",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "How Thoughtworks combines AI/wor",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Modernization is no longer a pro",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Explore all topics",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Explore our publications",
+    "color": "rgb(21, 19, 20)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Looking for something specific?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Let's talk about your next proje",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "left": -3011
+   },
+   {
+    "tag": "h2",
+    "text": "How Thoughtworks combines AI",
+    "left": -1828
+   },
+   {
+    "tag": "h2",
+    "text": "Modernization is no longer a",
+    "left": -646
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "aem-responsive-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "cmp-image-and-text__container",
+    "width": 1150,
+    "left": -3403
+   },
+   {
+    "sel": "cmp-image-and-text__container",
+    "width": 1150,
+    "left": -2220
+   },
+   {
+    "sel": "cmp-image-and-text__container",
+    "width": 1150,
+    "left": -1038
+   },
+   {
+    "sel": "cmp-image-and-text__container",
+    "width": 1150,
+    "left": 144
+   },
+   {
+    "sel": "cmp-image-and-text__container",
+    "width": 1150,
+    "left": 1326
+   },
+   {
+    "sel": "cmp-image-and-text__container",
+    "width": 1150,
+    "left": 2508
+   },
+   {
+    "sel": "cmp-image-and-text__container",
+    "width": 1150,
+    "left": 3691
+   },
+   {
+    "sel": "cmp-image-and-text__container",
+    "width": 1150,
+    "left": 4873
+   },
+   {
+    "sel": "cmp-image-and-text__container",
+    "width": 1150,
+    "left": 6055
+   },
+   {
+    "sel": "cmp-tagList",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "cmp-vertical-tabs__container",
+    "width": 1152,
+    "left": 144
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": true,
+  "mainHeight": 0,
+  "textLen": 0,
+  "images": [
+   {
+    "src": "media_1f9e7a6f48da36daf529922db036050137578e7ec.svg?width=2000&format=svg&optimize=medium",
+    "natural": "300x48",
+    "rendered": "136x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-au.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-br.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-ca.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-cl.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-cn.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-ec.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-de.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-in.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-sg.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-es.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-th.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-gb.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-au.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-br.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-ca.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-cl.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-cn.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-ec.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-de.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-in.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-sg.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-es.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-th.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-gb.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-us.svg",
+    "natural": "225x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "global.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ad16da461e1e93d580115a5bd6cc86e973206eea.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "2000x563",
+    "rendered": "1152x324",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1a8a0145cc36fc40cc87d044fb41ece10fc603d4c.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1c1f4f2b5df78a5d197488a3f613135a75edb323d.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1280x880",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ed87e68f8e753e92bc8b5806cef27b36992c4087.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "640x440",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_13b73905b0582e941313d6f9e6d661dccac94c33f.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1000x820",
+    "rendered": "368x368",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_110a731f6f2205294c5c3709fc60b274c4c728c95.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1280x530",
+    "rendered": "674x293",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_19bc51337c63a4dfe51cba8d217e7bb5d14d187e7.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1f9ae6c4a5e8cc998dc2dca720f745772dce83ff2.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_187f26604cc6ac5443f4017aff8aabb741dc46e8e.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-linkedin.svg",
+    "natural": "21x21",
+    "rendered": "21x21",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-facebook.svg",
+    "natural": "10x22",
+    "rendered": "10x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-twitter.svg",
+    "natural": "22x22",
+    "rendered": "22x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-wechat.svg",
+    "natural": "26x22",
+    "rendered": "26x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-youtube.svg",
+    "natural": "24x22",
+    "rendered": "24x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-instagram.svg",
+    "natural": "24x22",
+    "rendered": "24x22",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_12622891d22b8019fb0029d682ab80659292c1dc7.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Unlock expert insights",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Serif SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "What's new?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "How Thoughtworks combines AI/wor",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Modernization is no longer a pro",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Explore all topics",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Explore our publications",
+    "color": "rgb(21, 19, 20)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Looking for something specific?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Let's talk about your next proje",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Insights",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Site info",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Connect with us",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "WeChat",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "family": "Noto Sans SC",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "Report",
+    "left": -646
+   },
+   {
+    "tag": "h2",
+    "text": "Who governs enterprise AI?",
+    "left": -646
+   },
+   {
+    "tag": "p",
+    "text": "As AI reshapes enterprise, t",
+    "left": -646
+   },
+   {
+    "tag": "p",
+    "text": "Read the survey",
+    "left": -646
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "side-intro-inner",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "inline-media-frame",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "news-carousel-heading",
+    "width": 1296,
+    "left": 144
+   },
+   {
+    "sel": "news-slide",
+    "width": 1150,
+    "left": -1038
+   },
+   {
+    "sel": "news-slide",
+    "width": 1150,
+    "left": 144
+   },
+   {
+    "sel": "news-slide",
+    "width": 1150,
+    "left": 1326
+   },
+   {
+    "sel": "topic-index-heading",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "topic-index-groups",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "vtabs-heading",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "vtabs-grid",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "stat-cards-head",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "stat-cards-grid",
+    "width": 1177,
+    "left": 119
+   }
+  ]
+ }
+}

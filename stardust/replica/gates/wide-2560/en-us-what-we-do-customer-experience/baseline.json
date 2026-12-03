@@ -1,0 +1,84 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-01T10:44:14.719Z",
+  "url": "https://www.thoughtworks.com/en-us/what-we-do/customer-experience",
+  "width": 2560,
+  "vh": 900,
+  "height": 6748,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 61,
+    "intervals": 15,
+    "chains": 46,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      10000,
+      19991,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6748,
+    "pct": 0.84,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6748,
+    6748
+  ],
+  "noiseFloor": 1.45,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2532,
+      "h": 76,
+      "pct": 1.3
+    },
+    {
+      "y": 5392,
+      "h": 476,
+      "pct": 40.8
+    }
+  ],
+  "variableShare": 8.18,
+  "maskArg": "2532:76,5392:476",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-01T10:45:14.745Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

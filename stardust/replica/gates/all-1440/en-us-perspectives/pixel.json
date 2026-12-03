@@ -1,0 +1,258 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-us-perspectives/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-us-perspectives/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4953,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 230646,
+  "pct": 3.23,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/en-us-perspectives/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 2.97,
+  "textBoxes": 126,
+  "textPixels": 652353,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.3
+    },
+    {
+      "y0": 4500,
+      "y1": 4953,
+      "pct": 0.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 3.23,
+    "differingPixels": 230646,
+    "compared": {
+      "width": 1440,
+      "height": 4953,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 11.8,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 13.4,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.2,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 4500,
+        "y1": 4953,
+        "pct": 0.5,
+        "unaligned": 0.5
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 3.25,
+      "steps": 1,
+      "totalShift": 1
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/perspectives",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/perspectives",
+      "source": "https://www.thoughtworks.com/en-us/perspectives",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "7710b2c0b619230a",
+      "archetype": "9b739d66b4800986",
+      "captures": "df10bd991b0f7663",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "7d47f07039ca9b44",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block content-cards": "cacbebb4fb396d4c",
+      "block marketo-form": "234fb936c98b77a2",
+      "block news-carousel": "d6eabf1af939e2da",
+      "block split": "e719f62772b1df90",
+      "block text-cta": "81483b98abf9c6bf"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 3,
+          "textNodes": 92,
+          "controls": 64,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.news-carousel-viewport",
+            "path": "li.news-slide > div.news-slide-text > div.news-slide-title > h2#in-a-situation-of-rapid-change-youve-got-to-be-ready-to-try-a-dozen-different-things-knowing-that-most-of-them-wont-work---but-thats-the-only-way-youre-going-to-discover-the-things-that-do",
+            "text": "\"in a situation of rapid change, you've got to be ready to t",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 1,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 22,
+          "textNodes": 106,
+          "controls": 74,
+          "total": 1
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T10:14:34.004Z"
+  }
+}

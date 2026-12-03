@@ -1,0 +1,472 @@
+/* marketo-form — source cmp "marketo form" align-right: copy column + the Marketo embed.
+   Form rules: the source clientlib's .cmp-marketo-form overrides of the forms2 theme
+   (attribute selectors — the forms2 class names are camelCase). */
+.marketo-form {
+  padding: 0 24px;
+}
+
+.marketo-form.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.marketo-form.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.marketo-form .marketo-form-inner {
+  margin-top: 48px;
+}
+
+.marketo-form .marketo-form-description {
+  margin: 0 0 24px;
+}
+
+.marketo-form .marketo-form-description :is(h2, h3) {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.marketo-form .marketo-form-description p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: var(--fw-light);
+  line-height: 32px;
+}
+
+.marketo-form form[class~='mktoForm'] {
+  width: 100% !important;
+  padding: 0;
+  font-family: var(--font-sans) !important;
+  font-size: 18px !important;
+}
+
+.marketo-form form[class~='mktoForm'] :is(input, select) {
+  height: auto;
+  background-color: #fff !important;
+  color: #000 !important;
+}
+
+.marketo-form form[class~='mktoForm'] label[class~='mktoLabel'][class~='mktoHasWidth'] {
+  margin-bottom: 4px;
+}
+
+.marketo-form form[class~='mktoForm'] [class~='mktoOffset'] {
+  display: none;
+}
+
+.marketo-form form[class~='mktoForm'] :is([class~='mktoFieldWrap'], [class~='mktoFormCol']) {
+  float: none;
+}
+
+.marketo-form form[class~='mktoForm'] [class~='mktoGutter'] {
+  width: 0 !important;
+}
+
+.marketo-form form[class~='mktoForm'] [class~='mktoLabel'] {
+  width: auto !important;
+  font-weight: 400 !important;
+}
+
+.marketo-form form[class~='mktoForm'] [class~='mktoAsterix'] {
+  float: right;
+  padding-left: 5px;
+}
+
+.marketo-form form[class~='mktoForm'] [class~='mktoField'] {
+  width: 100% !important;
+  border: 1px solid var(--c-navy) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.marketo-form form[class~='mktoForm'] [class~='mktoHtmlText'][class~='mktoHasWidth'] {
+  width: 100% !important;
+}
+
+.marketo-form form[class~='mktoForm'] [class~='mktoHtmlText'][class~='mktoHasWidth'] span {
+  font-weight: 500 !important;
+}
+
+.marketo-form form[class~='mktoForm'] input[type='checkbox'][class~='mktoField'] {
+  min-width: 14.61px;
+  height: 21px !important;
+}
+
+.marketo-form form[class~='mktoForm'] [class~='mktoLogicalField'][class~='mktoCheckboxList'] {
+  clear: both;
+  width: 20px !important;
+  padding-left: 0;
+}
+
+.marketo-form form[class~='mktoForm'] [class~='mktoButtonWrap'][class~='mktoSimple'] {
+  margin-left: 0 !important;
+}
+
+.marketo-form form[class~='mktoForm'] button[class~='mktoButton'] {
+  display: inline-block !important;
+  margin-top: 12.5px;
+  padding: 12.5px 25px !important;
+  line-height: 23px !important;
+  border: none !important;
+  background: var(--c-flamingo) !important;
+  color: #fff !important;
+  font-family: var(--font-sans);
+  font-size: 20px !important;
+  font-weight: var(--fw-semibold) !important;
+}
+
+.marketo-form form[class~='mktoForm'] button[class~='mktoButton']:hover {
+  background: var(--c-flamingo-dark) !important;
+  cursor: pointer;
+}
+
+.marketo-form form[class~='mktoForm'] button[class~='mktoButton']::first-letter {
+  text-transform: uppercase;
+}
+
+@media (width >= 768px) {
+  .marketo-form {
+    padding-right: var(--gutter);
+    padding-left: var(--gutter);
+  }
+}
+
+@media (width >= 992px) {
+  .marketo-form .marketo-form-wrapper {
+    display: flex;
+  }
+
+  .marketo-form .marketo-form-description {
+    flex: 1 1 auto;
+    padding: 0 50px 0 0;
+  }
+
+  /* the source form box: 563 of 1152 px at 1440 */
+  .marketo-form .marketo-form-form {
+    flex: 0 0 48.9%;
+  }
+
+  .marketo-form .marketo-form-description :is(h2, h3) {
+    font-size: 32px;
+  }
+
+  .marketo-form form[class~='mktoForm'] :is(input, select) {
+    height: 2.4em;
+  }
+}
+
+@media (width >= 1200px) {
+  .marketo-form .marketo-form-description :is(h2, h3) {
+    font-size: 40px;
+  }
+}
+
+/* the source grid: 10 % gutters from 1200 px */
+@media (width >= 1200px) {
+  .marketo-form {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+}
+
+/* variant `center` (cluster-static-radar: en-us-radar, en-us-reinvent — source cmp "marketo
+   form" align-center): one 672 px column at >= 992 px (24 px insets below), 48 px above it —
+   the centred title 32 px over the copy, the form full-width under the copy */
+.marketo-form.center .marketo-form-description :is(h2, h3) {
+  margin: 0 0 32px;
+  text-align: center;
+}
+
+@media (width >= 992px) {
+  .marketo-form.center .marketo-form-wrapper {
+    display: block;
+    width: 672px;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .marketo-form.center .marketo-form-description {
+    padding: 0;
+  }
+
+  .marketo-form.center .marketo-form-form {
+    width: 100%;
+  }
+}
+
+/* `share-gap` (cluster-static-radar — the source's empty sharing band after the form, 32 px
+   below 992 px) */
+@media (width < 992px) {
+  .marketo-form.share-gap {
+    padding-bottom: 32px;
+  }
+
+  .marketo-form.share-gap.pad-b {
+    padding-bottom: calc(var(--section-pad) + 32px);
+  }
+}
+
+/* variant `aiworks` (cluster-static-hubs, /en-us/ai/works — source cmp "contact-section"):
+   the copy column ("3 more things…", numbered options, recommendation) beside the Marketo form
+   inside one rounded teal card, white type on the landing page's dark surface. Measured on the
+   live source: 1440 → padding 80px 0, card 1200 px padding 40 gap 24 radius 60, copy 560 px
+   (h2 48/56, options 40/48 bold gap 16, numbers 32 px wide pink / teal / green), form 536 px
+   (labels 18/27, fields 48 px radius 12 on rgb(237 241 243), submit rgb(189 66 87) radius 12);
+   360 → padding 40px 0, card padding 16 gap 32 radius 24, h2 28/32, options 24/28 gap 8. */
+.marketo-form.aiworks {
+  box-sizing: border-box;
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 40px 16px;
+  color: #fff;
+  font-family: var(--font-sans);
+}
+
+.marketo-form.aiworks .marketo-form-inner {
+  margin: 0;
+  padding: 16px;
+  border-radius: 24px;
+  background-color: rgb(0 61 79);
+}
+
+.marketo-form.aiworks .marketo-form-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.marketo-form.aiworks .marketo-form-description {
+  margin: 0;
+  padding: 0;
+}
+
+.marketo-form.aiworks .marketo-form-description h2 {
+  margin: 0 0 24px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.marketo-form.aiworks .marketo-form-description ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.marketo-form.aiworks .marketo-form-description li {
+  display: flex;
+  gap: 12px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.marketo-form.aiworks .marketo-form-description li strong {
+  flex: 0 0 32px;
+  color: rgb(242 97 122);
+}
+
+.marketo-form.aiworks .marketo-form-description li:nth-child(2) strong {
+  color: rgb(71 161 173);
+}
+
+.marketo-form.aiworks .marketo-form-description li:nth-child(3) strong {
+  color: rgb(107 158 120);
+}
+
+.marketo-form.aiworks .marketo-form-description p {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] {
+  color: #fff;
+  font-family: Helvetica, Arial, sans-serif !important;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoFormRow'] {
+  margin-bottom: 16px;
+}
+
+/* rows that only carry hidden inputs take no space (display none on the source) */
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoFormRow']:not(:has(:is(label, select, textarea, input:not([type='hidden'])))) {
+  display: none;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoFormCol'] {
+  margin-bottom: 0 !important;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoGutter'] {
+  display: none;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoButtonRow'] {
+  display: block;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] label[class~='mktoLabel'] {
+  display: flex;
+  width: 100% !important;
+  margin: 0 0 4px;
+  padding-top: 4.8px;
+  color: #fff;
+  font-size: 16px !important;
+  line-height: 24px;
+}
+
+/* the required mark follows the label text, in the label colour */
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoAsterix'] {
+  order: 1;
+  float: none;
+  padding: 0;
+  color: inherit;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] ::placeholder {
+  color: transparent;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] :is(input, select, textarea)[class~='mktoField'] {
+  box-sizing: border-box;
+  height: 48px;
+  padding: 12px 16px;
+  border: 0 !important;
+  border-radius: 12px !important;
+  background-color: rgb(237 241 243) !important;
+  color: rgb(51 51 51) !important;
+  font-size: 14px;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] textarea[class~='mktoField'] {
+  height: 100px !important;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] input[type='checkbox'][class~='mktoField'] {
+  width: 18px !important;
+  min-width: 18px;
+  height: 18px !important;
+  padding: 0;
+  border: 1px solid rgb(255 255 255 / 70%) !important;
+  border-radius: 4px !important;
+  background-color: #fff !important;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoHtmlText'],
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoHtmlText'] a {
+  color: #fff;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] button[class~='mktoButton'] {
+  width: 100%;
+  margin-top: 0;
+  padding: 14px 40px !important;
+  border-radius: 12px !important;
+  background: rgb(189 66 87) !important;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: normal !important;
+}
+
+/* consent rows: the checkbox left of its label (label 16/24 from +34 px) */
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoFieldWrap']:has(> [class~='mktoCheckboxList']) {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoFieldWrap']:has(> [class~='mktoCheckboxList']) > label[class~='mktoLabel'] {
+  flex: 1 1 auto;
+  display: block;
+  width: auto !important;
+  margin: 0;
+  padding-top: 3.6px;
+  font-size: 12px !important;
+  line-height: 14px;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoFieldWrap']:has(> [class~='mktoCheckboxList']) [class~='mktoAsterix'] {
+  display: inline;
+  padding-right: 4px;
+}
+
+.marketo-form.aiworks form[class~='mktoForm'] [class~='mktoCheckboxList'] {
+  flex: 0 0 auto;
+  width: auto !important;
+  margin: 2px 0 0;
+  padding: 3.9px;
+}
+
+@media (width >= 1200px) {
+  .marketo-form.aiworks {
+    padding: 80px 16px;
+  }
+
+  .marketo-form.aiworks .marketo-form-inner {
+    padding: 40px;
+    border-radius: 60px;
+  }
+
+  .marketo-form.aiworks .marketo-form-wrapper {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .marketo-form.aiworks .marketo-form-description {
+    flex: 0 0 560px;
+    padding: 0;
+  }
+
+  .marketo-form.aiworks .marketo-form-form {
+    flex: 0 0 536px;
+  }
+
+  .marketo-form.aiworks .marketo-form-description h2 {
+    margin-bottom: 32px;
+    font-size: 48px;
+    line-height: 56px;
+  }
+
+  .marketo-form.aiworks .marketo-form-description ul {
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .marketo-form.aiworks form[class~='mktoForm'] label[class~='mktoLabel'] {
+    margin-bottom: 8px;
+    padding-top: 5.4px;
+    font-size: 18px !important;
+    line-height: 27px;
+  }
+
+  .marketo-form.aiworks form[class~='mktoForm'] textarea[class~='mktoField'] {
+    height: 120px !important;
+  }
+
+  .marketo-form.aiworks form[class~='mktoForm'] [class~='mktoFieldWrap']:has(> [class~='mktoCheckboxList']) > label[class~='mktoLabel'] {
+    padding-top: 4.8px;
+    font-size: 16px !important;
+    line-height: 24px;
+  }
+
+  .marketo-form.aiworks form[class~='mktoForm'] button[class~='mktoButton'] {
+    width: auto;
+    font-size: 20px !important;
+  }
+
+  .marketo-form.aiworks .marketo-form-description li,
+  .marketo-form.aiworks .marketo-form-description p {
+    font-size: 40px;
+    line-height: 48px;
+  }
+}

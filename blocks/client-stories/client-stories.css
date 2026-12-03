@@ -1,0 +1,819 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Client stories (industry filter + results) ---------- */
+.client-stories .client-stories-title {
+  margin-top: 16px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.client-stories .client-stories-rule {
+  display: none;
+  width: 100%;
+  margin: 24px 0;
+  border-bottom: 1px solid #4b4d4d;
+}
+
+.client-stories .client-stories-mobile-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.client-stories .client-stories-filter-btn {
+  width: 100%;
+  height: 60px;
+  margin-top: 16px;
+  border: 1px solid var(--c-ink);
+  font-size: 18px;
+  font-weight: 630;
+  line-height: 27px;
+  text-align: center;
+}
+
+.client-stories .client-stories-applied {
+  margin-top: 12px;
+  margin-right: 4px;
+  padding: 4px 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--c-navy);
+  text-align: left;
+}
+
+.client-stories .client-stories-applied::after {
+  content: "×";
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 20px;
+}
+
+.client-stories .client-stories-layout {
+  display: flex;
+  flex-direction: column;
+}
+
+.client-stories .client-stories-filters {
+  display: none;
+  width: 100%;
+}
+
+.client-stories .client-stories-results {
+  width: 100%;
+}
+
+.client-stories .client-stories-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  width: 100%;
+  margin: 12px 0 0;
+}
+
+.client-stories .filter-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding: 0 20px;
+  border-bottom: 1px solid var(--c-rule);
+  background: #f7fafc;
+}
+
+.client-stories .filter-head-title {
+  font-size: 24px;
+  font-weight: 630;
+  line-height: 1.5;
+}
+
+.client-stories .filter-head-clear {
+  color: var(--c-flamingo);
+  font-size: 18px;
+  font-weight: 630;
+  line-height: 1.5;
+}
+
+.client-stories .facet-crumbs {
+  max-height: 150px;
+  overflow-y: scroll;
+  margin: 12px 0;
+  padding: 0 16px;
+  scrollbar-color: #909090 transparent;
+  scrollbar-width: thin;
+}
+
+.client-stories .facet-crumbs-item {
+  margin-right: 4px;
+  padding: 4px;
+  color: var(--c-navy);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: left;
+  transition: all .4s ease;
+}
+
+.client-stories .facet-crumbs-item::after {
+  content: "×";
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 20px;
+}
+
+.client-stories .facet-crumbs-item:hover {
+  background: var(--c-mist);
+}
+
+.client-stories .facet-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 56px;
+  padding: 0 20px;
+  border-bottom: 1px solid var(--c-rule);
+  background: var(--c-mist);
+  color: var(--c-navy);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 18.4px;
+  text-align: left;
+}
+
+.client-stories .facet-chevron {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px 8px;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: none;
+  border-left: none;
+  transform: rotate(-45deg);
+  transition: all .4s ease;
+}
+
+.client-stories .facet-list {
+  display: block;
+  max-height: 680px;
+  overflow-y: scroll;
+  margin-bottom: 16px;
+  padding: 8px 0;
+  background: var(--c-mist);
+  scrollbar-color: #909090 transparent;
+  scrollbar-width: thin;
+}
+
+.client-stories .facet-option {
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  padding: 0 8px;
+  background: var(--c-mist);
+  font-size: 16px;
+  line-height: 19.2px;
+}
+
+.client-stories .facet-check {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin: 12px;
+  appearance: none;
+  background: #fff;
+  border: 1px solid var(--c-navy);
+  border-radius: 0;
+  cursor: pointer;
+  font: 400 16px/18.4px var(--font-sans);
+}
+
+.client-stories .facet-check:checked {
+  background: var(--c-navy);
+}
+
+.client-stories .facet-check:checked::after {
+  content: "";
+  display: block;
+  width: 4px;
+  height: 12px;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(45deg);
+}
+
+.client-stories .story-card {
+  width: 100%;
+}
+
+.client-stories .story-card-link {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--c-mist);
+  color: var(--c-ink);
+}
+
+.client-stories .story-card-image {
+  display: block;
+  width: 100%;
+  height: 158px;
+  background: var(--c-navy);
+}
+
+.client-stories .story-card-image img {
+  width: 100%;
+  height: inherit;
+  object-fit: cover;
+}
+
+.client-stories .story-card-body {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  width: 100%;
+  padding: 24px;
+  background: var(--c-mist);
+  transition: transform .3s ease-in-out;
+}
+
+.client-stories .story-card-tag {
+  display: block;
+  max-width: 100%;
+  padding-bottom: 12px;
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.client-stories .story-card-tag em {
+  display: inline;
+  padding: 4px 8px;
+  background: #000;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  box-decoration-break: clone;
+}
+
+.client-stories .story-card-title-wrap {
+  display: block;
+  flex-grow: 1;
+}
+
+.client-stories .story-card-title {
+  display: flow-root;
+  overflow: hidden;
+  margin-bottom: 44px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.client-stories .story-card-client {
+  display: block;
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 1.5;
+}
+
+.client-stories .story-card-more {
+  position: relative;
+  z-index: 1;
+  display: block;
+  padding: 24px;
+  font-size: 16px;
+  font-weight: 630;
+  line-height: 1.5;
+}
+
+.client-stories .story-card-more-label {
+  display: block;
+}
+
+.client-stories .story-card-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px 8px;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: none;
+  border-left: none;
+  transform: rotate(45deg);
+}
+
+.client-stories .pager {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  height: 60px;
+  margin: 16px 0;
+}
+
+.client-stories .pager-step.prev {
+  order: 2;
+  flex: none;
+  margin-right: auto;
+}
+
+.client-stories .pager-step.next {
+  order: 3;
+  flex: none;
+}
+
+.client-stories .pager-step {
+  display: inline-flex;
+  align-items: center;
+  width: 90px;
+  border-bottom: 2px solid transparent;
+  font-size: 16px;
+  line-height: 18.4px;
+  letter-spacing: .4px;
+}
+
+.client-stories .pager-step.next {
+  justify-content: flex-end;
+  width: auto;
+}
+
+.client-stories .pager-step[disabled] {
+  color: #71777d;
+  cursor: not-allowed;
+}
+
+.client-stories .pager-step.prev .pager-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 8px 1px 0;
+  border: 2px solid #71777d;
+  border-bottom: none;
+  border-left: none;
+  transform: rotate(225deg);
+}
+
+.client-stories .pager-step.next .pager-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px 8px;
+  border: 2px solid #000;
+  border-bottom: none;
+  border-left: none;
+  transform: rotate(45deg);
+}
+
+.client-stories .pager-pages {
+  order: 1;
+  display: flex;
+  justify-content: center;
+  flex: 0 0 100%;
+  margin-bottom: 24px;
+}
+
+.client-stories .pager-pages li {
+  margin: 0 4px;
+}
+
+.client-stories .pager-page {
+  width: 15%;
+  font-size: 16px;
+  line-height: 18.4px;
+  white-space: nowrap;
+}
+
+.client-stories .pager-page.is-current {
+  color: var(--c-flamingo);
+  font-weight: 630;
+  text-decoration: 3px underline;
+  text-underline-offset: .25rem;
+  cursor: default;
+}
+
+@media (width >= 768px) {
+  .client-stories .story-card {
+  width: calc(50% - 16px);
+}
+
+.client-stories .story-card-body {
+  min-height: 225px;
+}
+
+.client-stories .story-card-title {
+  font-size: 20px;
+}
+
+.client-stories .pager {
+  justify-content: space-between;
+}
+
+.client-stories .pager-step.prev,
+.client-stories .pager-step.next,
+.client-stories .pager-pages {
+  order: 0;
+  flex: none;
+  margin-bottom: 0;
+}
+
+.client-stories .pager-step.prev {
+  width: 90px;
+}
+
+.client-stories .pager-step.next {
+  width: auto;
+}
+
+.client-stories .pager-pages li {
+  margin: 0;
+}
+
+.client-stories .pager-page {
+  width: 60px;
+  min-width: 15%;
+  margin: 0 4px;
+}
+
+}
+
+@media (width >= 992px) {
+  .client-stories .client-stories-title {
+  font-size: 32px;
+}
+
+.client-stories .story-card-tag,
+.client-stories .story-card-client,
+.client-stories .story-card-more {
+  font-size: 18px;
+}
+
+.client-stories .pager {
+  justify-content: flex-start;
+}
+
+}
+
+@media (width >= 1024px) {
+  .client-stories .story-card {
+  width: calc(33.3333% - 16px);
+}
+
+}
+
+@media (width >= 1200px) {
+  .client-stories .client-stories-title {
+  font-size: 40px;
+}
+
+.client-stories .client-stories-rule {
+  display: block;
+}
+
+.client-stories .client-stories-mobile-bar {
+  display: none;
+}
+
+.client-stories .client-stories-layout {
+  flex-direction: row;
+  gap: 32px;
+}
+
+.client-stories .client-stories-filters {
+  display: block;
+  width: 25%;
+}
+
+.client-stories .client-stories-results {
+  width: calc(75% - 2rem);
+}
+
+.client-stories .client-stories-grid {
+  margin-top: 0;
+}
+
+.client-stories .story-card {
+  width: calc(50% - 16px);
+}
+
+.client-stories .story-card-body {
+  padding: 26px;
+}
+
+.client-stories .story-card-title {
+  font-size: 24px;
+}
+
+.client-stories .story-card-more {
+  padding: 24px 26px 26px;
+}
+
+}
+
+@media (width >= 1440px) {
+  .client-stories .story-card {
+  width: calc(33.3333% - 16px);
+}
+
+.client-stories .story-card-body {
+  padding: 24px;
+}
+
+.client-stories .story-card-title {
+  font-size: 20px;
+}
+
+.client-stories .story-card-more {
+  margin-top: -75px;
+  padding: 24px;
+}
+
+.client-stories .story-card-link:hover .story-card-body,
+.client-stories .story-card-link:focus-visible .story-card-body {
+  transform: translateY(-48px);
+}
+
+.client-stories .pager-step.prev {
+  margin-right: 8%;
+}
+
+.client-stories .pager-step.next {
+  margin-left: 8%;
+}
+
+}
+
+
+
+.client-stories.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.client-stories .rgrid {
+  padding: 0 24px;
+}
+
+.client-stories :is(ul, ol) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.client-stories :is(.client-stories-title, .facet-toggle, .story-card-tag, .story-card-title, .story-card-client, .story-card-more) :is(h2, h3, h4, p) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.client-stories .story-card-tag em {
+  display: inline;
+}
+
+.client-stories .facet-toggle {
+  cursor: pointer;
+}
+
+.client-stories .facet-option strong {
+  font-weight: inherit;
+}
+
+.client-stories button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.client-stories .story-card-link {
+  text-decoration: none;
+}
+
+.client-stories .story-card-image picture {
+  display: block;
+  height: inherit;
+}
+
+.client-stories .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (width >= 576px) {
+  .client-stories .rgrid {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .client-stories .rgrid {
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+.client-stories .story-card-body p {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  margin: 0;
+}
+
+.client-stories .story-card-tag em {
+  font-style: normal;
+}
+
+.client-stories .story-card-title strong {
+  font-weight: inherit;
+}
+
+/* "Featured topics:" strip (cluster-static-hubs, /en-us/clients; source .joGDnBxoR2_y8OokKYaB):
+   h3 20 px bold + 12 px, pills mist 8 px padding, 16 / 18 px semibold, 12 px gaps, 16 px block */
+.client-stories .client-stories-featured {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.client-stories .client-stories-featured :is(h2, h3, h4) {
+  margin: 0 12px 0 0;
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.client-stories .client-stories-featured p {
+  margin: 0;
+  padding: 8px;
+  border: 2px solid var(--c-mist);
+  background-color: var(--c-mist);
+  font-size: 16px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+@media (width >= 992px) {
+  .client-stories .client-stories-featured p {
+    font-size: 18px;
+  }
+}
+
+/* text-only cards (cluster-static-hubs, /en-us/engineering "Explore all"; source .U22Vk5…):
+   mist panels, two per row from 992 (408 px at 1440), 28 px top / 24 px inset, tag 16 / 24,
+   title 20 px bold, "Read more" 18 px semibold pinned to the bottom */
+.client-stories .story-card.story-card-text .story-card-image {
+  display: none;
+}
+
+.client-stories .story-card.story-card-text .story-card-body {
+  flex: 1;
+  min-height: 0;
+  padding: 28px 24px 0;
+}
+
+.client-stories .story-card.story-card-text .story-card-tag {
+  padding-bottom: 11px;
+  line-height: 24px;
+}
+
+.client-stories .story-card.story-card-text .story-card-title-wrap {
+  flex-grow: 0;
+  height: auto;
+}
+
+.client-stories .story-card.story-card-text .story-card-tag em {
+  padding: 0;
+  background: none;
+  color: var(--c-ink);
+  font-weight: 400;
+}
+
+.client-stories .story-card.story-card-text .story-card-title {
+  margin-bottom: 0;
+  font-size: 20px;
+}
+
+.client-stories .story-card.story-card-text .story-card-more {
+  margin-top: 0;
+  padding: 47px 24px 21px;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+/* the block marks itself `text-cards` when it holds text-only cards: the source filter lists
+   scroll at 400 px there */
+.client-stories.text-cards .facet-list {
+  max-height: 400px;
+}
+
+@media (width >= 992px) {
+  .client-stories .story-card.story-card-text {
+    width: calc(50% - 12px);
+  }
+}
+
+/* below 992 px the source text card is 24 px all round: tag 24 px + 12 below, title 20 px
+   (18 px below 768) with 44 px under it, "Read more" 16 / 24 (200 px at 768, 194 at 360) */
+@media (width < 992px) {
+  .client-stories .story-card.story-card-text .story-card-body {
+    padding: 24px 24px 0;
+  }
+
+  .client-stories .story-card.story-card-text .story-card-tag {
+    padding-bottom: 12px;
+  }
+
+  .client-stories .story-card.story-card-text .story-card-title {
+    margin-bottom: 44px;
+  }
+
+  .client-stories .story-card.story-card-text .story-card-more {
+    padding: 0 24px 24px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (width < 768px) {
+  .client-stories .story-card.story-card-text .story-card-title {
+    font-size: 18px;
+    line-height: normal;
+  }
+}
+
+/* `text-cards` below 992 px (source /en-us/engineering "Explore all"): the filter toggle is a
+   full-bleed #f7fafc bar (1 px rule above, 60 px, "Filter results" 18 / 27 left, chevron right)
+   16 px under the title and over the featured chip row; no applied-count line; the cards
+   start 40 px under the chips */
+@media (width < 992px) {
+  .client-stories.text-cards .rgrid {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .client-stories.text-cards .client-stories-mobile-bar {
+    order: 1;
+    margin: 16px -24px 0;
+    border-top: 1px solid var(--c-rule);
+    background: #f7fafc;
+  }
+
+  .client-stories.text-cards .client-stories-featured {
+    order: 2;
+    margin-bottom: 28px;
+  }
+
+  .client-stories.text-cards .client-stories-layout {
+    order: 3;
+  }
+
+  .client-stories.text-cards .client-stories-filter-btn {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    justify-content: space-between;
+    width: auto;
+    margin: 0 24px;
+    padding: 0;
+    border: 0;
+    background: none;
+    text-align: left;
+  }
+
+  .client-stories.text-cards .client-stories-filter-btn::after {
+    content: "";
+    width: 9px;
+    height: 9px;
+    margin: 0 2px 4px 8px;
+    border: 2px solid var(--c-flamingo);
+    border-top: none;
+    border-left: none;
+    transform: rotate(45deg);
+  }
+
+  .client-stories.text-cards .client-stories-applied {
+    display: none;
+  }
+}

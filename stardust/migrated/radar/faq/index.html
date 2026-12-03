@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-12-01T07:25:22Z
+  page:             FAQ | Thoughtworks
+  slug:             radar-faq
+  pagePath:         migrated/radar/faq/index.html
+  renderBranch:     A
+  sourceProposed:   stardust/.work/rollout/cluster-static-radar/radar-faq.html
+  sourceCurrent:    stardust/current/pages/radar-faq.json
+  againstDirection: stardust/direction.md (Active)
+  designMd:         DESIGN.md (sha: 170d20d402dd)
+  designJson:       DESIGN.json (sha: c1bbc2bcb867)
+  canonShas:        header:f4be3a0f88d8 footer:1048fe70ab55 css:b249654b4590
+  decisionTrace:    _meta.json
+  brokenInternalLinks: 135
+  stardustVersion:  local
+-->
+<style>
+:root {
+  --font-sans: Inter, "Noto Sans SC", sans-serif;
+  --font-serif: Bitter, "Noto Serif SC", serif;
+  --c-ink: #000;
+  --c-paper: #fff;
+  --c-flamingo: #bd4257;        /* buttons, arrows */
+  --c-flamingo-dark: #9b293c;   /* hover */
+  --c-flamingo-light: #f2617a;  /* highlight text */
+  --c-card-bar: #e16a7c;
+  --c-navy: #163c4d;
+  --c-mist: #edf1f3;
+  --c-rule: #d5d9db;
+  --c-header-rule: #707070;
+  --gutter: 16px;               /* page side padding, mobile */
+  --section-pad: 60px;          /* cmp__padding-top / -bottom */
+  --header-h: 54px;
+}
+</style>
+<link rel="stylesheet" href="../../assets/css/canon.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"FAQ | Thoughtworks","description":"FAQs","url":"https://www.thoughtworks.com/radar/faq"}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ | Thoughtworks</title>
+<meta name="description" content="FAQs">
+<meta property="og:title" content="About us">
+<meta property="og:description" content="Founded in 1993, we’ve grown from a small team in Chicago to a leading software consultancy.">
+<meta property="og:image" content="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/meta/about-us/ab_meta_about_us_overview_desktop.jpg.jpg">
+<link rel="icon" href="../../prototypes/assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../prototypes/assets/favicon-32x32.png">
+<link rel="stylesheet" href="../../prototypes/css/canon.css">
+<link rel="stylesheet" href="../../prototypes/css/en-us-clients-retail-ecommerce.css">
+<link rel="stylesheet" href="../../prototypes/css/index.css">
+<link rel="stylesheet" href="../../prototypes/css/en-us-what-we-do-software-engineering.css">
+<link rel="stylesheet" href="../../prototypes/css/insights.css">
+<link rel="stylesheet" href="../../prototypes/css/en-us-about-us.css">
+<link rel="stylesheet" href="../../prototypes/css/motion.css">
+<script src="../../prototypes/js/chrome.js" defer></script>
+<script src="../../prototypes/js/motion.js" defer></script>
+<script src="../../prototypes/js/en-us-clients-retail-ecommerce.js" defer></script>
+<script src="../../prototypes/js/en-us-what-we-do-software-engineering.js" defer></script>
+<script src="../../prototypes/js/en-us-about-us.js" defer></script>
+</head>
+<body class="industry-page about-page">
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="site-header__logo" href="../../en-us/index.html" title="Thoughtworks"><img src="../../prototypes/assets/logo.svg" alt="Thoughtworks" title="Thoughtworks" width="136" height="24"></a>
+    <a class="site-header__menu-toggle site-header__menu-toggle--open" id="menu-open" role="button" tabindex="0" aria-controls="site-nav" aria-expanded="false">Menu<span class="site-header__menu-icon" aria-hidden="true"></span></a>
+    <a class="site-header__menu-toggle site-header__menu-toggle--close" id="menu-close" role="button" tabindex="0" aria-controls="site-nav">Close <span class="site-header__close-icon" aria-hidden="true"></span></a>
+    <div class="site-header__locale">
+      <div class="locale">
+        <button class="locale__toggle" type="button" aria-expanded="false" aria-controls="locale-menu" aria-label="Language navigation dropdown, United States, English selected"><img class="locale__globe locale__flag" src="../../prototypes/assets/icons/us.svg" alt="" title="" width="24" height="16"><span class="locale__label">United States | English</span><span class="locale__chevron" aria-hidden="true"></span></button>
+        <ul class="locale__menu" id="locale-menu" aria-label="country and language selector" hidden>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/au.svg" alt="" title="" width="20" height="15">Australia</span><span class="locale__langs"><a href="../../en-au/about-us/index.html" aria-label="Language navigation, Australia, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/br.svg" alt="" title="" width="20" height="15">Brazil</span><span class="locale__langs"><a href="../../en-br/about-us/index.html" aria-label="Language navigation, Brazil, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../pt-br/about-us/index.html" aria-label="Language navigation, Brazil, Português" title="Português" data-broken-link="true">Português</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/ca.svg" alt="" title="" width="20" height="15">Canada</span><span class="locale__langs"><a href="../../en-ca/about-us/index.html" aria-label="Language navigation, Canada, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/cl.svg" alt="" title="" width="20" height="15">Chile</span><span class="locale__langs"><a href="../../en-cl/about-us/index.html" aria-label="Language navigation, Chile, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-cl/about-us/index.html" aria-label="Language navigation, Chile, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/cn.svg" alt="" title="" width="20" height="15">China</span><span class="locale__langs"><a href="../../en-cn/about-us/index.html" aria-label="Language navigation, China, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../zh-cn/about-us/index.html" aria-label="Language navigation, China, Chinese" title="Chinese" data-broken-link="true">Chinese</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/ec.svg" alt="" title="" width="20" height="15">Ecuador</span><span class="locale__langs"><a href="../../en-ec/about-us/index.html" aria-label="Language navigation, Ecuador, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-ec/about-us/index.html" aria-label="Language navigation, Ecuador, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/de.svg" alt="" title="" width="20" height="15">Germany</span><span class="locale__langs"><a href="../../en-de/about-us/index.html" aria-label="Language navigation, Germany, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../de-de/about-us/index.html" aria-label="Language navigation, Germany, Deutsch" title="Deutsch" data-broken-link="true">Deutsch</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/in.svg" alt="" title="" width="20" height="15">India</span><span class="locale__langs"><a href="../../en-in/about-us/index.html" aria-label="Language navigation, India, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/sg.svg" alt="" title="" width="20" height="15">Singapore</span><span class="locale__langs"><a href="../../en-sg/about-us/index.html" aria-label="Language navigation, Singapore, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/es.svg" alt="" title="" width="20" height="15">Spain</span><span class="locale__langs"><a href="../../en-es/about-us/index.html" aria-label="Language navigation, Spain, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-es/about-us/index.html" aria-label="Language navigation, Spain, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/th.svg" alt="" title="" width="20" height="15">Thailand</span><span class="locale__langs"><a href="../../en-th/about-us/index.html" aria-label="Language navigation, Thailand, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/gb.svg" alt="" title="" width="20" height="15">United Kingdom</span><span class="locale__langs"><a href="../../en-gb/about-us/index.html" aria-label="Language navigation, United Kingdom, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/us.svg" alt="" title="" width="20" height="15">United States</span><span class="locale__langs"><a href="https://www.thoughtworks.com/en-us/about-us" aria-label="Language navigation, United States, English" title="English" class="is-active" aria-current="true" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/global.svg" alt="" title="" width="20" height="15">Worldwide</span><span class="locale__langs"><a href="../../about-us/index.html" aria-label="Language navigation, Worldwide, English" title="English" data-broken-link="true">English</a></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="site-header__nav" id="site-nav">
+    <div class="site-header__drawer-top">
+      <form class="site-search" id="site-search-mobile" role="search" action="https://www.thoughtworks.com/search" hidden>
+        <input class="site-search__input" type="search" name="q" role="combobox" aria-expanded="false" aria-label="Type to search..." placeholder="Type to search...">
+        <button class="site-search__submit" type="submit">Search</button>
+        <button class="site-search__close" type="button">Close</button>
+      </form>
+      <a class="site-header__tai" href="../../en-us/tai/index.html" aria-label="Ask Tai, the Thoughtworks AI assistant" data-broken-link="true">Ask Tai <span class="popout-icon popout-icon--hidden" aria-hidden="true"></span></a>
+    </div>
+    <nav class="primary-nav" aria-label="main menu">
+      <ul class="primary-nav__list">
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../en-us/what-we-do/index.html" aria-label="What we do" title="What we do" role="button" aria-expanded="false" aria-controls="mega-0">What we do <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-0" hidden>
+            <a class="mega__overview" href="../../en-us/what-we-do/index.html"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <h3 class="mega__heading">Capabilities</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/what-we-do/legacy-modernization/index.html" aria-label="Legacy Modernization" title="Legacy Modernization" role="link">Legacy Modernization <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/what-we-do/customer-experience/index.html" aria-label="Customer Experience" title="Customer Experience" role="link">Customer Experience <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/what-we-do/software-engineering/index.html" aria-label="Software Engineering" title="Software Engineering" role="link">Software Engineering <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/what-we-do/data-modernization/index.html" aria-label="Data Modernization" title="Data Modernization" role="link">Data Modernization <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/what-we-do/product-development/index.html" aria-label="Product Development" title="Product Development" role="link">Product Development <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/what-we-do/technology-advisory-services/index.html" aria-label="Technology Advisory" title="Technology Advisory" role="link">Technology Advisory <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/what-we-do/enterprise-ai/index.html" aria-label="Enterprise AI" title="Enterprise AI" role="link">Enterprise AI <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/what-we-do/managed-services/index.html" aria-label="Managed Services" title="Managed Services" role="link">Managed Services <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../en-us/how-we-work/index.html" aria-label="How we work" title="How we work" role="button" aria-expanded="false" aria-controls="mega-1">How we work <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-1" hidden>
+            <a class="mega__overview" href="../../en-us/how-we-work/index.html"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="https://www.thoughtworks.com/en-us/ai/works" aria-label="AI/works™" title="AI/works™" role="link" data-broken-link="true">AI/works™ <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">Agentic development platform for building and modernizing software</p></li>
+                  <li><a class="mega__link" href="../../en-us/what-we-do/enterprise-ai/agent/works/index.html" aria-label="Agent/works™" title="Agent/works™" role="link" data-broken-link="true">Agent/works™ <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">Control plane to govern, observe and cost-manage AI agents</p></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../en-us/clients/index.html" aria-label="Who we work with" title="Who we work with" role="button" aria-expanded="false" aria-controls="mega-2">Who we work with <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-2" hidden>
+            <a class="mega__overview" href="../../en-us/clients/index.html"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <h3 class="mega__heading">Industries</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/clients/automotive/index.html" aria-label="Automotive">Automotive <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/public-sector/index.html" aria-label="Public Sector">Public Sector <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/cleantech-energy-utilities/index.html" aria-label="Energy ">Energy <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/media-publishing/index.html" aria-label="Media and Publishing">Media and Publishing <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../about-us/index.html" aria-label="Retail and E-commerce" data-broken-link="true">Retail and E-commerce <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/financial-services/index.html" aria-label="Financial Services">Financial Services <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/not-for-profit/index.html" aria-label="Not-for-profit">Not-for-profit <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/travel-transport/index.html" aria-label="Travel and Transport">Travel and Transport <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/scaleups/index.html" aria-label="Scaleups" data-broken-link="true">Scaleups <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/power-and-utilities/index.html" aria-label="Utilities" data-broken-link="true">Utilities <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/manufacturing-and-engineering/index.html" aria-label="Manufacturing and Engineering" data-broken-link="true">Manufacturing and Engineering <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/clients/life-sciences-and-medtech/index.html" aria-label="Life Sciences and Medtech" data-broken-link="true">Life Sciences and Medtech <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../en-us/insights/index.html" aria-label="Insights" title="Insights" role="button" aria-expanded="false" aria-controls="mega-3">Insights <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-3" hidden>
+            <a class="mega__overview" href="../../en-us/insights/index.html"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <h3 class="mega__heading">Featured topics</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/insights/topic/machine-learning-and-ai/index.html" aria-label="AI" title="AI" role="link" data-broken-link="true">AI <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/insights/topic/cloud/index.html" aria-label="Cloud " title="Cloud " role="link" data-broken-link="true">Cloud <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/insights/topic/customer-experience/index.html" aria-label="Customer Experience" title="Customer Experience" role="link" data-broken-link="true">Customer Experience <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/insights/topic/legacy-modernization/index.html" aria-label="Legacy Modernization" title="Legacy Modernization" role="link" data-broken-link="true">Legacy Modernization <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/insights/topic/platforms/index.html" aria-label="Platforms " title="Platforms " role="link" data-broken-link="true">Platforms <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">Publications and Tools</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/radar/index.html" aria-label="Technology Radar">Technology Radar <span class="mega__desc">An opinionated guide to today's technology landscape</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/perspectives/index.html" aria-label="Perspectives">Perspectives <span class="mega__desc">A no-nonsense publication for digital leaders</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/insights/decoder/index.html" aria-label="Decoder" data-broken-link="true">Decoder <span class="mega__desc">The business execs' A-Z guide to technology</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/insights/looking-glass/index.html" aria-label="Looking Glass" data-broken-link="true">Looking Glass <span class="mega__desc">Bringing the tech-led business changes into focus</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">All Insights</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/insights/articles/index.html" aria-label="Articles" data-broken-link="true">Articles <span class="mega__desc">In-depth insights to help your business grow</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/insights/blog/index.html" aria-label="Blogs" data-broken-link="true">Blogs <span class="mega__desc">Expert advice on design, engineering, AI and careers</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/insights/books/index.html" aria-label="Books" data-broken-link="true">Books <span class="mega__desc">Explore our extensive library to keep learning</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/insights/podcasts/index.html" aria-label="Podcasts" data-broken-link="true">Podcasts <span class="mega__desc">Conversations on the latest in business and tech</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item">
+          <a class="primary-nav__link" href="https://www.thoughtworks.com/en-us/engineering" aria-label="Engineering" title="Engineering" role="link" data-broken-link="true">Engineering <span class="arrow-icon" aria-hidden="true"></span></a>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link" href="../../en-us/careers/index.html" aria-label="Careers" title="Careers" role="button" aria-expanded="false" aria-controls="mega-5">Careers <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-5" hidden>
+            <a class="mega__overview" href="../../en-us/careers/index.html"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/careers/our-process/index.html" aria-label="Application Process" title="Application Process" role="link" data-broken-link="true">Application Process <span class="mega__desc">What to expect as you interview with us</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/careers/graduates/index.html" aria-label="Graduates and Career Changers" title="Graduates and Career Changers" role="link" data-broken-link="true">Graduates and Career Changers <span class="mega__desc">Thoughtworks University: Preparing future leaders</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/careers/jobs/index.html" aria-label="Search Jobs" title="Search Jobs" role="link" data-broken-link="true">Search Jobs <span class="mega__desc">Find open positions in your region</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/careers/access/index.html" aria-label="Stay Connected" title="Stay Connected" role="link" data-broken-link="true">Stay Connected <span class="mega__desc">Sign up for our monthly newsletter</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/careers/learning-and-development/index.html" aria-label="Learning and Development" title="Learning and Development" role="link" data-broken-link="true">Learning and Development <span class="mega__desc">Explore how we support career growth</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/careers/benefits/index.html" aria-label="Benefits" title="Benefits" role="link" data-broken-link="true">Benefits <span class="mega__desc">See how we take care of our people</span> <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item has-panel">
+          <a class="primary-nav__link is-active" aria-current="page" href="https://www.thoughtworks.com/en-us/about-us" aria-label="About" title="About" role="button" aria-expanded="false" aria-controls="mega-6" data-broken-link="true">About <span class="arrow-icon" aria-hidden="true"></span></a>
+          <div class="mega" id="mega-6" hidden>
+            <a class="mega__overview" href="https://www.thoughtworks.com/en-us/about-us" data-broken-link="true"><span>Go to overview</span> <span class="overview-arrow-icon" aria-hidden="true"></span></a>
+            <div class="mega__groups">
+              <div class="mega__group">
+                <ul>
+                  <li><a class="mega__link" href="https://research.thoughtworks.com" aria-label="AI Labs" title="AI Labs" role="link">AI Labs <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">Research for reliable AI in critical systems at scale</p></li>
+                  <li><a class="mega__link" href="../../en-us/about-us/partnerships/index.html" aria-label="Partnerships" title="Partnerships" role="link" data-broken-link="true">Partnerships <span class="arrow-icon" aria-hidden="true"></span></a><p class="mega__desc">The technology ecosystems we build on</p></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">Who We Are</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/about-us/history/index.html" aria-label="History" title="History" role="link" data-broken-link="true">History <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/about-us/our-purpose/index.html" aria-label="Purpose" title="Purpose" role="link" data-broken-link="true">Purpose <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/about-us/leaders/index.html" aria-label="Leaders" title="Leaders" role="link" data-broken-link="true">Leaders <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">Our Impact</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/about-us/diversity-and-inclusion/index.html" aria-label="Diversity, Equity and Inclusion" title="Diversity, Equity and Inclusion" role="link" data-broken-link="true">Diversity, Equity and Inclusion <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/about-us/social-change/index.html" aria-label="Social Change" title="Social Change" role="link" data-broken-link="true">Social Change <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/about-us/sustainability/index.html" aria-label="Sustainability" title="Sustainability" role="link" data-broken-link="true">Sustainability <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+              <div class="mega__group">
+                <h3 class="mega__heading">News and Events</h3>
+                <ul>
+                  <li><a class="mega__link" href="../../en-us/about-us/news/index.html" aria-label="News" title="News" role="link" data-broken-link="true">News <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/about-us/events/index.html" aria-label="Events and Conferences" title="Events and Conferences" role="link" data-broken-link="true">Events and Conferences <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/about-us/news/media-resources/index.html" aria-label="Media Resources" title="Media Resources" role="link" data-broken-link="true">Media Resources <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                  <li><a class="mega__link" href="../../en-us/about-us/awards-recognition/index.html" aria-label="Awards" title="Awards" role="link" data-broken-link="true">Awards <span class="arrow-icon" aria-hidden="true"></span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="primary-nav__item">
+          <a class="primary-nav__link" href="../../en-us/contact-us/index.html" aria-label="Contact" title="Contact" role="link">Contact <span class="arrow-icon" aria-hidden="true"></span></a>
+        </li>
+      </ul>
+    </nav>
+    <div class="site-header__actions">
+      <button class="site-header__search-toggle" type="button" aria-expanded="false" aria-controls="site-search">Search</button>
+      <form class="site-search" id="site-search" role="search" action="https://www.thoughtworks.com/search" hidden>
+        <input class="site-search__input" type="search" name="q" role="combobox" aria-expanded="false" aria-label="Type to search..." placeholder="Type to search...">
+        <button class="site-search__submit" type="submit">Search</button>
+        <button class="site-search__close" type="button">Close</button>
+      </form>
+      <a class="site-header__tai" href="../../en-us/tai/index.html" aria-label="Ask Tai, the Thoughtworks AI assistant" data-broken-link="true">Ask Tai <span class="popout-icon popout-icon--hidden" aria-hidden="true"></span></a>
+    </div>
+    <div class="site-header__drawer-locale">
+      <div class="locale">
+        <button class="locale__toggle" type="button" aria-expanded="false" aria-controls="locale-menu-mobile" aria-label="Language navigation dropdown, United States, English selected"><img class="locale__globe locale__flag" src="../../prototypes/assets/icons/us.svg" alt="" title="" width="24" height="16"><span class="locale__label">United States | English</span><span class="locale__chevron" aria-hidden="true"></span></button>
+        <ul class="locale__menu" id="locale-menu-mobile" aria-label="country and language selector" hidden>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/au.svg" alt="" title="" width="20" height="15">Australia</span><span class="locale__langs"><a href="../../en-au/about-us/index.html" aria-label="Language navigation, Australia, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/br.svg" alt="" title="" width="20" height="15">Brazil</span><span class="locale__langs"><a href="../../en-br/about-us/index.html" aria-label="Language navigation, Brazil, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../pt-br/about-us/index.html" aria-label="Language navigation, Brazil, Português" title="Português" data-broken-link="true">Português</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/ca.svg" alt="" title="" width="20" height="15">Canada</span><span class="locale__langs"><a href="../../en-ca/about-us/index.html" aria-label="Language navigation, Canada, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/cl.svg" alt="" title="" width="20" height="15">Chile</span><span class="locale__langs"><a href="../../en-cl/about-us/index.html" aria-label="Language navigation, Chile, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-cl/about-us/index.html" aria-label="Language navigation, Chile, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/cn.svg" alt="" title="" width="20" height="15">China</span><span class="locale__langs"><a href="../../en-cn/about-us/index.html" aria-label="Language navigation, China, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../zh-cn/about-us/index.html" aria-label="Language navigation, China, Chinese" title="Chinese" data-broken-link="true">Chinese</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/ec.svg" alt="" title="" width="20" height="15">Ecuador</span><span class="locale__langs"><a href="../../en-ec/about-us/index.html" aria-label="Language navigation, Ecuador, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-ec/about-us/index.html" aria-label="Language navigation, Ecuador, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/de.svg" alt="" title="" width="20" height="15">Germany</span><span class="locale__langs"><a href="../../en-de/about-us/index.html" aria-label="Language navigation, Germany, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../de-de/about-us/index.html" aria-label="Language navigation, Germany, Deutsch" title="Deutsch" data-broken-link="true">Deutsch</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/in.svg" alt="" title="" width="20" height="15">India</span><span class="locale__langs"><a href="../../en-in/about-us/index.html" aria-label="Language navigation, India, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/sg.svg" alt="" title="" width="20" height="15">Singapore</span><span class="locale__langs"><a href="../../en-sg/about-us/index.html" aria-label="Language navigation, Singapore, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/es.svg" alt="" title="" width="20" height="15">Spain</span><span class="locale__langs"><a href="../../en-es/about-us/index.html" aria-label="Language navigation, Spain, English" title="English" data-broken-link="true">English</a> <span class="locale__pipe">|</span> <a href="../../es-es/about-us/index.html" aria-label="Language navigation, Spain, Español" title="Español" data-broken-link="true">Español</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/th.svg" alt="" title="" width="20" height="15">Thailand</span><span class="locale__langs"><a href="../../en-th/about-us/index.html" aria-label="Language navigation, Thailand, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/gb.svg" alt="" title="" width="20" height="15">United Kingdom</span><span class="locale__langs"><a href="../../en-gb/about-us/index.html" aria-label="Language navigation, United Kingdom, English" title="English" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/us.svg" alt="" title="" width="20" height="15">United States</span><span class="locale__langs"><a href="https://www.thoughtworks.com/en-us/about-us" aria-label="Language navigation, United States, English" title="English" class="is-active" aria-current="true" data-broken-link="true">English</a></span></li>
+          <li><span class="locale__country"><img src="../../prototypes/assets/icons/global.svg" alt="" title="" width="20" height="15">Worldwide</span><span class="locale__langs"><a href="../../about-us/index.html" aria-label="Language navigation, Worldwide, English" title="English" data-broken-link="true">English</a></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="compensate-header-height--long" data-template="radar-faq">
+                         
+                         
+                         
+                    
+               
+                    
+                         
+                         
+                              <div class="container_1870140071 responsivegrid sticky" data-section="1">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="subheader aem-GridColumn aem-GridColumn--default--12"><div class="aem-Grid backgroundWhite">
+    <div class="aem-Grid--default--12 cmp-subheader">
+        <div class="subheader-background"></div>
+        <div class="aem-GridColumn aem-GridColumn--default--12">
+            <div class="cmp-subheader__container aem-responsive-grid">
+                <div class="cmp-subheader__container__logo">
+                    
+                    
+                        <p>Technology Radar Vol 35</p>
+                    
+                </div>
+                
+  <div class="cta-container">
+    <a aria-label="Technology Radar Vol 35, Download" class="ce-module-tracking cmp-text-wcta__link ctaDefaultLink cmp__link-btn--default" data-event-action="Sub header - CTA button" data-event-category="https://www.thoughtworks.com/radar/faq" data-event-label="Download" role="link" href="#download" data-link-click="{&quot;eventCategory&quot;:&quot;CTA&quot;,&quot;eventAction&quot;:&quot;Technology Radar Vol 35&quot;,&quot;eventLabel&quot;:&quot;Download&quot;,&quot;eventDestination&quot;:&quot;/#download&quot;}">
+      <span class="cta-name">Download</span>
+      
+    </a>
+    
+  </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+
+</div>
+
+    
+</div>
+</div>
+
+                         
+                         
+                    
+               
+                    
+                         
+                         
+                              <div class="responsivegrid" data-section="2">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="container responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+    
+    <div id="container-26ee8d2b50" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="herobanner aem-GridColumn aem-GridColumn--default--12"><div class="hero-banner-wrapper aem-Grid">
+    <div class="hero-banner small-banner hero-banner-regular  aem-Grid aem-Grid--12 aem-Grid--default--12">
+
+        
+        
+
+        <div class="hero-banner__container">
+            
+            
+            
+            
+                
+  <div class="hero-banner__image  play-pause-show-hide">
+    
+      
+      
+      <img src="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/insights/radar/in_banner_tr35_desktop.jpg" class=" ls-is-cached lazyloaded" alt="" title="" data-src="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/insights/radar/in_banner_tr35_desktop.jpg" itemprop="contentUrl">
+    
+    
+  <div class="play-pause-container hide" data-autoplay="true">
+    <canvas data-desktop-image="/content/dam/thoughtworks/images/photography/banner-image/insights/radar/in_banner_tr35_desktop.jpg" data-mobile-image="/content/dam/thoughtworks/images/photography/banner-image/insights/radar/in_banner_tr35_desktop.jpg" title=""></canvas>
+    <button class="pause-btn ">
+      <img src="https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg" alt="Pause" title="Pause">
+    </button>
+    <button class="play-btn hide">
+      <img src="https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg" alt="Play" title="Play">
+    </button>
+  </div>
+
+
+  </div>
+
+                
+  <div class="hero-banner__image--mobile play-pause-show-hide">
+    
+      
+      
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" class="lazyload" alt="" title="" data-src="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/insights/radar/in_banner_tr35_mobile.jpg" itemprop="contentUrl">
+    
+    
+  <div class="play-pause-container hide" data-autoplay="true">
+    <canvas data-desktop-image="/content/dam/thoughtworks/images/photography/banner-image/insights/radar/in_banner_tr35_mobile.jpg" data-mobile-image="/content/dam/thoughtworks/images/photography/banner-image/insights/radar/in_banner_tr35_mobile.jpg" title=""></canvas>
+    <button class="pause-btn ">
+      <img src="https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg" alt="Pause" title="Pause">
+    </button>
+    <button class="play-btn hide">
+      <img src="https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg" alt="Play" title="Play">
+    </button>
+  </div>
+
+
+  </div>
+
+            
+        </div>
+        
+        <div class="hero-banner__overlay aem-responsive-grid">
+            <div class="hero-banner__overlay__container aem-Grid aem-Grid--12">
+                
+                <div class="aem-GridColumn aem-GridColumn--12">
+                    <h1 class="hero-banner__overlay__container__title">
+                        <span>FAQ</span>
+                    </h1>
+                </div>
+                
+                <a class="hero-banner__overlay__container__cta cmp__link-btn--default ce-module-tracking" href="../../radar/index.html#subscribe" data-event-action="Hero banner" data-event-category="https://www.thoughtworks.com/radar/faq" data-event-label="Subscribe" role="link" data-link-click="{&quot;eventCategory&quot;:&quot;Hero Banner&quot;,&quot;eventLabel&quot;:&quot;Subscribe&quot;,&quot;eventDestination&quot;:&quot;https://www.thoughtworks.com/radar#subscribe&quot;}" data-broken-link="true">
+                    <span class="hero-banner__overlay__container__cta-text">Subscribe</span>
+                </a>
+                
+            </div>
+        </div>
+        
+        
+    </div>
+    
+</div>
+
+
+    
+
+</div>
+
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+<div class="backNavigation aem-GridColumn aem-GridColumn--default--12" data-subnavigation-initialized="true">
+  <div class="backNavigation__wrapper ">
+    <div class="backNavigation__container">
+      <div class="back-navigation aem-Grid aem-responsive-grid">
+        <div class="back-navigation__navigation">
+          
+          <a class="ce-module-tracking back-navigation__link" data-event-action="Back navigation" href="../../radar/index.html" aria-label="Technology Radar" data-link-click="{&quot;eventCategory&quot;:&quot;Sub Navigation&quot;,&quot;eventAction&quot;:&quot;Breadcrumb&quot;,&quot;eventLabel&quot;:&quot;Technology Radar&quot;,&quot;eventDestination&quot;:&quot;https://www.thoughtworks.com/radar&quot;}" data-back-i18n="Back to hub" data-broken-link="true">
+            <span class="cta-arrow"></span>
+            <span class="backNavText">Technology Radar</span>
+            <span class="backNavTextMobile">Back</span>
+          </a>
+        </div>
+      </div>
+      
+
+
+    <div class="cmp-sub-navigation aem-Grid aem-responsive-grid" id="sub-nav" aria-label="sub menu navigation" role="region">
+        <div class="cmp-sub-navigation__title--mob" id="cmp-sub-navigation__mob"><button>
+            <span class="btn-text"></span>
+            <span class="cta-arrow"></span>
+        </button></div>
+
+        
+        
+            <ul class="cmp-sub-navigation__list" id="cmp-sub-navigation__list">
+                <li class="cmp-sub-navigation__list-item">
+                    <a href="../../radar/index.html" class="cmp-sub-navigation__link ce-module-tracking" data-event-action="Sub nav - Link click" data-event-category="https://www.thoughtworks.com/radar/faq" data-event-label="Explore " data-link-click="{&quot;eventCategory&quot;:&quot;Sub Navigation&quot;,&quot;eventAction&quot;:&quot;Menu Bar&quot;,&quot;eventLabel&quot;:&quot;Explore &quot;,&quot;eventDestination&quot;:&quot;https://www.thoughtworks.com/radar&quot;}" data-broken-link="true">Explore </a>
+                </li>
+            
+                <li class="cmp-sub-navigation__list-item">
+                    <a href="../../radar/search/index.html" class="cmp-sub-navigation__link ce-module-tracking" data-event-action="Sub nav - Link click" data-event-category="https://www.thoughtworks.com/radar/faq" data-event-label="Search" data-link-click="{&quot;eventCategory&quot;:&quot;Sub Navigation&quot;,&quot;eventAction&quot;:&quot;Menu Bar&quot;,&quot;eventLabel&quot;:&quot;Search&quot;,&quot;eventDestination&quot;:&quot;https://www.thoughtworks.com/radar/search&quot;}" data-broken-link="true">Search</a>
+                </li>
+            
+                <li class="cmp-sub-navigation__list-item">
+                    <a href="../../radar/byor/index.html" class="cmp-sub-navigation__link ce-module-tracking" data-event-action="Sub nav - Link click" data-event-category="https://www.thoughtworks.com/radar/faq" data-event-label="Build your own radar" data-link-click="{&quot;eventCategory&quot;:&quot;Sub Navigation&quot;,&quot;eventAction&quot;:&quot;Menu Bar&quot;,&quot;eventLabel&quot;:&quot;Build your own radar&quot;,&quot;eventDestination&quot;:&quot;https://www.thoughtworks.com/radar/byor&quot;}" data-broken-link="true">Build your own radar</a>
+                </li>
+            
+                <li class="cmp-sub-navigation__list-item">
+                    <a href="../../radar/archive/index.html" class="cmp-sub-navigation__link ce-module-tracking" data-event-action="Sub nav - Link click" data-event-category="https://www.thoughtworks.com/radar/faq" data-event-label="Archive" data-link-click="{&quot;eventCategory&quot;:&quot;Sub Navigation&quot;,&quot;eventAction&quot;:&quot;Menu Bar&quot;,&quot;eventLabel&quot;:&quot;Archive&quot;,&quot;eventDestination&quot;:&quot;https://www.thoughtworks.com/radar/archive&quot;}" data-broken-link="true">Archive</a>
+                </li>
+            </ul>
+        
+    </div>
+
+
+    
+
+    </div>
+
+    
+  </div>
+
+
+    
+
+</div><div class="compensate-back-navigation"></div>
+
+    
+</div>
+</div>
+
+                         
+                         
+                    
+               
+                    
+                         
+                         
+                              <div class="container responsivegrid" data-section="3">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="textwithcta text aem-GridColumn aem-GridColumn--default--12"><div class="aem-Grid cmp-text-wcta " data-stagger-delay="0" data-initial-delay="0">
+    
+    <div class="aem-responsive-grid">
+        <div class="cmp-text-wcta-container aem-responsive-grid-text-block">
+            <div class="cmp-text-wcta__content text-typography ">
+                <div class="text-container">
+                    <h2>FAQ</h2>
+<h2>&nbsp;</h2>
+<p>Thoughtworks Technology Radar is a twice-yearly snapshot of tools, techniques, platforms, languages and frameworks. This knowledge-sharing tool is based on our global teams’ experience and highlights things you may want to explore on your projects.&nbsp;</p>
+<p>&nbsp;</p>
+
+                    
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+    
+</div>
+<div class="collectionOfMedia cmp__padding-top aem-GridColumn aem-GridColumn--default--12"><div class="aem-Grid backgroundWhite">
+    <div class="cmp-collection-of-media  aem-responsive-grid">
+        
+        
+        <div class="cmp-collection-of-media__card-collection aem-Grid aem-Grid--small--12 aem-Grid--large--2">
+            <div class="cmp-collection-of-media__card aem-GridColumn aem-GridColumn--large--1 aem-GridColumn--small--6">
+                <div class="cmp-collection-of-media__card__media play-pause-show-hide">
+                    
+                    
+                        <div class="cmp-collection-of-media__card__media__video cmp-experiencefragment video-no-margin cmp-experiencefragment--0"><div class="wistiavideoxfpage xfpage page basicpage">
+
+    
+
+
+
+<div class="xf-content-height">
+    
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="videocomponent aem-GridColumn aem-GridColumn--default--12">
+<div class="cmp-video aem-Grid aem-Grid--12 aem-Grid--default--12">
+    <div class="aem-responsive-grid">
+        <div class="aem-responsive-grid-text-block video-wrapper">
+
+            
+
+            
+            <div class="wistia_responsive_padding">
+                <div class="wistia_responsive_wrapper">
+                    <div class="wistia_video_foam_dummy" data-source-container-id="wistia-acuc3kbdh9-1"></div><div class="wistia_embed wistia_async_acuc3kbdh9 videoFoam=true wistia_embed_initialized" id="wistia-acuc3kbdh9-1"><div id="wistia_chrome_23" class="w-chrome notranslate" tabindex="-1"><div id="wistia_grid_227_wrapper"><div id="wistia_grid_227_above"></div><div id="wistia_grid_227_main"><div id="wistia_grid_227_behind"></div><div id="wistia_grid_227_center"><div class="w-video-wrapper w-css-reset"><video id="wistia_simple_video_475" crossorigin="anonymous" poster="https://fast.wistia.net/assets/images/blank.gif" aria-label="Radar FAQ 01-Whats the structure" src="blob:https://www.thoughtworks.com/c6dab188-0940-417a-9559-f2a26b117457" controlslist="nodownload" playsinline="" preload="none" type="video/m3u8" x-webkit-airplay="allow"><source type="application/x-mpegURL" src="https://fast.wistia.com/embed/medias/acuc3kbdh9.m3u8"></video></div><div class="w-ui-container"><div id="w-vulcan-v2-226" class="w-vulcan-v2 w-css-reset"><div class="w-vulcan--background w-css-reset"><div data-handle="statusBar" class="w-css-reset"></div><div data-handle="backgroundFocus" class="w-css-reset"><div><button aria-describedby="wistia_222_background_focus_hint" aria-keyshortcuts="o Shift+F10" aria-label="Play Video: Radar FAQ 01-Whats the structure" tabindex="0" class="w-css-reset w-vulcan-v2-button"></button><span id="wistia_222_background_focus_hint">Press O for more options</span></div></div><div data-handle="videoThumbnail" class="w-css-reset"><div><video id="wistia_simple_video_308" crossorigin="anonymous" poster="https://fast.wistia.net/assets/images/blank.gif" aria-label="Video" src="blob:https://www.thoughtworks.com/1fcf03d9-db4f-4077-8eea-19e7afdc8e3b" controlslist="nodownload" playsinline="" muted="" loop="" preload="metadata" type="video/m3u8"><source type="application/x-mpegURL" src="https://fast.wistia.com/embed/medias/acuc3kbdh9.m3u8"></video></div><div></div></div></div><div aria-live="polite" aria-atomic="true" class="w-vulcan--aria-live w-css-reset"></div><div class="w-vulcan-overlays-table w-css-reset"><div class="w-vulcan-overlays--left w-css-reset"><div class="w-css-reset"></div></div><div class="w-vulcan-overlays--center w-css-reset"><div class="w-css-reset"><div data-handle="bigPlayButton" class="w-css-reset"><div class="w-bpb-wrapper w-css-reset w-css-reset-tree"><button aria-label="Play Video: Radar FAQ 01-Whats the structure" tabindex="0" type="button" class="w-big-play-button w-css-reset-button-important w-vulcan-v2-button"><div></div><div></div></button></div></div><div data-handle="clickForSoundButton" class="w-css-reset"><div data-handle="click-for-sound-backdrop" class="w-css-reset w-css-reset-tree"><button aria-label="Click for sound" class="w-vulcan-v2-button click-for-sound-btn"><div><span>Click for sound</span></div></button></div></div><div data-handle="playPauseNotifier" class="w-css-reset"></div><div data-handle="playPauseLoading" class="w-css-reset"><div class="w-css-reset w-css-reset-tree"><button aria-label="Play Video" class="w-vulcan-v2-button"><div></div></button></div></div></div></div><div class="w-vulcan-overlays--right w-css-reset"><div class="w-css-reset"></div></div></div><div aria-label="Video controls: Radar FAQ 01-Whats the structure" id="w-vulcan-v2-226-control-bar" role="group" class="w-bottom-bar w-css-reset"><div class="w-bottom-bar-lower w-css-reset"><div><div></div><div></div></div><div><div></div><div></div></div><div class="w-bottom-bar-left w-css-reset"><div class="w-bottom-bar-left-inner w-css-reset"><div data-handle="smallPlayButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-226-control-bar" tabindex="0" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Play Video" title="Play Video"><div data-handle="smallPlayButton_icon_wrapper" class="w-vulcan-icon-wrapper"><div></div></div></button></div></div></div></div><div class="w-bottom-bar-middle w-css-reset"><div class="w-bottom-bar-middle-inner w-css-reset"><div data-handle="playbar" class="w-css-reset"><div class="w-playbar-wrapper w-css-reset w-css-reset-tree"><div class="w-playbar__time">0:34</div><div><div aria-describedby="w-vulcan-v2-226-control-bar" aria-label="Seek" aria-orientation="horizontal" aria-valuemax="34.243" aria-valuemin="0" aria-valuenow="0" aria-valuetext="0 seconds" role="slider" tabindex="0"><canvas height="32" width="374.45"></canvas><div></div></div></div></div></div></div></div><div class="w-bottom-bar-right w-css-reset"><div class="w-bottom-bar-right-inner-anchor w-css-reset"><div class="w-bottom-bar-right-inner w-css-reset"><div data-handle="volumeButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-226-control-bar" tabindex="0" aria-pressed="false" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Mute" title="Mute"><div data-handle="volumeButton_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div><div data-handle="settingsButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-226-control-bar" tabindex="0" aria-expanded="false" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Show settings menu" title="Show settings menu"><div data-handle="settingsButton_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div><div data-handle="fullscreenControl" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-226-control-bar" tabindex="0" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Fullscreen" title="Fullscreen"><div data-handle="fullscreenControl_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div></div></div><div class="w-wistia-logo w-css-reset"></div><div class="w-ellipsis w-css-reset"></div></div></div></div><div class="w-foreground w-css-reset"><div data-handle="contextMenu" class="w-css-reset"></div><div data-handle="loadingHourglass" class="w-css-reset"></div><div data-handle="focusOutline" class="w-css-reset"><div class="w-focus-outline"></div></div></div></div></div></div><div id="wistia_grid_227_front"></div><div id="wistia_grid_227_top_inside"><div id="wistia_grid_227_top"></div></div><div id="wistia_grid_227_bottom_inside"><div id="wistia_grid_227_bottom"></div></div><div id="wistia_grid_227_left_inside"><div id="wistia_grid_227_left"></div></div><div id="wistia_grid_227_right_inside"><div id="wistia_grid_227_right"></div></div></div><div id="wistia_grid_227_below"></div></div></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</div></div>
+</div>
+                    
+                </div>
+                <div class="cmp-collection-of-media__card__text-wrapper">
+                    <div class="cmp-collection-of-media__card__text">
+                        
+                        
+                            <h2 class="cmp-collection-of-media__card__text__title">
+                                
+                            </h2>
+                        
+                        <div class="cmp-collection-of-media__card__text__description text-typography empty-description">
+                        </div>
+                        
+  
+
+                    </div>
+                </div>
+            </div>
+        
+            <div class="cmp-collection-of-media__card aem-GridColumn aem-GridColumn--large--1 aem-GridColumn--small--6">
+                <div class="cmp-collection-of-media__card__media play-pause-show-hide">
+                    
+                    
+                        <div class="cmp-collection-of-media__card__media__video cmp-experiencefragment video-no-margin cmp-experiencefragment--1"><div class="wistiavideoxfpage xfpage page basicpage">
+
+    
+
+
+
+<div class="xf-content-height">
+    
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="videocomponent aem-GridColumn aem-GridColumn--default--12">
+<div class="cmp-video aem-Grid aem-Grid--12 aem-Grid--default--12">
+    <div class="aem-responsive-grid">
+        <div class="aem-responsive-grid-text-block video-wrapper">
+
+            
+
+            
+            <div class="wistia_responsive_padding">
+                <div class="wistia_responsive_wrapper">
+                    <div class="wistia_video_foam_dummy" data-source-container-id="wistia-ankx4qhlhn-1"></div><div class="wistia_embed wistia_async_ankx4qhlhn videoFoam=true wistia_embed_initialized" id="wistia-ankx4qhlhn-1"><div id="wistia_chrome_26" class="w-chrome notranslate" tabindex="-1"><div id="wistia_grid_188_wrapper"><div id="wistia_grid_188_above"></div><div id="wistia_grid_188_main"><div id="wistia_grid_188_behind"></div><div id="wistia_grid_188_center"><div class="w-video-wrapper w-css-reset"><video id="wistia_simple_video_447" crossorigin="anonymous" poster="https://fast.wistia.net/assets/images/blank.gif" aria-label="Radar FAQ 02 - Why do blips disappear" src="blob:https://www.thoughtworks.com/c5c0293d-9020-4dbf-8a2b-6c364608ab73" controlslist="nodownload" playsinline="" preload="none" type="video/m3u8" x-webkit-airplay="allow"><source type="application/x-mpegURL" src="https://fast.wistia.com/embed/medias/ankx4qhlhn.m3u8"></video></div><div class="w-ui-container"><div id="w-vulcan-v2-187" class="w-vulcan-v2 w-css-reset"><div class="w-vulcan--background w-css-reset"><div data-handle="statusBar" class="w-css-reset"></div><div data-handle="backgroundFocus" class="w-css-reset"><div><button aria-describedby="wistia_183_background_focus_hint" aria-keyshortcuts="o Shift+F10" aria-label="Play Video: Radar FAQ 02 - Why do blips disappear" tabindex="0" class="w-css-reset w-vulcan-v2-button"></button><span id="wistia_183_background_focus_hint">Press O for more options</span></div></div><div data-handle="videoThumbnail" class="w-css-reset"><div><video id="wistia_simple_video_285" crossorigin="anonymous" poster="https://fast.wistia.net/assets/images/blank.gif" aria-label="Video" src="blob:https://www.thoughtworks.com/2eacd06a-22fa-40c9-8ce9-e6c2e2909888" controlslist="nodownload" playsinline="" muted="" loop="" preload="metadata" type="video/m3u8"><source type="application/x-mpegURL" src="https://fast.wistia.com/embed/medias/ankx4qhlhn.m3u8"></video></div><div></div></div></div><div aria-live="polite" aria-atomic="true" class="w-vulcan--aria-live w-css-reset"></div><div class="w-vulcan-overlays-table w-css-reset"><div class="w-vulcan-overlays--left w-css-reset"><div class="w-css-reset"></div></div><div class="w-vulcan-overlays--center w-css-reset"><div class="w-css-reset"><div data-handle="bigPlayButton" class="w-css-reset"><div class="w-bpb-wrapper w-css-reset w-css-reset-tree"><button aria-label="Play Video: Radar FAQ 02 - Why do blips disappear" tabindex="0" type="button" class="w-big-play-button w-css-reset-button-important w-vulcan-v2-button"><div></div><div></div></button></div></div><div data-handle="clickForSoundButton" class="w-css-reset"><div data-handle="click-for-sound-backdrop" class="w-css-reset w-css-reset-tree"><button aria-label="Click for sound" class="w-vulcan-v2-button click-for-sound-btn"><div><span>Click for sound</span></div></button></div></div><div data-handle="playPauseNotifier" class="w-css-reset"></div><div data-handle="playPauseLoading" class="w-css-reset"><div class="w-css-reset w-css-reset-tree"><button aria-label="Play Video" class="w-vulcan-v2-button"><div></div></button></div></div></div></div><div class="w-vulcan-overlays--right w-css-reset"><div class="w-css-reset"></div></div></div><div aria-label="Video controls: Radar FAQ 02 - Why do blips disappear" id="w-vulcan-v2-187-control-bar" role="group" class="w-bottom-bar w-css-reset"><div class="w-bottom-bar-lower w-css-reset"><div><div></div><div></div></div><div><div></div><div></div></div><div class="w-bottom-bar-left w-css-reset"><div class="w-bottom-bar-left-inner w-css-reset"><div data-handle="smallPlayButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-187-control-bar" tabindex="0" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Play Video" title="Play Video"><div data-handle="smallPlayButton_icon_wrapper" class="w-vulcan-icon-wrapper"><div></div></div></button></div></div></div></div><div class="w-bottom-bar-middle w-css-reset"><div class="w-bottom-bar-middle-inner w-css-reset"><div data-handle="playbar" class="w-css-reset"><div class="w-playbar-wrapper w-css-reset w-css-reset-tree"><div class="w-playbar__time">0:44</div><div><div aria-describedby="w-vulcan-v2-187-control-bar" aria-label="Seek" aria-orientation="horizontal" aria-valuemax="44.003" aria-valuemin="0" aria-valuenow="0" aria-valuetext="0 seconds" role="slider" tabindex="0"><canvas height="32" width="374.45"></canvas><div></div></div></div></div></div></div></div><div class="w-bottom-bar-right w-css-reset"><div class="w-bottom-bar-right-inner-anchor w-css-reset"><div class="w-bottom-bar-right-inner w-css-reset"><div data-handle="volumeButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-187-control-bar" tabindex="0" aria-pressed="false" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Mute" title="Mute"><div data-handle="volumeButton_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div><div data-handle="settingsButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-187-control-bar" tabindex="0" aria-expanded="false" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Show settings menu" title="Show settings menu"><div data-handle="settingsButton_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div><div data-handle="fullscreenControl" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-187-control-bar" tabindex="0" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Fullscreen" title="Fullscreen"><div data-handle="fullscreenControl_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div></div></div><div class="w-wistia-logo w-css-reset"></div><div class="w-ellipsis w-css-reset"></div></div></div></div><div class="w-foreground w-css-reset"><div data-handle="contextMenu" class="w-css-reset"></div><div data-handle="loadingHourglass" class="w-css-reset"></div><div data-handle="focusOutline" class="w-css-reset"><div class="w-focus-outline"></div></div></div></div></div></div><div id="wistia_grid_188_front"></div><div id="wistia_grid_188_top_inside"><div id="wistia_grid_188_top"></div></div><div id="wistia_grid_188_bottom_inside"><div id="wistia_grid_188_bottom"></div></div><div id="wistia_grid_188_left_inside"><div id="wistia_grid_188_left"></div></div><div id="wistia_grid_188_right_inside"><div id="wistia_grid_188_right"></div></div></div><div id="wistia_grid_188_below"></div></div></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</div></div>
+</div>
+                    
+                </div>
+                <div class="cmp-collection-of-media__card__text-wrapper">
+                    <div class="cmp-collection-of-media__card__text">
+                        
+                        
+                            <h2 class="cmp-collection-of-media__card__text__title">
+                                
+                            </h2>
+                        
+                        <div class="cmp-collection-of-media__card__text__description text-typography empty-description">
+                        </div>
+                        
+  
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+    
+
+</div>
+<div class="collectionOfMedia cmp__padding-top aem-GridColumn aem-GridColumn--default--12"><div class="aem-Grid backgroundWhite">
+    <div class="cmp-collection-of-media  aem-responsive-grid">
+        
+        
+        <div class="cmp-collection-of-media__card-collection aem-Grid aem-Grid--small--12 aem-Grid--large--2">
+            <div class="cmp-collection-of-media__card aem-GridColumn aem-GridColumn--large--1 aem-GridColumn--small--6">
+                <div class="cmp-collection-of-media__card__media play-pause-show-hide">
+                    
+                    
+                        <div class="cmp-collection-of-media__card__media__video cmp-experiencefragment video-no-margin cmp-experiencefragment--0"><div class="wistiavideoxfpage xfpage page basicpage">
+
+    
+
+
+
+<div class="xf-content-height">
+    
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="videocomponent aem-GridColumn aem-GridColumn--default--12">
+<div class="cmp-video aem-Grid aem-Grid--12 aem-Grid--default--12">
+    <div class="aem-responsive-grid">
+        <div class="aem-responsive-grid-text-block video-wrapper">
+
+            
+
+            
+            <div class="wistia_responsive_padding">
+                <div class="wistia_responsive_wrapper">
+                    <div class="wistia_video_foam_dummy" data-source-container-id="wistia-mcyxljdwdk-1"></div><div class="wistia_embed wistia_async_mcyxljdwdk videoFoam=true wistia_embed_initialized" id="wistia-mcyxljdwdk-1"><div id="wistia_chrome_29" class="w-chrome notranslate" tabindex="-1"><div id="wistia_grid_149_wrapper"><div id="wistia_grid_149_above"></div><div id="wistia_grid_149_main"><div id="wistia_grid_149_behind"></div><div id="wistia_grid_149_center"><div class="w-video-wrapper w-css-reset"><video id="wistia_simple_video_417" crossorigin="anonymous" poster="https://fast.wistia.net/assets/images/blank.gif" aria-label="Radar FAQ 03 - Whats the significance" src="blob:https://www.thoughtworks.com/21468a2e-6f7e-4a4a-8cd5-b187230536c4" controlslist="nodownload" playsinline="" preload="none" type="video/m3u8" x-webkit-airplay="allow"><source type="application/x-mpegURL" src="https://fast.wistia.com/embed/medias/mcyxljdwdk.m3u8"></video></div><div class="w-ui-container"><div id="w-vulcan-v2-148" class="w-vulcan-v2 w-css-reset"><div class="w-vulcan--background w-css-reset"><div data-handle="statusBar" class="w-css-reset"></div><div data-handle="backgroundFocus" class="w-css-reset"><div><button aria-describedby="wistia_144_background_focus_hint" aria-keyshortcuts="o Shift+F10" aria-label="Play Video: Radar FAQ 03 - Whats the significance" tabindex="0" class="w-css-reset w-vulcan-v2-button"></button><span id="wistia_144_background_focus_hint">Press O for more options</span></div></div><div data-handle="videoThumbnail" class="w-css-reset"><div><video id="wistia_simple_video_376" crossorigin="anonymous" poster="https://fast.wistia.net/assets/images/blank.gif" aria-label="Video" src="blob:https://www.thoughtworks.com/06fa620a-9755-4b4d-9999-763b8ac5d5a4" controlslist="nodownload" playsinline="" muted="" loop="" preload="metadata" type="video/m3u8"><source type="application/x-mpegURL" src="https://fast.wistia.com/embed/medias/mcyxljdwdk.m3u8"></video></div><div></div></div></div><div aria-live="polite" aria-atomic="true" class="w-vulcan--aria-live w-css-reset"></div><div class="w-vulcan-overlays-table w-css-reset"><div class="w-vulcan-overlays--left w-css-reset"><div class="w-css-reset"></div></div><div class="w-vulcan-overlays--center w-css-reset"><div class="w-css-reset"><div data-handle="bigPlayButton" class="w-css-reset"><div class="w-bpb-wrapper w-css-reset w-css-reset-tree"><button aria-label="Play Video: Radar FAQ 03 - Whats the significance" tabindex="0" type="button" class="w-big-play-button w-css-reset-button-important w-vulcan-v2-button"><div></div><div></div></button></div></div><div data-handle="clickForSoundButton" class="w-css-reset"><div data-handle="click-for-sound-backdrop" class="w-css-reset w-css-reset-tree"><button aria-label="Click for sound" class="w-vulcan-v2-button click-for-sound-btn"><div><span>Click for sound</span></div></button></div></div><div data-handle="playPauseNotifier" class="w-css-reset"></div><div data-handle="playPauseLoading" class="w-css-reset"><div class="w-css-reset w-css-reset-tree"><button aria-label="Play Video" class="w-vulcan-v2-button"><div></div></button></div></div></div></div><div class="w-vulcan-overlays--right w-css-reset"><div class="w-css-reset"></div></div></div><div aria-label="Video controls: Radar FAQ 03 - Whats the significance" id="w-vulcan-v2-148-control-bar" role="group" class="w-bottom-bar w-css-reset"><div class="w-bottom-bar-lower w-css-reset"><div><div></div><div></div></div><div><div></div><div></div></div><div class="w-bottom-bar-left w-css-reset"><div class="w-bottom-bar-left-inner w-css-reset"><div data-handle="smallPlayButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-148-control-bar" tabindex="0" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Play Video" title="Play Video"><div data-handle="smallPlayButton_icon_wrapper" class="w-vulcan-icon-wrapper"><div></div></div></button></div></div></div></div><div class="w-bottom-bar-middle w-css-reset"><div class="w-bottom-bar-middle-inner w-css-reset"><div data-handle="playbar" class="w-css-reset"><div class="w-playbar-wrapper w-css-reset w-css-reset-tree"><div class="w-playbar__time">0:40</div><div><div aria-describedby="w-vulcan-v2-148-control-bar" aria-label="Seek" aria-orientation="horizontal" aria-valuemax="39.79" aria-valuemin="0" aria-valuenow="0" aria-valuetext="0 seconds" role="slider" tabindex="0"><canvas height="32" width="374.45"></canvas><div></div></div></div></div></div></div></div><div class="w-bottom-bar-right w-css-reset"><div class="w-bottom-bar-right-inner-anchor w-css-reset"><div class="w-bottom-bar-right-inner w-css-reset"><div data-handle="volumeButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-148-control-bar" tabindex="0" aria-pressed="false" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Mute" title="Mute"><div data-handle="volumeButton_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div><div data-handle="settingsButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-148-control-bar" tabindex="0" aria-expanded="false" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Show settings menu" title="Show settings menu"><div data-handle="settingsButton_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div><div data-handle="fullscreenControl" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-148-control-bar" tabindex="0" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Fullscreen" title="Fullscreen"><div data-handle="fullscreenControl_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div></div></div><div class="w-wistia-logo w-css-reset"></div><div class="w-ellipsis w-css-reset"></div></div></div></div><div class="w-foreground w-css-reset"><div data-handle="contextMenu" class="w-css-reset"></div><div data-handle="loadingHourglass" class="w-css-reset"></div><div data-handle="focusOutline" class="w-css-reset"><div class="w-focus-outline"></div></div></div></div></div></div><div id="wistia_grid_149_front"></div><div id="wistia_grid_149_top_inside"><div id="wistia_grid_149_top"></div></div><div id="wistia_grid_149_bottom_inside"><div id="wistia_grid_149_bottom"></div></div><div id="wistia_grid_149_left_inside"><div id="wistia_grid_149_left"></div></div><div id="wistia_grid_149_right_inside"><div id="wistia_grid_149_right"></div></div></div><div id="wistia_grid_149_below"></div></div></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</div></div>
+</div>
+                    
+                </div>
+                <div class="cmp-collection-of-media__card__text-wrapper">
+                    <div class="cmp-collection-of-media__card__text">
+                        
+                        
+                            <h2 class="cmp-collection-of-media__card__text__title">
+                                
+                            </h2>
+                        
+                        <div class="cmp-collection-of-media__card__text__description text-typography empty-description">
+                        </div>
+                        
+  
+
+                    </div>
+                </div>
+            </div>
+        
+            <div class="cmp-collection-of-media__card aem-GridColumn aem-GridColumn--large--1 aem-GridColumn--small--6">
+                <div class="cmp-collection-of-media__card__media play-pause-show-hide">
+                    
+                    
+                        <div class="cmp-collection-of-media__card__media__video cmp-experiencefragment video-no-margin cmp-experiencefragment--1"><div class="wistiavideoxfpage xfpage page basicpage">
+
+    
+
+
+
+<div class="xf-content-height">
+    
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="videocomponent aem-GridColumn aem-GridColumn--default--12">
+<div class="cmp-video aem-Grid aem-Grid--12 aem-Grid--default--12">
+    <div class="aem-responsive-grid">
+        <div class="aem-responsive-grid-text-block video-wrapper">
+
+            
+
+            
+            <div class="wistia_responsive_padding">
+                <div class="wistia_responsive_wrapper">
+                    <div class="wistia_video_foam_dummy" data-source-container-id="wistia-c9ng48t8y6-1"></div><div class="wistia_embed wistia_async_c9ng48t8y6 videoFoam=true wistia_embed_initialized" id="wistia-c9ng48t8y6-1"><div id="wistia_chrome_32" class="w-chrome notranslate" tabindex="-1"><div id="wistia_grid_110_wrapper"><div id="wistia_grid_110_above"></div><div id="wistia_grid_110_main"><div id="wistia_grid_110_behind"></div><div id="wistia_grid_110_center"><div class="w-video-wrapper w-css-reset"><video id="wistia_simple_video_346" crossorigin="anonymous" poster="https://fast.wistia.net/assets/images/blank.gif" aria-label="Radar FAQ 04 - Why didnt some cool technology" src="blob:https://www.thoughtworks.com/2641d6d1-317e-420f-87ee-d94e6f44c28c" controlslist="nodownload" playsinline="" preload="none" type="video/m3u8" x-webkit-airplay="allow"><source type="application/x-mpegURL" src="https://fast.wistia.com/embed/medias/c9ng48t8y6.m3u8"></video></div><div class="w-ui-container"><div id="w-vulcan-v2-109" class="w-vulcan-v2 w-css-reset"><div class="w-vulcan--background w-css-reset"><div data-handle="statusBar" class="w-css-reset"></div><div data-handle="backgroundFocus" class="w-css-reset"><div><button aria-describedby="wistia_105_background_focus_hint" aria-keyshortcuts="o Shift+F10" aria-label="Play Video: Radar FAQ 04 - Why didnt some cool technology" tabindex="0" class="w-css-reset w-vulcan-v2-button"></button><span id="wistia_105_background_focus_hint">Press O for more options</span></div></div><div data-handle="videoThumbnail" class="w-css-reset"><div><video id="wistia_simple_video_262" crossorigin="anonymous" poster="https://fast.wistia.net/assets/images/blank.gif" aria-label="Video" src="blob:https://www.thoughtworks.com/5def9392-d083-4b16-8928-20bba139754e" controlslist="nodownload" playsinline="" muted="" loop="" preload="metadata" type="video/m3u8"><source type="application/x-mpegURL" src="https://fast.wistia.com/embed/medias/c9ng48t8y6.m3u8"></video></div><div></div></div></div><div aria-live="polite" aria-atomic="true" class="w-vulcan--aria-live w-css-reset"></div><div class="w-vulcan-overlays-table w-css-reset"><div class="w-vulcan-overlays--left w-css-reset"><div class="w-css-reset"></div></div><div class="w-vulcan-overlays--center w-css-reset"><div class="w-css-reset"><div data-handle="bigPlayButton" class="w-css-reset"><div class="w-bpb-wrapper w-css-reset w-css-reset-tree"><button aria-label="Play Video: Radar FAQ 04 - Why didnt some cool technology" tabindex="0" type="button" class="w-big-play-button w-css-reset-button-important w-vulcan-v2-button"><div></div><div></div></button></div></div><div data-handle="clickForSoundButton" class="w-css-reset"><div data-handle="click-for-sound-backdrop" class="w-css-reset w-css-reset-tree"><button aria-label="Click for sound" class="w-vulcan-v2-button click-for-sound-btn"><div><span>Click for sound</span></div></button></div></div><div data-handle="playPauseNotifier" class="w-css-reset"></div><div data-handle="playPauseLoading" class="w-css-reset"><div class="w-css-reset w-css-reset-tree"><button aria-label="Play Video" class="w-vulcan-v2-button"><div></div></button></div></div></div></div><div class="w-vulcan-overlays--right w-css-reset"><div class="w-css-reset"></div></div></div><div aria-label="Video controls: Radar FAQ 04 - Why didnt some cool technology" id="w-vulcan-v2-109-control-bar" role="group" class="w-bottom-bar w-css-reset"><div class="w-bottom-bar-lower w-css-reset"><div><div></div><div></div></div><div><div></div><div></div></div><div class="w-bottom-bar-left w-css-reset"><div class="w-bottom-bar-left-inner w-css-reset"><div data-handle="smallPlayButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-109-control-bar" tabindex="0" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Play Video" title="Play Video"><div data-handle="smallPlayButton_icon_wrapper" class="w-vulcan-icon-wrapper"><div></div></div></button></div></div></div></div><div class="w-bottom-bar-middle w-css-reset"><div class="w-bottom-bar-middle-inner w-css-reset"><div data-handle="playbar" class="w-css-reset"><div class="w-playbar-wrapper w-css-reset w-css-reset-tree"><div class="w-playbar__time">0:40</div><div><div aria-describedby="w-vulcan-v2-109-control-bar" aria-label="Seek" aria-orientation="horizontal" aria-valuemax="39.749" aria-valuemin="0" aria-valuenow="0" aria-valuetext="0 seconds" role="slider" tabindex="0"><canvas height="32" width="374.45"></canvas><div></div></div></div></div></div></div></div><div class="w-bottom-bar-right w-css-reset"><div class="w-bottom-bar-right-inner-anchor w-css-reset"><div class="w-bottom-bar-right-inner w-css-reset"><div data-handle="volumeButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-109-control-bar" tabindex="0" aria-pressed="false" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Mute" title="Mute"><div data-handle="volumeButton_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div><div data-handle="settingsButton" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-109-control-bar" tabindex="0" aria-expanded="false" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Show settings menu" title="Show settings menu"><div data-handle="settingsButton_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div><div data-handle="fullscreenControl" class="w-css-reset"><div class="w-vulcan-button-wrapper w-css-reset"><button aria-describedby="w-vulcan-v2-109-control-bar" tabindex="0" class="w-vulcan-v2-button w-css-reset w-css-reset-tree w-css-reset-button-important" aria-label="Fullscreen" title="Fullscreen"><div data-handle="fullscreenControl_icon_wrapper" class="w-vulcan-icon-wrapper"></div></button></div></div></div></div><div class="w-wistia-logo w-css-reset"></div><div class="w-ellipsis w-css-reset"></div></div></div></div><div class="w-foreground w-css-reset"><div data-handle="contextMenu" class="w-css-reset"></div><div data-handle="loadingHourglass" class="w-css-reset"></div><div data-handle="focusOutline" class="w-css-reset"><div class="w-focus-outline"></div></div></div></div></div></div><div id="wistia_grid_110_front"></div><div id="wistia_grid_110_top_inside"><div id="wistia_grid_110_top"></div></div><div id="wistia_grid_110_bottom_inside"><div id="wistia_grid_110_bottom"></div></div><div id="wistia_grid_110_left_inside"><div id="wistia_grid_110_left"></div></div><div id="wistia_grid_110_right_inside"><div id="wistia_grid_110_right"></div></div></div><div id="wistia_grid_110_below"></div></div></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</div></div>
+</div>
+                    
+                </div>
+                <div class="cmp-collection-of-media__card__text-wrapper">
+                    <div class="cmp-collection-of-media__card__text">
+                        
+                        
+                            <h2 class="cmp-collection-of-media__card__text__title">
+                                
+                            </h2>
+                        
+                        <div class="cmp-collection-of-media__card__text__description text-typography empty-description">
+                        </div>
+                        
+  
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+    
+
+</div>
+<div class="faqcomponent cmp__padding-bottom aem-GridColumn aem-GridColumn--default--12"><div class="aem-Grid backgroundWhite">
+    <div class="aem-responsive-grid cmp-faq-module">
+        <div class="module module-faq" data-module-type="faq">
+            <div class="module-faq__container toggle-padding">
+                <div class="grid-wrapper grid-wrapper--no-bottom-margin grid-wrapper--no-side-padding faq-items-collection">
+                    <div class="grid new_grid">
+                        <div class="grid__cell grid__cell--no-padding grid__cell--text-block-desk">
+                            <h2 class="new-heading__section center-align">FAQ</h2>
+                            
+                            <div class="faq-items">
+                                
+                                    <ul class="faq-item module__accordion__section  ">
+                                        <li class="faq-item-wrapper expand">
+                                            <button class="module__accordion__section-title" aria-expanded="true">
+                                                <span class="header-small">What is the Thoughtworks Technology Radar?</span>
+                                                <span class="faq-arrow faq-arrow-reverse"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>The Radar captures the experiences and learnings from Thoughtworkers based on the work they do on behalf of our clients. As a result, it cuts across technologies, industries and geographies. As a large client services company, with a long history in custom software development, we believe it represents a reasonable sample but no attempt is made to be comprehensive or to survey the market at large.</p>
+<p>&nbsp;</p>
+<p>We don’t publish the Radar to secure revenue, nor do we accept vendor requests to influence what we include. We share our opinions in the belief that winning in technology doesn’t mean having the right answer; it means being open and thoughtful about the options in a rapidly evolving ecosystem.&nbsp;</p>
+<p>&nbsp;</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">Who is the Thoughtworks Technology Advisory Board (TAB)?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>The Radar is written by the Thoughtworks Technology Advisory Board (TAB).</p>
+<p>&nbsp;</p>
+<p>The TAB is a group of 18 or so senior technologists at Thoughtworks who meet twice a year face-to-face and bi-weekly virtually. Its primary role is to be an advisory group for Rachel Laycock, Thoughtworks CTO. The TAB represents a wide range of technology leaders — from different countries, areas of expertise and tenure.</p>
+<p>&nbsp;</p>
+<p><a href="../../profiles/leaders/rachel-laycock/index.html" data-broken-link="true">Rachel Laycock (CTO)</a> • &nbsp;<a href="../../profiles/a/alessio-ferri/index.html" data-broken-link="true">Alessio Ferri</a> • <a href="../../profiles/b/brandon-cook/index.html" data-broken-link="true">Brandon Cook</a> • <a href="../../profiles/c/cecilia-geraldo/index.html" data-broken-link="true">Cecilia Geraldo</a> • <a href="../../profiles/c/chris-chakrit-likitkhajorn0/index.html" data-broken-link="true">Chris Chakrit Riddhagni</a> •&nbsp;<a href="../../profiles/c/chris-ford/index.html" data-broken-link="true">Chris Ford</a> • <a href="../../profiles/e/effy-elden/index.html" data-broken-link="true">Effy Elden</a> • <a href="../../profiles/k/ken-mugrage/index.html" data-broken-link="true">Ken Mugrage</a> • <a href="../../profiles/k/kief-morris/index.html" data-broken-link="true">Kief Morris</a> • <a href="../../profiles/m/muhilvarnan-v/index.html" data-broken-link="true">Muhilvarnan V</a> • <a href="../../en-gb/profiles/n/nati-rivera/index.html" data-broken-link="true">Nati Rivera</a> • <a href="../../profiles/n/ni-wang/index.html" data-broken-link="true">Ni Wang</a> • <a href="../../profiles/r/renan-martins/index.html" data-broken-link="true">Renan Martins</a> • <a title="Selvakumar Natesan" href="../../profiles/s/selvakumar-natesan/index.html" data-broken-link="true">Selvakumar Natesan</a>&nbsp;&nbsp;• <a href="../../profiles/liu-shangqi/index.html" data-broken-link="true">Shangqi Liu</a> • <a href="../../profiles/t/thiago-gregorio/index.html" data-broken-link="true">Thiago Gregorio</a> • <a href="../../profiles/v/vanitha-kumar/index.html" data-broken-link="true">Vanitha Kumar</a> • <a title="Vanya Seth" href="../../profiles/v/vanya-seth/index.html" data-broken-link="true">Vanya Seth</a></p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">What's the structure of the Radar?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>The Radar is all about tracking technologies and techniques, which we refer to as blips. We organize blips using two categorizing elements: the quadrants and the rings. The quadrants represent different kinds of blips. The rings indicate our recommendation for using that technology or technique.</p>
+<p>&nbsp;</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">What counts as a blip?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>A blip is a technology or technique that plays a role in software development. Blips are ‘in motion’ — their position in the Radar often changes — usually indicating our increasing confidence in recommending them as they move through the rings.</p>
+<p>&nbsp;</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">What are the quadrants?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>The quadrants are a categorization of the type of blips:</p>
+<p>&nbsp;</p>
+<ul><li><p>Techniques. These include elements of a software development process, such as experience design; and ways of structuring software, such as microservices.<br>
+<br>
+</p>
+<p>&nbsp;</p>
+</li><li><p>Platforms. Things that we build software on top of such as mobile technologies like Android, virtual platforms like the JVM, or generic kinds of platforms like hybrid clouds.<br>
+<br>
+</p>
+<p>&nbsp;</p>
+</li><li><p>Tools. These can be components, such as databases, software development tools, such as versions' control systems; or more generic categories of tools, such as the notion of polyglot persistence.<br>
+<br>
+</p>
+<p>&nbsp;</p>
+</li><li><p>Languages and Frameworks. These include programming languages like Java and Python but today primarily focus on frameworks like Gradle, Jetpack, and React.js.</p>
+</li></ul>
+<p>&nbsp;</p>
+<p>We don't make a big deal out of the quadrants — they’re really just a way to break up the Radar into topic areas. We don't think it's important which quadrant a blip goes into, unlike the rings, which generate a lot of discussion.</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">What are the rings?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>Our Radar has four rings, which we'll describe starting from the center:</p>
+<p>&nbsp;</p>
+<ul><li><p>The Adopt ring represents blips that we think you should seriously consider using. We don't say that you should use these for every project; any tool should only be used in an appropriate context. However we do think that a blip in the Adopt ring represents something where there's no doubt that it's proven and mature for use.</p>
+<p>&nbsp;</p>
+</li><li><p>The Trial ring is for blips that we think are ready for use, but not as completely proven as those in the Adopt ring. So for most organizations we think you should use these on a trial basis, to decide whether they should be part of your toolkit. We've used trial blips in production, but we realize that readers may be more cautious than us.</p>
+<p>&nbsp;</p>
+</li><li><p>The Assess ring are things to look at closely, but not necessarily trial yet — unless you think they would be a particularly good fit for you. Typically, blips in the Assess ring are things that we think are interesting and worth keeping an eye on.</p>
+<p>&nbsp;</p>
+</li><li><p>The Caution ring is for things that, even though they may be accepted in the industry, we haven't had a good experience with. Therefore we are calling them out to warn you that you may run into trouble with them as well. Sometimes it means we think they're irredeemably flawed; or just being misused. We do place things in the Caution ring that we wish the industry wouldn't use.</p>
+<p>&nbsp;</p>
+</li></ul>
+<p>We have some quite passionate arguments about which ring a blip should go into. Over the course of making the Radar we've come up with some useful rules of thumb to help us put things into rings.</p>
+<p>&nbsp;</p>
+<p>We can only put blips into the Trial ring when we have experience of using that blip for production software. This means we sometimes look behind the technology curve, because we may like the look of a technology but haven't yet persuaded a client to try it out — and until we do that, a blip cannot pass into Trial.</p>
+<p>&nbsp;</p>
+<p>For the Adopt ring, we only include items when we think it would be a poor and potentially irresponsible choice not to use them given the appropriate project context.</p>
+<p>&nbsp;</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">What significance is there to the position of a blip inside its quadrant and ring?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>Given that many blips could be in a couple of different quadrants, we don't worry too much about which quadrant a blip ends up in, and pay no heed to its angular position within the quadrant.</p>
+<p>&nbsp;</p>
+<p>In contrast, we do pay attention to the radial position. If we place a blip in the Trial ring but close to the Adopt ring, this means that we’re increasingly confident in its potential.</p>
+<p>&nbsp;</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">Why is &lt;some-cool-technology&gt; not on the Radar?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>There are various reasons why things are missing:</p>
+<p>&nbsp;</p>
+<ul><li><p>No Thoughtworkers have recommended the blip.</p>
+<p>&nbsp;</p>
+</li><li><p>We put it on our initial list, but had to cull back the number of blips to let them fit on the Radar. This item was one of the victims — meaning we felt it was less important than the others.</p>
+<p>&nbsp;</p>
+</li><li><p>We've talked about it in a past Radar, and don't have anything new to say about it now. If a blip doesn't move, it fades from the Radar.</p>
+<p>&nbsp;</p>
+</li><li><p>We blipped something more generic, to talk about the wider concept. For example we didn't talk about specific NoSQL databases in our very first Radar edition, instead mentioning "non-relational databases". Later, we called out blips for specific NoSQL databases.</p>
+</li></ul>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">Why do blips disappear between Radars?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>The Radar represents technologies that are currently on our mind. Given how fast technology is advancing, the default rule is that blips only appear on the Radar for one edition unless they move rings. However, members of the Thoughtworks Technology Advisory Board (TAB) can always make an argument to keep a blip, for example when something noteworthy has happened warranting a refresh of the writeup.</p>
+<p>&nbsp;</p>
+<p>We think it’s important to keep older blips in the archive for completeness and visibility, but please be aware that we’re not updating them. In some cases, Thoughtworks teams may continue to work with and recommend these technologies; in others, the advice could be outdated. If you’re looking at a blip from our archive, do keep this in mind.</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">How do blips change?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>We've come up with various ways to show blips changing from one Radar to another. Firstly, we show new blips differently to blips that have appeared before. The most common change is blips moving between rings. A blip that covers a broad category may be split into narrower elements as that category matures.</p>
+<p>&nbsp;</p>
+<p>Sometimes we move blips from one quadrant to another, which means our classification of the blip has changed. We don't view this change as important and thus don’t call it out anywhere.</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">What's the criteria for getting a blip on the Radar?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>All of the blips you see on the Radar are crowdsourced from our Thoughtworkers across the globe. Ahead of our Radar meetings, our teams nominate things they’ve discovered during their work on client projects. To get on the Radar, our colleagues must have been persuaded that they’ve seen something worth sharing.</p>
+<p>&nbsp;</p>
+<p>We try to limit how many blips we have on the Radar, so if we think it's getting too crowded we'll discuss which blips should stay and which won't fit, often with a vote to help focus the advice.</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">Is the Radar a list of Thoughtworks approved technologies?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>No, but the Radar is used by Thoughtworkers as a knowledge sharing tool between projects and experiences.&nbsp;</p>
+<p>&nbsp;</p>
+<p>The Radar captures things that are moving — so we only blip things if we’re seeing a significant change in how we regard a technology across the rings. There are plenty of technologies that we like and use all the time that aren’t on the Radar because we think they’re settled and have long earned their place.</p>
+<p>&nbsp;</p>
+<p>You'll find many of these technologies in past Radars, particularly those in the Adopt ring that have since faded. But even this is not a comprehensive list, since we’re always battling with space on the Radar.</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">How do we build the Radar?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>We meet twice a year — ideally face-to-face — to <a href="../../insights/blog/how-we-create-technology-radar/index.html" data-broken-link="true">discuss the Radar</a>.</p>
+<p>&nbsp;</p>
+<p>At the meeting, the members of the TAB spend several hours debating the nominated blips for the Radar. Our main aim during the meeting is to decide which blips to include, which rings they fall into and what we should say about them.</p>
+<p>&nbsp;</p>
+<p>We begin by putting candidate blips up on the wall, each placed in their suggested quadrant and ring. Often different people suggest the same blips, sometimes in different rings. Once we have the candidates up on the board, we go through the long process of evaluating each blip. We take each blip one at a time and discuss whether we think it ought to be on the Radar, and if so, where. This discussion is always enjoyable — there are lots of opinions and experiences around the room, but there's also a friendliness and mutual respect that makes the arguments much less grating than these kinds of discussions sometimes become.</p>
+<p>&nbsp;</p>
+<p>Note: Be sure to check out podcasts on how we build the Radar <a href="../../insights/podcasts/technology-podcasts/how-we-put-together-technology-radar/index.html" data-broken-link="true">remotely</a> and <a href="../../insights/podcasts/technology-podcasts/how-we-build-technology-radar/index.html" data-broken-link="true">in-person</a>.</p>
+<p>&nbsp;</p>
+<p>Once blips are chosen and placed, we need to write the descriptions. Each blip gets one champion who is responsible for writing it up, which typically happens after the meeting. The TAB has a product owner who has the unenviable job of chasing us to get our blips written up. Once written, they kick off an internal feedback process across Thoughtworks and work with various region representatives to begin translations. All the while, a designer works on the graphic and PDF.</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">What formats is the Radar published in?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>The Radar can be read in two versions: the interactive website and the PDF. The website allows you to explore, search and link to blips. Meanwhile, the PDF is great for reading all the blips in one place.</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">Can I build my own Radar?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>Yes, we encourage people to build their own Radars. It’s a great way to get an objective assessment across your entire technology portfolio and assess what’s working well and where you have opportunities for improvement. We have created an online tool that can help <a href="../../radar/byor/index.html" data-broken-link="true">you get started</a>.</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">How can I get my product on the Radar?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>To get on the Radar you need to get the attention of Thoughtworkers, particularly in the context of our project work. If you get a Thoughtworks team excited, that can get to the Assess ring, but we need actual experience to progress further.</p>
+<p>&nbsp;</p>
+<p>We don't have a formal process for external people to nominate tech, or to arrange demonstrations. But Thoughtworkers are always looking for ways to improve the software creation process and we're active members of numerous tech communities.</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">Can I get someone to give a talk about the Radar?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>We regularly host a sneak peek webinar with two TAB members a few weeks before launching a new volume.</p>
+<p>&nbsp;</p>
+<p>In addition to that, we often give talks about the Radar across the various Thoughtworks regions. The content is left up to the individual speaker; most people like to focus on the blips they're particularly interested in, although they'll happily answer questions about all the items. Usually, Radar talks are given by a TAB member or two, perhaps with another Thoughtworker who's familiar with it.</p>
+<p>&nbsp;</p>
+<p>If you're interested in getting someone to talk about the Radar, or for more information on these topics, contact your <a href="../../contact-us/index.html" data-broken-link="true">nearest Thoughtworks office</a>.</p>
+<p>&nbsp;</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">Who has worked on the Radar in the past?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>Abdul Jeelani (2026) • Ajey Gore (2010-12) • Alessio Ferri (2025-present) • Anne J Simmons (2015-16) • Badri Janakiraman (2011-17) • Bharani Subramaniam (2016-present) • Birgitta Boeckeler (2020-26) • Brain Leke (2014-16) • Brandon Byars (2020-24) • Brandon Cook (2026 - present)&nbsp;• Bryan Oliver (2025)&nbsp;</p>
+<p>Camilla Falconi Crispim (2016-2018,2020-26) • Cassie Shum (2020-22) •&nbsp; Cecilia Geraldo (2026-present) •&nbsp;Chris Chakrit Riddhagni (2025-present) • Chris Ford (2026) • Chris Stevenson (2010) • Claudia Melo (2013-15) • Cyndi Mitchell (2010-11) • Darren Smith (2010-14) • Dave Elliman (2015-16) • David Rice (2010-11) • Effy Elden (2025-present) • Erik Doernenburg (2010-25) • Evan Bottcher (2011-21) • Fausto de la Torre (2016-24) • Graham Brooks (2010-12) • Hao Xu (2010-24)&nbsp;</p>
+<p>Ian Cartwright (2010-23) • Ian Robinson (2010-11) •&nbsp; Jagds LK Chand (2026) •&nbsp;James Fischer (2010-13) • James Lewis (2012-present) • Jiaxing Chen (2016) • Jeff Norris (2010-15) • Jim Gumble (2026)&nbsp; •&nbsp;Jim Webber (2010-11) • Jonny LeRoy (2014-20) • Ken Mugrage (2024-present) • Ketan Padegaonkar (2017-19) • Kief Morris (2025-present)&nbsp;• Lakshminarasimhan Sudarshan (2017-22) • Marco Valtas (2016-19) • Marisa Hoenig (2022-24) • Martin Fowler (2010-present) •&nbsp; May Xu (2026) •&nbsp; Maya Ormaza (2023-25) • Mike Mason (2010-25) • Muhilvarnan V (2026) •&nbsp; Nati Rivera (2025-present)&nbsp;• Neal Ford (2010-25) • Ni Wang (2018-20, 25-present) • Nick Hines (2010-12) • Nimisha Asthagiri (2025-present)</p>
+<p>Pawan Shah (2023-25) • Perla Villarreal (2020-22) • Pramod Sadalage (2010-12) • Rachel Laycock (2013-21, 2023-present) • Rebecca Parsons (2010-2024) • Renan Martins (2026) •&nbsp;Ronaldo Ferraz (2012-13) • Sam Newman (2012-16) • Samir Seth (2010-11) • Scott Conley (2010) • Scott Shaw (2011-24) • Selvakumar Natesan (2023-present) • Shangqi Liu (2018-present) • Sofia Tania (2023-2024) • Srihari Srinivasan (2012-17) • Thiyagu Palanisamy (2012-16) • Thomas Squeo (2024) •&nbsp; Thiago Gregorio (2026) • Vanitha Kumar (2026) •&nbsp; Vanya Seth (2023-present) • Wendy Istvanick (2010-12)&nbsp; •&nbsp;Will Amaral (2024-25) • Zhamak Dehghani (2016-22)</p>
+
+                                            </div>
+                                        </li>
+                                    
+                                        <li class="faq-item-wrapper">
+                                            <button class="module__accordion__section-title" aria-expanded="false">
+                                                <span class="header-small">This is so much stuff. How can I keep up?</span>
+                                                <span class="faq-arrow"></span>
+                                            </button>
+                                            <div class="module__accordion__section-content text-typography faq-answer ">
+                                                <p>Actually the purpose of the Radar is in part to help us keep up. It's an inevitability of our profession that there's constantly new stuff appearing, and we can't keep up with it all. You can look at the Radar as our opinion of how you should prioritize your investigations.</p>
+<p>&nbsp;</p>
+<ul><li><p>Start by looking at the Adopt ring. Are you familiar (and using) all the blips here? If you're unfamiliar with a blip, look to see if it's relevant to what you do; if so you should be studying it now — and putting it into use as soon as you can. If an Adopt blip is relevant to your work and you're not using it, think hard about why.</p>
+<p>&nbsp;</p>
+</li><li><p>Pay careful attention to blips in the Caution Ring. We are pointing out things that could be more harmful than helpful, depending on the context. If you are making use of it, you should reflect on why that is and whether it makes sense to start planning to move away from it. Educating others around you could be a good idea as well. You may find the <a href="../../radar/byor/index.html" data-broken-link="true">BYOR (Build Your Own Radar)</a> tool useful to get started on these discussions.</p>
+<p>&nbsp;</p>
+</li><li><p>Once you're familiar and starting to use everything in the Adopt ring, move to the Trial ring. Here, you want to look at each blip and consider which ones are relevant to you. Make sure you familiarize yourself with these topics — do some research on the web, get a couple of books, build a prototype with the more promising items. You could also start thinking about what it would take to trial them in your organization.</p>
+</li><li><p>The Assess ring is the last priority, which you can start investigating once you know about what's in the Trial ring. Because of your circumstances it may be more important to get to know something in this ring than something deeper in. Just because we haven't used it yet doesn't mean it's less important. But in terms of prioritizing your learning, the rings are a good way to go.</p>
+</li></ul>
+<p>&nbsp;</p>
+<p>Of course, this is just our opinion of your priorities. We don't expect everyone to agree with us, but at least it's a start.</p>
+<p>&nbsp;</p>
+<p><a href="../../radar/index.html#subscribe" data-broken-link="true">Subscribe to the Technology Radar</a> to receive emails every other month for tech insights from Thoughtworks and future Technology Radar releases.</p>
+
+                                            </div>
+                                        </li>
+                                    </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+
+</div>
+<div class="collectionOfMedia cmp__padding-top aem-GridColumn aem-GridColumn--default--12"><div class="aem-Grid backgroundWhite">
+    <div class="cmp-collection-of-media  aem-responsive-grid" id="download" data-show-view-more="false">
+        
+        
+        <div class="cmp-collection-of-media__card-collection aem-Grid aem-Grid--small--12 aem-Grid--large--2">
+            <div class="cmp-collection-of-media__card aem-GridColumn aem-GridColumn--large--1 aem-GridColumn--small--6">
+                <div class="cmp-collection-of-media__card__media play-pause-show-hide">
+                    
+                        
+                            
+  
+  
+  <img data-src="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/collection-of-media/insights/radar/tr_com_download_subscribe.jpg" alt="" title="" class="image lazyloaded" src="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/collection-of-media/insights/radar/tr_com_download_subscribe.jpg">
+  
+
+                        
+                    
+                    
+                </div>
+                <div class="cmp-collection-of-media__card__text-wrapper">
+                    <div class="cmp-collection-of-media__card__text">
+                        
+                            
+                        
+                        
+                        <div class="cmp-collection-of-media__card__text__description text-typography "><h3>Download the PDF</h3>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><a href="../../content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf" target="_blank" rel="noopener noreferrer" data-broken-link="true">English</a>&nbsp;|&nbsp;<a href="../../content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf" target="_blank" rel="noopener noreferrer" data-broken-link="true">Português</a></p>
+
+                        </div>
+                        
+  
+
+                    </div>
+                </div>
+            </div>
+        
+            <div class="cmp-collection-of-media__card aem-GridColumn aem-GridColumn--large--1 aem-GridColumn--small--6">
+                <div class="cmp-collection-of-media__card__media play-pause-show-hide">
+                    
+                        
+                            
+  
+  
+  <img data-src="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/collection-of-media/insights/radar/tr_com_download_subscribe.jpg" alt="" title="" class="image lazyloaded" src="https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/collection-of-media/insights/radar/tr_com_download_subscribe.jpg">
+  
+
+                        
+                    
+                    
+                </div>
+                <div class="cmp-collection-of-media__card__text-wrapper">
+                    <div class="cmp-collection-of-media__card__text">
+                        
+                            
+                        
+                        
+                        <div class="cmp-collection-of-media__card__text__description text-typography "><h3>Sign up for the Technology Radar newsletter</h3>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><a href="../../radar/index.html#subscribe" data-broken-link="true">Subscribe now</a></p>
+
+                        </div>
+                        
+  
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+    
+
+</div>
+
+    
+</div>
+</div>
+
+                         
+                         
+                    
+               
+                    
+                         
+                         
+                              <div class="container_1897470330 responsivegrid" data-section="4">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="ctabanner aem-GridColumn aem-GridColumn--default--12"><div class="aem-Grid cta-banner regular lazyloaded">
+    
+    <div class="aem-Grid aem-Grid--large--10 cta-banner-text-container aem-responsive-grid">
+        <h2 class="cta-banner__title aem-GridColumn aem-GridColumn--large--7 ">Visit our archive to read previous volumes</h2>
+        
+        <div class="cta-banner__cta aem-GridColumn aem-GridColumn--large--3 cta-type-">
+            <a class="cta-banner__cta__button ce-module-tracking cmp__link-btn--default" href="../../radar/archive/index.html" data-event-action="Inquiry Click" data-event-category="https://www.thoughtworks.com/radar/faq" data-event-label="Go to archive" data-link-click="{&quot;eventCategory&quot;:&quot;CTA&quot;,&quot;eventAction&quot;:&quot;Banner: Visit our archive to read previous volumes&quot;,&quot;eventLabel&quot;:&quot;Go to archive&quot;,&quot;eventDestination&quot;:&quot;https://www.thoughtworks.com/radar/archive&quot;}" role="link" data-broken-link="true">
+                <span class="cta-banner__cta__text">Go to archive</span>
+                
+            </a>
+        </div>
+    </div>
+</div>
+
+
+    
+
+</div>
+
+    
+</div>
+</div>
+
+                         
+                         
+                    
+               
+                    
+                         
+                         
+                         
+                              </main>
+
+
+<footer class="site-footer">
+  <nav class="site-footer__lists" aria-label="footer links">
+    <section class="site-footer__list is-open">
+      <h2 class="site-footer__heading" tabindex="0" aria-expanded="true">Company</h2>
+      <ul>
+        <li><a href="https://www.thoughtworks.com/en-us/about-us" data-broken-link="true">About us</a></li>
+        <li><a href="../../en-us/what-we-do/index.html">What we do</a></li>
+        <li><a href="../../en-us/about-us/partnerships/index.html" data-broken-link="true">Partnerships</a></li>
+        <li><a href="../../en-us/clients/index.html">Who we work with</a></li>
+        <li><a href="https://www.thoughtworks.com/en-us/ai/works" data-broken-link="true">AI/works™</a></li>
+        <li><a href="../../en-us/what-we-do/enterprise-ai/agent/works/index.html" data-broken-link="true">Agent/works™</a></li>
+        <li><a href="https://research.thoughtworks.com/">AI Labs</a></li>
+        <li><a href="../../en-us/about-us/news/index.html" data-broken-link="true">News</a></li>
+        <li><a href="../../en-us/about-us/diversity-and-inclusion/index.html" data-broken-link="true">Diversity, Equity and Inclusion</a></li>
+        <li><a href="../../en-us/careers/index.html">Careers</a></li>
+        <li><a href="../../en-us/contact-us/index.html">Contact us</a></li>
+      </ul>
+    </section>
+    <section class="site-footer__list">
+      <h2 class="site-footer__heading" tabindex="0" aria-expanded="false">Insights</h2>
+      <ul>
+        <li><a href="../../en-us/insights/preference-center/index.html" data-broken-link="true">Preference center</a></li>
+        <li><a href="../../en-us/insights/articles/index.html" data-broken-link="true">Articles</a></li>
+        <li><a href="../../en-us/insights/blog/index.html" data-broken-link="true">Blogs</a></li>
+        <li><a href="../../en-us/insights/books/index.html" data-broken-link="true">Books</a></li>
+        <li><a href="../../en-us/insights/podcasts/index.html" data-broken-link="true">Podcasts</a></li>
+      </ul>
+    </section>
+    <section class="site-footer__list">
+      <h2 class="site-footer__heading" tabindex="0" aria-expanded="false">Site info</h2>
+      <ul>
+        <li><a href="../../en-us/about-us/privacy-policy/index.html" data-broken-link="true">Privacy policy and cookie settings</a></li>
+        <li><a href="../../en-us/about-us/accessibility/index.html" data-broken-link="true">Accessibility statement</a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf" data-broken-link="true">Modern slavery statement</a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf" data-broken-link="true">Code of conduct</a></li>
+        <li><a class="is-external" href="https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html" target="_blank" rel="noopener" aria-label="Integrity helpline. This is an external link. Opens in new tab">Integrity helpline<span class="popout-icon" aria-hidden="true"></span></a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf" data-broken-link="true">Sustainable procurement policy</a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf" data-broken-link="true">Speak up policy</a></li>
+        <li><a href="../../content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf" data-broken-link="true">Anti-bribery and anti-corruption policy</a></li>
+        <li><a href="../../about-us/fraud-advisory-notice/index.html" data-broken-link="true">Fraud advisory note</a></li>
+        <li><a href="../../about-us/compliance/index.html" data-broken-link="true">Security and trust</a></li>
+      </ul>
+    </section>
+  </nav>
+  <h2 class="site-footer__connect">Connect with us</h2>
+  <ul class="social-icons">
+    <li><a href="https://www.linkedin.com/company/thoughtworks/" title="Read Thoughtworks company news on LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="21.048" height="21.182" viewBox="0 0 19.048 18.182"> <g data-name="LinkedIN_Color" transform="translate(51 110)"> <path d="M10.667,18.182H6.584c0-.1.054-11.114,0-12.266h4.084V7.652a4.081,4.081,0,0,1,3.68-2.026,4.422,4.422,0,0,1,3.358,1.348,5.963,5.963,0,0,1,1.343,4.174V18.18H14.965V11.618c0-1.265-.359-2.773-2.069-2.773A2.231,2.231,0,0,0,10.8,10.336a2.694,2.694,0,0,0-.135.994v6.851Zm-6.342,0H.242V5.913H4.325V18.18ZM2.283,4.239H2.257A2.125,2.125,0,1,1,2.31,0a2.126,2.126,0,1,1-.027,4.239Z" transform="translate(-51 -110)" fill="#bd4257"></path> </g> </svg></a></li>
+    <li><a href="https://www.facebook.com/Thoughtworks" title="Visit Thoughtworks on Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="9.585" height="22" viewBox="0 0 8.585 18"> <path d="M5.708,18V9h2.54l.337-3.1H5.708l0-1.552c0-.809.079-1.242,1.266-1.242H8.567V0H6.027C2.976,0,1.9,1.5,1.9,4.035V5.9H0V9H1.9v9Z" fill="#bd4257"></path> </svg></a></li>
+    <li><a href="https://x.com/thoughtworks/" title="Follow @thoughtworks on twitter"><svg xmlns="http://www.w3.org/2000/svg" width="21.642" height="22.001" viewBox="0 0 18.642 17.001"> <path d="M22.89,8.7H25.7l-6.331,7.152L26.642,25.7H20.78l-4.573-5.98L10.931,25.7H8.352l6.683-7.621L8,8.7h5.98l4.1,5.393ZM21.718,24.059h1.641l-10.318-13.6H11.4Z" transform="translate(-8 -8.7)" fill="#bd4257"></path> </svg></a></li>
+    <li><a href="#wechat-modal" title="Thoughtworks China WeChat subscription account QR code" class="js-wechat" aria-haspopup="dialog"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20" width="26" height="22"> <g data-name="LinkedIN_Color" transform="translate(-1 -3)"> <path class="st0" d="M8.7,11.5c-0.7,0-1.3-0.6-1.3-1.3c0-0.7,0.6-1.3,1.3-1.3c0.7,0,1.3,0.6,1.3,1.3C10,10.9,9.4,11.5,8.7,11.5z M15.3,11.5c-0.7,0-1.3-0.6-1.3-1.3c0-0.7,0.6-1.3,1.3-1.3s1.3,0.6,1.3,1.3C16.6,10.9,16.1,11.5,15.3,11.5z M6.8,19.2l0.7-0.4 c0.8-0.5,1.8-0.7,2.7-0.5c0.2,0,0.4,0.1,0.5,0.1c0.4,0.1,0.8,0.1,1.2,0.1c4.4,0,7.9-3,7.9-6.6c0-3.6-3.5-6.6-7.9-6.6 c-4.4,0-7.9,3-7.9,6.6c0,1.4,0.5,2.7,1.4,3.8c0,0.1,0.1,0.1,0.2,0.2c0.8,0.8,1.2,2,1.1,3.1L6.8,19.2z M6.2,21.9 c-0.2,0.1-0.4,0.2-0.6,0.1c-0.6,0-1-0.5-0.9-1.1l0.2-2.3c0-0.6-0.2-1.1-0.6-1.6C4.2,17.1,4.1,17,4,16.9c-1.2-1.4-1.9-3.2-1.9-5.1 c0-4.7,4.4-8.6,9.9-8.6c5.5,0,9.9,3.9,9.9,8.6c0,4.7-4.4,8.6-9.9,8.6c-0.5,0-1,0-1.5-0.1c-0.2,0-0.3,0-0.6-0.1 c-0.5-0.1-0.9,0-1.4,0.3L6.2,21.9z"></path> </g> </svg></a></li>
+    <li><a href="https://www.youtube.com/user/thoughtworks" title="Watch Thoughtworks videos on YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="24.048" height="22.182" viewBox="0 0 24.048 20.182"> <g transform="scale(1.2) translate(-2 -4)"> <path class="st0" d="M19.6,7c-0.1-0.3-0.3-0.5-0.5-0.6C18.6,6.3,16.5,6,12,6C7.5,6,5.4,6.3,4.9,6.4C4.7,6.5,4.5,6.7,4.4,7 C4.3,7.4,4,9.2,4,12c0,2.8,0.3,4.6,0.4,5c0.1,0.3,0.3,0.5,0.5,0.6C5.4,17.7,7.5,18,12,18c4.5,0,6.6-0.3,7.1-0.4 c0.2-0.1,0.5-0.3,0.5-0.6c0.1-0.4,0.4-2.2,0.4-5S19.7,7.4,19.6,7z M21.5,6.5C22,8.3,22,12,22,12s0,3.7-0.5,5.5c-0.3,1-1,1.8-1.9,2 C17.9,20,12,20,12,20s-5.9,0-7.6-0.5c-0.9-0.3-1.7-1-1.9-2C2,15.7,2,12,2,12s0-3.7,0.5-5.5c0.3-1,1-1.8,1.9-2C6.1,4,12,4,12,4 s5.9,0,7.6,0.5C20.6,4.7,21.3,5.5,21.5,6.5z M10,15.5v-7l6,3.5L10,15.5z"></path> </g> </svg></a></li>
+    <li><a href="https://www.instagram.com/thoughtworks/" title="Follow Thoughtworks on Instagram"><svg id="instagram_icon" xmlns="http://www.w3.org/2000/svg" width="24.048" height="22.182" viewBox="0 0 24.048 23"> <g transform="scale(1.2)"> <defs> <clipPath> <rect id="Rectangle_6550" data-name="Rectangle 6550" width="18.109" height="18.182" fill="#bd4257"></rect> </clipPath> </defs> <g data-name="Group 61708" clip-path="url(#clip-path)"> <path data-name="Path 27349" d="M13.8,3.161a1.229,1.229,0,0,0-1.083,1.076,1.079,1.079,0,1,0,2.158,0A1.014,1.014,0,0,0,13.8,3.161M9.055,6.322a2.607,2.607,0,0,1,2.66,2.66,2.624,2.624,0,0,1-2.66,2.732,2.7,2.7,0,1,1,0-5.392m0-1.795a4.491,4.491,0,1,0,0,8.982,4.448,4.448,0,0,0,4.454-4.527A4.387,4.387,0,0,0,9.055,4.527m0-2.732a19.921,19.921,0,0,1,3.6.145,4.578,4.578,0,0,1,1.576.218,2.878,2.878,0,0,1,1.011.647,5.05,5.05,0,0,1,.646,1,4.6,4.6,0,0,1,.283,1.584c.073,1,.073,1.359.073,3.59,0,2.3,0,2.587-.073,3.589a5.464,5.464,0,0,1-.283,1.657,3.147,3.147,0,0,1-.646.93,3.737,3.737,0,0,1-1.011.646,3.229,3.229,0,0,1-1.576.291c-1.011.073-1.366.073-3.6.073s-2.587,0-3.589-.073A3.757,3.757,0,0,1,3.808,15.8a2.082,2.082,0,0,1-.929-.646,2.586,2.586,0,0,1-.647-.93,3.763,3.763,0,0,1-.291-1.657c-.073-1-.073-1.294-.073-3.589,0-2.231,0-2.587.073-3.59a3.25,3.25,0,0,1,.291-1.584,2.166,2.166,0,0,1,.647-1,6.429,6.429,0,0,1,.929-.647A5.379,5.379,0,0,1,5.465,1.94a20.767,20.767,0,0,1,3.589-.145M9.055,0A19.759,19.759,0,0,0,5.393.146,6.994,6.994,0,0,0,3.234.574,5.537,5.537,0,0,0,1.585,1.649,4.168,4.168,0,0,0,.5,3.234,5.507,5.507,0,0,0,.073,5.392C0,6.322,0,6.685,0,9.127,0,11.5.073,11.787.073,12.79A13.369,13.369,0,0,0,.5,14.948a6.084,6.084,0,0,0,1.083,1.576,3.192,3.192,0,0,0,1.649,1.083,4.174,4.174,0,0,0,2.158.5c.857.073,1.221.073,3.662.073s2.66-.073,3.662-.073a9.962,9.962,0,0,0,2.158-.5,6.686,6.686,0,0,0,1.658-1.083,4.155,4.155,0,0,0,1.075-1.576,5.359,5.359,0,0,0,.429-2.158c.073-.93.073-1.294.073-3.662,0-2.442-.073-2.733-.073-3.736a12.524,12.524,0,0,0-.429-2.158,6.456,6.456,0,0,0-1.075-1.584A3.946,3.946,0,0,0,14.875.574,4.173,4.173,0,0,0,12.717.146,19.285,19.285,0,0,0,9.055,0" transform="translate(0 0)" fill="#bd4257" fill-rule="evenodd"></path> </g> </g> </svg></a></li>
+  </ul>
+  <div class="site-footer__copyright">© 2026 Thoughtworks, Inc.</div>
+  <div class="wechat-modal" id="wechat-modal" role="dialog" aria-labelledby="wechat-title" hidden>
+    <div class="wechat-modal__dialog">
+      <div class="wechat-modal__header"><a class="wechat-modal__close" href="#" role="button">×</a> <span class="wechat-modal__title" id="wechat-title">WeChat</span></div>
+      <img src="../../prototypes/assets/media/wechat_qr_code.jpg" alt="QR code to Thoughtworks China WeChat subscription account" title="Thoughtworks China WeChat QR code" loading="lazy">
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,310 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-engineering/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-engineering/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7181,
+    "mode": "overlap"
+  },
+  "heightDelta": 163,
+  "differingPixels": 2631911,
+  "pct": 14.32,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-engineering/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 19.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 15
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 29.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 39.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 30.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 20.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 27.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7181,
+      "pct": 0.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.56,
+    "differingPixels": 1232614,
+    "compared": {
+      "width": 2560,
+      "height": 7344,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3073,
+        "shift": -104,
+        "cumulative": -104
+      },
+      {
+        "y": 5813,
+        "shift": -15,
+        "cumulative": -119
+      },
+      {
+        "y": 7154,
+        "shift": -44,
+        "cumulative": -163
+      }
+    ],
+    "maxOffset": 163,
+    "totalShift": 163,
+    "insertedRows": 0,
+    "deletedRows": 163,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 19.3,
+        "unaligned": 19.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 8.1,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.9,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 15,
+        "unaligned": 15
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 22.2,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.7,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.4,
+        "unaligned": 29.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 39.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.4,
+        "unaligned": 30.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 6.5,
+        "unaligned": 20.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 5.1,
+        "unaligned": 27.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 3.5,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7344,
+        "pct": 13.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-engineering/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 73,
+    "totalShift": 163,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 163px total — −104px at y=3073, −15px at y=5813, −44px at y=7154 (bound 73px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/engineering",
+      "source": "https://www.thoughtworks.com/en-us/engineering",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "e9837994c43255c4",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "2f8bb643f6638d2c",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "fbf6bb6773ffa7ed",
+      "shared code": "454f3c4645a2bec0",
+      "block client-stories": "3ca2243f23c45a6f",
+      "block featured-card": "4435fd2684071223",
+      "block image-grid": "f4ad21875bc55100",
+      "block magazine": "8a301d619e5a0d84",
+      "block news-carousel": "d6eabf1af939e2da",
+      "block side-intro": "a21f8e564c2a85f1",
+      "block tab-cards": "0837ef49850afb87"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 121,
+          "horizontal": 1,
+          "offPage": 14,
+          "textNodes": 295,
+          "controls": 103,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 92,
+            "clipper": "ul#facet-1-1",
+            "path": "ul#facet-1-1 > li > label.facet-option > span",
+            "text": "birgitta böckeler",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 29,
+            "clipper": "ul#facet-1-0",
+            "path": "ul#facet-1-0 > li > label.facet-option > span",
+            "text": "customer experience",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.news-carousel-viewport",
+            "path": "li.news-slide > div.news-slide-text > div.news-slide-desc > p",
+            "text": "on this episode of the thoughtworks technology podcast, cat ",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T10:36:08.619Z"
+  }
+}

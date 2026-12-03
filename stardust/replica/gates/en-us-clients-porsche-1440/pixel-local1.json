@@ -1,0 +1,75 @@
+{
+  "a": "stardust/replica/gates/en-us-clients-porsche-1440/live.png",
+  "b": "stardust/replica/gates/en-us-clients-porsche-1440/build.png",
+  "compared": {
+    "width": 1440,
+    "height": 900,
+    "mode": "overlap"
+  },
+  "heightDelta": 2376,
+  "differingPixels": 1042913,
+  "pct": 80.47,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/en-us-clients-porsche-1440/diff-local1.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 89.7
+    },
+    {
+      "y0": 500,
+      "y1": 900,
+      "pct": 69
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 80.47,
+    "differingPixels": 1042913,
+    "compared": {
+      "width": 1440,
+      "height": 900,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 89.7,
+        "unaligned": 89.7
+      },
+      {
+        "y0": 500,
+        "y1": 900,
+        "pct": 69,
+        "unaligned": 69
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 94.64,
+      "steps": 1,
+      "totalShift": 2376
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 80.47% > 10%"
+}

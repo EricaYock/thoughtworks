@@ -1,0 +1,1943 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-30T19:55:13.245Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "en-us-radar",
+  "url": "https://www.thoughtworks.com/en-us/radar",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-30T19:55:13.245Z",
+  "finalUrl": "https://www.thoughtworks.com/en-us/radar",
+  "title": "Technology Radar | Guide to technology landscape | Thoughtworks United States",
+  "description": "The Technology Radar is an opinionated guide to today's technology landscape. Read the latest here.",
+  "og": {
+    "title": "Technology Radar | Guide to technology landscape",
+    "description": "The Technology Radar is an opinionated guide to today's technology landscape. Read the latest here.",
+    "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/meta/insights/radar/in_meta_tr35.jpg",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Technology Radar"
+    },
+    {
+      "tag": "h3",
+      "text": "Download the PDF"
+    },
+    {
+      "tag": "h3",
+      "text": "Sign up for the Technology Radar newsletter"
+    },
+    {
+      "tag": "h2",
+      "text": "Themes for this volume"
+    },
+    {
+      "tag": "h2",
+      "text": "Harness engineering at scale"
+    },
+    {
+      "tag": "h2",
+      "text": "Beyond frontier models"
+    },
+    {
+      "tag": "h2",
+      "text": "Putting more agents to work"
+    },
+    {
+      "tag": "h2",
+      "text": "Constructing the AI factory"
+    },
+    {
+      "tag": "h2",
+      "text": "Featured Insights"
+    },
+    {
+      "tag": "h2",
+      "text": "Contributors"
+    },
+    {
+      "tag": "h2",
+      "text": "Subscribe. Stay informed."
+    },
+    {
+      "tag": "h2",
+      "text": "Visit our archive to read previous volumes"
+    },
+    {
+      "tag": "h2",
+      "text": "Company"
+    },
+    {
+      "tag": "h2",
+      "text": "Insights"
+    },
+    {
+      "tag": "h2",
+      "text": "Site info"
+    },
+    {
+      "tag": "h2",
+      "text": "Connect with us"
+    }
+  ],
+  "body": [
+    "Technology Radar Vol 35",
+    "Search",
+    "FAQ",
+    "Build your own radar",
+    "Archive",
+    "Subscribe",
+    "Thoughtworks Technology Radar is a twice-yearly snapshot of tools, techniques, platforms, languages and frameworks. This knowledge-sharing tool is based on our global teams’ experience and highlights things you may want to explore on your projects.",
+    "Techniques123456789101112131415161718192021222324252627282930313233343536373839404142434445 Adopt Trial Assess Caution Adopt Trial Assess Caution",
+    "Platforms46474849505152535455565758596061626364656667 Adopt Trial Assess Caution Adopt Trial Assess Caution",
+    "Tools6869707172737475767778798081828384858687888990919293949596979899100101102103 Adopt Trial Assess Caution Adopt Trial Assess Caution",
+    "Languages & Frameworks104105106107108109110111112113114115116117 Adopt Trial Assess Caution Adopt Trial Assess Caution",
+    "New",
+    "Moved in/out",
+    "No change",
+    "Each insight we share is represented by a blip. Blips may be new to the latest Radar volume, or they can move rings as our recommendation has changed.",
+    "The rings are:",
+    "Adopt. Blips that we think you should seriously consider using.",
+    "Adopt. Blips that we think you should seriously consider using.",
+    "Trial. Things we think are ready for use, but not as completely proven as those in the Adopt ring.",
+    "Trial. Things we think are ready for use, but not as completely proven as those in the Adopt ring.",
+    "Assess. Things to look at closely, but not necessarily trial yet — unless you think they would be a particularly good fit for you.",
+    "Assess. Things to look at closely, but not necessarily trial yet — unless you think they would be a particularly good fit for you.",
+    "Caution. The industry should consider alternative options or even proactively avoid these things. We’ve had negative experiences that have impacted our work.",
+    "Caution. The industry should consider alternative options or even proactively avoid these things. We’ve had negative experiences that have impacted our work.",
+    "Explore the interactive version by quadrant, or download the PDF to read the Radar in full. If you want to learn more about the Radar, how to use it or how it’s built, check out the FAQ.",
+    "English | Português",
+    "Subscribe now",
+    "For each volume of the Technology Radar, we look for patterns emerging in the blips that we discuss. Those patterns form the basis of our themes.",
+    "There was debate about whether to include harness engineering as an individual blip in the Radar, but given it’s a theme that connects many techniques and technologies, we decided to highlight it as such in this volume.",
+    "Although the term isn’t new, this edition highlights a growing ecosystem of practices and tools that shows how harness engineering (everything we do to construct the environment around an AI agent, from memory and context to feedback loops and guardrails) is maturing into a more cohesive discipline. In particular, an emerging plugin ecosystem is taking shape, illustrated by Agent Plugins, agent plugin marketplace and supporting tools such as Agent Package Manager.",
+    "Alongside these developments, it’s becoming clear that the harness is a living asset that requires ongoing ownership and maintenance. We’ve discussed, for example, harness quality evaluation, building a self-improving harness and using a feedback flywheel to ensure agents improve over time. The broader challenge is scaling the harness to meet enterprise needs. In the coming months, we may see the enterprise harness emerge as a product, not unlike what happened with platforms and platform engineering a few years ago.",
+    "We’re entering a new phase of AI model use, one where automatically reaching for a proprietary frontier model is no longer the obvious choice. This edition highlights significant innovation in this space, encouraging organizations to think more creatively about which models to use, how and when.",
+    "Open-weight models are particularly notable here. Twelve months ago, the gap with proprietary frontier models was stark, but today it’s much smaller for many tasks. Cost is a major driver, but not the only one: open-weight models can run in your public cloud environments, on neoclouds or on your own hardware. That flexibility can help meet strict privacy requirements and reduce dependence on a single vendor. This is especially visible in software engineering, where the GLM family has made open-weight models credible alternatives to proprietary frontier models for some coding-agent workloads. Self-hosting can also help organizations keep source code and prompts within their own infrastructure. But the shift isn’t limited to open-weight models. Local coding models are rising in popularity, while developments such as foundation models for structured data and decision models like Jev reflect growing recognition that frontier LLMs aren’t the only approach to AI.",
+    "With this growing range of options, choosing the right model for each task is becoming an important responsibility for engineering teams. Model routing is emerging as a key consideration. We caution against blanket frontier model usage and encourage teams to make deliberate model choices while remaining open to alternatives.",
+    "In our previous edition, coding agents drove most of our blips and themes. This time, many proposals focused on putting more agents to work, mostly describing developers running several agent sessions in parallel and steering each one. Others described handing agents larger pieces of work that run for longer, such as unattended overnight agentic builds, where developers define the tasks and review the results. This is a lighter-weight approach than the coordinated multi-agent approaches we've covered in previous editions. A team of coding agents assigns agents roles in a predefined workflow. Coding agent swarms go further, with orchestrating agents dividing and assigning work themselves. In both approaches, developers delegate more decision-making. Thoughtworkers are mostly running multiple sessions under more direct control, which we think is a sensible place for engineers to start.",
+    "Of the many tools we discussed for managing parallel sessions, including Claude Squad, T3 Code, Orca and Paseo, Herdr attracted the most interest. Most include an attention inbox that organizes sessions by status and prioritizes those waiting for an answer or approval. Omnigent has one, and Paseo lets developers check sessions from their phone. Git worktrees give each of these sessions its own working copy, although they can leave behind a tangle of partially merged branches. Within a session, subagents take on narrow tasks and keep exploration and retries out of the main context. AgentsView lets developers review past sessions, while Hunk helps them review agent-generated changes.",
+    "As developers run more agents, their attention and review capacity become bottlenecks. When review can't keep up, oversight risks becoming human-in-the-loop theater. The pressure extends downstream. When several developers each run multiple agents, changes can arrive faster than the delivery pipeline can handle them. Path-to-production mapping helps identify where work queues up. Before adding sessions, teams should consider how much their review and delivery processes can handle. In the near term, we expect more practices and tools to emerge for orchestrating agentic work across multiple engineers. Tools such as Entire CLI, which shares agent sessions across a team, are an early sign of growing interest in making multi-engineer agentic work more effective.",
+    "While the demands of AI infrastructure have appeared in several recent Radar volumes, this edition brings them into much sharper focus. As generative AI and agent use intensify, enterprises are discovering that token economics ultimately comes down to infrastructure economics. The cost of AI depends not only on model pricing but also on model selection, routing, batching, data movement and the efficiency of the underlying platform. Much of the innovation needed to make AI economically sustainable therefore sits deeper in the stack and often falls below many people’s radar.",
+    "In putting this edition together, we encountered a vibrant ecosystem emerging around AI infrastructure. Kubernetes, in particular, is becoming a key foundation for what are sometimes described as AI factories: industrialized platforms for running AI workloads at scale. Several blips illustrate this shift. KServe and KAITO support model serving, deployment and accelerator-aware workload management. Higher in the stack, llm-d tackles distributed inference and scheduling, while LiteLLM provides routing and abstraction across models and inference providers. The AI factory stack also extends beyond compute to storage and networking. Technologies such as VAST DataStore address the high-throughput storage demands of accelerator-heavy workloads, while Netris brings software-defined network automation to the underlying infrastructure, helping teams provision and operate the high-bandwidth connectivity AI clusters depend on.",
+    "The bigger shift is that models, GPUs, inference engines, storage and networks are increasingly managed as programmable resources coordinated through a common platform layer, making AI infrastructure a central factor in enterprise AI economics.",
+    "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/radar/in_content_card_tr35_macro_trends.jpg\"/> Blog Macro trends in the tech industry | November 2026 Learn more",
+    "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/radar/in_content_card_tr35_harness_product.jpg\"/> Blog The harness is a product Learn more",
+    "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/radar/in_content_card_tr35_themes_podcast.jpg\"/> Podcast Themes from Technology Radar Vol.35 Learn more",
+    "The Technology Radar is prepared by the Thoughtworks Technology Advisory Board, comprised of:",
+    "Rachel Laycock (CTO) • Alessio Ferri • Brandon Cook • Cecilia Geraldo • Chris Chakrit Riddhagni • Chris Ford • Effy Elden • Ken Mugrage • Kief Morris • Muhilvarnan V • Nati Rivera • Ni Wang • Renan Martins • Selvakumar Natesan • Shangqi Liu • Thiago Gregorio • Vanitha Kumar • Vanya Seth",
+    "Sign up to receive emails about future Technology Radar releases and bi-monthly tech insights from Thoughtworks. (* Required fields)"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "<img src='/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/us.svg' alt title/> United States | English",
+      "href": null
+    },
+    {
+      "label": "What we do",
+      "href": "https://www.thoughtworks.com/en-us/what-we-do"
+    },
+    {
+      "label": "How we work",
+      "href": "https://www.thoughtworks.com/en-us/how-we-work"
+    },
+    {
+      "label": "Who we work with",
+      "href": "https://www.thoughtworks.com/en-us/clients"
+    },
+    {
+      "label": "Insights",
+      "href": "https://www.thoughtworks.com/en-us/insights"
+    },
+    {
+      "label": "Engineering",
+      "href": "https://www.thoughtworks.com/en-us/engineering"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.thoughtworks.com/en-us/careers"
+    },
+    {
+      "label": "About",
+      "href": "https://www.thoughtworks.com/en-us/about-us"
+    },
+    {
+      "label": "Contact",
+      "href": "https://www.thoughtworks.com/en-us/contact-us"
+    },
+    {
+      "label": "Search",
+      "href": null
+    },
+    {
+      "label": "Ask Tai",
+      "href": "https://www.thoughtworks.com/en-us/tai"
+    },
+    {
+      "label": "Download",
+      "href": "/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf"
+    },
+    {
+      "label": "Subscribe",
+      "href": "https://www.thoughtworks.com/en-us/radar#subscribe"
+    },
+    {
+      "label": "Insights Back",
+      "href": "https://www.thoughtworks.com/en-us/insights"
+    },
+    {
+      "label": "Search",
+      "href": "https://www.thoughtworks.com/en-us/radar/search"
+    },
+    {
+      "label": "FAQ",
+      "href": "https://www.thoughtworks.com/en-us/radar/faq"
+    },
+    {
+      "label": "Build your own radar",
+      "href": "https://www.thoughtworks.com/en-us/radar/byor"
+    },
+    {
+      "label": "Archive",
+      "href": "https://www.thoughtworks.com/en-us/radar/archive"
+    },
+    {
+      "label": "Subscribe",
+      "href": "https://www.thoughtworks.com/radar#subscribe"
+    },
+    {
+      "label": "<img src='/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/share-fill.svg' alt='Social share button' title='Social share'/>",
+      "href": null
+    },
+    {
+      "label": "Techniques123456789101112131415161718192021222324252627282930313233343536373839404142434445",
+      "href": "https://www.thoughtworks.com/en-us/radar/techniques"
+    },
+    {
+      "label": "Platforms46474849505152535455565758596061626364656667",
+      "href": "https://www.thoughtworks.com/en-us/radar/platforms"
+    },
+    {
+      "label": "Tools6869707172737475767778798081828384858687888990919293949596979899100101102103",
+      "href": "https://www.thoughtworks.com/en-us/radar/tools"
+    },
+    {
+      "label": "Languages & Frameworks104105106107108109110111112113114115116117",
+      "href": "https://www.thoughtworks.com/en-us/radar/languages-and-frameworks"
+    },
+    {
+      "label": "FAQ",
+      "href": "https://www.thoughtworks.com/en-us/radar/faq"
+    },
+    {
+      "label": "English",
+      "href": "/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf"
+    },
+    {
+      "label": "Português",
+      "href": "/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf"
+    },
+    {
+      "label": "Subscribe now",
+      "href": "https://www.thoughtworks.com/en-us/radar#subscribe"
+    },
+    {
+      "label": "Agent Plugins",
+      "href": "/radar/platforms/agent-plugins"
+    },
+    {
+      "label": "agent plugin marketplace",
+      "href": "/radar/techniques/agent-plugin-marketplace"
+    },
+    {
+      "label": "Agent Package Manager",
+      "href": "/radar/tools/agent-package-manager"
+    },
+    {
+      "label": "harness quality evaluation",
+      "href": "/radar/techniques/harness-quality-evaluation"
+    },
+    {
+      "label": "self-improving harness",
+      "href": "/radar/techniques/self-improving-harness"
+    },
+    {
+      "label": "feedback flywheel",
+      "href": "/radar/techniques/feedback-flywheel"
+    },
+    {
+      "label": "enterprise harness",
+      "href": "/radar/techniques/enterprise-harness"
+    },
+    {
+      "label": "platform engineering",
+      "href": "/radar/techniques/platform-engineering-product-teams"
+    },
+    {
+      "label": "Open-weight models",
+      "href": "/radar/techniques/open-weight-models"
+    },
+    {
+      "label": "GLM",
+      "href": "/radar/tools/glm"
+    },
+    {
+      "label": "Local coding models",
+      "href": "/radar/techniques/local-coding-models"
+    },
+    {
+      "label": "foundation models for structured data",
+      "href": "/radar/techniques/foundation-models-for-structured-data"
+    },
+    {
+      "label": "decision models",
+      "href": "/radar/platforms/decision-models"
+    },
+    {
+      "label": "blanket frontier model usage",
+      "href": "/radar/techniques/blanket-frontier-model-usage"
+    },
+    {
+      "label": "unattended overnight agentic builds",
+      "href": "/radar/techniques/unattended-overnight-agentic-builds"
+    },
+    {
+      "label": "team of coding agents",
+      "href": "/radar/techniques/team-of-coding-agents"
+    },
+    {
+      "label": "Coding agent swarms",
+      "href": "/radar/techniques/coding-agent-swarms"
+    },
+    {
+      "label": "Claude Squad",
+      "href": "https://smtg-ai.github.io/claude-squad/"
+    },
+    {
+      "label": "T3 Code",
+      "href": "https://t3.codes/"
+    },
+    {
+      "label": "Orca",
+      "href": "https://www.onorca.dev/"
+    },
+    {
+      "label": "Paseo",
+      "href": "https://paseo.sh/"
+    },
+    {
+      "label": "Herdr",
+      "href": "/radar/tools/herdr"
+    },
+    {
+      "label": "Omnigent",
+      "href": "/radar/platforms/omnigent"
+    },
+    {
+      "label": "subagents",
+      "href": "/radar/techniques/subagents-for-context-management"
+    },
+    {
+      "label": "AgentsView",
+      "href": "/radar/tools/agentsview"
+    },
+    {
+      "label": "Hunk",
+      "href": "/radar/tools/hunk"
+    },
+    {
+      "label": "human-in-the-loop theater",
+      "href": "/radar/techniques/human-in-the-loop-theater"
+    },
+    {
+      "label": "Path-to-production mapping",
+      "href": "/radar/techniques/path-to-production-mapping"
+    },
+    {
+      "label": "Entire CLI",
+      "href": "/radar/tools/entire-cli"
+    },
+    {
+      "label": "KServe",
+      "href": "/radar/platforms/kserve"
+    },
+    {
+      "label": "KAITO",
+      "href": "/radar/platforms/kaito"
+    },
+    {
+      "label": "llm-d",
+      "href": "/radar/platforms/llm-d"
+    },
+    {
+      "label": "LiteLLM",
+      "href": "/radar/platforms/litellm"
+    },
+    {
+      "label": "VAST DataStore",
+      "href": "/radar/platforms/vast-datastore"
+    },
+    {
+      "label": "Netris",
+      "href": "/radar/platforms/netris"
+    },
+    {
+      "label": "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/radar/in_content_card_tr35_macro_trends.jpg\"/> Blog Macro trends in the tech industry | November 2026 Learn more",
+      "href": "https://www.thoughtworks.com/en-us/insights/blog/technology-strategy/macro-trends-tech-industry-november-2026"
+    },
+    {
+      "label": "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/radar/in_content_card_tr35_harness_product.jpg\"/> Blog The harness is a product Learn more",
+      "href": "https://www.thoughtworks.com/en-us/insights/blog/generative-ai/harness-is-a-product"
+    },
+    {
+      "label": "<img alt='' title='' src=\"/content/dam/thoughtworks/images/photography/content-card/insights/radar/in_content_card_tr35_themes_podcast.jpg\"/> Podcast Themes from Technology Radar Vol.35 Learn more",
+      "href": "https://www.thoughtworks.com/en-us/insights/podcasts/technology-podcasts/themes-technology-radar-vol-35"
+    },
+    {
+      "label": "Rachel Laycock (CTO)",
+      "href": "https://www.thoughtworks.com/profiles/leaders/rachel-laycock"
+    },
+    {
+      "label": "Alessio Ferri",
+      "href": "https://www.thoughtworks.com/profiles/a/alessio-ferri"
+    },
+    {
+      "label": "Brandon Cook",
+      "href": "https://www.thoughtworks.com/profiles/b/brandon-cook"
+    },
+    {
+      "label": "Cecilia Geraldo",
+      "href": "https://www.thoughtworks.com/profiles/c/cecilia-geraldo"
+    },
+    {
+      "label": "Chris Chakrit Riddhagni",
+      "href": "https://www.thoughtworks.com/profiles/c/chris-chakrit-likitkhajorn0"
+    },
+    {
+      "label": "Chris Ford",
+      "href": "https://www.thoughtworks.com/profiles/c/chris-ford"
+    },
+    {
+      "label": "Effy Elden",
+      "href": "https://www.thoughtworks.com/profiles/e/effy-elden"
+    },
+    {
+      "label": "Ken Mugrage",
+      "href": "https://www.thoughtworks.com/profiles/k/ken-mugrage"
+    },
+    {
+      "label": "Kief Morris",
+      "href": "https://www.thoughtworks.com/profiles/k/kief-morris"
+    },
+    {
+      "label": "Muhilvarnan V",
+      "href": "https://www.thoughtworks.com/profiles/m/muhilvarnan-v"
+    },
+    {
+      "label": "Nati Rivera",
+      "href": "https://www.thoughtworks.com/en-gb/profiles/n/nati-rivera"
+    },
+    {
+      "label": "Ni Wang",
+      "href": "https://www.thoughtworks.com/profiles/n/ni-wang"
+    },
+    {
+      "label": "Renan Martins",
+      "href": "https://www.thoughtworks.com/profiles/r/renan-martins"
+    },
+    {
+      "label": "Selvakumar Natesan",
+      "href": "https://www.thoughtworks.com/profiles/s/selvakumar-natesan"
+    },
+    {
+      "label": "Shangqi Liu",
+      "href": "https://www.thoughtworks.com/profiles/liu-shangqi"
+    },
+    {
+      "label": "Thiago Gregorio",
+      "href": "https://www.thoughtworks.com/profiles/t/thiago-gregorio"
+    },
+    {
+      "label": "Vanitha Kumar",
+      "href": "https://www.thoughtworks.com/profiles/v/vanitha-kumar"
+    },
+    {
+      "label": "Vanya Seth",
+      "href": "https://www.thoughtworks.com/profiles/v/vanya-seth"
+    },
+    {
+      "label": "Subscribe",
+      "href": null
+    },
+    {
+      "label": "Go to archive",
+      "href": "https://www.thoughtworks.com/en-us/radar/archive"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.thoughtworks.com/en-us/about-us"
+    },
+    {
+      "label": "What we do",
+      "href": "https://www.thoughtworks.com/en-us/what-we-do"
+    },
+    {
+      "label": "Partnerships",
+      "href": "https://www.thoughtworks.com/en-us/about-us/partnerships"
+    },
+    {
+      "label": "Who we work with",
+      "href": "https://www.thoughtworks.com/en-us/clients"
+    },
+    {
+      "label": "AI/works™",
+      "href": "https://www.thoughtworks.com/en-us/ai/works"
+    },
+    {
+      "label": "Agent/works™",
+      "href": "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works"
+    },
+    {
+      "label": "AI Labs",
+      "href": "https://research.thoughtworks.com/"
+    },
+    {
+      "label": "News",
+      "href": "https://www.thoughtworks.com/en-us/about-us/news"
+    },
+    {
+      "label": "Diversity, Equity and Inclusion",
+      "href": "https://www.thoughtworks.com/en-us/about-us/diversity-and-inclusion"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.thoughtworks.com/en-us/careers"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.thoughtworks.com/en-us/contact-us"
+    },
+    {
+      "label": "Preference center",
+      "href": "https://www.thoughtworks.com/en-us/insights/preference-center"
+    },
+    {
+      "label": "Articles",
+      "href": "https://www.thoughtworks.com/en-us/insights/articles"
+    },
+    {
+      "label": "Blogs",
+      "href": "https://www.thoughtworks.com/en-us/insights/blog"
+    }
+  ],
+  "links": [
+    "https://www.thoughtworks.com/en-us",
+    "https://www.thoughtworks.com/en-au/radar",
+    "https://www.thoughtworks.com/en-br/radar",
+    "https://www.thoughtworks.com/pt-br/radar",
+    "https://www.thoughtworks.com/en-ca/radar",
+    "https://www.thoughtworks.com/en-cl/radar",
+    "https://www.thoughtworks.com/es-cl/radar",
+    "https://www.thoughtworks.com/en-cn/radar",
+    "https://www.thoughtworks.com/zh-cn/radar",
+    "https://www.thoughtworks.com/en-ec/radar",
+    "https://www.thoughtworks.com/es-ec/radar",
+    "https://www.thoughtworks.com/en-de/radar",
+    "https://www.thoughtworks.com/de-de/radar",
+    "https://www.thoughtworks.com/en-in/radar",
+    "https://www.thoughtworks.com/en-sg/radar",
+    "https://www.thoughtworks.com/en-es/radar",
+    "https://www.thoughtworks.com/es-es/radar",
+    "https://www.thoughtworks.com/en-th/radar",
+    "https://www.thoughtworks.com/en-gb/radar",
+    "https://www.thoughtworks.com/en-us/radar",
+    "https://www.thoughtworks.com/radar",
+    "https://www.thoughtworks.com/en-us/tai",
+    "https://www.thoughtworks.com/en-us/what-we-do",
+    "https://www.thoughtworks.com/en-us/what-we-do/legacy-modernization",
+    "https://www.thoughtworks.com/en-us/what-we-do/customer-experience",
+    "https://www.thoughtworks.com/en-us/what-we-do/software-engineering",
+    "https://www.thoughtworks.com/en-us/what-we-do/data-modernization",
+    "https://www.thoughtworks.com/en-us/what-we-do/product-development",
+    "https://www.thoughtworks.com/en-us/what-we-do/technology-advisory-services",
+    "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai",
+    "https://www.thoughtworks.com/en-us/what-we-do/managed-services",
+    "https://www.thoughtworks.com/en-us/how-we-work",
+    "https://www.thoughtworks.com/en-us/ai/works",
+    "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works",
+    "https://www.thoughtworks.com/en-us/clients",
+    "https://www.thoughtworks.com/en-us/clients/automotive",
+    "https://www.thoughtworks.com/en-us/clients/public-sector",
+    "https://www.thoughtworks.com/en-us/clients/cleantech-energy-utilities",
+    "https://www.thoughtworks.com/en-us/clients/media-publishing",
+    "https://www.thoughtworks.com/en-us/clients/retail-ecommerce",
+    "https://www.thoughtworks.com/en-us/clients/financial-services",
+    "https://www.thoughtworks.com/en-us/clients/not-for-profit",
+    "https://www.thoughtworks.com/en-us/clients/travel-transport",
+    "https://www.thoughtworks.com/en-us/clients/scaleups",
+    "https://www.thoughtworks.com/en-us/clients/power-and-utilities",
+    "https://www.thoughtworks.com/en-us/clients/manufacturing-and-engineering",
+    "https://www.thoughtworks.com/en-us/clients/life-sciences-and-medtech",
+    "https://www.thoughtworks.com/en-us/insights",
+    "https://www.thoughtworks.com/en-us/insights/topic/machine-learning-and-ai",
+    "https://www.thoughtworks.com/en-us/insights/topic/cloud",
+    "https://www.thoughtworks.com/en-us/insights/topic/customer-experience",
+    "https://www.thoughtworks.com/en-us/insights/topic/legacy-modernization",
+    "https://www.thoughtworks.com/en-us/insights/topic/platforms",
+    "https://www.thoughtworks.com/en-us/perspectives",
+    "https://www.thoughtworks.com/en-us/insights/decoder",
+    "https://www.thoughtworks.com/en-us/insights/looking-glass",
+    "https://www.thoughtworks.com/en-us/insights/articles",
+    "https://www.thoughtworks.com/en-us/insights/blog",
+    "https://www.thoughtworks.com/en-us/insights/books",
+    "https://www.thoughtworks.com/en-us/insights/podcasts",
+    "https://www.thoughtworks.com/en-us/engineering",
+    "https://www.thoughtworks.com/en-us/careers",
+    "https://www.thoughtworks.com/en-us/careers/our-process",
+    "https://www.thoughtworks.com/en-us/careers/graduates",
+    "https://www.thoughtworks.com/en-us/careers/jobs",
+    "https://www.thoughtworks.com/en-us/careers/access",
+    "https://www.thoughtworks.com/en-us/careers/learning-and-development",
+    "https://www.thoughtworks.com/en-us/careers/benefits",
+    "https://www.thoughtworks.com/en-us/about-us",
+    "https://research.thoughtworks.com/",
+    "https://www.thoughtworks.com/en-us/about-us/partnerships",
+    "https://www.thoughtworks.com/en-us/about-us/history",
+    "https://www.thoughtworks.com/en-us/about-us/our-purpose",
+    "https://www.thoughtworks.com/en-us/about-us/leaders",
+    "https://www.thoughtworks.com/en-us/about-us/diversity-and-inclusion",
+    "https://www.thoughtworks.com/en-us/about-us/social-change",
+    "https://www.thoughtworks.com/en-us/about-us/sustainability",
+    "https://www.thoughtworks.com/en-us/about-us/news",
+    "https://www.thoughtworks.com/en-us/about-us/events",
+    "https://www.thoughtworks.com/en-us/about-us/news/media-resources",
+    "https://www.thoughtworks.com/en-us/about-us/awards-recognition",
+    "https://www.thoughtworks.com/en-us/contact-us",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf",
+    "https://www.thoughtworks.com/en-us/radar#subscribe",
+    "https://www.thoughtworks.com/en-us/radar/search",
+    "https://www.thoughtworks.com/en-us/radar/faq",
+    "https://www.thoughtworks.com/en-us/radar/byor",
+    "https://www.thoughtworks.com/en-us/radar/archive",
+    "https://www.thoughtworks.com/radar#subscribe",
+    "https://www.thoughtworks.com/#shr-linkedin",
+    "https://www.thoughtworks.com/#shr-twitter",
+    "https://www.thoughtworks.com/#shr-whatsapp",
+    "https://www.thoughtworks.com/#shr-facebook",
+    "https://www.thoughtworks.com/#shr-mastodon",
+    "https://www.thoughtworks.com/#shr-email_this",
+    "https://www.thoughtworks.com/#shr-copy_link",
+    "https://www.thoughtworks.com/en-us/radar/techniques",
+    "https://www.thoughtworks.com/en-us/radar/platforms",
+    "https://www.thoughtworks.com/en-us/radar/tools",
+    "https://www.thoughtworks.com/en-us/radar/languages-and-frameworks",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf",
+    "https://www.thoughtworks.com/radar/platforms/agent-plugins",
+    "https://www.thoughtworks.com/radar/techniques/agent-plugin-marketplace",
+    "https://www.thoughtworks.com/radar/tools/agent-package-manager",
+    "https://www.thoughtworks.com/radar/techniques/harness-quality-evaluation",
+    "https://www.thoughtworks.com/radar/techniques/self-improving-harness",
+    "https://www.thoughtworks.com/radar/techniques/feedback-flywheel",
+    "https://www.thoughtworks.com/radar/techniques/enterprise-harness",
+    "https://www.thoughtworks.com/radar/techniques/platform-engineering-product-teams",
+    "https://www.thoughtworks.com/radar/techniques/open-weight-models",
+    "https://www.thoughtworks.com/radar/tools/glm",
+    "https://www.thoughtworks.com/radar/techniques/local-coding-models",
+    "https://www.thoughtworks.com/radar/techniques/foundation-models-for-structured-data",
+    "https://www.thoughtworks.com/radar/platforms/decision-models",
+    "https://www.thoughtworks.com/radar/techniques/blanket-frontier-model-usage",
+    "https://www.thoughtworks.com/radar/techniques/unattended-overnight-agentic-builds",
+    "https://www.thoughtworks.com/radar/techniques/team-of-coding-agents",
+    "https://www.thoughtworks.com/radar/techniques/coding-agent-swarms",
+    "https://smtg-ai.github.io/claude-squad/",
+    "https://t3.codes/",
+    "https://www.onorca.dev/",
+    "https://paseo.sh/",
+    "https://www.thoughtworks.com/radar/tools/herdr",
+    "https://www.thoughtworks.com/radar/platforms/omnigent",
+    "https://www.thoughtworks.com/radar/techniques/subagents-for-context-management",
+    "https://www.thoughtworks.com/radar/tools/agentsview",
+    "https://www.thoughtworks.com/radar/tools/hunk",
+    "https://www.thoughtworks.com/radar/techniques/human-in-the-loop-theater",
+    "https://www.thoughtworks.com/radar/techniques/path-to-production-mapping",
+    "https://www.thoughtworks.com/radar/tools/entire-cli",
+    "https://www.thoughtworks.com/radar/platforms/kserve",
+    "https://www.thoughtworks.com/radar/platforms/kaito",
+    "https://www.thoughtworks.com/radar/platforms/llm-d",
+    "https://www.thoughtworks.com/radar/platforms/litellm",
+    "https://www.thoughtworks.com/radar/platforms/vast-datastore",
+    "https://www.thoughtworks.com/radar/platforms/netris",
+    "https://www.thoughtworks.com/en-us/insights/blog/technology-strategy/macro-trends-tech-industry-november-2026",
+    "https://www.thoughtworks.com/en-us/insights/blog/generative-ai/harness-is-a-product",
+    "https://www.thoughtworks.com/en-us/insights/podcasts/technology-podcasts/themes-technology-radar-vol-35",
+    "javascript:void(0)",
+    "https://www.thoughtworks.com/profiles/leaders/rachel-laycock",
+    "https://www.thoughtworks.com/profiles/a/alessio-ferri",
+    "https://www.thoughtworks.com/profiles/b/brandon-cook",
+    "https://www.thoughtworks.com/profiles/c/cecilia-geraldo",
+    "https://www.thoughtworks.com/profiles/c/chris-chakrit-likitkhajorn0",
+    "https://www.thoughtworks.com/profiles/c/chris-ford",
+    "https://www.thoughtworks.com/profiles/e/effy-elden",
+    "https://www.thoughtworks.com/profiles/k/ken-mugrage",
+    "https://www.thoughtworks.com/profiles/k/kief-morris",
+    "https://www.thoughtworks.com/profiles/m/muhilvarnan-v",
+    "https://www.thoughtworks.com/en-gb/profiles/n/nati-rivera",
+    "https://www.thoughtworks.com/profiles/n/ni-wang",
+    "https://www.thoughtworks.com/profiles/r/renan-martins",
+    "https://www.thoughtworks.com/profiles/s/selvakumar-natesan",
+    "https://www.thoughtworks.com/profiles/liu-shangqi",
+    "https://www.thoughtworks.com/profiles/t/thiago-gregorio",
+    "https://www.thoughtworks.com/profiles/v/vanitha-kumar",
+    "https://www.thoughtworks.com/profiles/v/vanya-seth",
+    "https://www.thoughtworks.com/en-us/insights/preference-center",
+    "https://www.thoughtworks.com/en-us/about-us/privacy-policy",
+    "https://www.thoughtworks.com/en-us/about-us/accessibility",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf",
+    "https://secure.ethicspoint.eu/domain/media/en/gui/115699/index.html",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf",
+    "https://www.thoughtworks.com/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf",
+    "https://www.thoughtworks.com/en-us/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf",
+    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
+    "https://www.thoughtworks.com/about-us/compliance",
+    "https://www.linkedin.com/company/thoughtworks/",
+    "https://www.facebook.com/Thoughtworks",
+    "https://x.com/thoughtworks/",
+    "javascript:",
+    "https://www.youtube.com/user/thoughtworks",
+    "https://www.instagram.com/thoughtworks/",
+    "javascript:void(0);"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/thoughtworks-logo.svg",
+        "alt": "Thoughtworks",
+        "w": 300,
+        "h": 48
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/us.svg",
+        "alt": "",
+        "w": 225,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/banner-image/insights/radar/hp_banner_homepage_tr35.jpg",
+        "alt": "",
+        "w": 2550,
+        "h": 640
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/share-fill.svg",
+        "alt": "Social share button",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/collection-of-media/insights/radar/tr_com_download_subscribe.jpg",
+        "alt": "",
+        "w": 2240,
+        "h": 40
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/collection-of-media/insights/radar/tr_com_download_subscribe.jpg",
+        "alt": "",
+        "w": 2240,
+        "h": 40
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/side-by-side/insights/radar/in_inline_themes_1.jpg",
+        "alt": "",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/side-by-side/insights/radar/in_inline_themes_2.jpg",
+        "alt": "",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/side-by-side/insights/radar/in_inline_themes_3.jpg",
+        "alt": "",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/side-by-side/insights/radar/in_inline_themes_4.jpg",
+        "alt": "",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/pause-icon.svg",
+        "alt": "Pause",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/play-icon.svg",
+        "alt": "Play",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://s7d1.scene7.com/is/image/thoughtworks/in_content_card_tr35_macro_trends:1440?wid=336&hei=222&qlt=95%2C1",
+        "alt": "",
+        "w": 336,
+        "h": 222
+      },
+      {
+        "src": "https://s7d1.scene7.com/is/image/thoughtworks/in_content_card_tr35_harness_product:1440?wid=336&hei=222&qlt=95%2C1",
+        "alt": "",
+        "w": 336,
+        "h": 222
+      },
+      {
+        "src": "https://s7d1.scene7.com/is/image/thoughtworks/in_content_card_tr35_themes_podcast:1440?wid=336&hei=222&qlt=95%2C1",
+        "alt": "",
+        "w": 336,
+        "h": 222
+      }
+    ],
+    "allImgCount": 60,
+    "cssBackgrounds": [],
+    "modals": [
+      "× WeChat <img src='/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/wechat_qr_code.jpg' alt='QR code to Thoughtworks China WeChat subscription account' title='Thoughtworks China WeChat QR code'/>"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 16,
+    "mainTextLen": 86051,
+    "realImageCount": 25,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 9139
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/0672e960-ebfc-4d35-9282-95d501a3a4c1/0672e960-ebfc-4d35-9282-95d501a3a4c1.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.company-target.com",
+        "path": "/api/v3/ip.json",
+        "query": [
+          "page",
+          "page_title",
+          "referrer"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 579,
+        "hits": 2,
+        "example": "https://api.company-target.com/api/v3/ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/0672e960-ebfc-4d35-9282-95d501a3a4c1/019f1759-deff-7876-adff-be9862038218/en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 3142,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otFlat.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 14196,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/v2/otPcTab.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "pixel-config.reddit.com",
+        "path": "/pixels/t2_aa6ajhwh/config",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 65,
+        "hits": 1,
+        "example": "https://pixel-config.reddit.com/pixels/t2_aa6ajhwh/config",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "alb.reddit.com",
+        "path": "/rp",
+        "query": [
+          "event",
+          "id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://alb.reddit.com/rp",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "visitor.creatio.com",
+        "path": "/api/visitor/session",
+        "query": [
+          "resourceId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/problem+json",
+        "status": 400,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://visitor.creatio.com/api/visitor/session",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft",
+          "tid",
+          "tids"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 5,
+        "example": "https://www.google.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "aip",
+          "cd1",
+          "cd2",
+          "cd3",
+          "cd4",
+          "cd5",
+          "cd6",
+          "cg5",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 3,
+        "hits": 1,
+        "example": "https://www.google-analytics.com/j/collect",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "tag-logger.demandbase.com",
+        "path": "/bg9s",
+        "query": [
+          "api-version",
+          "x-amz-cf-id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://tag-logger.demandbase.com/bg9s",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/get_info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 428,
+        "hits": 1,
+        "example": "https://api.factors.ai/sdk/get_info",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "api.claydar.com",
+        "path": "/bp/cxl74zIFBh/settings",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://api.claydar.com/bp/cxl74zIFBh/settings",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.shareaholic.net",
+        "path": "/config/6b2351f5b26249ba68dff4ebf816c023.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1373,
+        "hits": 1,
+        "example": "https://www.shareaholic.net/config/6b2351f5b26249ba68dff4ebf816c023.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/user/add_properties",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 49,
+        "hits": 2,
+        "example": "https://api.factors.ai/sdk/user/add_properties",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/event/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 96,
+        "hits": 1,
+        "example": "https://api.factors.ai/sdk/event/track",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.claydar.com",
+        "path": "/tracker/event",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://api.claydar.com/tracker/event",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.googleadservices.com",
+        "path": "/ccm/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "category",
+          "cv",
+          "data",
+          "dma",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcl_ctr",
+          "gtm",
+          "gtm_ee",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "oid",
+          "oidsrc",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 35,
+        "hits": 1,
+        "example": "https://www.googleadservices.com/ccm/conversion/11144737591/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 5,
+        "example": "https://www.google.com/rmkt/collect/11144737591/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.googleadservices.com",
+        "path": "/pagead/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "category",
+          "cv",
+          "data",
+          "dma",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcl_ctr",
+          "gtm",
+          "gtm_ee",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "oid",
+          "oidsrc",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1179,
+        "hits": 1,
+        "example": "https://www.googleadservices.com/pagead/conversion/11144737591/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "api.ipify.org",
+        "path": "/",
+        "query": [
+          "format"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 23,
+        "hits": 1,
+        "example": "https://api.ipify.org/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.metadata.io",
+        "path": "/pixel/config/4270.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/xml",
+        "status": 403,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.metadata.io/pixel/config/4270.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.metadata.io",
+        "path": "/pixel/config/default.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 284,
+        "hits": 1,
+        "example": "https://cdn.metadata.io/pixel/config/default.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "intentstream.contanuity.com",
+        "path": "/api/site-visitors",
+        "query": [
+          "pageIdentifier"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 131,
+        "hits": 1,
+        "example": "https://intentstream.contanuity.com/api/site-visitors",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "e.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 3,
+        "example": "https://e.clarity.ms/collect",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "idx.liadm.com",
+        "path": "/idex/did-004v/any",
+        "query": [
+          "_fbp",
+          "cd",
+          "did",
+          "duid",
+          "pu",
+          "resolve",
+          "s_ecid"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 166,
+        "hits": 1,
+        "example": "https://idx.liadm.com/idex/did-004v/any",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/rest/navigation/en-us",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 827,
+        "hits": 1,
+        "example": "https://www.thoughtworks.com/rest/navigation/en-us",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/rest/search/config",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.thoughtworks.com/rest/search/config",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fradar",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2,
+        "hits": 1,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fradar",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "tracking.contanuity.com",
+        "path": "/tracking",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2,
+        "hits": 1,
+        "example": "https://tracking.contanuity.com/tracking",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "rp.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "ext_s_ecid",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 302,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://rp.liadm.com/j",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "rp4.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "ext_s_ecid",
+          "i6",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 13,
+        "hits": 1,
+        "example": "https://rp4.liadm.com/j",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.allowLinker",
+          "ep.cookieDomain",
+          "frm",
+          "gaf",
+          "gcd",
+          "gtm",
+          "ir",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://analytics.google.com/g/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/event/update_properties",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 58,
+        "hits": 2,
+        "example": "https://api.factors.ai/sdk/event/update_properties",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "www.googletagmanager.com",
+        "count": 7
+      },
+      {
+        "host": "assets.adobedtm.com",
+        "count": 5
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "count": 5
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 3
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "count": 2
+      },
+      {
+        "host": "www.google-analytics.com",
+        "count": 2
+      },
+      {
+        "host": "munchkin.marketo.net",
+        "count": 2
+      },
+      {
+        "host": "cdn.openshareweb.com",
+        "count": 2
+      },
+      {
+        "host": "bat.bing.com",
+        "count": 2
+      },
+      {
+        "host": "www.clarity.ms",
+        "count": 2
+      },
+      {
+        "host": "cdn.metadata.io",
+        "count": 2
+      },
+      {
+        "host": "platform.twitter.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.matomo.cloud",
+        "count": 1
+      },
+      {
+        "host": "snap.licdn.com",
+        "count": 1
+      },
+      {
+        "host": "ws.zoominfo.com",
+        "count": 1
+      },
+      {
+        "host": "static.ads-twitter.com",
+        "count": 1
+      },
+      {
+        "host": "www.redditstatic.com",
+        "count": 1
+      },
+      {
+        "host": "pixel.api.blokid.com",
+        "count": 1
+      },
+      {
+        "host": "pixel.vaudit.com",
+        "count": 1
+      },
+      {
+        "host": "d3gyzugod9s6e6.cloudfront.net",
+        "count": 1
+      },
+      {
+        "host": "cdn.shareaholic.net",
+        "count": 1
+      },
+      {
+        "host": "tag.demandbase.com",
+        "count": 1
+      },
+      {
+        "host": "static.claydar.com",
+        "count": 1
+      },
+      {
+        "host": "app.factors.ai",
+        "count": 1
+      },
+      {
+        "host": "cdn.claydar.com",
+        "count": 1
+      },
+      {
+        "host": "scripts.clarity.ms",
+        "count": 1
+      },
+      {
+        "host": "id.digitalzoneadops.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 1
+      },
+      {
+        "host": "d-code.liadm.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "page-data",
+        "type": "application/json",
+        "bytes": 495,
+        "topLevelKeys": [
+          "page"
+        ]
+      }
+    ],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "marketo-forms",
+      "aem-sites"
+    ],
+    "forms": [
+      {
+        "action": "https://www.thoughtworks.com/en-us/radar",
+        "hasAction": false,
+        "method": "get",
+        "sameOrigin": true,
+        "fieldCount": 3,
+        "fieldNames": [
+          "Email",
+          "Country",
+          "Subscription_Technology_Radar__c"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 6,
+    "triggers": [
+      {
+        "marker": "js_open_wechat_modal",
+        "href": "javascript:"
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 2,
+      "thirdPartyEndpoints": 36,
+      "thirdPartyScriptHosts": 29,
+      "inlineDataBlobs": 1,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/en-us-radar.png",
+  "renderedHtml": "pages/en-us-radar.html",
+  "slots": {
+    "pageType": "static",
+    "headline": {
+      "type": "text",
+      "selector": ".herobanner:has(.large-banner) h1",
+      "value": "Technology Radar"
+    },
+    "hero": {
+      "selector": ".herobanner:has(.large-banner)",
+      "module": "candidate-7678d39",
+      "type": "module",
+      "kind": "hero-large"
+    },
+    "sections": [
+      {
+        "module": "candidate-7678d39",
+        "kind": "hero-large",
+        "selector": ".herobanner:has(.large-banner)"
+      },
+      {
+        "module": "candidate-db5d7af",
+        "kind": "back-nav",
+        "selector": ".backNavigation"
+      },
+      {
+        "module": "candidate-58f8126",
+        "kind": "rich-text",
+        "selector": ".textwithcta"
+      },
+      {
+        "module": "candidate-58f8126",
+        "kind": "rich-text",
+        "selector": ".textwithcta >> nth=1"
+      },
+      {
+        "module": "candidate-3c6eaf5",
+        "kind": "media-collection",
+        "selector": ".collectionOfMedia"
+      },
+      {
+        "module": "candidate-58f8126",
+        "kind": "rich-text",
+        "selector": ".textwithcta >> nth=2"
+      },
+      {
+        "module": "candidate-c03f876",
+        "kind": "side-image-text",
+        "selector": ".sidebysideimageandtext"
+      },
+      {
+        "module": "candidate-c03f876",
+        "kind": "side-image-text",
+        "selector": ".sidebysideimageandtext >> nth=1"
+      },
+      {
+        "module": "candidate-c03f876",
+        "kind": "side-image-text",
+        "selector": ".sidebysideimageandtext >> nth=2"
+      },
+      {
+        "module": "candidate-c03f876",
+        "kind": "side-image-text",
+        "selector": ".sidebysideimageandtext >> nth=3"
+      },
+      {
+        "module": "candidate-ed79e76",
+        "kind": "content-cards",
+        "selector": ".contentCards"
+      },
+      {
+        "module": "candidate-58f8126",
+        "kind": "rich-text",
+        "selector": ".textwithcta >> nth=3"
+      },
+      {
+        "module": "candidate-8238e38",
+        "kind": "marketo-form",
+        "selector": ".marketoform"
+      },
+      {
+        "module": "candidate-fdbf706",
+        "kind": "cta-band-navy",
+        "selector": ".ctabanner:has(.cta-banner.regular)"
+      }
+    ],
+    "form": [
+      {
+        "selector": ".marketoform",
+        "module": "candidate-8238e38",
+        "type": "form"
+      }
+    ],
+    "cta-band": {
+      "selector": ".ctabanner:has(.cta-banner.regular)",
+      "module": "candidate-fdbf706",
+      "type": "module",
+      "heading": "Visit our archive to read previous volumes Go to archive"
+    },
+    "_inferred": "stardust extract --prep §4; selectors from rendered DOM component classes, values truncated"
+  }
+}

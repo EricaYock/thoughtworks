@@ -1,0 +1,103 @@
+/* tags — floated grey pills (prototype en-us-clients-porsche.css, .tags; live cmp-tags) */
+.tags {
+  padding: 16px 24px 0;
+  background: var(--c-paper);
+}
+
+.tags .tags-list ul {
+  display: flow-root;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags .tags-list li,
+.tags .tags-list li p {
+  display: contents;
+}
+
+.tags .tags-list a:any-link {
+  float: left;
+  max-width: 30ch;
+  margin: 0 20px 20px 0;
+  padding: 12px 16px;
+  overflow: hidden;
+  background: var(--c-mist);
+  color: var(--c-ink);
+  font-size: 14px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tags .tags-list a:any-link:hover {
+  background: rgb(0 0 0 / 24%);
+  color: var(--c-ink);
+}
+
+@media (width >= 576px) {
+  .tags {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 768px) {
+  .tags {
+    padding-top: 24px;
+  }
+
+  .tags .tags-list ul {
+    margin-top: 0;
+  }
+
+  .tags .tags-list a:any-link {
+    max-width: 80ch;
+  }
+}
+
+@media (width >= 992px) {
+  .tags {
+    padding-top: 40px;
+  }
+
+  .tags .tags-list a:any-link {
+    max-width: 112ch;
+  }
+}
+
+@media (width >= 1200px) {
+  .tags {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .tags .tags-list ul {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .tags .tags-list a:any-link {
+    max-width: 147ch;
+    font-size: 16px;
+    letter-spacing: 0.3px;
+  }
+}
+
+/* ---------- variant `flush` (archetype-article): tags directly under the back row — no top
+   padding from 768 px, 20 px below it, no list margin (prototype .tags--flush) ---------- */
+.tags.flush {
+  padding-top: 20px;
+}
+
+.tags.flush .tags-list ul {
+  margin-top: 0;
+}
+
+@media (width >= 768px) {
+  .tags.flush {
+    padding-top: 0;
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-01T10:29:43.638Z",
+  "url": "https://www.thoughtworks.com/en-us/clients/public-sector",
+  "width": 2560,
+  "vh": 900,
+  "height": 8234,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 5,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 41,
+    "intervals": 14,
+    "chains": 27,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      19999,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8234,
+    "pct": 0.11,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    8234,
+    8234
+  ],
+  "noiseFloor": 0.07,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3852,
+      "h": 136,
+      "pct": 10.5
+    }
+  ],
+  "variableShare": 1.65,
+  "maskArg": "3852:136",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-01T10:30:37.747Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

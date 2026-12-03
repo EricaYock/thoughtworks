@@ -1,0 +1,51 @@
+{
+  "round": "local1",
+  "width": 360,
+  "stage": "local-build",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/en-us-clients-porsche-360/diff-local1.png",
+    "json": "stardust/replica/gates/en-us-clients-porsche-360/pixel-local1.json",
+    "pct": 1.35,
+    "alignedPct": 1.35,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-01T00:44:20.807Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-clients-porsche-360/content-diff-local1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-clients-porsche-360/visual-diff-local1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/en-us-clients-porsche-360/chrome-parity-local1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-clients-porsche-360/clip-local1.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-us-clients-porsche-360/units-local1.txt"
+    }
+  },
+  "structural": 78,
+  "nothingLost": 103,
+  "at": "2026-12-01T01:01:52.280Z"
+}

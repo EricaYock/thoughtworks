@@ -1,0 +1,206 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-clients-cleantech-energy-utilities/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-clients-cleantech-energy-utilities/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 5436,
+    "mode": "overlap"
+  },
+  "heightDelta": 87,
+  "differingPixels": 2442437,
+  "pct": 17.55,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-clients-cleantech-energy-utilities/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 29
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 35.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 20.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 46.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 33.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5436,
+      "pct": 1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 12.55,
+    "differingPixels": 1806792,
+    "compared": {
+      "width": 2560,
+      "height": 5625,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1480,
+        "shift": -101,
+        "cumulative": -101
+      },
+      {
+        "y": 1846,
+        "shift": -48,
+        "cumulative": -149
+      },
+      {
+        "y": 2259,
+        "shift": -30,
+        "cumulative": -179
+      },
+      {
+        "y": 3275,
+        "shift": 2,
+        "cumulative": -177
+      },
+      {
+        "y": 4720,
+        "shift": 100,
+        "cumulative": -77
+      },
+      {
+        "y": 5368,
+        "shift": -10,
+        "cumulative": -87
+      }
+    ],
+    "maxOffset": 179,
+    "totalShift": 291,
+    "insertedRows": 102,
+    "deletedRows": 189,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.2,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 9.6,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 33.6,
+        "unaligned": 29
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 9.5,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 35.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.2,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.3,
+        "unaligned": 20.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 52,
+        "unaligned": 46.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 21.2,
+        "unaligned": 33.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.9,
+        "unaligned": null
+      },
+      {
+        "y0": 5500,
+        "y1": 5523,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-clients-cleantech-energy-utilities/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 55,
+    "totalShift": 291,
+    "pass": false
+  },
+  "reason": "pixel aligned 12.55% (unaligned 17.55%) > 10%"
+}

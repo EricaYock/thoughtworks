@@ -1,0 +1,311 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-01T00:30:26.757Z",
+  "url": "https://www.thoughtworks.com/en-us/clients/porsche",
+  "width": 360,
+  "main": ".compensate-header-height--long",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.thoughtworks.com/en-us/clients/porsche",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 4685,
+  "scrollWidth": 366,
+  "root": "main, [role=\"main\"]",
+  "rootFallback": true,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Inter, \"Noto Sans SC\", sans-serif",
+    "n": 42
+   },
+   {
+    "stack": "Bitter, \"Noto Serif SC\", serif",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "Inter 300 normal",
+   "Inter 300 italic",
+   "Inter 600 normal",
+   "Bitter 700 normal",
+   "FontAwesome 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/19.2 360 Inter",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "link": 11
+    },
+    "sample": "About us"
+   },
+   {
+    "key": "16/24 630 Inter",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "link": 5,
+     "h2": 4
+    },
+    "sample": "Back"
+   },
+   {
+    "key": "16/24 360 Inter",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 5
+    },
+    "sample": "Porsche's 2025 strategy is to shape the future of sports cars. The sports car o…"
+   },
+   {
+    "key": "18/21.6 700 Inter",
+    "fontSize": 18,
+    "lineHeight": 21.6,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Mercedes-Benz: Innovative tools for the sales experience of the future"
+   },
+   {
+    "key": "14/16.8 700 Inter",
+    "fontSize": 14,
+    "lineHeight": 16.8,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Cloud"
+   },
+   {
+    "key": "14/21 630 Inter",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Platforms"
+   },
+   {
+    "key": "18/27 630 Inter",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "630",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "span": 2
+    },
+    "sample": "Porsche"
+   },
+   {
+    "key": "18/27 360 Inter",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h6": 2
+    },
+    "sample": "Moving to the cloud"
+   },
+   {
+    "key": "24/28.8 700 Bitter",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "700",
+    "fontFamily": "Bitter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Customer-focused solutions for the transformation towards a digital car manufac…"
+   },
+   {
+    "key": "24/28.8 700 Inter",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "How can we help you achieve faster growth?"
+   },
+   {
+    "key": "20/24 700 Inter",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "blockquote": 1
+    },
+    "sample": "Together with Thoughtworks we created personalized experiences across all touch…"
+   },
+   {
+    "key": "14/20 700 Inter",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Menu"
+   },
+   {
+    "key": "12/18 360 Inter",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "360",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 29
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 7
+   },
+   {
+    "color": "rgb(34, 29, 31)",
+    "n": 7
+   }
+  ],
+  "container": {
+   "left": 24,
+   "right": 24,
+   "content": 312,
+   "leftCommon": {
+    "x": 24,
+    "n": 12
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":54,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"header.cmp-header.sticky-header","firstText":"Menu"},
+  {"i":1,"region":"main","y":54,"h":300,"background":"rgb(34, 29, 31)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.clientstorybanner.image","firstText":"Porsche"},
+  {"i":2,"region":"main","y":354,"h":70,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.backNavigation.aem-GridColumn","firstText":"Back"},
+  {"i":3,"region":"main","y":424,"h":158,"background":"rgb(255, 255, 255)","paddingTop":16,"paddingBottom":0,"selectorHint":"div.tags.aem-GridColumn","firstText":"Cloud"},
+  {"i":4,"region":"main","y":582,"h":1754,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.aem-GridColumn","firstText":"Porsche's 2025 strategy is to shape the future of sports ca…"},
+  {"i":5,"region":"main","y":2336,"h":32,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.sharing.aem-GridColumn--offset--small-only--0","firstText":""},
+  {"i":6,"region":"main","y":2368,"h":1207,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Platforms"},
+  {"i":7,"region":"main","y":3574,"h":294,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"How can we help you achieve faster growth?"},
+  {"i":8,"region":"footer","y":3868,"h":817,"background":"none","paddingTop":0,"paddingBottom":24,"selectorHint":"footer.footer__container","firstText":"Company"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Thoughtworks","x":24,"y":17,"w":136,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,48],"src":"https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/thoughtworks-logo.svg","href":"https://www.thoughtworks.com/en-us","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Menu","x":274,"y":1,"w":62,"h":52,"fontFamily":"Inter","fontSize":14,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Porsche | Thoughtworks","x":0,"y":54,"w":360,"h":300,"fit":"cover","shape":{"pos":"50% 0%"},"natural":[360,300],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_porsche:360?wid=360&hei=300&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Porsche","x":24,"y":127,"w":72,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Customer-focused solutions for the transformation towards a digital car manufac…","x":24,"y":166,"w":312,"h":115,"fontFamily":"Bitter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Back","x":44,"y":369,"w":38,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Social share button","x":330,"y":372,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://www.thoughtworks.com/etc.clientlibs/thoughtworks/clientlibs/clientlib-site/resources/images/share-fill.svg"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Cloud","x":24,"y":460,"w":72,"h":41,"fontFamily":"Inter","fontSize":14,"lineHeight":16.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/cloud"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Digital transformation","x":116,"y":460,"w":179,"h":41,"fontFamily":"Inter","fontSize":14,"lineHeight":16.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/digital-transformation"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Client story","x":24,"y":521,"w":111,"h":41,"fontFamily":"Inter","fontSize":14,"lineHeight":16.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Porsche's 2025 strategy is to shape the future of sports cars. The sports car o…","x":24,"y":614,"w":312,"h":216,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(34, 29, 31)","lines":9},
+  {"section":4,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Moving to the cloud","x":24,"y":854,"w":312,"h":27,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(34, 29, 31)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Organizational and cultural change was essential for scalability and transforma…","x":24,"y":905,"w":312,"h":168,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(34, 29, 31)","lines":7},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Porsche had the goal to move services to the cloud in order to be independent o…","x":24,"y":1097,"w":312,"h":240,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(34, 29, 31)","lines":10},
+  {"section":4,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Business transformation through cultural change","x":24,"y":1361,"w":312,"h":54,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(34, 29, 31)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"For a successful business transformation, a cultural change and constant commun…","x":24,"y":1439,"w":312,"h":312,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(34, 29, 31)","lines":13},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Working in an agile and iterative manner with customer-focus at the center of a…","x":24,"y":1775,"w":312,"h":192,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(34, 29, 31)","lines":8},
+  {"section":4,"region":"main","kind":"text","tag":"blockquote","role":null,"text":"Together with Thoughtworks we created personalized experiences across all touch…","x":34,"y":2027,"w":292,"h":144,"fontFamily":"Inter","fontSize":20,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":6},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"My Porsche’ Portfolio Member about the partnership with Thoughtworks","x":58,"y":2198,"w":262,"h":75,"fontFamily":"Inter","fontSize":18,"lineHeight":27,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":24,"y":2368,"w":311,"h":202,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[424,280],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_mercedes-benz3:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0","href":"https://www.thoughtworks.com/en-us/clients/daimler"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"link","text":"Platforms","x":34,"y":2475,"w":113,"h":27,"fontFamily":"Inter","fontSize":14,"lineHeight":21,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/daimler"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"link","text":"Mercedes-Benz: Innovative tools for the sales experience of the future","x":78,"y":2528,"w":253,"h":128,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.thoughtworks.com/en-us/clients/daimler"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":78,"y":2662,"w":253,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/daimler"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":24,"y":2770,"w":311,"h":202,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[424,280],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_manheim-express:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0","href":"https://www.thoughtworks.com/en-us/clients/manheim-express"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"link","text":"Mobile","x":34,"y":2877,"w":94,"h":27,"fontFamily":"Inter","fontSize":14,"lineHeight":21,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/manheim-express"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"link","text":"Manheim: Manheim’s new mobile app fuels a new era of convenience for car dealers","x":78,"y":2930,"w":253,"h":128,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"href":"https://www.thoughtworks.com/en-us/clients/manheim-express"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":78,"y":3064,"w":253,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/manheim-express"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":24,"y":3172,"w":311,"h":202,"fit":"cover","shape":{"pos":"0% 50%"},"natural":[424,280],"src":"https://s7d1.scene7.com/is/image/thoughtworks/cs_banner_the-trainline:Card?wid=424&hei=280&qlt=90%2C0&resMode=bicub&op_usm=1.75%2C0.3%2C2%2C0","href":"https://www.thoughtworks.com/en-us/clients/the-trainline"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"link","text":"Legacy modernization","x":34,"y":3279,"w":199,"h":27,"fontFamily":"Inter","fontSize":14,"lineHeight":21,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/the-trainline"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"link","text":"Trainline: A ten-year strategic business alliance with Europe’s leading rail an…","x":78,"y":3332,"w":253,"h":128,"fontFamily":"Inter","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4,"href":"https://www.thoughtworks.com/en-us/clients/the-trainline"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"link","text":"Read more","x":78,"y":3466,"w":253,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients/the-trainline"},
+  {"section":7,"region":"main","kind":"text","tag":"h2","role":"h2","text":"How can we help you achieve faster growth?","x":24,"y":3638,"w":312,"h":58,"fontFamily":"Inter","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Get in touch","x":109,"y":3756,"w":142,"h":48,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.thoughtworks.com/en-us/contact-us"},
+  {"section":8,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Company","x":0,"y":3869,"w":360,"h":73,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"About us","x":24,"y":3941,"w":67,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"What we do","x":24,"y":3980,"w":89,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Partnerships","x":24,"y":4019,"w":94,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/partnerships"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Who we work with","x":24,"y":4058,"w":137,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/clients"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"AI/works™","x":24,"y":4098,"w":74,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/ai/works"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Agent/works™","x":24,"y":4137,"w":104,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai/agent/works"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"AI Labs","x":24,"y":4176,"w":55,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://research.thoughtworks.com/"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"News","x":24,"y":4215,"w":43,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/news"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Diversity, Equity and Inclusion","x":24,"y":4254,"w":223,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/about-us/diversity-and-inclusion"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":24,"y":4293,"w":58,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/careers"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":24,"y":4333,"w":82,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.thoughtworks.com/en-us/contact-us"},
+  {"section":8,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Insights","x":0,"y":4384,"w":360,"h":72,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":8,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Site info","x":0,"y":4457,"w":360,"h":72,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":8,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Connect with us","x":0,"y":4546,"w":360,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"630","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":77,"y":4586,"w":21,"h":21,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/thoughtworks/"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":114,"y":4586,"w":10,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/Thoughtworks"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":139,"y":4586,"w":22,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://x.com/thoughtworks/"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":177,"y":4586,"w":26,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"javascript:"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":219,"y":4586,"w":24,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/user/thoughtworks"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":259,"y":4586,"w":24,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/thoughtworks/"},
+  {"section":8,"region":"footer","kind":"text","tag":"div","role":null,"text":"© 2026 Thoughtworks, Inc.","x":0,"y":4627,"w":360,"h":18,"fontFamily":"Inter","fontSize":12,"lineHeight":18,"fontWeight":"360","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1}
+ ]
+}

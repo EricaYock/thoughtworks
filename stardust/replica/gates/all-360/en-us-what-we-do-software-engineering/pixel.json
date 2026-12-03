@@ -1,0 +1,499 @@
+{
+  "a": "stardust/replica/gates/all-360/en-us-what-we-do-software-engineering/origin.png",
+  "b": "stardust/replica/gates/all-360/en-us-what-we-do-software-engineering/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 11802,
+    "mode": "overlap"
+  },
+  "heightDelta": 8,
+  "differingPixels": 76696,
+  "pct": 1.81,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-us-what-we-do-software-engineering/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 5.61,
+  "textBoxes": 222,
+  "textPixels": 733209,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 13.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 1.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 1.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 1.2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 1
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 1.3
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 2.6
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 2
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 2.8
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 1.5
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 1.6
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 2.6
+    },
+    {
+      "y0": 11500,
+      "y1": 11802,
+      "pct": 4.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.92,
+    "differingPixels": 39090,
+    "compared": {
+      "width": 360,
+      "height": 11812,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4339,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 10452,
+        "shift": 2,
+        "cumulative": 1
+      },
+      {
+        "y": 11489,
+        "shift": -9,
+        "cumulative": -8
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 12,
+    "insertedRows": 2,
+    "deletedRows": 10,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 13.3,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 1
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.2,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 2
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 4.3,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 11500,
+        "y1": 11810,
+        "pct": 0.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-us-what-we-do-software-engineering/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 118,
+    "totalShift": 12,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/software-engineering",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/software-engineering",
+      "source": "https://www.thoughtworks.com/en-us/what-we-do/software-engineering",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "1db448e87f5c1530",
+      "archetype": "5276b18d4c4b219f",
+      "captures": "f5f892f83caf84c1",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "77e46d2288f251f6",
+      "shared code": "24bb399e0fcc0017",
+      "block back-row": "b490e04f231479c2",
+      "block banner-carousel": "45ea20e4f415c903",
+      "block client-stories": "3ca2243f23c45a6f",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block hero-video": "f30b83ae1e82d0f6",
+      "block icon-list": "1ce808d125df5e0d",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block insight-cards": "9c63c1e8a2f6c77e",
+      "block metrics": "946fb354c7fa9fbc",
+      "block promo-banner": "41d3072507552efc",
+      "block text-cta": "81483b98abf9c6bf",
+      "block vtabs": "0a3167a560427d08"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 5,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 9,
+          "offPage": 49,
+          "textNodes": 159,
+          "controls": 80,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+            "text": "discover how enterprise teams rate our technical capabilitie",
+            "cutMin": 221,
+            "cutMax": 226
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#of-surveyed-clients-recommend-thoughtworks-for-custom-software-development-services-on-gartner-peer-insights",
+            "text": "98% of surveyed clients recommend thoughtworks for custom so",
+            "cutMin": 218,
+            "cutMax": 218
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "webinar insights to impact with google and thoughtworks",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "webinar beyond dora: metrics, ai and the future of platform ",
+            "cutMin": 278,
+            "cutMax": 278
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#state-of-ai-assisted-software-development-1",
+            "text": "state of ai-assisted software development",
+            "cutMin": 173,
+            "cutMax": 173
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+            "text": "learn more",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+            "text": "thoughtworks and dx join forces to advance software engineer",
+            "cutMin": 230,
+            "cutMax": 230
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list-viewport",
+            "path": "div.icon-list-wrap > div.icon-list-cta > p > span.icon-list-cta-name",
+            "text": "learn more",
+            "cutMin": 90,
+            "cutMax": 90
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 2,
+          "controlHidden": 1,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 11,
+          "offPage": 51,
+          "textNodes": 165,
+          "controls": 87,
+          "total": 3
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T14:48:37.442Z"
+  }
+}

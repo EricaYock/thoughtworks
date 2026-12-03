@@ -1,0 +1,152 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-insights/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-insights/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4446,
+    "mode": "overlap"
+  },
+  "heightDelta": -8361,
+  "differingPixels": 2180824,
+  "pct": 19.16,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-insights/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 11.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 43
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 40.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 28.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 39.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4446,
+      "pct": 0.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 19.16,
+    "differingPixels": 2180824,
+    "compared": {
+      "width": 2560,
+      "height": 4446,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 11.3,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 43,
+        "unaligned": 43
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 40.3,
+        "unaligned": 40.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 28.6,
+        "unaligned": 28.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.7,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 39.4,
+        "unaligned": 39.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4446,
+        "pct": 0.4,
+        "unaligned": 0.4
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 71.94,
+      "steps": 1,
+      "totalShift": 8361
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 19.16% > 10%"
+}

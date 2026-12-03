@@ -1,0 +1,1713 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-01T09:29:13Z",
+    "stardustVersion": "0.49.0"
+  },
+  "site": {
+    "originUrl": "https://www.thoughtworks.com",
+    "deployUrl": null,
+    "extractedAt": "2026-11-30T20:03:15.854Z",
+    "pageCap": null,
+    "totalDiscovered": 43,
+    "crawled": 43,
+    "scope": "site-plan (43 pages, fixed)",
+    "captureGaps": [
+      {
+        "root": "/en-us",
+        "slug": "en-us",
+        "linked": 87,
+        "uncaptured": [
+          "/en-us/about-us/accessibility",
+          "/en-us/about-us/awards-recognition",
+          "/en-us/about-us/diversity-and-inclusion",
+          "/en-us/about-us/events",
+          "/en-us/about-us/history",
+          "/en-us/about-us/leaders",
+          "/en-us/about-us/news",
+          "/en-us/about-us/news/media-resources",
+          "/en-us/about-us/our-purpose",
+          "/en-us/about-us/partnerships",
+          "/en-us/about-us/partnerships/cloud/aws",
+          "/en-us/about-us/partnerships/cloud/google-cloud",
+          "/en-us/about-us/partnerships/cloud/microsoft",
+          "/en-us/about-us/partnerships/technology/Anthropic",
+          "/en-us/about-us/partnerships/technology/Nvidia",
+          "/en-us/about-us/partnerships/technology/databricks",
+          "/en-us/about-us/partnerships/technology/mechanical-orchard",
+          "/en-us/about-us/partnerships/technology/snowflake",
+          "/en-us/about-us/privacy-policy",
+          "/en-us/about-us/social-change",
+          "/en-us/about-us/sustainability",
+          "/en-us/careers/access",
+          "/en-us/careers/benefits",
+          "/en-us/careers/graduates",
+          "/en-us/careers/jobs",
+          "/en-us/careers/learning-and-development",
+          "/en-us/careers/our-process",
+          "/en-us/clients/Bosch-Mobility-Aftermarket",
+          "/en-us/clients/DKatalis",
+          "/en-us/clients/Splio",
+          "/en-us/clients/WorkflowMAX",
+          "/en-us/clients/financial-services/paypal-china",
+          "/en-us/clients/foxtel-group",
+          "/en-us/clients/latam-emantto",
+          "/en-us/clients/life-sciences-and-medtech",
+          "/en-us/clients/major-multinational-retailer",
+          "/en-us/clients/manufacturing-and-engineering",
+          "/en-us/clients/power-and-utilities",
+          "/en-us/clients/ritchie-bros-auctioneers",
+          "/en-us/clients/scaleups",
+          "/en-us/clients/transforming-unstructured-operational-knowledge-into-ai-driven-e",
+          "/en-us/clients/united-states-department-of-veterans-affairs",
+          "/en-us/insights/articles",
+          "/en-us/insights/blog",
+          "/en-us/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+          "/en-us/insights/books",
+          "/en-us/insights/decoder",
+          "/en-us/insights/looking-glass",
+          "/en-us/insights/podcasts",
+          "/en-us/insights/preference-center",
+          "/en-us/insights/reports/2026-gartner--magic-quadrant--for-custom-software-development-se",
+          "/en-us/insights/reports/global-cio-survey-2026",
+          "/en-us/insights/topic/cloud",
+          "/en-us/insights/topic/customer-experience",
+          "/en-us/insights/topic/legacy-modernization",
+          "/en-us/insights/topic/machine-learning-and-ai",
+          "/en-us/insights/topic/platforms",
+          "/en-us/tai",
+          "/en-us/what-we-do/enterprise-ai/agent/works"
+        ]
+      }
+    ]
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-11-30T20:03:15.854Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "en-us-about-us",
+      "url": "https://www.thoughtworks.com/en-us/about-us",
+      "title": "About us | Thoughtworks United States",
+      "type": "static",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:55:58.602Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-01T06:27:58Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-about-us.json",
+      "prototypePath": "stardust/prototypes/en-us-about-us-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us-ai-works",
+      "url": "https://www.thoughtworks.com/en-us/ai/works",
+      "title": "Agentic Development Platform | AI/works™| Thoughtworks",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:58:06.822Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-01T07:13:47Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T09:29:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-ai-works.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us-alumni",
+      "url": "https://www.thoughtworks.com/en-us/alumni",
+      "title": "Afterworks: The Thoughtworks alumni network | Thoughtworks United States",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:56:21.922Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T08:15:05Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-alumni.json",
+      "prototypePath": null,
+      "migratedPath": "/en-us/alumni"
+    },
+    {
+      "slug": "en-us-careers",
+      "url": "https://www.thoughtworks.com/en-us/careers",
+      "title": "Careers | Thoughtworks United States",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:55:22.302Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T08:15:05Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-careers.json",
+      "prototypePath": null,
+      "migratedPath": "/en-us/careers"
+    },
+    {
+      "slug": "en-us-clients-automotive",
+      "url": "https://www.thoughtworks.com/en-us/clients/automotive",
+      "title": "Automotive | Thoughtworks United States",
+      "type": "industry",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:58:57.085Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T01:57:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-automotive.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/clients/automotive/index.html"
+    },
+    {
+      "slug": "en-us-clients-cleantech-energy-utilities",
+      "url": "https://www.thoughtworks.com/en-us/clients/cleantech-energy-utilities",
+      "title": "Energy | Thoughtworks United States",
+      "type": "industry",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:59:04.464Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T01:57:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-cleantech-energy-utilities.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/clients/cleantech-energy-utilities/index.html"
+    },
+    {
+      "slug": "en-us-clients-engineering-research",
+      "url": "https://www.thoughtworks.com/en-us/clients/engineering-research",
+      "title": "Thoughtworks AI Labs | Research for reliable AI in critical systems at scale",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:58:15.558Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-01T07:13:47Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T09:29:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-engineering-research.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "finalUrl": "https://research.thoughtworks.com/"
+    },
+    {
+      "slug": "en-us-clients-financial-services",
+      "url": "https://www.thoughtworks.com/en-us/clients/financial-services",
+      "title": "Financial Services | Thoughtworks United States",
+      "type": "industry",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:59:43.365Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T01:57:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-financial-services.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/clients/financial-services/index.html"
+    },
+    {
+      "slug": "en-us-clients-media-publishing",
+      "url": "https://www.thoughtworks.com/en-us/clients/media-publishing",
+      "title": "Media and Publishing | Thoughtworks United States",
+      "type": "industry",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:59:36.654Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T01:57:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-media-publishing.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/clients/media-publishing/index.html"
+    },
+    {
+      "slug": "en-us-clients-not-for-profit",
+      "url": "https://www.thoughtworks.com/en-us/clients/not-for-profit",
+      "title": "Not-for-profit | Thoughtworks United States",
+      "type": "industry",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T20:00:17.319Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T01:57:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-not-for-profit.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/clients/not-for-profit/index.html"
+    },
+    {
+      "slug": "en-us-clients-porsche",
+      "url": "https://www.thoughtworks.com/en-us/clients/porsche",
+      "title": "Porsche | Thoughtworks | Thoughtworks United States",
+      "type": "case-study",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T20:00:28.577Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-01T00:51:08Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T01:02:27Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-porsche.json",
+      "prototypePath": "stardust/prototypes/en-us-clients-porsche-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us-clients-public-sector",
+      "url": "https://www.thoughtworks.com/en-us/clients/public-sector",
+      "title": "Public Sector | Thoughtworks United States",
+      "type": "industry",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:58:58.250Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T01:57:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-public-sector.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/clients/public-sector/index.html"
+    },
+    {
+      "slug": "en-us-clients-retail-ecommerce",
+      "url": "https://www.thoughtworks.com/en-us/clients/retail-ecommerce",
+      "title": "Retail and E-commerce | Thoughtworks United States",
+      "type": "industry",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:59:38.273Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-30T22:09:52Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-30T23:56:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-retail-ecommerce.json",
+      "prototypePath": "stardust/prototypes/en-us-clients-retail-ecommerce-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us-clients-sf-express",
+      "url": "https://www.thoughtworks.com/en-us/clients/sf-express",
+      "title": "SF Express | Transforming Logistics | Thoughtworks United States",
+      "type": "case-study",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:59:50.949Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T02:07:31Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-sf-express.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/clients/sf-express/index.html"
+    },
+    {
+      "slug": "en-us-clients-travel-transport",
+      "url": "https://www.thoughtworks.com/en-us/clients/travel-transport",
+      "title": "Travel and Transport | Thoughtworks United States",
+      "type": "industry",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T20:00:17.326Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T01:57:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients-travel-transport.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/clients/travel-transport/index.html"
+    },
+    {
+      "slug": "en-us-clients",
+      "url": "https://www.thoughtworks.com/en-us/clients",
+      "title": "Who we work with | Thoughtworks United States",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:54:21.241Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-01T07:13:47Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T09:29:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-clients.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us-contact-us",
+      "url": "https://www.thoughtworks.com/en-us/contact-us",
+      "title": "Contact us | Thoughtworks United States",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:56:17.913Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T08:15:05Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-contact-us.json",
+      "prototypePath": null,
+      "migratedPath": "/en-us/contact-us"
+    },
+    {
+      "slug": "en-us-engineering",
+      "url": "https://www.thoughtworks.com/en-us/engineering",
+      "title": "Engineering | Thoughtworks United States",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:55:39.217Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-01T07:13:47Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T09:29:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-engineering.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us-how-we-work",
+      "url": "https://www.thoughtworks.com/en-us/how-we-work",
+      "title": "Thoughtworks: A leading technology consultancy | Thoughtworks United States",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:54:40.029Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-30T22:40:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-how-we-work.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/how-we-work/index.html",
+      "finalUrl": "https://www.thoughtworks.com/en-us"
+    },
+    {
+      "slug": "en-us-insights",
+      "url": "https://www.thoughtworks.com/en-us/insights",
+      "title": "Insights | Thoughtworks United States",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:54:59.237Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-01T05:47:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T05:47:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-insights.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/insights/index.html"
+    },
+    {
+      "slug": "en-us-paradigmshift",
+      "url": "https://www.thoughtworks.com/en-us/paradigmshift",
+      "title": "ParadigmShift | Thoughtworks United States",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:55:42.986Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T08:48:27Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-paradigmshift.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us-perspectives",
+      "url": "https://www.thoughtworks.com/en-us/perspectives",
+      "title": "Perspectives | Thoughtworks United States",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:55:19.512Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-01T05:47:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T05:47:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-perspectives.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/perspectives/index.html"
+    },
+    {
+      "slug": "en-us-radar",
+      "url": "https://www.thoughtworks.com/en-us/radar",
+      "title": "Technology Radar | Guide to technology landscape | Thoughtworks United States",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:55:13.245Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T08:48:27Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-radar.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us-reinvent",
+      "url": "https://www.thoughtworks.com/en-us/reinvent",
+      "title": "re:Invent | Thoughtworks United States",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:55:32.057Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T08:48:27Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-reinvent.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us-what-we-do-customer-experience",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do/customer-experience",
+      "title": "Customer Experience Services | Thoughtworks United States",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:57:02.039Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T00:15:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do-customer-experience.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/what-we-do/customer-experience/index.html",
+      "finalUrl": "https://www.thoughtworks.com/en-us/what-we-do/customer-experience?f-topic=Extended%20reality,Experience%20design,User%20experience,Customer%20experience"
+    },
+    {
+      "slug": "en-us-what-we-do-data-modernization",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do/data-modernization",
+      "title": "Data Modernization Services | Thoughtworks United States",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:57:16.909Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T00:15:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do-data-modernization.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/what-we-do/data-modernization/index.html",
+      "finalUrl": "https://www.thoughtworks.com/en-us/what-we-do/data-modernization?f-topic=AI%20and%20ML,Data%20engineering,Data%20mesh,Data%20science%20and%20analytics,Data%20strategy,Legacy%20modernization"
+    },
+    {
+      "slug": "en-us-what-we-do-enterprise-ai",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai",
+      "title": "Enterprise AI Services | Thoughtworks United States",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:58:18.052Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T00:15:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do-enterprise-ai.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/what-we-do/enterprise-ai/index.html",
+      "finalUrl": "https://www.thoughtworks.com/en-us/what-we-do/enterprise-ai?f-topic=Generative%20AI,AI%20and%20ML,Data%20strategy"
+    },
+    {
+      "slug": "en-us-what-we-do-legacy-modernization",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do/legacy-modernization",
+      "title": "Legacy Modernization Services | Thoughtworks United States",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:57:38.037Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T00:15:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do-legacy-modernization.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/what-we-do/legacy-modernization/index.html",
+      "finalUrl": "https://www.thoughtworks.com/en-us/what-we-do/legacy-modernization?f-topic=Product%20innovation,Legacy%20modernization,Data%20strategy,Managed%20services"
+    },
+    {
+      "slug": "en-us-what-we-do-managed-services",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do/managed-services",
+      "title": "Managed Services | Thoughtworks United States",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:57:56.944Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T00:15:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do-managed-services.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/what-we-do/managed-services/index.html",
+      "finalUrl": "https://www.thoughtworks.com/en-us/what-we-do/managed-services?f-topic=Managed%20services,Infrastructure"
+    },
+    {
+      "slug": "en-us-what-we-do-product-development",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do/product-development",
+      "title": "Product Development Services | Thoughtworks United States",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:57:43.365Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T00:15:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do-product-development.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/what-we-do/product-development/index.html",
+      "finalUrl": "https://www.thoughtworks.com/en-us/what-we-do/product-development?f-topic=Product%20innovation"
+    },
+    {
+      "slug": "en-us-what-we-do-software-defined-vehicles",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do/software-defined-vehicles",
+      "title": "Software-defined Vehicles | Thoughtworks United States",
+      "type": "industry",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:56:36.853Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T01:57:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do-software-defined-vehicles.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/what-we-do/software-defined-vehicles/index.html"
+    },
+    {
+      "slug": "en-us-what-we-do-software-engineering",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do/software-engineering",
+      "title": "Software Engineering Services | Thoughtworks United States",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:56:57.524Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-30T22:08:21Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-30T23:08:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-30T23:08:49Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do-software-engineering.json",
+      "prototypePath": "stardust/prototypes/en-us-what-we-do-software-engineering-proposed.html",
+      "migratedPath": "stardust/migrated/en-us/what-we-do/software-engineering/index.html",
+      "finalUrl": "https://www.thoughtworks.com/en-us/what-we-do/software-engineering?f-topic=Engineering%20effectiveness,Generative%20AI,Agile%20engineering%20practices,Platforms,Technology%20strategy,AI%20and%20ML"
+    },
+    {
+      "slug": "en-us-what-we-do-technology-advisory-services",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do/technology-advisory-services",
+      "title": "Technology Advisory Services | Thoughtworks United States",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:58:25.556Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T00:15:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do-technology-advisory-services.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/what-we-do/technology-advisory-services/index.html",
+      "finalUrl": "https://www.thoughtworks.com/en-us/what-we-do/technology-advisory-services?f-topic=Technology%20strategy,Leadership"
+    },
+    {
+      "slug": "en-us-what-we-do",
+      "url": "https://www.thoughtworks.com/en-us/what-we-do",
+      "title": "What we do | Thoughtworks United States",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:54:34.718Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-01T07:13:47Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T09:29:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us-what-we-do.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-us",
+      "url": "https://www.thoughtworks.com/en-us",
+      "title": "Thoughtworks: A leading technology consultancy | Thoughtworks United States",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:54:12.450Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-30T22:40:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-us.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en-us/index.html"
+    },
+    {
+      "slug": "index",
+      "url": "https://www.thoughtworks.com/",
+      "title": "Thoughtworks: A leading technology consultancy | Thoughtworks",
+      "type": "landing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:53:12.587Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-30T21:25:40Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "insights-articles-building-what-matters-with-marty-cagan",
+      "url": "https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan",
+      "title": "Building what matters in the AI era: A conversation with Marty Cagan | Thoughtworks",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:53:33.530Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T03:36:27Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/insights-articles-building-what-matters-with-marty-cagan.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/insights/articles/building-what-matters-with-marty-cagan/index.html"
+    },
+    {
+      "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+      "url": "https://www.thoughtworks.com/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+      "title": "Sovereign AI: A practical approach to models, infrastructure and control | Thoughtworks",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:53:21.079Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-01T02:33:11Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T02:52:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.json",
+      "prototypePath": "stardust/prototypes/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-proposed.html",
+      "migratedPath": "stardust/migrated/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html"
+    },
+    {
+      "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+      "title": "How we cut AI forecast costs by 72% with Crusoe | Thoughtworks",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:53:55.724Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T03:36:27Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast/index.html"
+    },
+    {
+      "slug": "insights-topic-machine-learning-and-ai",
+      "url": "https://www.thoughtworks.com/insights/topic/machine-learning-and-ai",
+      "title": "Artificial Intelligence | Thoughtworks",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:53:16.868Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-01T05:47:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T05:47:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/insights-topic-machine-learning-and-ai.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/insights/topic/machine-learning-and-ai/index.html"
+    },
+    {
+      "slug": "insights",
+      "url": "https://www.thoughtworks.com/insights",
+      "title": "Insights | Thoughtworks",
+      "type": "listing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:54:00.812Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-01T04:07:28Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/insights.json",
+      "prototypePath": "stardust/prototypes/insights-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "profiles-service-line-leads-joe-murray",
+      "url": "https://www.thoughtworks.com/profiles/service-line-leads/joe-murray",
+      "title": "Joe Murray | Thoughtworks",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:53:22.266Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T08:15:06Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/profiles-service-line-leads-joe-murray.json",
+      "prototypePath": null,
+      "migratedPath": "/profiles/service-line-leads/joe-murray"
+    },
+    {
+      "slug": "radar-faq",
+      "url": "https://www.thoughtworks.com/radar/faq",
+      "title": "FAQ | Thoughtworks",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T19:53:13.181Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-01T08:48:27Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/radar-faq.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-01T08:05:54Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/en-us/about-us",
+        "outputPath": "en-us/about-us/index.html",
+        "slug": "en-us-about-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/ai/works",
+        "outputPath": "en-us/ai/works/index.html",
+        "slug": "en-us-ai-works",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/alumni",
+        "outputPath": "en-us/alumni/index.html",
+        "slug": "en-us-alumni",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/careers",
+        "outputPath": "en-us/careers/index.html",
+        "slug": "en-us-careers",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/automotive",
+        "outputPath": "en-us/clients/automotive/index.html",
+        "slug": "en-us-clients-automotive",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/cleantech-energy-utilities",
+        "outputPath": "en-us/clients/cleantech-energy-utilities/index.html",
+        "slug": "en-us-clients-cleantech-energy-utilities",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/engineering-research",
+        "outputPath": "en-us/clients/engineering-research/index.html",
+        "slug": "en-us-clients-engineering-research",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/financial-services",
+        "outputPath": "en-us/clients/financial-services/index.html",
+        "slug": "en-us-clients-financial-services",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/media-publishing",
+        "outputPath": "en-us/clients/media-publishing/index.html",
+        "slug": "en-us-clients-media-publishing",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/not-for-profit",
+        "outputPath": "en-us/clients/not-for-profit/index.html",
+        "slug": "en-us-clients-not-for-profit",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/porsche",
+        "outputPath": "en-us/clients/porsche/index.html",
+        "slug": "en-us-clients-porsche",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/public-sector",
+        "outputPath": "en-us/clients/public-sector/index.html",
+        "slug": "en-us-clients-public-sector",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/retail-ecommerce",
+        "outputPath": "en-us/clients/retail-ecommerce/index.html",
+        "slug": "en-us-clients-retail-ecommerce",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/sf-express",
+        "outputPath": "en-us/clients/sf-express/index.html",
+        "slug": "en-us-clients-sf-express",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients/travel-transport",
+        "outputPath": "en-us/clients/travel-transport/index.html",
+        "slug": "en-us-clients-travel-transport",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/clients",
+        "outputPath": "en-us/clients/index.html",
+        "slug": "en-us-clients",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/contact-us",
+        "outputPath": "en-us/contact-us/index.html",
+        "slug": "en-us-contact-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/engineering",
+        "outputPath": "en-us/engineering/index.html",
+        "slug": "en-us-engineering",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/how-we-work",
+        "outputPath": "en-us/how-we-work/index.html",
+        "slug": "en-us-how-we-work",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/insights",
+        "outputPath": "en-us/insights/index.html",
+        "slug": "en-us-insights",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/paradigmshift",
+        "outputPath": "en-us/paradigmshift/index.html",
+        "slug": "en-us-paradigmshift",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/perspectives",
+        "outputPath": "en-us/perspectives/index.html",
+        "slug": "en-us-perspectives",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/radar",
+        "outputPath": "en-us/radar/index.html",
+        "slug": "en-us-radar",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/reinvent",
+        "outputPath": "en-us/reinvent/index.html",
+        "slug": "en-us-reinvent",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do/customer-experience",
+        "outputPath": "en-us/what-we-do/customer-experience/index.html",
+        "slug": "en-us-what-we-do-customer-experience",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do/data-modernization",
+        "outputPath": "en-us/what-we-do/data-modernization/index.html",
+        "slug": "en-us-what-we-do-data-modernization",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do/enterprise-ai",
+        "outputPath": "en-us/what-we-do/enterprise-ai/index.html",
+        "slug": "en-us-what-we-do-enterprise-ai",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do/legacy-modernization",
+        "outputPath": "en-us/what-we-do/legacy-modernization/index.html",
+        "slug": "en-us-what-we-do-legacy-modernization",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do/managed-services",
+        "outputPath": "en-us/what-we-do/managed-services/index.html",
+        "slug": "en-us-what-we-do-managed-services",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do/product-development",
+        "outputPath": "en-us/what-we-do/product-development/index.html",
+        "slug": "en-us-what-we-do-product-development",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do/software-defined-vehicles",
+        "outputPath": "en-us/what-we-do/software-defined-vehicles/index.html",
+        "slug": "en-us-what-we-do-software-defined-vehicles",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do/software-engineering",
+        "outputPath": "en-us/what-we-do/software-engineering/index.html",
+        "slug": "en-us-what-we-do-software-engineering",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do/technology-advisory-services",
+        "outputPath": "en-us/what-we-do/technology-advisory-services/index.html",
+        "slug": "en-us-what-we-do-technology-advisory-services",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us/what-we-do",
+        "outputPath": "en-us/what-we-do/index.html",
+        "slug": "en-us-what-we-do",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en-us",
+        "outputPath": "en-us/index.html",
+        "slug": "en-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/insights/articles/building-what-matters-with-marty-cagan",
+        "outputPath": "insights/articles/building-what-matters-with-marty-cagan/index.html",
+        "slug": "insights-articles-building-what-matters-with-marty-cagan",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+        "outputPath": "insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html",
+        "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+        "outputPath": "insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast/index.html",
+        "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/insights/topic/machine-learning-and-ai",
+        "outputPath": "insights/topic/machine-learning-and-ai/index.html",
+        "slug": "insights-topic-machine-learning-and-ai",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/insights",
+        "outputPath": "insights/index.html",
+        "slug": "insights",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/profiles/service-line-leads/joe-murray",
+        "outputPath": "profiles/service-line-leads/joe-murray/index.html",
+        "slug": "profiles-service-line-leads-joe-murray",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/radar/faq",
+        "outputPath": "radar/faq/index.html",
+        "slug": "radar-faq",
+        "outputPathDefault": "trailing-slash"
+      }
+    ],
+    "totalAssetsBundled": 130,
+    "bundledAssets": [
+      "css/canon.css",
+      "css/en-us-clients-porsche.css",
+      "css/en-us-clients-retail-ecommerce.css",
+      "css/en-us-what-we-do-software-engineering.css",
+      "css/index.css",
+      "css/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control.css",
+      "css/motion.css",
+      "favicon-32x32.png",
+      "favicon.ico",
+      "fonts/Inter-Light.woff2",
+      "fonts/Inter-LightItalic.woff2",
+      "fonts/Inter-SemiBold.woff2",
+      "fonts/Inter-SemiBoldItalic.woff2",
+      "fonts/bitter-700-latin-ext.woff",
+      "fonts/bitter-700-latin.woff",
+      "fonts/fontawesome-webfont.woff",
+      "fonts/tw-icons.woff2",
+      "icons/arrow-down-double-line.svg",
+      "icons/au.svg",
+      "icons/big-minus-flamingo.svg",
+      "icons/big-plus-flamingo.svg",
+      "icons/br.svg",
+      "icons/ca.svg",
+      "icons/cl.svg",
+      "icons/cn.svg",
+      "icons/de.svg",
+      "icons/ec.svg",
+      "icons/es.svg",
+      "icons/gb.svg",
+      "icons/global.svg",
+      "icons/header-search-icon.svg",
+      "icons/in.svg",
+      "icons/pause-icon-black.svg",
+      "icons/play-icon-black.svg",
+      "icons/popout-icon-black.svg",
+      "icons/sg.svg",
+      "icons/share-email.svg",
+      "icons/share-fill.svg",
+      "icons/share-link.svg",
+      "icons/share-mastodon.svg",
+      "icons/share-whatsapp.svg",
+      "icons/social-facebook.svg",
+      "icons/social-linkedin.svg",
+      "icons/social-twitter.svg",
+      "icons/tai-stars-icon.svg",
+      "icons/th.svg",
+      "icons/us.svg",
+      "js/chrome.js",
+      "js/en-us-clients-porsche.js",
+      "js/en-us-clients-retail-ecommerce.js",
+      "js/en-us-what-we-do-software-engineering.js",
+      "js/motion.js",
+      "logo.svg",
+      "media/CTA_Platform_banner_3.jpg",
+      "media/Financial-services-firm_desktop_banner.jpg",
+      "media/MD-3060_Gartner MQ_Content_Carousel2_1800x300.jpg",
+      "media/MD-3174_TW_Global_CIO_Featured_Card_1280x880.jpg",
+      "media/Softwareeng_SE forest keyboard blocks_compressed.mp4",
+      "media/Softwareeng_bannerimage.jpg",
+      "media/ab_banner_desktop_cs_banner_fin_services_ai_assisted_software_cubes.jpg.jpg",
+      "media/ab_icon_list_awards_flamingo.jpg",
+      "media/ab_icon_list_awards_jade.jpg",
+      "media/ab_icon_list_awards_turmeric.jpg",
+      "media/ab_image_tile_claude.png",
+      "media/cs_OTTO_loyalty_program_banner_desktop.jpg",
+      "media/cs_banner_VAF_desktop.jpg",
+      "media/cs_banner_bayer_cube_desktop.jpg",
+      "media/cs_banner_clientstory_leading-global-retailer_desktop.jpg",
+      "media/cs_banner_desktop_leading_manufacturing_company_accelerating_mainframe_modernization.jpg",
+      "media/cs_banner_mercedes_benz_desktop.jpg",
+      "media/cs_image_tile_logo_bosch.png",
+      "media/cs_image_tile_logo_dkatalis.png",
+      "media/cs_image_tile_logo_foxtel_group.png",
+      "media/cs_image_tile_logo_latam.png",
+      "media/cs_image_tile_logo_paypal.png",
+      "media/cs_image_tile_logo_porsche.png",
+      "media/cs_image_tile_logo_ritchie_bros.png",
+      "media/cs_image_tile_logo_us_veterans_affairs.png",
+      "media/cs_image_tile_logo_workflow_max.jpg",
+      "media/cs_splio _banner_desktop_2550 x 460.jpg",
+      "media/cs_vertical_tab_Software_engineering_transformation.jpg",
+      "media/cs_vertical_tab_developer_experience.jpg",
+      "media/cs_vertical_tab_engineering_excellence.jpg",
+      "media/cs_vertical_tab_platform_engineering.jpg",
+      "media/cs_vertical_tab_software_engineering_insights.jpg",
+      "media/hp_50-50_card_agent_works_desktop_2.jpg",
+      "media/hp_50-50_card_agent_works_mobile.jpg",
+      "media/hp_50-50_card_ai_works_desktop_2.jpg",
+      "media/hp_50-50_card_ai_works_mobile.jpg",
+      "media/hp_50-50_card_hero_desktop.jpg",
+      "media/hp_50-50_card_hero_mobile.jpg",
+      "media/hp_50-50_card_tech_advisory_desktop.jpg",
+      "media/hp_50-50_card_tech_advisory_mobile.jpg",
+      "media/hp_com_mist_24px_test.jpg",
+      "media/hp_content_carousel_microsoft_badge.jpg",
+      "media/hp_cta_banner_large_careers.jpg",
+      "media/hp_feature_card_carousel_gartner_mq.jpg",
+      "media/hp_image_tile_aws.png",
+      "media/hp_image_tile_databricks.png",
+      "media/hp_image_tile_googlecloud.png",
+      "media/hp_image_tile_mechanical_orchard.png",
+      "media/hp_image_tile_microsoft.png",
+      "media/hp_image_tile_nvedia.png",
+      "media/hp_image_tile_snowflake.png",
+      "media/in_content_carousel_ctabanner_the_dora_report.jpg",
+      "media/in_content_carousel_tr35.jpg",
+      "media/in_contentcard_animation_beyond_dora.jpg",
+      "media/in_contentcard_animation_future_of_software_development.jpg",
+      "media/in_contentcard_animation_image_5.jpg",
+      "media/in_contentcard_animation_insights_to_impact.jpg",
+      "media/in_contentcard_animation_software_engineering_metrics .jpg",
+      "media/insights-articles-sovereign-ai/abs_blogs_016.jpg",
+      "media/insights-articles-sovereign-ai/abs_blogs_024.jpg",
+      "media/insights-articles-sovereign-ai/abs_blogs_056.jpg",
+      "media/insights-articles-sovereign-ai/ar_inline_sovereign_ai_practical_approach1.png",
+      "media/insights-articles-sovereign-ai/ar_inline_sovereign_ai_practical_approach2.png",
+      "media/insights-articles-sovereign-ai/ar_inline_sovereign_ai_practical_approach3.png",
+      "media/insights-articles-sovereign-ai/in_banner_articles-1024.jpg",
+      "media/insights-articles-sovereign-ai/in_banner_articles-1440.jpg",
+      "media/insights-articles-sovereign-ai/in_banner_articles-1800.jpg",
+      "media/insights-articles-sovereign-ai/in_banner_articles-2550.jpg",
+      "media/insights-articles-sovereign-ai/in_banner_articles-360.jpg",
+      "media/insights-articles-sovereign-ai/in_banner_articles-728.jpg",
+      "media/sl_image_tile_aws_partner_logo.jpg",
+      "media/sl_image_tile_dx_partner.jpg",
+      "media/sl_image_tile_google_cloud_partner_logo.jpg",
+      "media/sl_image_tile_microsoft_solutions_partner_logo.jpg",
+      "media/sl_image_tile_spotify_partner.jpg",
+      "media/tw_MD-330_IDC_Infobrief_Content_cards_640_x_440_1.jpg",
+      "media/wechat_qr_code.jpg"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "en-us",
+        "file": "stardust/migrated/en-us/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-how-we-work",
+        "file": "stardust/migrated/en-us/how-we-work/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-what-we-do-software-engineering",
+        "file": "stardust/migrated/en-us/what-we-do/software-engineering/index.html",
+        "assetsBundled": 72
+      },
+      {
+        "slug": "en-us-what-we-do-customer-experience",
+        "file": "stardust/migrated/en-us/what-we-do/customer-experience/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-what-we-do-data-modernization",
+        "file": "stardust/migrated/en-us/what-we-do/data-modernization/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-what-we-do-enterprise-ai",
+        "file": "stardust/migrated/en-us/what-we-do/enterprise-ai/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-what-we-do-legacy-modernization",
+        "file": "stardust/migrated/en-us/what-we-do/legacy-modernization/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-what-we-do-managed-services",
+        "file": "stardust/migrated/en-us/what-we-do/managed-services/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-what-we-do-product-development",
+        "file": "stardust/migrated/en-us/what-we-do/product-development/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-what-we-do-technology-advisory-services",
+        "file": "stardust/migrated/en-us/what-we-do/technology-advisory-services/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-clients-automotive",
+        "file": "stardust/migrated/en-us/clients/automotive/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-clients-cleantech-energy-utilities",
+        "file": "stardust/migrated/en-us/clients/cleantech-energy-utilities/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-clients-financial-services",
+        "file": "stardust/migrated/en-us/clients/financial-services/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-clients-media-publishing",
+        "file": "stardust/migrated/en-us/clients/media-publishing/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-clients-not-for-profit",
+        "file": "stardust/migrated/en-us/clients/not-for-profit/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-clients-public-sector",
+        "file": "stardust/migrated/en-us/clients/public-sector/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-clients-travel-transport",
+        "file": "stardust/migrated/en-us/clients/travel-transport/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-what-we-do-software-defined-vehicles",
+        "file": "stardust/migrated/en-us/what-we-do/software-defined-vehicles/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-clients-sf-express",
+        "file": "stardust/migrated/en-us/clients/sf-express/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+        "file": "stardust/migrated/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control/index.html",
+        "assetsBundled": 60
+      },
+      {
+        "slug": "insights-articles-building-what-matters-with-marty-cagan",
+        "file": "stardust/migrated/insights/articles/building-what-matters-with-marty-cagan/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+        "file": "stardust/migrated/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-insights",
+        "file": "stardust/migrated/en-us/insights/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-perspectives",
+        "file": "stardust/migrated/en-us/perspectives/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "insights-topic-machine-learning-and-ai",
+        "file": "stardust/migrated/insights/topic/machine-learning-and-ai/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-careers",
+        "file": "stardust/migrated/en-us/careers/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-alumni",
+        "file": "stardust/migrated/en-us/alumni/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-contact-us",
+        "file": "stardust/migrated/en-us/contact-us/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "profiles-service-line-leads-joe-murray",
+        "file": "stardust/migrated/profiles/service-line-leads/joe-murray/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-what-we-do",
+        "file": "stardust/migrated/en-us/what-we-do/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-clients",
+        "file": "stardust/migrated/en-us/clients/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-radar",
+        "file": "stardust/migrated/en-us/radar/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "radar-faq",
+        "file": "stardust/migrated/radar/faq/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-reinvent",
+        "file": "stardust/migrated/en-us/reinvent/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-paradigmshift",
+        "file": "stardust/migrated/en-us/paradigmshift/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-us-engineering",
+        "file": "stardust/migrated/en-us/engineering/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-clients-engineering-research",
+        "file": "stardust/migrated/en-us/clients/engineering-research/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "en-us-ai-works",
+        "file": "stardust/migrated/en-us/ai/works/index.html",
+        "assetsBundled": 1
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-01T08:05:54Z",
+      "rendered": [
+        "en-us-clients-engineering-research",
+        "en-us-ai-works"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

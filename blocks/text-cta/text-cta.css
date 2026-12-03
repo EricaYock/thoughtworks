@@ -1,0 +1,410 @@
+/* text-cta — prototype index.css "Text with CTA" + canon .rich */
+.text-cta {
+  padding: 32px var(--gutter);
+  background-color: var(--c-paper);
+}
+
+.text-cta.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.text-cta.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.text-cta .text-cta-inner {
+  text-align: center;
+}
+
+.text-cta .text-cta-inner h2 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.text-cta .text-cta-inner h3 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.text-cta .text-cta-inner p {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+/* the source's highlight span renders in ink inside this module */
+.text-cta .text-cta-inner :is(h2, h3) em {
+  font-style: normal;
+  color: var(--c-ink);
+}
+
+.text-cta .text-cta-cta {
+  margin-top: 32px;
+}
+
+@media (width >= 768px) {
+  .text-cta .text-cta-inner {
+    margin: 0 91px;
+  }
+}
+
+@media (width >= 992px) {
+  .text-cta .text-cta-inner h2 {
+    font-size: 34px;
+  }
+
+  .text-cta .text-cta-inner h3 {
+    font-size: 28px;
+  }
+
+  .text-cta .text-cta-inner p {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1024px) {
+  .text-cta .text-cta-inner {
+    margin: 0 77px;
+  }
+}
+
+@media (width >= 1440px) {
+  .text-cta .text-cta-inner {
+    margin: 0 227px;
+  }
+}
+
+@media (width >= 1800px) {
+  .text-cta .text-cta-inner {
+    margin: 0 252px;
+  }
+}
+
+/* arrow links: element arrow (span.cta-arrow) after the source's space, replaces the ::after */
+.text-cta a.button.secondary::after,
+.text-cta a.button.accent::after {
+  content: none;
+}
+
+.text-cta .cta-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 0 1px calc(0.5rem + 4.5px);
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(45deg);
+}
+
+.text-cta a.button.accent .cta-arrow {
+  width: 12px;
+  height: 12px;
+}
+
+/* variant left — program template: left-aligned copy and link on the 24 / 32 px / 80 % grid */
+.text-cta.left {
+  padding: 0 24px;
+}
+
+.text-cta.left.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.text-cta.left .text-cta-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 0;
+  text-align: left;
+}
+
+.text-cta.left .text-cta-cta {
+  margin-top: 0;
+}
+
+@media (width >= 576px) {
+  .text-cta.left {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .text-cta.left {
+    padding-right: max(10%, (100% - 1624px) / 2);
+    padding-left: max(10%, (100% - 1624px) / 2);
+  }
+
+  .text-cta.left .text-cta-inner {
+    margin: 0;
+  }
+}
+
+/* h6 statement line (source text-typography h6; program sibling enterprise-ai) */
+.text-cta .text-cta-inner h6 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 27px;
+}
+
+@media (width >= 992px) {
+  .text-cta .text-cta-inner h6 {
+    font-size: 24px;
+    line-height: 36px;
+  }
+}
+
+/* variant intro — listing sibling perspectives (source text-with-CTA holding the page h1):
+   centred h1 / h3 / copy column, 24 px inset below 768, 922 px column at 1440, the
+   source's blank lines (h6 / p spacers), large primary button from 992 */
+.text-cta.intro {
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.text-cta.intro .text-cta-inner {
+  margin: 0;
+}
+
+.text-cta.intro .text-cta-inner h1 {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.text-cta.intro .text-cta-inner h6 {
+  font-size: 18px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.text-cta.intro .text-cta-inner :is(h1, h3, h6, p) {
+  margin: 0;
+}
+
+.text-cta.intro .text-cta-cta a.button.primary {
+  padding: 15px 24px;
+}
+
+@media (width >= 768px) {
+  .text-cta.intro {
+    padding-right: var(--gutter);
+    padding-left: var(--gutter);
+  }
+}
+
+@media (width >= 992px) {
+  .text-cta.intro .text-cta-inner h1 {
+    font-size: 40px;
+  }
+
+  .text-cta.intro .text-cta-cta a.button.primary {
+    padding: 23px 32px;
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .text-cta.intro {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+}
+
+@media (width >= 1440px) {
+  .text-cta.intro .text-cta-inner {
+    margin: 0 115px;
+  }
+
+  .text-cta.intro .text-cta-inner h1 {
+    font-size: 56px;
+  }
+
+  .text-cta.intro .text-cta-inner h3 {
+    font-size: 32px;
+  }
+
+  .text-cta.intro .text-cta-inner h6 {
+    font-size: 24px;
+  }
+}
+
+/* variant column (cluster-static-hubs hubs; source textwithcta on .aem-responsive-grid-text-block):
+   centred copy in an 80 % / 960 px column from 992 (922 px at 1440), 24 / 32 px / 10 % insets;
+   text-typography scale — h2 Inter 24 / 32 / 40, h3 20 / 24 / 28 / 32, h6 18 / 20 / 24 light,
+   p 16 / 18 light, all 1.5 (headings 1.2) */
+.text-cta.column {
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.text-cta.column .text-cta-inner {
+  margin: 0;
+}
+
+.text-cta.column .text-cta-inner :is(h2, h3, h6, p) {
+  margin: 0;
+}
+
+.text-cta.column .text-cta-inner h2 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+}
+
+.text-cta.column .text-cta-inner h6 {
+  font-size: 18px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+@media (width >= 576px) {
+  .text-cta.column {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .text-cta.column .text-cta-inner {
+    width: 80%;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .text-cta.column .text-cta-inner h2 {
+    font-size: 32px;
+  }
+
+  .text-cta.column .text-cta-inner h3 {
+    font-size: 24px;
+  }
+
+  .text-cta.column .text-cta-inner h6 {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+}
+
+@media (width >= 1200px) {
+  .text-cta.column {
+    padding-right: max(10%, (100% - 1624px) / 2);
+    padding-left: max(10%, (100% - 1624px) / 2);
+  }
+
+  .text-cta.column .text-cta-inner h2 {
+    font-size: 40px;
+  }
+
+  .text-cta.column .text-cta-inner h3 {
+    font-size: 28px;
+  }
+
+  .text-cta.column .text-cta-inner h6 {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1440px) {
+  .text-cta.column .text-cta-inner h3 {
+    font-size: 32px;
+  }
+}
+
+/* `spaced` with `left` (cluster-static-hubs, /en-us/clients): the source's cmp-text-wcta 2 rem
+   above and below the left-aligned statement, h3 32 px from 1440 (text-typography) */
+.text-cta.left.spaced {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.text-cta.left.spaced .text-cta-inner h3 {
+  margin: 0;
+}
+
+@media (width >= 1440px) {
+  .text-cta.left.spaced .text-cta-inner h3 {
+    font-size: 32px;
+  }
+}
+
+/* ---------- variant `wide` (with left; cluster-static-company en-us-alumni / en-us-careers,
+   source text with CTA align-text-left holding an h2): 32 px band (60 with pad-t / pad-b),
+   h2 24 / 32 / 40 px, copy 16 / 18 px light, the CTA in a 230 px column beside the copy
+   from 992 px ---------- */
+.text-cta.left.wide {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.text-cta.left.wide.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.text-cta.left.wide.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.text-cta.left.wide .text-cta-body :is(h2, h3, p) {
+  margin: 0;
+}
+
+.text-cta.left.wide .text-cta-body h2 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.text-cta.left.wide .text-cta-body p {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 24px;
+}
+
+/* the source CTA column keeps an 84 px box under the copy below 992 px */
+.text-cta.left.wide .text-cta-cta {
+  min-height: 84px;
+}
+
+@media (width >= 992px) {
+  .text-cta.left.wide .text-cta-inner {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .text-cta.left.wide .text-cta-body {
+    flex: 1 1 auto;
+  }
+
+  .text-cta.left.wide .text-cta-cta {
+    flex: 0 0 230.4px;
+    min-height: 0;
+  }
+
+  .text-cta.left.wide .text-cta-cta a.button.primary {
+    line-height: 30px;
+  }
+
+  .text-cta.left.wide .text-cta-body h2 {
+    font-size: 32px;
+  }
+
+  .text-cta.left.wide .text-cta-body p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+
+@media (width >= 1200px) {
+  .text-cta.left.wide .text-cta-body h2 {
+    font-size: 40px;
+  }
+}

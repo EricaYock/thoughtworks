@@ -1,0 +1,884 @@
+/* stylelint-disable no-duplicate-selectors, no-descending-specificity -- rules ported 1:1, in the gated prototype cascade order */
+
+/* ---------- Image + text 50/50 (prototype en-us-clients-retail-ecommerce.css) ---------- */
+.media-text {
+  display: flex;
+  flex-direction: column;
+  background: var(--c-paper);
+}
+
+.media-text .media-text-media {
+  height: 348px;
+}
+
+.media-text .media-text-media picture {
+  display: contents;
+}
+
+.media-text .media-text-media img {
+  width: 100%;
+  height: 348px;
+  object-fit: cover;
+  transition: opacity 0.6s ease-in-out;
+}
+
+.media-text .media-text-media img.is-loading {
+  opacity: 0;
+}
+
+.media-text .media-text-text {
+  background: var(--c-mist);
+}
+
+.media-text .media-text-inner {
+  display: flex;
+  flex-direction: column;
+  padding: 0 24px 64px;
+}
+
+.media-text .media-text-title {
+  margin-top: 28px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.media-text .media-text-desc {
+  margin-top: 24px;
+}
+
+.media-text .media-text-desc p {
+  font-size: 16px;
+  font-weight: 360;
+  line-height: 1.5;
+}
+
+.media-text .media-text-cta {
+  margin-top: 24px;
+}
+
+@media (width >= 576px) {
+  .media-text .media-text-inner {
+    padding: 0 32px 64px;
+  }
+}
+
+@media (width >= 768px) {
+  .media-text .media-text-title {
+    margin-top: 36px;
+  }
+}
+
+@media (width >= 992px) {
+  .media-text {
+    flex-direction: row;
+  }
+
+  .media-text .media-text-media {
+    display: flex;
+    align-items: center;
+    flex: 0 0 50%;
+    height: auto;
+  }
+
+  .media-text .media-text-media img {
+    height: 100%;
+  }
+
+  .media-text .media-text-text {
+    flex: 0 0 50%;
+  }
+
+  .media-text .media-text-inner {
+    height: 100%;
+    justify-content: center;
+    padding: 40px 32px 40px 4.5vw;
+  }
+
+  .media-text .media-text-title {
+    margin-top: 0;
+    font-size: 32px;
+  }
+
+  .media-text .media-text-desc p {
+    font-size: 18px;
+  }
+
+  .media-text .media-text-cta {
+    margin-top: 48px;
+  }
+
+  .media-text .media-text-cta a.button {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+}
+
+@media (width >= 1200px) {
+  .media-text .media-text-inner {
+    width: 84%;
+    max-width: 50.75rem;
+  }
+
+  .media-text .media-text-title {
+    font-size: 40px;
+  }
+}
+
+/* ---------- variant `boxed` (industry siblings, source cmp "side by side image and text"):
+   image + text inside a white shadowed box on the 24 / 32 px / 80 % grid; `image-right`
+   swaps the sides; `pad-t` / `pad-b` are white space outside the box ---------- */
+.media-text.boxed {
+  display: block;
+  margin: 0 24px;
+  padding: 16px;
+  background: var(--c-paper);
+  box-shadow: 0 5.333px 42px 10px rgb(102 102 102 / 19%);
+}
+
+.media-text.boxed.pad-t {
+  margin-top: var(--section-pad);
+}
+
+.media-text.boxed.pad-b {
+  margin-bottom: var(--section-pad);
+}
+
+.media-text.boxed .media-text-media {
+  height: auto;
+  margin-bottom: 24px;
+}
+
+.media-text.boxed .media-text-media img {
+  display: block;
+  height: auto;
+}
+
+.media-text.boxed .media-text-text {
+  background: none;
+}
+
+.media-text.boxed .media-text-inner {
+  padding: 0;
+}
+
+.media-text.boxed .media-text-title {
+  margin: 0 0 9.8px;
+}
+
+.media-text.boxed .media-text-desc {
+  margin-top: 0;
+}
+
+.media-text.boxed .media-text-cta {
+  margin-top: 32px;
+}
+
+@media (width >= 576px) {
+  .media-text.boxed {
+    margin-right: 32px;
+    margin-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .media-text.boxed {
+    display: flex;
+    align-items: flex-start;
+    padding: 40px;
+  }
+
+  .media-text.boxed .media-text-media {
+    flex: 0 0 37.6%;
+    margin: 0 64px 0 0;
+  }
+
+  .media-text.boxed.image-right .media-text-media {
+    order: 2;
+    margin: 0 0 0 64px;
+  }
+
+  .media-text.boxed .media-text-text {
+    flex: 1 1 auto;
+  }
+
+  .media-text.boxed .media-text-inner {
+    width: auto;
+    max-width: none;
+    height: auto;
+    padding: 0;
+  }
+
+  .media-text.boxed .media-text-cta {
+    margin-top: 32px;
+  }
+
+  .media-text.boxed .media-text-cta a.button {
+    font-size: 20px;
+    padding: 20px 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .media-text.boxed {
+    width: 80%;
+    max-width: 1624px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+}
+
+/* boxed copy that opens on an h3 (no h2 title): the source's in-copy heading scale, no gap */
+.media-text.boxed .media-text-title:has(h3) {
+  margin-bottom: 0;
+}
+
+.media-text.boxed .media-text-title h3 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (width >= 992px) {
+  .media-text.boxed .media-text-title h3 {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .media-text.boxed .media-text-title h3 {
+    font-size: 32px;
+  }
+}
+
+/* boxed copy sub-heading (h4 lead line, source text typography) */
+.media-text.boxed .media-text-desc h4 {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (width >= 1200px) {
+  .media-text.boxed .media-text-desc h4 {
+    font-size: 24px;
+  }
+}
+
+/* lead copy authored as h6 (source 50-50 text typography: light 18 / 20 / 24 px, 1.5) */
+.media-text .media-text-desc h6 {
+  font-size: 18px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+@media (width >= 992px) {
+  .media-text .media-text-desc h6 {
+    font-size: 20px;
+  }
+}
+
+@media (width >= 1200px) {
+  .media-text .media-text-desc h6 {
+    font-size: 24px;
+  }
+}
+
+/* ---------- variant `article` (cluster-article siblings, source side by side image and text
+   in an article body): white band on the page grid (24 / 32 px gutters, 80 % from 1200 px),
+   16 px (24 px from 992 px) inner padding; image (natural ratio) over the text, 24 px apart,
+   the image 40 % and the text 60 % of the row from 992 px, side by side with a 64 px gap from
+   1200 px; h2 24 / 32 / 40 px, copy 16 / 18 px light, bold inline links underlined, primary
+   button 32 px under the copy (20 x 32 px, 18 px from 992 px). `mist`: mist band ---------- */
+.media-text.article {
+  display: block;
+  padding: 0 24px;
+  background: var(--c-paper);
+}
+
+.media-text.article.mist {
+  background: var(--c-mist);
+}
+
+.media-text.article .media-text-media,
+.media-text.article .media-text-media img {
+  height: auto;
+}
+
+.media-text.article .media-text-media {
+  display: block;
+  margin: 0 0 24px;
+  padding-top: 16px;
+}
+
+.media-text.article .media-text-text {
+  padding-bottom: 16px;
+}
+
+.media-text.article .media-text-media img {
+  display: block;
+  object-fit: fill;
+}
+
+.media-text.article .media-text-media-link {
+  display: block;
+}
+
+.media-text.article .media-text-text,
+.media-text.article.mist .media-text-text {
+  background: none;
+}
+
+.media-text.article .media-text-inner {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: auto;
+  padding: 0;
+}
+
+.media-text.article .media-text-title {
+  margin: 0 0 9.8px;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.media-text.article .media-text-desc {
+  margin: 0;
+}
+
+.media-text.article .media-text-desc :is(p, h2, h3, h4, h5, h6, ul, ol) {
+  margin: 0;
+}
+
+.media-text.article .media-text-desc p {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.media-text.article .media-text-desc h4 {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.media-text.article .media-text-desc :is(b, strong) {
+  font-weight: var(--fw-semibold);
+}
+
+.media-text.article .media-text-desc a:any-link {
+  border-bottom: 1px solid;
+  color: inherit;
+  font-weight: var(--fw-semibold);
+}
+
+.media-text.article .media-text-desc a:any-link:hover {
+  border-color: var(--c-flamingo-dark);
+  color: var(--c-flamingo-dark);
+}
+
+.media-text.article .media-text-cta {
+  margin: 32px 0 0;
+}
+
+@media (width >= 576px) {
+  .media-text.article {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 768px) {
+  .media-text.article .media-text-media,
+  .media-text.article .media-text-text {
+    padding: 0 16px;
+  }
+
+  .media-text.article .media-text-media {
+    padding-top: 16px;
+  }
+
+  .media-text.article .media-text-text {
+    padding-bottom: 16px;
+  }
+}
+
+@media (width >= 992px) {
+  .media-text.article .media-text-media,
+  .media-text.article .media-text-text {
+    padding: 0 24px;
+  }
+
+  .media-text.article .media-text-media {
+    width: calc((100% - 48px) * 0.4 + 48px);
+    padding-top: 24px;
+  }
+
+  .media-text.article .media-text-text {
+    width: calc((100% - 48px) * 0.6 + 48px);
+    padding-bottom: 24px;
+  }
+
+  .media-text.article .media-text-title {
+    font-size: 32px;
+  }
+
+  .media-text.article .media-text-desc p {
+    font-size: 18px;
+  }
+
+  .media-text.article .media-text-cta a.button {
+    padding: 20px 32px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+}
+
+@media (width >= 1200px) {
+  .media-text.article {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 64px;
+    width: 80%;
+    max-width: 1624px;
+    margin: 0 auto;
+    padding: 24px 0;
+  }
+
+  .media-text.article.mist {
+    width: auto;
+    max-width: none;
+    padding: 24px 10%;
+  }
+
+  .media-text.article .media-text-media,
+  .media-text.article .media-text-text {
+    flex: 0 0 auto;
+    padding: 0;
+  }
+
+  .media-text.article .media-text-media {
+    width: calc((100% - 64px) * 0.4);
+    margin: 0;
+  }
+
+  .media-text.article .media-text-text {
+    width: calc((100% - 64px) * 0.6);
+  }
+
+  .media-text.article .media-text-title {
+    font-size: 40px;
+  }
+
+  .media-text.article .media-text-desc h4 {
+    font-size: 24px;
+  }
+}
+
+/* external links in the article copy (source a.pop-out): a 12 px pop-out glyph after the text */
+.media-text.article .media-text-desc a[href^="http"]:not([href*="thoughtworks.com"])::after {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 5px;
+  background: transparent url("/icons/popout-icon-black.svg") no-repeat center / contain;
+}
+
+/* ---------- variant `profile` (cluster-static-company, profile pages; source side by side
+   image and text .profile-component): mist band on the 24 / 32 px / 10 % grid, portrait above
+   the copy below 992 px, beside it (right, 37.64 %) from 992 px ---------- */
+.media-text.profile {
+  display: block;
+  padding: 32px 24px 52px;
+  background: var(--c-mist);
+}
+
+.media-text.profile .media-text-media,
+.media-text.profile .media-text-media img {
+  width: 74%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.media-text.profile .media-text-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.media-text.profile .media-text-text {
+  margin-top: 20px;
+  background: transparent;
+}
+
+.media-text.profile .media-text-inner {
+  width: auto;
+  max-width: none;
+  padding: 0 22px 0 0;
+}
+
+.media-text.profile .media-text-title {
+  margin: 0 0 20px;
+}
+
+.media-text.profile .media-text-title h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.media-text.profile .media-text-desc {
+  margin-top: 0;
+}
+
+.media-text.profile .media-text-desc p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 24px;
+}
+
+.media-text.profile .media-text-desc p:has(> strong:only-child) {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.5;
+}
+
+.media-text.profile .media-text-desc strong {
+  font-weight: inherit;
+}
+
+@media (width >= 576px) {
+  .media-text.profile {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .media-text.profile {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+
+  .media-text.profile .media-text-media {
+    flex: 0 0 37.64%;
+    width: 37.64%;
+  }
+
+  .media-text.profile .media-text-text {
+    flex: 1 1 auto;
+    margin-top: 0;
+  }
+
+  .media-text.profile .media-text-inner {
+    display: block;
+    height: auto;
+  }
+
+  .media-text.profile .media-text-title {
+    margin: 0;
+  }
+
+  .media-text.profile .media-text-title h1 {
+    font-size: 32px;
+  }
+
+  .media-text.profile .media-text-desc p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .media-text.profile .media-text-desc p:has(> strong:only-child) {
+    margin: 28px 0 12px;
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .media-text.profile {
+    padding-right: max(10%, (100% - 1624px) / 2);
+    padding-left: max(10%, (100% - 1624px) / 2);
+  }
+
+  .media-text.profile .media-text-title h1 {
+    font-size: 40px;
+  }
+}
+
+/* ---------- variant `video` (cluster-static-company, en-us-careers; source side by side image
+   and text with a Wistia video component): 16:9 player beside the copy (60 % / 40 %, 44 px
+   gap) from 992 px on the 24 / 32 px / 10 % grid, stacked below ---------- */
+.media-text.video {
+  display: block;
+  padding: 16px 24px 32px;
+}
+
+.media-text.video.pad-t {
+  padding-top: calc(var(--section-pad) + 16px);
+}
+
+.media-text.video .media-text-media {
+  height: auto;
+}
+
+.media-text.video .media-text-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--c-ink);
+}
+
+.media-text.video .media-text-video > div {
+  position: absolute;
+  inset: 0;
+}
+
+.media-text.video .media-text-video > div > p {
+  margin: 0;
+  padding: 16px;
+}
+
+.media-text.video .media-text-video > div > p a {
+  color: var(--c-paper);
+}
+
+.media-text.video .media-text-text {
+  margin-top: 24px;
+  background: transparent;
+}
+
+.media-text.video .media-text-inner {
+  width: auto;
+  max-width: none;
+  padding: 0;
+}
+
+.media-text.video .media-text-title {
+  margin: 0 0 9.8px;
+}
+
+.media-text.video .media-text-title h2 {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.media-text.video .media-text-desc {
+  margin-top: 0;
+}
+
+.media-text.video .media-text-desc p {
+  margin: 0;
+}
+
+@media (width >= 576px) {
+  .media-text.video {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .media-text.video {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 44px;
+    padding-top: 24px;
+    padding-bottom: 40px;
+  }
+
+  .media-text.video.pad-t {
+    padding-top: calc(var(--section-pad) + 24px);
+  }
+
+  .media-text.video .media-text-media {
+    display: block;
+    flex: 0 0 60%;
+  }
+
+  .media-text.video .media-text-text {
+    flex: 1 1 auto;
+    margin-top: 0;
+  }
+
+  .media-text.video .media-text-inner {
+    display: block;
+    height: auto;
+  }
+
+  .media-text.video .media-text-title h2 {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  .media-text.video {
+    padding-right: max(10%, (100% - 1624px) / 2);
+    padding-left: max(10%, (100% - 1624px) / 2);
+  }
+
+  .media-text.video .media-text-title h2 {
+    font-size: 40px;
+  }
+}
+
+/* ---------- variant `event` with `boxed` (cluster-static-radar, en-us-reinvent — source side
+   by side image and text with box-shadow on an author-set band): the section is the band
+   (mist when `mist`, 60 px above and below = the source cmp__padding-top / -bottom), the
+   block the white shadowed box on the 80 % grid (40 px inset, 16 px / 24 px below 992 px);
+   image 35 % of the box, 64 px from the text (`image-right` swaps the sides); title 40 px
+   bold, copy 18 px light (24 / 16 px below 992 px) ---------- */
+.section:has(> .media-text-wrapper > .media-text.event) {
+  padding: var(--section-pad) 0;
+}
+
+.section:has(> .media-text-wrapper > .media-text.event.mist) {
+  background: var(--c-mist);
+}
+
+.media-text.boxed.event {
+  margin: 0 24px;
+  padding: 16px;
+  background: var(--c-paper);
+}
+
+.media-text.boxed.event.pad-t,
+.media-text.boxed.event.pad-b {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.media-text.boxed.event .media-text-media {
+  margin-bottom: 24px;
+}
+
+.media-text.boxed.event .media-text-title :is(h2, h3) {
+  margin: 0 0 9.8px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.media-text.boxed.event .media-text-desc :is(p, li) {
+  margin: 0;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.media-text.boxed.event .media-text-desc ul {
+  margin: 0;
+}
+
+.media-text.boxed.event .media-text-cta {
+  margin-top: 32px;
+}
+
+@media (width >= 992px) {
+  .media-text.boxed.event {
+    display: flex;
+    align-items: flex-start;
+    width: 80%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 40px;
+    box-sizing: border-box;
+  }
+
+  .media-text.boxed.event.image-right {
+    flex-direction: row-reverse;
+  }
+
+  .media-text.boxed.event .media-text-media {
+    flex: 0 0 calc((100% + 80px) * 0.35);
+    margin: 0 64px 0 0;
+  }
+
+  .media-text.boxed.event.image-right .media-text-media {
+    margin: 0 0 0 64px;
+  }
+
+  .media-text.boxed.event .media-text-text {
+    flex: 1 1 auto;
+  }
+
+  .media-text.boxed.event .media-text-title :is(h2, h3) {
+    font-size: 40px;
+  }
+
+  .media-text.boxed.event .media-text-desc :is(p, li) {
+    font-size: 18px;
+  }
+}
+
+.media-text.boxed.event .media-text-media:empty {
+  display: none;
+}
+
+/* `pad-t` / `pad-b` with `article mist` (cluster-static-radar, en-us-radar themes — source
+   cmp__padding-top / -bottom inside the author-set mist band): 60 px band padding over the
+   article band's own 24 px */
+.media-text.article.mist.pad-t {
+  padding-top: calc(var(--section-pad) + 24px);
+}
+
+.media-text.article.mist.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+/* ---------- variant `paper` (cluster-static-company en-us-careers; source image and text 50-50
+   on #ffffff): the 50/50 band with a white text panel (CSS only) ---------- */
+.media-text.paper .media-text-text {
+  background: var(--c-paper);
+}
+
+/* ---------- variant `subtitle` (with boxed; cluster-static-company en-us-careers glassdoor;
+   source side by side subtitle line without a title): the bold lead paragraph on the source
+   subtitle scale (18 / 27, 24 / 36 px from 1200 px, 32 px below) ---------- */
+.media-text.boxed.subtitle .media-text-desc p:first-child {
+  margin-bottom: 32px;
+  font-size: 18px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.5;
+}
+
+.media-text.boxed.subtitle .media-text-desc p:first-child strong {
+  font-weight: inherit;
+}
+
+/* below 992 px the source CTA box spans the copy column at 72 px */
+@media (width < 992px) {
+  .media-text.boxed.subtitle .media-text-cta a.button {
+    display: block;
+    min-height: 72px;
+  }
+}
+
+@media (width >= 992px) {
+  .media-text.boxed.subtitle .media-text-cta a.button {
+    line-height: 27px;
+  }
+}
+
+@media (width >= 1200px) {
+  .media-text.boxed.subtitle .media-text-desc p:first-child {
+    font-size: 24px;
+  }
+}

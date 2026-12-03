@@ -1,0 +1,120 @@
+/* campaign-hero — source herobanner large-banner regular (radar, radar FAQ): 450 px band at
+   >= 992 px, overlay centred vertically on the 80 % grid; content-high below */
+.campaign-hero {
+  display: grid;
+  position: relative;
+  min-height: 450px;
+  background: var(--c-ink);
+  color: var(--c-paper);
+}
+
+.campaign-hero-media,
+.campaign-hero-overlay {
+  grid-area: 1 / 1;
+}
+
+.campaign-hero-media {
+  position: relative;
+  overflow: hidden;
+}
+
+.campaign-hero-media picture,
+.campaign-hero-media img {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0;
+}
+
+.campaign-hero-media .campaign-hero-mobile {
+  display: none;
+}
+
+.campaign-hero-overlay {
+  position: relative;
+  align-self: center;
+  width: 80%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 60px 0;
+}
+
+.campaign-hero-inner {
+  width: 70%;
+}
+
+.campaign-hero-eyebrow p,
+.campaign-hero-subtitle p {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.campaign-hero-eyebrow {
+  margin-bottom: 24px;
+}
+
+.campaign-hero-title :is(h1, h2) {
+  margin: 0;
+  color: var(--c-paper);
+  font-family: var(--font-serif);
+  font-size: 56px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.campaign-hero-subtitle {
+  margin-top: 24px;
+}
+
+.campaign-hero-cta {
+  margin-top: 16px;
+}
+
+.campaign-hero-cta p {
+  margin: 0;
+}
+
+@media (width < 992px) {
+  .campaign-hero:not(.small) {
+    min-height: 0;
+  }
+
+  .campaign-hero-overlay {
+    width: 100%;
+    padding: 60px 24px;
+  }
+
+  .campaign-hero-inner {
+    width: 100%;
+  }
+
+  .campaign-hero-eyebrow p,
+  .campaign-hero-subtitle p {
+    font-size: 18px;
+  }
+
+  .campaign-hero-title :is(h1, h2) {
+    font-size: 24px;
+  }
+}
+
+@media (width < 768px) {
+  .campaign-hero-media.has-mobile .campaign-hero-desktop {
+    display: none;
+  }
+
+  .campaign-hero-media.has-mobile .campaign-hero-mobile {
+    display: block;
+  }
+}
+
+/* variant `small` (radar FAQ — source herobanner small-banner): a 300 px band at every width */
+.campaign-hero.small {
+  min-height: 300px;
+}

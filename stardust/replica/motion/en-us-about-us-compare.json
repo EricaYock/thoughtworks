@@ -1,0 +1,248 @@
+{
+  "live": "stardust/replica/motion/en-us-about-us-live.json",
+  "build": "stardust/replica/motion/en-us-about-us-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 8,
+  "counts": {
+    "behaviors": 32,
+    "parity": 12,
+    "missing": 6,
+    "extra": 0,
+    "tolerance": 2,
+    "dead": 11,
+    "advisory": 1
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "tolerance",
+      "deltas": [
+        "magnitude delta 24px > 8px [height change: live 24px, build 0px]"
+      ],
+      "note": "Δheight 24px, restore never, 200ms",
+      "line": "motion header scroll-morph: magnitude delta 24px > 8px [height change: live 24px, build 0px] (Δheight 24px, restore never, 200ms)"
+    },
+    {
+      "cls": "widget",
+      "name": "#button-1 → #htab-1",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget #button-1 → #htab-1: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".cmp-quote-carousel-container__navigation-container_desktop .cmp-carousel-controls__control--next → .quote-carousel .carousel-controls__buttons button:last-child",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .cmp-quote-carousel-container__navigation-container_desktop .cmp-carousel-controls__control--next → .quote-carousel .carousel-controls__buttons button:last-child: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "#btn-1 → #vtab-1",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget #btn-1 → #vtab-1: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".cmp-icon-list-with-cta__buttons-group .cmp-carousel-controls__control--next → .icon-list .carousel-controls__buttons button:last-child",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .cmp-icon-list-with-cta__buttons-group .cmp-carousel-controls__control--next → .icon-list .carousel-controls__buttons button:last-child: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-horizontal-tabs-accordion__heading:not([aria-selected=true]) → .htabs__tab:not([aria-selected=true])",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-horizontal-tabs-accordion__heading:not([aria-selected=true]) → .htabs__tab:not([aria-selected=true]): dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-quote-carousel-container__cta-container .cmp__link-with-arrow → .quote-carousel__link",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-quote-carousel-container__cta-container .cmp__link-with-arrow → .quote-carousel__link: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-vertical-tabs-accordion__heading → .vtabs__tab",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-vertical-tabs-accordion__heading → .vtabs__tab: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-image-tile__wrapper__image → .logo-rail__track a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-image-tile__wrapper__image → .logo-rail__track a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-icon-list-with-cta__card__content-wrapper → .icon-list__wrap",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-icon-list-with-cta__card__content-wrapper → .icon-list__wrap: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-content-cards.no-image .cmp-content-card__cta → .content-cards--news .content-card__link",
+      "state": "parity",
+      "note": "span.transform; 600ms; paired by order",
+      "line": "motion hover .cmp-content-cards.no-image .cmp-content-card__cta → .content-cards--news .content-card__link: parity (span.transform; 600ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-content-cards:not(.no-image) .cmp-content-card__cta → .content-cards--white .content-card__link",
+      "state": "parity",
+      "note": "span.transform; 600ms; paired by order",
+      "line": "motion hover .cmp-content-cards:not(.no-image) .cmp-content-card__cta → .content-cards--white .content-card__link: parity (span.transform; 600ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cta-banner.large .cta-banner__cta__button → .promo-banner--books .promo-banner__cta a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cta-banner.large .cta-banner__cta__button → .promo-banner--books .promo-banner__cta a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-sidebyside-text-with-metrics-cta-desktop .cmp__link-btn--default → .side-metrics__cta--desktop .btn",
+      "state": "parity",
+      "note": "self.background; n/a; paired by order",
+      "line": "motion hover .cmp-sidebyside-text-with-metrics-cta-desktop .cmp__link-btn--default → .side-metrics__cta--desktop .btn: parity (self.background; n/a; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-sidebyside-text-wcta-desktop .cmp__link-btn--default → .side-intro__btn",
+      "state": "parity",
+      "note": "self.background; n/a; paired by order",
+      "line": "motion hover .cmp-sidebyside-text-wcta-desktop .cmp__link-btn--default → .side-intro__btn: parity (self.background; n/a; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-horizontal-tabs .cmp__link-with-arrow → .htabs .link-arrow",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-horizontal-tabs .cmp__link-with-arrow → .htabs .link-arrow: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "entrance",
+      "name": "fadeIn",
+      "state": "tolerance",
+      "deltas": [
+        "fired-element count live 3, build 2"
+      ],
+      "line": "motion entrance fadeIn: fired-element count live 3, build 2"
+    },
+    {
+      "cls": "transition",
+      "name": "height",
+      "state": "parity",
+      "note": "5 event(s) on live, 4 on build, 300ms",
+      "line": "motion transition height: parity (5 event(s) on live, 4 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "margin-bottom",
+      "state": "missing",
+      "note": "1 event(s) on live, 300ms",
+      "line": "motion transition margin-bottom: MISSING on build (1 event(s) on live, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "margin-top",
+      "state": "missing",
+      "note": "4 event(s) on live, 200ms",
+      "line": "motion transition margin-top: MISSING on build (4 event(s) on live, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "padding-top",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 200ms",
+      "line": "motion transition padding-top: parity (4 event(s) on live, 4 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "text-decoration-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 300ms",
+      "line": "motion transition text-decoration-color: parity (2 event(s) on live, 2 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "14 event(s) on live, 12 on build, 500ms",
+      "line": "motion transition transform: parity (14 event(s) on live, 12 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "width",
+      "state": "missing",
+      "note": "1 event(s) on live, 300ms",
+      "line": "motion transition width: MISSING on build (1 event(s) on live, 300ms)"
+    },
+    {
+      "cls": "class",
+      "name": "compensate-header-height--long",
+      "state": "parity",
+      "note": "added 2× on live, 4× on build",
+      "line": "motion class compensate-header-height--long: parity (added 2× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "compensate-header-height--short",
+      "state": "parity",
+      "note": "added 4× on live, 2× on build",
+      "line": "motion class compensate-header-height--short: parity (added 4× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hide-header",
+      "state": "parity",
+      "note": "added 4× on live, 3× on build",
+      "line": "motion class hide-header: parity (added 4× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloaded",
+      "state": "missing",
+      "note": "trigger class added 22× on live, never on build",
+      "line": "motion class lazyloaded: MISSING on build (trigger class added 22× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloading",
+      "state": "missing",
+      "note": "trigger class added 19× on live, never on build",
+      "line": "motion class lazyloading: MISSING on build (trigger class added 19× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ls-is-cached",
+      "state": "missing",
+      "note": "trigger class added 3× on live, never on build",
+      "line": "motion class ls-is-cached: MISSING on build (trigger class added 3× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "shrink-header",
+      "state": "parity",
+      "note": "added 4× on live, 4× on build",
+      "line": "motion class shrink-header: parity (added 4× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

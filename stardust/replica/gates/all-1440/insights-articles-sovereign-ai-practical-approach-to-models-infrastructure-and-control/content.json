@@ -1,0 +1,7293 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T14:45:00.218Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/insights/articles/sovereign-ai--practical-approach-to-models-infrastructure-and-control",
+  "at": "2026-12-01T14:45:00.054Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9318,
+  "root": "main.compensate-header-height--long",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__logo-section > a.cmp-header__logo",
+    "x": 60,
+    "y": 0,
+    "w": 136,
+    "h": 44,
+    "text": "thoughtworks",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo-section > a.cmp-header__logo > img#tw-logo",
+    "x": 60,
+    "y": 20,
+    "w": 136,
+    "h": 24,
+    "text": "thoughtworks",
+    "file": "thoughtworks-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-language-navigation.cmp-language-navigation--default > div.cmp-language-navigation__toggle.aem-responsive-grid > button#langNavToggleHeader",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 24,
+    "text": "worldwide | english"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-language-navigation.cmp-language-navigation--default > div.cmp-language-navigation__toggle.aem-responsive-grid > button#langNavToggleHeader",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 24,
+    "label": "language navigation dropdown, worldwide, english selected",
+    "value": "worldwide | english",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-language-navigation__toggle.aem-responsive-grid > button#langNavToggleHeader > img.flag-image.lazyloaded",
+    "x": 1189,
+    "y": 20,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "file": "global"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20,
+    "text": "what we do",
+    "href": "/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20,
+    "text": "how we work",
+    "href": "/how-we-work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "insights",
+    "href": "/insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20,
+    "text": "engineering",
+    "href": "/engineering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link.menu-item__link",
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "contact",
+    "href": "/contact-us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.search-form > div.search-btn > button#search-submit-btn",
+    "x": 1198,
+    "y": 72,
+    "w": 78,
+    "h": 20,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__right-section.aem-responsive-grid > div.tai-search > a#tai-search-btn",
+    "x": 1296,
+    "y": 65,
+    "w": 84,
+    "h": 32,
+    "text": "ask tai",
+    "href": "/tai"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__image.hero-banner__image--desktop-only > picture > img.lazyloaded",
+    "x": 0,
+    "y": 120,
+    "w": 1440,
+    "h": 450,
+    "text": "",
+    "file": "in_banner_articles:1440"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__overlay__container.aem-Grid > div.aem-GridColumn.aem-GridColumn--12 > h1.hero-banner__overlay__container__title",
+    "x": 144,
+    "y": 244,
+    "w": 806,
+    "h": 202,
+    "level": 1,
+    "text": "sovereign ai: a practical approach to models, infrastructure and control"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-navigation.aem-Grid > div.back-navigation__navigation > a.ce-module-tracking.back-navigation__link",
+    "x": 60,
+    "y": 589,
+    "w": 92,
+    "h": 27,
+    "text": "articles",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.backNavigation__wrapper > div.social-share-container > button.share-btn",
+    "x": 1342,
+    "y": 585,
+    "w": 28,
+    "h": 34,
+    "text": "social share button"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-share-container > button.share-btn > img.social-share-icon.ls-is-cached",
+    "x": 1342,
+    "y": 585,
+    "w": 28,
+    "h": 28,
+    "text": "social share button",
+    "file": "share-fill"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.aem-responsive-grid.cmp-tags > li > a.cmp-tags__link.ce-module-tracking",
+    "x": 144,
+    "y": 674,
+    "w": 197,
+    "h": 43,
+    "text": "technology strategy",
+    "href": "/insights/topic/technology-strategy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.aem-responsive-grid.cmp-tags > li > a.cmp-tags__link.ce-module-tracking",
+    "x": 361,
+    "y": 674,
+    "w": 141,
+    "h": 43,
+    "text": "generative ai",
+    "href": "/what-we-do/emerging-technology/genai"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.aem-responsive-grid.cmp-tags > li > a.cmp-tags__link.ce-module-tracking",
+    "x": 522,
+    "y": 674,
+    "w": 86,
+    "h": 43,
+    "text": "article",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.author-dates__authors > div.author-dates__authors__name > a.author-dates__authors__profile-link",
+    "x": 283,
+    "y": 764,
+    "w": 102,
+    "h": 22,
+    "text": "liu shangqi",
+    "href": "/profiles/l/liu-shangqi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid-text-block > div.author-dates__published > span",
+    "x": 259,
+    "y": 804,
+    "w": 259,
+    "h": 27,
+    "text": "Published: November 17, 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > blockquote > q",
+    "x": 387,
+    "y": 854,
+    "w": 629,
+    "h": 116,
+    "text": "Sovereignty is rarely all-or-nothing. The useful question is “Sovereign enough f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-quote__text.aem-responsive-grid-text-block > div.cmp-quote__text__author > span.cmp-quote__text__author__name",
+    "x": 388,
+    "y": 997,
+    "w": 135,
+    "h": 29,
+    "text": "Shangqi Liu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-quote__text.aem-responsive-grid-text-block > div.cmp-quote__text__author > div.cmp-quote__text__author__role",
+    "x": 388,
+    "y": 1030,
+    "w": 688,
+    "h": 27,
+    "text": "Tech Principal of Thoughtworks Apac"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 259,
+    "y": 1089,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "start with the risk, not the architecture"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 1164,
+    "w": 922,
+    "h": 54,
+    "text": "What happens to your organization when an AI provider raises its prices, changes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 1245,
+    "w": 922,
+    "h": 108,
+    "text": "We've been there ourselves. Our developers were using Cursor across several proj"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 1380,
+    "w": 922,
+    "h": 54,
+    "text": "That experience raises a question for enterprise leaders. Which parts of your AI"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 1461,
+    "w": 922,
+    "h": 81,
+    "text": "Sovereignty is about reducing the risks that matter to your organization: regula"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 259,
+    "y": 1596,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "sovereignty depends on what you’re protecting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 1671,
+    "w": 922,
+    "h": 81,
+    "text": "“Sovereign AI” means very different things depending on who’s asking. At a natio"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 1752,
+    "w": 922,
+    "h": 108,
+    "text": "For an enterprise, the scope is usually narrower and more practical. A bank typi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 1887,
+    "w": 922,
+    "h": 54,
+    "text": "A public-sector organization treats continuity of access to compute as a strateg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 1968,
+    "w": 922,
+    "h": 108,
+    "text": "A system can be portable and still not sovereign enough for a particular workloa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 2103,
+    "w": 922,
+    "h": 27,
+    "text": "Sovereignty is rarely all-or-nothing. The useful question is “Sovereign enough f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 259,
+    "y": 2184,
+    "w": 922,
+    "h": 96,
+    "level": 2,
+    "text": "decide what you must control, what you should control and what you can rent"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 2307,
+    "w": 922,
+    "h": 27,
+    "text": "We look at each workload rather than write a single sovereignty policy for the w"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 2361,
+    "w": 922,
+    "h": 81,
+    "text": "covers anything where losing control would create an unacceptable regulatory, se"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 2469,
+    "w": 922,
+    "h": 108,
+    "text": "covers capabilities that set you apart or would be expensive to recreate. Enterp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 2604,
+    "w": 922,
+    "h": 108,
+    "text": "covers capabilities where depending on someone else is acceptable: the market of"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.inline-image__link__desktop > div.inline-image__link__desktop__image__play-pause.play-pause-show-hide > img.inline-image__image.aem-responsive-grid-text-block",
+    "x": 259,
+    "y": 2771,
+    "w": 922,
+    "h": 359,
+    "text": "",
+    "file": "ar_inline_sovereign_ai_practical_approac"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 3189,
+    "w": 922,
+    "h": 81,
+    "text": "The same technology can fall into different categories for different workloads. "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 259,
+    "y": 3324,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "think about sovereignty across three layers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 3399,
+    "w": 922,
+    "h": 54,
+    "text": "Once you understand the risk, it helps to map sovereignty across three architect"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.inline-image__link__desktop > div.inline-image__link__desktop__image__play-pause.play-pause-show-hide > img.inline-image__image.aem-responsive-grid-text-block",
+    "x": 259,
+    "y": 3512,
+    "w": 922,
+    "h": 346,
+    "text": "",
+    "file": "ar_inline_sovereign_ai_practical_approac"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 3917,
+    "w": 922,
+    "h": 81,
+    "text": "holds your proprietary knowledge and intellectual property, along with the promp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 4025,
+    "w": 922,
+    "h": 54,
+    "text": "is about which models you use, where they run and how easily you can switch betw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 4106,
+    "w": 922,
+    "h": 54,
+    "text": "covers the compute that runs those models, including whether you own your GPUs o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 4187,
+    "w": 922,
+    "h": 54,
+    "text": "You can control your most valuable AI assets without owning the models or GPUs u"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h3",
+    "x": 259,
+    "y": 4289,
+    "w": 922,
+    "h": 38,
+    "level": 3,
+    "text": "start with the context layer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 4354,
+    "w": 922,
+    "h": 81,
+    "text": "For many enterprises, the context layer is the most valuable place to establish "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 4462,
+    "w": 922,
+    "h": 54,
+    "text": "As AI agents become more capable, their effectiveness increasingly depends on th"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 403,
+    "y": 4492,
+    "w": 156,
+    "h": 22,
+    "text": "access knowledge",
+    "href": "/radar/techniques/agent-maintained-knowledge-bases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 1080,
+    "y": 4492,
+    "w": 78,
+    "h": 22,
+    "text": "feedback",
+    "href": "/radar/techniques/feedback-flywheel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 4543,
+    "w": 922,
+    "h": 108,
+    "text": "An brings together , integrations, guardrails and evaluations. By managing these"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 287,
+    "y": 4546,
+    "w": 157,
+    "h": 22,
+    "text": "enterprise harness",
+    "href": "/radar/techniques/enterprise-harness"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 583,
+    "y": 4546,
+    "w": 170,
+    "h": 22,
+    "text": "reusable agent skills",
+    "href": "/radar/techniques/agent-plugin-marketplace"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h3",
+    "x": 259,
+    "y": 4699,
+    "w": 922,
+    "h": 38,
+    "level": 3,
+    "text": "keep your options open at the model layer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 4765,
+    "w": 922,
+    "h": 54,
+    "text": "Controlling your enterprise context is one part of sovereignty. The next is ensu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 4846,
+    "w": 922,
+    "h": 108,
+    "text": "Until recently, enterprises had relatively few alternatives to . are changing th"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 757,
+    "y": 4849,
+    "w": 224,
+    "h": 22,
+    "text": "proprietary frontier models",
+    "href": "/radar/techniques/blanket-frontier-model-usage"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 992,
+    "y": 4849,
+    "w": 176,
+    "h": 22,
+    "text": "open-weight models",
+    "href": "/radar/techniques/open-weight-models"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 541,
+    "y": 4876,
+    "w": 339,
+    "h": 22,
+    "text": "thoughtworks technology radar vol. 35",
+    "href": "/radar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 4981,
+    "w": 922,
+    "h": 108,
+    "text": "Take the family of open-weight models. In our internal evaluations, we've found "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 337,
+    "y": 4984,
+    "w": 39,
+    "h": 22,
+    "text": "glm",
+    "href": "/radar/tools/glm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 5116,
+    "w": 922,
+    "h": 54,
+    "text": "If a provider raises prices, changes its terms or restricts access, having an al"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 5197,
+    "w": 922,
+    "h": 108,
+    "text": "We're exploring this approach internally through an that routes requests between"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 690,
+    "y": 5200,
+    "w": 139,
+    "h": 22,
+    "text": "agentic gateway",
+    "href": "/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.inline-image__link__desktop > div.inline-image__link__desktop__image__play-pause.play-pause-show-hide > img.inline-image__image.aem-responsive-grid-text-block",
+    "x": 259,
+    "y": 5364,
+    "w": 922,
+    "h": 377,
+    "text": "",
+    "file": "ar_inline_sovereign_ai_practical_approac"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h3",
+    "x": 259,
+    "y": 5811,
+    "w": 922,
+    "h": 38,
+    "level": 3,
+    "text": "invest in the infrastructure layer when necessary"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 5876,
+    "w": 922,
+    "h": 54,
+    "text": "Infrastructure is often where sovereign AI conversations begin, but for most ent"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 5957,
+    "w": 922,
+    "h": 81,
+    "text": "AI infrastructure is turning into programmable platforms that manage models, com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 757,
+    "y": 5987,
+    "w": 60,
+    "h": 22,
+    "text": "kserve",
+    "href": "/radar/platforms/kserve"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 826,
+    "y": 5987,
+    "w": 52,
+    "h": 22,
+    "text": "kaito",
+    "href": "/radar/platforms/kaito"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 921,
+    "y": 5987,
+    "w": 43,
+    "h": 22,
+    "text": "llm-d",
+    "href": "/radar/platforms/llm-d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 6065,
+    "w": 922,
+    "h": 81,
+    "text": "For many organizations, managed infrastructure provides sufficient control. Othe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 6173,
+    "w": 922,
+    "h": 54,
+    "text": "Let requirements drive the decision. Invest in infrastructure control where it c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 259,
+    "y": 6281,
+    "w": 922,
+    "h": 96,
+    "level": 2,
+    "text": "how much sovereignty does your organization need?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 6404,
+    "w": 922,
+    "h": 81,
+    "text": "The answer depends on your industry, where you operate and what you're trying to"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > p > a",
+    "x": 743,
+    "y": 6434,
+    "w": 144,
+    "h": 22,
+    "text": "managed service",
+    "href": "/radar/techniques/managed-agents-runtime"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 6512,
+    "w": 922,
+    "h": 108,
+    "text": "In Singapore, for example, the Monetary Authority of Singapore (MAS) sets expect"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 6647,
+    "w": 922,
+    "h": 81,
+    "text": "For some government and defense organizations, continuity of access is a bigger "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 6755,
+    "w": 922,
+    "h": 135,
+    "text": "Geography also affects the choices available. Our own teams in China can't use O"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 6917,
+    "w": 922,
+    "h": 54,
+    "text": "The starting point is to translate these concerns into specific requirements. Wh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 6998,
+    "w": 922,
+    "h": 54,
+    "text": "Those answers should determine whether managed services provide sufficient contr"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 259,
+    "y": 7106,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "the cost of owning more"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 7181,
+    "w": 922,
+    "h": 54,
+    "text": "Greater sovereignty isn't free. It often costs more in infrastructure and specia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 7262,
+    "w": 922,
+    "h": 108,
+    "text": "Self-hosting takes more than GPUs. You need expertise in model serving, capacity"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 7397,
+    "w": 922,
+    "h": 54,
+    "text": "Energy efficiency, latency and access to talent shape the economics too. Organiz"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 7478,
+    "w": 922,
+    "h": 81,
+    "text": "That's why we suggest weighing the sovereignty premium at the workload level. Wh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 7586,
+    "w": 922,
+    "h": 27,
+    "text": "The goal is sufficient control at a cost the organization can justify."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 259,
+    "y": 7667,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "making sovereignty a deliberate choice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 7742,
+    "w": 922,
+    "h": 81,
+    "text": "For most enterprises, the place to start isn’t which models to build or which GP"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 259,
+    "y": 7850,
+    "w": 922,
+    "h": 54,
+    "text": "Start by mapping your AI dependencies and who controls each one. Then test one f"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 144,
+    "y": 8011,
+    "w": 365,
+    "h": 448,
+    "text": "generative ai model sovereignty is not about owning the model",
+    "href": "/insights/articles/model-sovereignty-is-not-about-owning-the-model"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.cmp-content-card__cta.ce-module-tracking > div.cmp-content-card__image > img.ls-is-cached.lazyloaded",
+    "x": 144,
+    "y": 8011,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "abs_blogs_016"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 537,
+    "y": 8011,
+    "w": 365,
+    "h": 448,
+    "text": "ai and ml the agentic control tower: from supply chain visibility to action",
+    "href": "/insights/articles/the-agentic-control-tower-supply-chain"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.cmp-content-card__cta.ce-module-tracking > div.cmp-content-card__image > img.ls-is-cached.lazyloaded",
+    "x": 537,
+    "y": 8011,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "abs_blogs_056"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 931,
+    "y": 8011,
+    "w": 365,
+    "h": 448,
+    "text": "ai and ml the next chapter: why quantum is the catalyst ai has been waiting for",
+    "href": "/insights/articles/why-quantum-is-the-catalyst-ai"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.cmp-content-card__cta.ce-module-tracking > div.cmp-content-card__image > img.ls-is-cached.lazyloaded",
+    "x": 931,
+    "y": 8011,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "abs_blogs_024"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10 > h2.cta-banner__title.aem-GridColumn",
+    "x": 144,
+    "y": 8523,
+    "w": 806,
+    "h": 96,
+    "level": 2,
+    "text": "explore a snapshot of today's tech landscape"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--large--10 > div.cta-banner__cta.aem-GridColumn > a.cta-banner__cta__button.ce-module-tracking",
+    "x": 1069,
+    "y": 8523,
+    "w": 227,
+    "h": 64,
+    "text": "read tech radar",
+    "href": "/radar"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 374,
+    "y": 8732,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 8789,
+    "w": 75,
+    "h": 21,
+    "text": "about us",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 8820,
+    "w": 100,
+    "h": 21,
+    "text": "what we do",
+    "href": "/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 8850,
+    "w": 106,
+    "h": 21,
+    "text": "partnerships",
+    "href": "/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 8881,
+    "w": 154,
+    "h": 21,
+    "text": "who we work with",
+    "href": "/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 8911,
+    "w": 83,
+    "h": 21,
+    "text": "ai/works™",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 8942,
+    "w": 117,
+    "h": 21,
+    "text": "agent/works™",
+    "href": "/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 8973,
+    "w": 62,
+    "h": 21,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 9003,
+    "w": 48,
+    "h": 21,
+    "text": "news",
+    "href": "/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 9034,
+    "w": 171,
+    "h": 43,
+    "text": "diversity, equity and inclusion",
+    "href": "/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 9086,
+    "w": 66,
+    "h": 21,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 374,
+    "y": 9117,
+    "w": 92,
+    "h": 21,
+    "text": "contact us",
+    "href": "/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 605,
+    "y": 8732,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 8789,
+    "w": 151,
+    "h": 21,
+    "text": "preference center",
+    "href": "/insights/preference-center"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 8820,
+    "w": 63,
+    "h": 21,
+    "text": "articles",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 8850,
+    "w": 46,
+    "h": 21,
+    "text": "blogs",
+    "href": "/insights/blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 8881,
+    "w": 52,
+    "h": 21,
+    "text": "books",
+    "href": "/insights/books"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 605,
+    "y": 8911,
+    "w": 78,
+    "h": 21,
+    "text": "podcasts",
+    "href": "/insights/podcasts"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 835,
+    "y": 8732,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 8789,
+    "w": 213,
+    "h": 43,
+    "text": "privacy policy and cookie settings",
+    "href": "/about-us/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 8841,
+    "w": 195,
+    "h": 21,
+    "text": "accessibility statement",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 8872,
+    "w": 220,
+    "h": 21,
+    "text": "modern slavery statement",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 8902,
+    "w": 141,
+    "h": 21,
+    "text": "code of conduct",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 8933,
+    "w": 167,
+    "h": 21,
+    "text": "integrity helpline",
+    "href": "/domain/media/en/gui/115699/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 8964,
+    "w": 210,
+    "h": 43,
+    "text": "sustainable procurement policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 9016,
+    "w": 133,
+    "h": 21,
+    "text": "speak up policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 9046,
+    "w": 182,
+    "h": 43,
+    "text": "anti-bribery and anti-corruption policy",
+    "href": "/insights/articles/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 9099,
+    "w": 168,
+    "h": 21,
+    "text": "fraud advisory note",
+    "href": "/about-us/fraud-advisory-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 835,
+    "y": 9129,
+    "w": 150,
+    "h": 21,
+    "text": "security and trust",
+    "href": "/about-us/compliance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > h2.footer__connect-with-us",
+    "x": 0,
+    "y": 9176,
+    "w": 1440,
+    "h": 27,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#linkedin-link",
+    "x": 617,
+    "y": 9228,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#facebook-link",
+    "x": 654,
+    "y": 9229,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#twitter-link",
+    "x": 679,
+    "y": 9229,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#wechat-link",
+    "x": 717,
+    "y": 9229,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#youtube-link",
+    "x": 759,
+    "y": 9229,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#instagram-link",
+    "x": 799,
+    "y": 9229,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > div.footer__copyright",
+    "x": 0,
+    "y": 9260,
+    "w": 1440,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 147,
+    "controls": 67,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+  "at": "2026-12-01T14:44:58.990Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9318,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a.site-header-logo",
+    "x": 60,
+    "y": 0,
+    "w": 136,
+    "h": 44,
+    "text": "thoughtworks",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-header-logo > picture > img",
+    "x": 60,
+    "y": 20,
+    "w": 136,
+    "h": 24,
+    "text": "thoughtworks",
+    "file": "media_1f9e7a6f48da36daf529922db036050137"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-locale > div.locale > div.locale-toggle",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 24,
+    "text": "worldwide | english"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-locale > div.locale > div.locale-toggle",
+    "x": 1160,
+    "y": 20,
+    "w": 220,
+    "h": 24,
+    "label": "language navigation dropdown, worldwide , english selected",
+    "value": "worldwide | english",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p.locale-label > span.icon.icon-global > img",
+    "x": 1189,
+    "y": 20,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "file": "global"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20,
+    "text": "what we do",
+    "href": "/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20,
+    "text": "how we work",
+    "href": "/how-we-work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link.is-active",
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "insights",
+    "href": "/insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item > a.primary-nav-link",
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20,
+    "text": "engineering",
+    "href": "/engineering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item.has-panel > a.primary-nav-link",
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.primary-nav-list > li.primary-nav-item > a.primary-nav-link",
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20,
+    "text": "contact",
+    "href": "/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#site-nav > div.site-header-actions > a.site-header-search-toggle",
+    "x": 1198,
+    "y": 72,
+    "w": 78,
+    "h": 20,
+    "text": "search",
+    "href": "/search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#site-nav > div.site-header-actions > a.site-header-tai",
+    "x": 1296,
+    "y": 65,
+    "w": 84,
+    "h": 32,
+    "text": "ask tai",
+    "href": "/tai"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-media > picture > img",
+    "x": 0,
+    "y": 120,
+    "w": 1440,
+    "h": 450,
+    "text": "",
+    "file": "media_109697847e74227424f616067a247e7165"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-overlay > div.story-banner-inner > h1#sovereign-ai-a-practical-approach-to-models-infrastructure-and-control",
+    "x": 144,
+    "y": 244,
+    "w": 806,
+    "h": 202,
+    "level": 1,
+    "text": "sovereign ai: a practical approach to models, infrastructure and control"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-row-inner > p > a",
+    "x": 60,
+    "y": 589,
+    "w": 92,
+    "h": 27,
+    "text": "articles",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-row.block > div.social-share-dock > button.social-share-btn",
+    "x": 1342,
+    "y": 585,
+    "w": 28,
+    "h": 34,
+    "text": "social share button"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-row.block > div.social-share-dock > button.social-share-btn",
+    "x": 1342,
+    "y": 585,
+    "w": 28,
+    "h": 34,
+    "label": "trigger",
+    "value": "social share button",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-share-dock > button.social-share-btn > img.social-share-icon",
+    "x": 1342,
+    "y": 585,
+    "w": 28,
+    "h": 28,
+    "text": "social share button",
+    "file": "share-fill"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 144,
+    "y": 674,
+    "w": 197,
+    "h": 43,
+    "text": "technology strategy",
+    "href": "/insights/topic/technology-strategy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 361,
+    "y": 674,
+    "w": 141,
+    "h": 43,
+    "text": "generative ai",
+    "href": "/what-we-do/emerging-technology/genai"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 522,
+    "y": 674,
+    "w": 86,
+    "h": 43,
+    "text": "article",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.byline-authors > p > a",
+    "x": 283,
+    "y": 764,
+    "w": 102,
+    "h": 22,
+    "text": "liu shangqi",
+    "href": "/profiles/l/liu-shangqi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.byline-text > div.byline-published > p",
+    "x": 259,
+    "y": 804,
+    "w": 922,
+    "h": 27,
+    "text": "Published: November 17, 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-text > div.quote-quote > p",
+    "x": 387,
+    "y": 855,
+    "w": 689,
+    "h": 115,
+    "text": "Sovereignty is rarely all-or-nothing. The useful question is “Sovereign enough f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-author > div.quote-name > p",
+    "x": 388,
+    "y": 994,
+    "w": 688,
+    "h": 36,
+    "text": "Shangqi Liu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-author > div.quote-role > p",
+    "x": 388,
+    "y": 1030,
+    "w": 688,
+    "h": 27,
+    "text": "Tech Principal of Thoughtworks Apac"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#start-with-the-risk-not-the-architecture",
+    "x": 259,
+    "y": 1089,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "start with the risk, not the architecture"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 1164,
+    "w": 922,
+    "h": 54,
+    "text": "What happens to your organization when an AI provider raises its prices, changes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 1245,
+    "w": 922,
+    "h": 108,
+    "text": "We've been there ourselves. Our developers were using Cursor across several proj"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 1380,
+    "w": 922,
+    "h": 54,
+    "text": "That experience raises a question for enterprise leaders. Which parts of your AI"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 1461,
+    "w": 922,
+    "h": 81,
+    "text": "Sovereignty is about reducing the risks that matter to your organization: regula"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#sovereignty-depends-on-what-youre-protecting",
+    "x": 259,
+    "y": 1596,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "sovereignty depends on what you’re protecting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 1671,
+    "w": 922,
+    "h": 81,
+    "text": "“Sovereign AI” means very different things depending on who’s asking. At a natio"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 1779,
+    "w": 922,
+    "h": 81,
+    "text": "For an enterprise, the scope is usually narrower and more practical. A bank typi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 1887,
+    "w": 922,
+    "h": 54,
+    "text": "A public-sector organization treats continuity of access to compute as a strateg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 1968,
+    "w": 922,
+    "h": 108,
+    "text": "A system can be portable and still not sovereign enough for a particular workloa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 2103,
+    "w": 922,
+    "h": 27,
+    "text": "Sovereignty is rarely all-or-nothing. The useful question is “Sovereign enough f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#decide-what-you-must-control-what-you-should-control-and-what-you-can-rent",
+    "x": 259,
+    "y": 2184,
+    "w": 922,
+    "h": 96,
+    "level": 2,
+    "text": "decide what you must control, what you should control and what you can rent"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 2307,
+    "w": 922,
+    "h": 27,
+    "text": "We look at each workload rather than write a single sovereignty policy for the w"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 2361,
+    "w": 922,
+    "h": 81,
+    "text": "covers anything where losing control would create an unacceptable regulatory, se"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 2469,
+    "w": 922,
+    "h": 108,
+    "text": "covers capabilities that set you apart or would be expensive to recreate. Enterp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 2604,
+    "w": 922,
+    "h": 108,
+    "text": "covers capabilities where depending on someone else is acceptable: the market of"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inline-media-frame > picture > img",
+    "x": 259,
+    "y": 2771,
+    "w": 922,
+    "h": 359,
+    "text": "",
+    "file": "media_18254f108a2aa79e58d713326f3544cdf6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 3189,
+    "w": 922,
+    "h": 81,
+    "text": "The same technology can fall into different categories for different workloads. "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#think-about-sovereignty-across-three-layers",
+    "x": 259,
+    "y": 3324,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "think about sovereignty across three layers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 3399,
+    "w": 922,
+    "h": 54,
+    "text": "Once you understand the risk, it helps to map sovereignty across three architect"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inline-media-frame > picture > img",
+    "x": 259,
+    "y": 3512,
+    "w": 922,
+    "h": 346,
+    "text": "",
+    "file": "media_12077e4b1e71b23ad31e20549e8fcaf89d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 3917,
+    "w": 922,
+    "h": 81,
+    "text": "holds your proprietary knowledge and intellectual property, along with the promp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 4025,
+    "w": 922,
+    "h": 54,
+    "text": "is about which models you use, where they run and how easily you can switch betw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 4106,
+    "w": 922,
+    "h": 54,
+    "text": "covers the compute that runs those models, including whether you own your GPUs o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 4187,
+    "w": 922,
+    "h": 54,
+    "text": "You can control your most valuable AI assets without owning the models or GPUs u"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#-3",
+    "x": 259,
+    "y": 4241,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "​"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h3#start-with-the-context-layer",
+    "x": 259,
+    "y": 4289,
+    "w": 922,
+    "h": 38,
+    "level": 3,
+    "text": "start with the context layer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 4354,
+    "w": 922,
+    "h": 81,
+    "text": "For many enterprises, the context layer is the most valuable place to establish "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 4462,
+    "w": 922,
+    "h": 54,
+    "text": "As AI agents become more capable, their effectiveness increasingly depends on th"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 403,
+    "y": 4492,
+    "w": 156,
+    "h": 22,
+    "text": "access knowledge",
+    "href": "/radar/techniques/agent-maintained-knowledge-bases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 1080,
+    "y": 4492,
+    "w": 78,
+    "h": 22,
+    "text": "feedback",
+    "href": "/radar/techniques/feedback-flywheel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 4543,
+    "w": 922,
+    "h": 108,
+    "text": "An brings together , integrations, guardrails and evaluations. By managing these"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 287,
+    "y": 4546,
+    "w": 157,
+    "h": 22,
+    "text": "enterprise harness",
+    "href": "/radar/techniques/enterprise-harness"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 583,
+    "y": 4546,
+    "w": 170,
+    "h": 22,
+    "text": "reusable agent skills",
+    "href": "/radar/techniques/agent-plugin-marketplace"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#-1",
+    "x": 259,
+    "y": 4651,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "​"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h3#keep-your-options-open-at-the-model-layer",
+    "x": 259,
+    "y": 4699,
+    "w": 922,
+    "h": 38,
+    "level": 3,
+    "text": "keep your options open at the model layer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 4765,
+    "w": 922,
+    "h": 54,
+    "text": "Controlling your enterprise context is one part of sovereignty. The next is ensu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 4846,
+    "w": 922,
+    "h": 108,
+    "text": "Until recently, enterprises had relatively few alternatives to . are changing th"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 757,
+    "y": 4849,
+    "w": 224,
+    "h": 22,
+    "text": "proprietary frontier models",
+    "href": "/radar/techniques/blanket-frontier-model-usage"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 992,
+    "y": 4849,
+    "w": 176,
+    "h": 22,
+    "text": "open-weight models",
+    "href": "/radar/techniques/open-weight-models"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 541,
+    "y": 4876,
+    "w": 339,
+    "h": 22,
+    "text": "thoughtworks technology radar vol. 35",
+    "href": "/radar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 4981,
+    "w": 922,
+    "h": 108,
+    "text": "Take the family of open-weight models. In our internal evaluations, we've found "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 337,
+    "y": 4984,
+    "w": 39,
+    "h": 22,
+    "text": "glm",
+    "href": "/radar/tools/glm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 5116,
+    "w": 922,
+    "h": 54,
+    "text": "If a provider raises prices, changes its terms or restricts access, having an al"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 5197,
+    "w": 922,
+    "h": 108,
+    "text": "We're exploring this approach internally through an that routes requests between"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 690,
+    "y": 5200,
+    "w": 139,
+    "h": 22,
+    "text": "agentic gateway",
+    "href": "/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inline-media-frame > picture > img",
+    "x": 259,
+    "y": 5364,
+    "w": 922,
+    "h": 377,
+    "text": "",
+    "file": "media_18274c36784d6c87ccf5127c8c3109e73f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h3#-2",
+    "x": 259,
+    "y": 5772,
+    "w": 922,
+    "h": 38,
+    "level": 3,
+    "text": "​"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h3#invest-in-the-infrastructure-layer-when-necessary",
+    "x": 259,
+    "y": 5811,
+    "w": 922,
+    "h": 38,
+    "level": 3,
+    "text": "invest in the infrastructure layer when necessary"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 5876,
+    "w": 922,
+    "h": 54,
+    "text": "Infrastructure is often where sovereign AI conversations begin, but for most ent"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 5957,
+    "w": 922,
+    "h": 81,
+    "text": "AI infrastructure is turning into programmable platforms that manage models, com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 757,
+    "y": 5987,
+    "w": 60,
+    "h": 22,
+    "text": "kserve",
+    "href": "/radar/platforms/kserve"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 826,
+    "y": 5987,
+    "w": 52,
+    "h": 22,
+    "text": "kaito",
+    "href": "/radar/platforms/kaito"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 921,
+    "y": 5987,
+    "w": 43,
+    "h": 22,
+    "text": "llm-d",
+    "href": "/radar/platforms/llm-d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 6065,
+    "w": 922,
+    "h": 81,
+    "text": "For many organizations, managed infrastructure provides sufficient control. Othe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 6173,
+    "w": 922,
+    "h": 54,
+    "text": "Let requirements drive the decision. Invest in infrastructure control where it c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#how-much-sovereignty-does-your-organization-need",
+    "x": 259,
+    "y": 6281,
+    "w": 922,
+    "h": 96,
+    "level": 2,
+    "text": "how much sovereignty does your organization need?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 6404,
+    "w": 922,
+    "h": 81,
+    "text": "The answer depends on your industry, where you operate and what you're trying to"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > p > a",
+    "x": 743,
+    "y": 6434,
+    "w": 144,
+    "h": 22,
+    "text": "managed service",
+    "href": "/radar/techniques/managed-agents-runtime"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 6512,
+    "w": 922,
+    "h": 108,
+    "text": "In Singapore, for example, the Monetary Authority of Singapore (MAS) sets expect"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 6647,
+    "w": 922,
+    "h": 81,
+    "text": "For some government and defense organizations, continuity of access is a bigger "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 6755,
+    "w": 922,
+    "h": 135,
+    "text": "Geography also affects the choices available. Our own teams in China can't use O"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 6917,
+    "w": 922,
+    "h": 54,
+    "text": "The starting point is to translate these concerns into specific requirements. Wh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 6998,
+    "w": 922,
+    "h": 54,
+    "text": "Those answers should determine whether managed services provide sufficient contr"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#the-cost-of-owning-more",
+    "x": 259,
+    "y": 7106,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "the cost of owning more"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 7181,
+    "w": 922,
+    "h": 54,
+    "text": "Greater sovereignty isn't free. It often costs more in infrastructure and specia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 7262,
+    "w": 922,
+    "h": 108,
+    "text": "Self-hosting takes more than GPUs. You need expertise in model serving, capacity"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 7397,
+    "w": 922,
+    "h": 54,
+    "text": "Energy efficiency, latency and access to talent shape the economics too. Organiz"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 7478,
+    "w": 922,
+    "h": 81,
+    "text": "That's why we suggest weighing the sovereignty premium at the workload level. Wh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 7586,
+    "w": 922,
+    "h": 27,
+    "text": "The goal is sufficient control at a cost the organization can justify."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#making-sovereignty-a-deliberate-choice",
+    "x": 259,
+    "y": 7667,
+    "w": 922,
+    "h": 48,
+    "level": 2,
+    "text": "making sovereignty a deliberate choice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 7742,
+    "w": 922,
+    "h": 81,
+    "text": "For most enterprises, the place to start isn’t which models to build or which GP"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 259,
+    "y": 7850,
+    "w": 922,
+    "h": 54,
+    "text": "Start by mapping your AI dependencies and who controls each one. Then test one f"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card > a.content-card-link",
+    "x": 144,
+    "y": 8011,
+    "w": 365,
+    "h": 448,
+    "text": "generative ai model sovereignty is not about owning the model",
+    "href": "/insights/articles/model-sovereignty-is-not-about-owning-the-model"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-card-media > picture > img",
+    "x": 144,
+    "y": 8011,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "media_112f44ea6a983076e12725c026c017f4b3"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card.extra > a.content-card-link",
+    "x": 537,
+    "y": 8011,
+    "w": 365,
+    "h": 448,
+    "text": "ai and ml the agentic control tower: from supply chain visibility to action",
+    "href": "/insights/articles/the-agentic-control-tower-supply-chain"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-card-media > picture > img",
+    "x": 537,
+    "y": 8011,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "media_157d12e5983dfc0b860ddcd52047892b2d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card.extra > a.content-card-link",
+    "x": 931,
+    "y": 8011,
+    "w": 365,
+    "h": 448,
+    "text": "ai and ml the next chapter: why quantum is the catalyst ai has been waiting for",
+    "href": "/insights/articles/why-quantum-is-the-catalyst-ai"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-card-media > picture > img",
+    "x": 931,
+    "y": 8011,
+    "w": 365,
+    "h": 232,
+    "text": "",
+    "file": "media_1baf84ce82f627c1f065478dc70396227e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-inner > div.cta-band-title > h2#explore-a-snapshot-of-todays-tech-landscape",
+    "x": 144,
+    "y": 8523,
+    "w": 806,
+    "h": 96,
+    "level": 2,
+    "text": "explore a snapshot of today's tech landscape"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-cta > p.button-wrapper > a.button.primary",
+    "x": 1069,
+    "y": 8523,
+    "w": 227,
+    "h": 64,
+    "text": "read tech radar",
+    "href": "/radar"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list.is-open > h2#company",
+    "x": 374,
+    "y": 8732,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 8789,
+    "w": 75,
+    "h": 21,
+    "text": "about us",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 8820,
+    "w": 100,
+    "h": 21,
+    "text": "what we do",
+    "href": "/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 8850,
+    "w": 106,
+    "h": 21,
+    "text": "partnerships",
+    "href": "/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 8881,
+    "w": 154,
+    "h": 21,
+    "text": "who we work with",
+    "href": "/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 8911,
+    "w": 83,
+    "h": 21,
+    "text": "ai/works™",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 8942,
+    "w": 117,
+    "h": 21,
+    "text": "agent/works™",
+    "href": "/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 8973,
+    "w": 62,
+    "h": 21,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 9003,
+    "w": 48,
+    "h": 21,
+    "text": "news",
+    "href": "/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 9034,
+    "w": 171,
+    "h": 43,
+    "text": "diversity, equity and inclusion",
+    "href": "/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 9086,
+    "w": 66,
+    "h": 21,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 374,
+    "y": 9117,
+    "w": 92,
+    "h": 21,
+    "text": "contact us",
+    "href": "/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#insights",
+    "x": 605,
+    "y": 8732,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 8789,
+    "w": 151,
+    "h": 21,
+    "text": "preference center",
+    "href": "/insights/preference-center"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 8820,
+    "w": 63,
+    "h": 21,
+    "text": "articles",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 8850,
+    "w": 46,
+    "h": 21,
+    "text": "blogs",
+    "href": "/insights/blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 8881,
+    "w": 52,
+    "h": 21,
+    "text": "books",
+    "href": "/insights/books"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 605,
+    "y": 8911,
+    "w": 78,
+    "h": 21,
+    "text": "podcasts",
+    "href": "/insights/podcasts"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#site-info",
+    "x": 835,
+    "y": 8732,
+    "w": 230,
+    "h": 27,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 8789,
+    "w": 213,
+    "h": 43,
+    "text": "privacy policy and cookie settings",
+    "href": "/about-us/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 8841,
+    "w": 195,
+    "h": 21,
+    "text": "accessibility statement",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 8872,
+    "w": 220,
+    "h": 21,
+    "text": "modern slavery statement",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_modern_slavery_statement.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 8902,
+    "w": 141,
+    "h": 21,
+    "text": "code of conduct",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_code_of_conduct_en_2025.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.is-external",
+    "x": 835,
+    "y": 8933,
+    "w": 167,
+    "h": 21,
+    "text": "integrity helpline",
+    "href": "/domain/media/en/gui/115699/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 8964,
+    "w": 210,
+    "h": 43,
+    "text": "sustainable procurement policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_sustainable_procurement_policy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 9016,
+    "w": 133,
+    "h": 21,
+    "text": "speak up policy",
+    "href": "/content/dam/thoughtworks/documents/guide/tw_guide_speak_up_policy_en_2024.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 9046,
+    "w": 182,
+    "h": 43,
+    "text": "anti-bribery and anti-corruption policy",
+    "href": "/content/dam/thoughtworks/documents/tw_anti-bribery_corruption_policy_2026.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 9099,
+    "w": 168,
+    "h": 21,
+    "text": "fraud advisory note",
+    "href": "/about-us/fraud-advisory-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 835,
+    "y": 9129,
+    "w": 150,
+    "h": 21,
+    "text": "security and trust",
+    "href": "/about-us/compliance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer > h2#connect-with-us",
+    "x": 0,
+    "y": 9176,
+    "w": 1440,
+    "h": 27,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 617,
+    "y": 9228,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-linkedin > img",
+    "x": 617,
+    "y": 9219,
+    "w": 21,
+    "h": 21,
+    "text": "",
+    "file": "social-linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 654,
+    "y": 9229,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 679,
+    "y": 9229,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-twitter > img",
+    "x": 679,
+    "y": 9219,
+    "w": 22,
+    "h": 22,
+    "text": "",
+    "file": "social-twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a.js-wechat",
+    "x": 717,
+    "y": 9229,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": "/insights/articles/sovereign-ai-practical-approach-to-models-infrastructure-and-control"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.js-wechat > span.icon.icon-social-wechat > img",
+    "x": 717,
+    "y": 9219,
+    "w": 26,
+    "h": 22,
+    "text": "",
+    "file": "social-wechat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 759,
+    "y": 9229,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-youtube > img",
+    "x": 759,
+    "y": 9219,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 799,
+    "y": 9229,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-instagram > img",
+    "x": 799,
+    "y": 9219,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-instagram"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.site-footer-copyright > p",
+    "x": 0,
+    "y": 9260,
+    "w": 1440,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 147,
+    "controls": 67,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "sovereign ai: a practical approach to models, infrastructure and control",
+   "variable": false,
+   "origin": {
+    "link": 5,
+    "button": 1,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "start with the risk, not the architecture",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "sovereignty depends on what you’re protecting",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "decide what you must control, what you should control and what you can rent",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "think about sovereignty across three layers",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "start with the context layer",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "keep your options open at the model layer",
+   "variable": false,
+   "origin": {
+    "link": 5,
+    "button": 0,
+    "text": 5,
+    "image": 1
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "invest in the infrastructure layer when necessary",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "how much sovereignty does your organization need?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "the cost of owning more",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "making sovereignty a deliberate choice",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 2,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "explore a snapshot of today's tech landscape",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"​\" (y 4241) has no origin heading",
+   "text": "​"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"​\" (y 4651) has no origin heading",
+   "text": "​"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"​\" (y 5772) has no origin heading",
+   "text": "​"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 3,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1221,
+    "y": 23,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 1222,
+    "y": 72,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 1324,
+    "y": 71,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 244,
+    "w": 644,
+    "h": 67
+   },
+   {
+    "x": 144,
+    "y": 311,
+    "w": 535,
+    "h": 67
+   },
+   {
+    "x": 144,
+    "y": 379,
+    "w": 699,
+    "h": 67
+   },
+   {
+    "x": 84,
+    "y": 592,
+    "w": 68,
+    "h": 21
+   },
+   {
+    "x": 160,
+    "y": 685,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 377,
+    "y": 685,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 538,
+    "y": 685,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 259,
+    "y": 765,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 283,
+    "y": 764,
+    "w": 102,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 807,
+    "w": 259,
+    "h": 21
+   },
+   {
+    "x": 400,
+    "y": 854,
+    "w": 615,
+    "h": 39
+   },
+   {
+    "x": 387,
+    "y": 893,
+    "w": 626,
+    "h": 39
+   },
+   {
+    "x": 387,
+    "y": 931,
+    "w": 94,
+    "h": 39
+   },
+   {
+    "x": 388,
+    "y": 997,
+    "w": 135,
+    "h": 29
+   },
+   {
+    "x": 388,
+    "y": 1033,
+    "w": 313,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1088,
+    "w": 750,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 1167,
+    "w": 915,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1194,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1248,
+    "w": 874,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1275,
+    "w": 902,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1302,
+    "w": 889,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1329,
+    "w": 571,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1383,
+    "w": 912,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1410,
+    "w": 492,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1464,
+    "w": 852,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1491,
+    "w": 880,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1518,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1595,
+    "w": 915,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 1674,
+    "w": 865,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1701,
+    "w": 886,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1728,
+    "w": 550,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1782,
+    "w": 843,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1809,
+    "w": 889,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1836,
+    "w": 746,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1890,
+    "w": 916,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1917,
+    "w": 770,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1971,
+    "w": 892,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1998,
+    "w": 919,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2025,
+    "w": 891,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2052,
+    "w": 197,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2106,
+    "w": 737,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2183,
+    "w": 915,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 2231,
+    "w": 575,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 2310,
+    "w": 817,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2364,
+    "w": 110,
+    "h": 21
+   },
+   {
+    "x": 369,
+    "y": 2364,
+    "w": 761,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2391,
+    "w": 845,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2418,
+    "w": 684,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2472,
+    "w": 127,
+    "h": 21
+   },
+   {
+    "x": 386,
+    "y": 2472,
+    "w": 702,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2499,
+    "w": 892,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2526,
+    "w": 865,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2553,
+    "w": 381,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2607,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 334,
+    "y": 2607,
+    "w": 815,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2634,
+    "w": 915,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2661,
+    "w": 886,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2688,
+    "w": 91,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3192,
+    "w": 876,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3219,
+    "w": 918,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3246,
+    "w": 488,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3323,
+    "w": 847,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 3402,
+    "w": 903,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3429,
+    "w": 561,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3920,
+    "w": 152,
+    "h": 21
+   },
+   {
+    "x": 411,
+    "y": 3920,
+    "w": 705,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3947,
+    "w": 881,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3974,
+    "w": 227,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4028,
+    "w": 143,
+    "h": 21
+   },
+   {
+    "x": 403,
+    "y": 4028,
+    "w": 734,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4055,
+    "w": 809,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4109,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 464,
+    "y": 4109,
+    "w": 702,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4136,
+    "w": 315,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4190,
+    "w": 909,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4217,
+    "w": 886,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4288,
+    "w": 421,
+    "h": 39
+   },
+   {
+    "x": 259,
+    "y": 4357,
+    "w": 860,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4384,
+    "w": 864,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4411,
+    "w": 485,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4465,
+    "w": 906,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4492,
+    "w": 144,
+    "h": 21
+   },
+   {
+    "x": 403,
+    "y": 4492,
+    "w": 156,
+    "h": 21
+   },
+   {
+    "x": 559,
+    "y": 4492,
+    "w": 521,
+    "h": 21
+   },
+   {
+    "x": 1080,
+    "y": 4492,
+    "w": 78,
+    "h": 21
+   },
+   {
+    "x": 1158,
+    "y": 4492,
+    "w": 5,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4546,
+    "w": 27,
+    "h": 21
+   },
+   {
+    "x": 287,
+    "y": 4546,
+    "w": 157,
+    "h": 21
+   },
+   {
+    "x": 443,
+    "y": 4546,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 583,
+    "y": 4546,
+    "w": 170,
+    "h": 21
+   },
+   {
+    "x": 753,
+    "y": 4546,
+    "w": 370,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4573,
+    "w": 868,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4600,
+    "w": 886,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4627,
+    "w": 679,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4698,
+    "w": 651,
+    "h": 39
+   },
+   {
+    "x": 259,
+    "y": 4768,
+    "w": 892,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4795,
+    "w": 409,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4849,
+    "w": 498,
+    "h": 21
+   },
+   {
+    "x": 757,
+    "y": 4849,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 982,
+    "y": 4849,
+    "w": 10,
+    "h": 21
+   },
+   {
+    "x": 992,
+    "y": 4849,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4876,
+    "w": 282,
+    "h": 21
+   },
+   {
+    "x": 541,
+    "y": 4876,
+    "w": 339,
+    "h": 21
+   },
+   {
+    "x": 880,
+    "y": 4876,
+    "w": 229,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4903,
+    "w": 896,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4930,
+    "w": 156,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4984,
+    "w": 77,
+    "h": 21
+   },
+   {
+    "x": 337,
+    "y": 4984,
+    "w": 39,
+    "h": 21
+   },
+   {
+    "x": 376,
+    "y": 4984,
+    "w": 764,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5011,
+    "w": 897,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5038,
+    "w": 886,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5065,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5119,
+    "w": 914,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5146,
+    "w": 260,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5200,
+    "w": 431,
+    "h": 21
+   },
+   {
+    "x": 690,
+    "y": 5200,
+    "w": 139,
+    "h": 21
+   },
+   {
+    "x": 829,
+    "y": 5200,
+    "w": 253,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5227,
+    "w": 891,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5254,
+    "w": 914,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5281,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5810,
+    "w": 756,
+    "h": 39
+   },
+   {
+    "x": 259,
+    "y": 5879,
+    "w": 909,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5906,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5960,
+    "w": 865,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5987,
+    "w": 497,
+    "h": 21
+   },
+   {
+    "x": 757,
+    "y": 5987,
+    "w": 60,
+    "h": 21
+   },
+   {
+    "x": 817,
+    "y": 5987,
+    "w": 10,
+    "h": 21
+   },
+   {
+    "x": 826,
+    "y": 5987,
+    "w": 52,
+    "h": 21
+   },
+   {
+    "x": 879,
+    "y": 5987,
+    "w": 42,
+    "h": 21
+   },
+   {
+    "x": 921,
+    "y": 5987,
+    "w": 43,
+    "h": 21
+   },
+   {
+    "x": 964,
+    "y": 5987,
+    "w": 162,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6014,
+    "w": 741,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6068,
+    "w": 900,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6095,
+    "w": 920,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6122,
+    "w": 476,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6176,
+    "w": 893,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6203,
+    "w": 622,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6280,
+    "w": 897,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 6328,
+    "w": 119,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 6407,
+    "w": 895,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6434,
+    "w": 484,
+    "h": 21
+   },
+   {
+    "x": 743,
+    "y": 6434,
+    "w": 144,
+    "h": 21
+   },
+   {
+    "x": 887,
+    "y": 6434,
+    "w": 282,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6461,
+    "w": 877,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6515,
+    "w": 843,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6542,
+    "w": 892,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6569,
+    "w": 922,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6596,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6650,
+    "w": 918,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6677,
+    "w": 875,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6704,
+    "w": 805,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6758,
+    "w": 913,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6785,
+    "w": 863,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6812,
+    "w": 916,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6839,
+    "w": 908,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6866,
+    "w": 665,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6920,
+    "w": 887,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6947,
+    "w": 874,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7001,
+    "w": 919,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7028,
+    "w": 515,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7105,
+    "w": 479,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 7184,
+    "w": 874,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7211,
+    "w": 479,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7265,
+    "w": 849,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7292,
+    "w": 868,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7319,
+    "w": 909,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7346,
+    "w": 362,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7400,
+    "w": 894,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7427,
+    "w": 641,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7481,
+    "w": 902,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7508,
+    "w": 920,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7535,
+    "w": 123,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7589,
+    "w": 552,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7666,
+    "w": 758,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 7745,
+    "w": 901,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7772,
+    "w": 896,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7799,
+    "w": 395,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7853,
+    "w": 867,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7880,
+    "w": 300,
+    "h": 21
+   },
+   {
+    "x": 170,
+    "y": 8269,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 170,
+    "y": 8302,
+    "w": 285,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 8330,
+    "w": 280,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 8269,
+    "w": 84,
+    "h": 21
+   },
+   {
+    "x": 563,
+    "y": 8302,
+    "w": 305,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 8330,
+    "w": 212,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 8359,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 8269,
+    "w": 84,
+    "h": 21
+   },
+   {
+    "x": 957,
+    "y": 8302,
+    "w": 263,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 8330,
+    "w": 302,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 8359,
+    "w": 236,
+    "h": 29
+   },
+   {
+    "x": 144,
+    "y": 8522,
+    "w": 664,
+    "h": 49
+   },
+   {
+    "x": 144,
+    "y": 8570,
+    "w": 200,
+    "h": 49
+   },
+   {
+    "x": 1101,
+    "y": 8543,
+    "w": 163,
+    "h": 24
+   },
+   {
+    "x": 374,
+    "y": 8735,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8789,
+    "w": 75,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8820,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8850,
+    "w": 106,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8881,
+    "w": 154,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8911,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8942,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8973,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9003,
+    "w": 48,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9034,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9055,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9086,
+    "w": 66,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9117,
+    "w": 92,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8735,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8789,
+    "w": 151,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8820,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8850,
+    "w": 46,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8881,
+    "w": 52,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8911,
+    "w": 78,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8735,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8789,
+    "w": 213,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8811,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8841,
+    "w": 195,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8872,
+    "w": 220,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8902,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8933,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8964,
+    "w": 210,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8985,
+    "w": 50,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9016,
+    "w": 133,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9046,
+    "w": 182,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9068,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9099,
+    "w": 168,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9129,
+    "w": 150,
+    "h": 21
+   },
+   {
+    "x": 649,
+    "y": 9179,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 643,
+    "y": 9261,
+    "w": 154,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 1221,
+    "y": 23,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 60,
+    "y": 72,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 176,
+    "y": 72,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 304,
+    "y": 72,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 471,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 557,
+    "y": 72,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 674,
+    "y": 72,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 760,
+    "y": 72,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 832,
+    "y": 72,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 1222,
+    "y": 72,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 1324,
+    "y": 70,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 244,
+    "w": 644,
+    "h": 67
+   },
+   {
+    "x": 144,
+    "y": 311,
+    "w": 535,
+    "h": 67
+   },
+   {
+    "x": 144,
+    "y": 379,
+    "w": 699,
+    "h": 67
+   },
+   {
+    "x": 84,
+    "y": 592,
+    "w": 68,
+    "h": 21
+   },
+   {
+    "x": 160,
+    "y": 685,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 377,
+    "y": 685,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 538,
+    "y": 685,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 259,
+    "y": 765,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 283,
+    "y": 764,
+    "w": 102,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 807,
+    "w": 254,
+    "h": 21
+   },
+   {
+    "x": 400,
+    "y": 854,
+    "w": 615,
+    "h": 39
+   },
+   {
+    "x": 387,
+    "y": 893,
+    "w": 626,
+    "h": 39
+   },
+   {
+    "x": 387,
+    "y": 931,
+    "w": 94,
+    "h": 39
+   },
+   {
+    "x": 388,
+    "y": 997,
+    "w": 135,
+    "h": 29
+   },
+   {
+    "x": 388,
+    "y": 1033,
+    "w": 313,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1088,
+    "w": 750,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 1167,
+    "w": 915,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1194,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1248,
+    "w": 874,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1275,
+    "w": 902,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1302,
+    "w": 889,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1329,
+    "w": 571,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1383,
+    "w": 912,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1410,
+    "w": 492,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1464,
+    "w": 852,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1491,
+    "w": 880,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1518,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1595,
+    "w": 915,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 1674,
+    "w": 865,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1701,
+    "w": 886,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1728,
+    "w": 550,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1782,
+    "w": 843,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1809,
+    "w": 889,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1836,
+    "w": 746,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1890,
+    "w": 916,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1917,
+    "w": 770,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1971,
+    "w": 892,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 1998,
+    "w": 919,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2025,
+    "w": 891,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2052,
+    "w": 197,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2106,
+    "w": 737,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2183,
+    "w": 915,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 2231,
+    "w": 575,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 2310,
+    "w": 817,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2364,
+    "w": 110,
+    "h": 21
+   },
+   {
+    "x": 369,
+    "y": 2364,
+    "w": 761,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2391,
+    "w": 845,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2418,
+    "w": 684,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2472,
+    "w": 127,
+    "h": 21
+   },
+   {
+    "x": 386,
+    "y": 2472,
+    "w": 702,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2499,
+    "w": 892,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2526,
+    "w": 865,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2553,
+    "w": 381,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2607,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 334,
+    "y": 2607,
+    "w": 815,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2634,
+    "w": 915,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2661,
+    "w": 886,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 2688,
+    "w": 91,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3192,
+    "w": 876,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3219,
+    "w": 918,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3246,
+    "w": 488,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3323,
+    "w": 847,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 3402,
+    "w": 903,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3429,
+    "w": 561,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3920,
+    "w": 152,
+    "h": 21
+   },
+   {
+    "x": 411,
+    "y": 3920,
+    "w": 705,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3947,
+    "w": 881,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 3974,
+    "w": 222,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4028,
+    "w": 139,
+    "h": 21
+   },
+   {
+    "x": 398,
+    "y": 4028,
+    "w": 739,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4055,
+    "w": 809,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4109,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 464,
+    "y": 4109,
+    "w": 702,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4136,
+    "w": 315,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4190,
+    "w": 909,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4217,
+    "w": 881,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4288,
+    "w": 421,
+    "h": 39
+   },
+   {
+    "x": 259,
+    "y": 4357,
+    "w": 860,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4384,
+    "w": 864,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4411,
+    "w": 485,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4465,
+    "w": 906,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4492,
+    "w": 144,
+    "h": 21
+   },
+   {
+    "x": 403,
+    "y": 4492,
+    "w": 156,
+    "h": 21
+   },
+   {
+    "x": 559,
+    "y": 4492,
+    "w": 521,
+    "h": 21
+   },
+   {
+    "x": 1080,
+    "y": 4492,
+    "w": 78,
+    "h": 21
+   },
+   {
+    "x": 1158,
+    "y": 4492,
+    "w": 5,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4546,
+    "w": 27,
+    "h": 21
+   },
+   {
+    "x": 287,
+    "y": 4546,
+    "w": 157,
+    "h": 21
+   },
+   {
+    "x": 443,
+    "y": 4546,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 583,
+    "y": 4546,
+    "w": 170,
+    "h": 21
+   },
+   {
+    "x": 753,
+    "y": 4546,
+    "w": 370,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4573,
+    "w": 868,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4600,
+    "w": 886,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4627,
+    "w": 679,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4698,
+    "w": 651,
+    "h": 39
+   },
+   {
+    "x": 259,
+    "y": 4768,
+    "w": 892,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4795,
+    "w": 409,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4849,
+    "w": 498,
+    "h": 21
+   },
+   {
+    "x": 757,
+    "y": 4849,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 982,
+    "y": 4849,
+    "w": 10,
+    "h": 21
+   },
+   {
+    "x": 992,
+    "y": 4849,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4876,
+    "w": 282,
+    "h": 21
+   },
+   {
+    "x": 541,
+    "y": 4876,
+    "w": 339,
+    "h": 21
+   },
+   {
+    "x": 880,
+    "y": 4876,
+    "w": 229,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4903,
+    "w": 896,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4930,
+    "w": 156,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 4984,
+    "w": 77,
+    "h": 21
+   },
+   {
+    "x": 337,
+    "y": 4984,
+    "w": 39,
+    "h": 21
+   },
+   {
+    "x": 376,
+    "y": 4984,
+    "w": 764,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5011,
+    "w": 897,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5038,
+    "w": 886,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5065,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5119,
+    "w": 914,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5146,
+    "w": 260,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5200,
+    "w": 431,
+    "h": 21
+   },
+   {
+    "x": 690,
+    "y": 5200,
+    "w": 139,
+    "h": 21
+   },
+   {
+    "x": 829,
+    "y": 5200,
+    "w": 253,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5227,
+    "w": 891,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5254,
+    "w": 914,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5281,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5810,
+    "w": 756,
+    "h": 39
+   },
+   {
+    "x": 259,
+    "y": 5879,
+    "w": 909,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5906,
+    "w": 224,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5960,
+    "w": 865,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 5987,
+    "w": 497,
+    "h": 21
+   },
+   {
+    "x": 757,
+    "y": 5987,
+    "w": 60,
+    "h": 21
+   },
+   {
+    "x": 817,
+    "y": 5987,
+    "w": 10,
+    "h": 21
+   },
+   {
+    "x": 826,
+    "y": 5987,
+    "w": 52,
+    "h": 21
+   },
+   {
+    "x": 879,
+    "y": 5987,
+    "w": 42,
+    "h": 21
+   },
+   {
+    "x": 921,
+    "y": 5987,
+    "w": 43,
+    "h": 21
+   },
+   {
+    "x": 964,
+    "y": 5987,
+    "w": 162,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6014,
+    "w": 741,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6068,
+    "w": 900,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6095,
+    "w": 920,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6122,
+    "w": 476,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6176,
+    "w": 893,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6203,
+    "w": 622,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6280,
+    "w": 897,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 6328,
+    "w": 119,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 6407,
+    "w": 895,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6434,
+    "w": 484,
+    "h": 21
+   },
+   {
+    "x": 743,
+    "y": 6434,
+    "w": 144,
+    "h": 21
+   },
+   {
+    "x": 887,
+    "y": 6434,
+    "w": 282,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6461,
+    "w": 877,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6515,
+    "w": 843,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6542,
+    "w": 892,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6569,
+    "w": 922,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6596,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6650,
+    "w": 918,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6677,
+    "w": 875,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6704,
+    "w": 805,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6758,
+    "w": 913,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6785,
+    "w": 863,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6812,
+    "w": 916,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6839,
+    "w": 908,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6866,
+    "w": 665,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6920,
+    "w": 887,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 6947,
+    "w": 874,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7001,
+    "w": 919,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7028,
+    "w": 515,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7105,
+    "w": 479,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 7184,
+    "w": 874,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7211,
+    "w": 479,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7265,
+    "w": 849,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7292,
+    "w": 868,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7319,
+    "w": 909,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7346,
+    "w": 362,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7400,
+    "w": 894,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7427,
+    "w": 641,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7481,
+    "w": 902,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7508,
+    "w": 920,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7535,
+    "w": 123,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7589,
+    "w": 552,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7666,
+    "w": 758,
+    "h": 49
+   },
+   {
+    "x": 259,
+    "y": 7745,
+    "w": 901,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7772,
+    "w": 896,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7799,
+    "w": 395,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7853,
+    "w": 867,
+    "h": 21
+   },
+   {
+    "x": 259,
+    "y": 7880,
+    "w": 300,
+    "h": 21
+   },
+   {
+    "x": 170,
+    "y": 8269,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 170,
+    "y": 8302,
+    "w": 285,
+    "h": 29
+   },
+   {
+    "x": 170,
+    "y": 8330,
+    "w": 280,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 8269,
+    "w": 84,
+    "h": 21
+   },
+   {
+    "x": 563,
+    "y": 8302,
+    "w": 305,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 8330,
+    "w": 212,
+    "h": 29
+   },
+   {
+    "x": 563,
+    "y": 8359,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 8269,
+    "w": 84,
+    "h": 21
+   },
+   {
+    "x": 957,
+    "y": 8302,
+    "w": 263,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 8330,
+    "w": 302,
+    "h": 29
+   },
+   {
+    "x": 957,
+    "y": 8359,
+    "w": 236,
+    "h": 29
+   },
+   {
+    "x": 144,
+    "y": 8522,
+    "w": 664,
+    "h": 49
+   },
+   {
+    "x": 144,
+    "y": 8570,
+    "w": 200,
+    "h": 49
+   },
+   {
+    "x": 1101,
+    "y": 8543,
+    "w": 163,
+    "h": 24
+   },
+   {
+    "x": 374,
+    "y": 8735,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8789,
+    "w": 75,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8820,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8850,
+    "w": 106,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8881,
+    "w": 154,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8911,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8942,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 8973,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9003,
+    "w": 48,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9034,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9055,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9086,
+    "w": 66,
+    "h": 21
+   },
+   {
+    "x": 374,
+    "y": 9117,
+    "w": 92,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8735,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8789,
+    "w": 151,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8820,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8850,
+    "w": 46,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8881,
+    "w": 52,
+    "h": 21
+   },
+   {
+    "x": 605,
+    "y": 8911,
+    "w": 78,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8735,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8789,
+    "w": 213,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8811,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8841,
+    "w": 195,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8872,
+    "w": 220,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8902,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8933,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8964,
+    "w": 210,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 8985,
+    "w": 50,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9016,
+    "w": 133,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9046,
+    "w": 182,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9068,
+    "w": 141,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9099,
+    "w": 168,
+    "h": 21
+   },
+   {
+    "x": 835,
+    "y": 9129,
+    "w": 150,
+    "h": 21
+   },
+   {
+    "x": 649,
+    "y": 9179,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 643,
+    "y": 9261,
+    "w": 154,
+    "h": 15
+   }
+  ]
+ }
+}

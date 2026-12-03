@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/current/DESIGN.json)
+live   https://www.thoughtworks.com/en-us/clients/retail-ecommerce
+  modules  3 sections: capped 1624 ×2 · full-bleed ×1
+  contentMaxWidth 1624px (module) · shellMaxWidth fluid · root body.page.basicpage > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > main.compensate-header-height--long
+build  http://localhost:8793/en-us-clients-retail-ecommerce-proposed.html
+  modules  3 sections: capped 1624 ×2 · full-bleed ×1
+  contentMaxWidth 1624px (module) · shellMaxWidth fluid · root body.industry-page > main.compensate-header-height--long
+rows
+  ✓ content cap: live 1624px = build 1624px (±20, shared module cap)
+  ✓ module 1/3: full-bleed on both
+  ✓ module 2/3: 1624px = 1624px
+  ✓ module 3/3: 1624px = 1624px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/en-us-clients-retail-ecommerce-2560/cap-iter.json)

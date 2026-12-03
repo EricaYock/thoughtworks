@@ -1,0 +1,61 @@
+{
+  "round": "pub1",
+  "width": 360,
+  "stage": "published",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/insights-topic-machine-learning-and-ai-360/diff-pub1.png",
+    "json": "stardust/replica/gates/insights-topic-machine-learning-and-ai-360/pixel-pub1.json",
+    "pct": 8.32,
+    "alignedPct": 7.88,
+    "alignedUsed": true,
+    "totalShift": 3,
+    "steps": [
+      {
+        "y": 4870,
+        "shift": 3,
+        "cumulative": 3
+      }
+    ],
+    "offsetBound": 58,
+    "maskedRows": 216,
+    "noiseFloor": 0.27,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-01T05:15:30.498Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "4652:216"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/insights-topic-machine-learning-and-ai-360/content-diff-pub1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/insights-topic-machine-learning-and-ai-360/visual-diff-pub1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/insights-topic-machine-learning-and-ai-360/chrome-parity-pub1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/insights-topic-machine-learning-and-ai-360/clip-pub1.txt"
+    },
+    "content-presence": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/insights-topic-machine-learning-and-ai-360/content-presence-pub1.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/insights-topic-machine-learning-and-ai-360/units-pub1.txt"
+    }
+  },
+  "structural": 77,
+  "nothingLost": 160,
+  "at": "2026-12-01T05:17:21.403Z"
+}

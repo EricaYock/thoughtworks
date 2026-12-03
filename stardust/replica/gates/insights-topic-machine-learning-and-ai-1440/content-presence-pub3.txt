@@ -1,0 +1,30 @@
+[live-session] waiting to pace live navigations to main--16f1e0b7--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 382 ms
+[live-session] waiting to pace live navigations to www.thoughtworks.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 307 ms
+content-presence @ 1440px (chrome) — origin https://www.thoughtworks.com/insights/topic/machine-learning-and-ai (docH 4042, 88 items, HTTP 200) vs served https://main--16f1e0b7--aemcoder.aem.page/insights/topic/machine-learning-and-ai (docH 4042, 90 items, HTTP 200)
+scope: main.placeholder-content-height.compensate-header-height--long vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 0/0 | 1/1 | - |
+| 1 | artificial intelligence insights | 1/1 | 0/0 | 0/0 | 0/0 | - |
+| 2 | featured content | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 3 | more insights on ai and ml | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 4 | blog refactoring the engine: an incremen | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 5 | article building what matters in the ai  | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 6 | blog building code argus: from hackathon | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 7 | blog understanding the context developme | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 8 | blog the ai factory stack learn more | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 9 | podcast developing an agentic-ready data | 0/0 | 1/0 | 0/1 | 0/0 | MISSING BUTTON |
+| 10 | stop stalling, start scaling. deliver re | 1/1 | 0/0 | 0/0 | 0/0 | - |
+| 11 | explore more topics | 11/12 | 5/0 | 0/1 | 0/1 | EXTRA LINK, MISSING BUTTON |
+  🟠 MISSING BUTTON: "view more insights" in band "podcast developing an agentic-ready data strategy: a question of trust learn more" (origin y 2002) not on the served page
+  🟠 MISSING BUTTON: "a-c" in band "explore more topics" (origin y 2477) not on the served page
+  🟠 MISSING BUTTON: "d-f" in band "explore more topics" (origin y 2477) not on the served page
+  🟠 MISSING BUTTON: "g-l" in band "explore more topics" (origin y 2477) not on the served page
+  🟠 MISSING BUTTON: "m-q" in band "explore more topics" (origin y 2477) not on the served page
+  🟠 MISSING BUTTON: "r-z" in band "explore more topics" (origin y 2477) not on the served page
+  🟡 EXTRA HEADING: served h2 "ai/works™. the breakthrough in how we deliver." (y 2950) has no origin heading
+  🟡 EXTRA LINK: "learn more chevron_right" served in band "explore more topics", no origin link or button
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 6 hidden 0 / moved 0 extra 1 / count deltas 0
+Findings: 8 (0 structural 🔴)
+Clipped (served side): 0 — origin side 3
+json → stardust/replica/gates/insights-topic-machine-learning-and-ai-1440/content-presence-pub3.json

@@ -1,0 +1,274 @@
+{
+  "a": "stardust/replica/gates/all-360/en-us-perspectives/origin.png",
+  "b": "stardust/replica/gates/all-360/en-us-perspectives/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5461,
+    "mode": "overlap"
+  },
+  "heightDelta": -33,
+  "differingPixels": 93511,
+  "pct": 4.76,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-us-perspectives/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 6.29,
+  "textBoxes": 94,
+  "textPixels": 312817,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 22.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 8.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5461,
+      "pct": 3.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.91,
+    "differingPixels": 77473,
+    "compared": {
+      "width": 360,
+      "height": 5504,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2079,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 4513,
+        "shift": 42,
+        "cumulative": 43
+      },
+      {
+        "y": 5140,
+        "shift": -9,
+        "cumulative": 34
+      },
+      {
+        "y": 5404,
+        "shift": -1,
+        "cumulative": 33
+      }
+    ],
+    "maxOffset": 43,
+    "totalShift": 53,
+    "insertedRows": 43,
+    "deletedRows": 10,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 22.3,
+        "unaligned": 22.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.9,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.1,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 9.9,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5461,
+        "pct": 3.5,
+        "unaligned": 3.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-us-perspectives/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 55,
+    "totalShift": 53,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/perspectives",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/perspectives",
+      "source": "https://www.thoughtworks.com/en-us/perspectives",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "2f3e096625dc7af8",
+      "archetype": "25496c1852f3a7e1",
+      "captures": "2f0a700ed28bbbd8",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "7d47f07039ca9b44",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block content-cards": "cacbebb4fb396d4c",
+      "block marketo-form": "234fb936c98b77a2",
+      "block news-carousel": "d6eabf1af939e2da",
+      "block split": "e719f62772b1df90",
+      "block text-cta": "81483b98abf9c6bf"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 61,
+          "controls": 33,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 1,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 18,
+          "textNodes": 71,
+          "controls": 43,
+          "total": 1
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-01T10:02:38.322Z"
+  }
+}

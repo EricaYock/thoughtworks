@@ -1,0 +1,401 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/en-us-about-us/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/en-us-about-us/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8694,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 11399,
+  "pct": 0.37,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/en-us-about-us/diff.png",
+  "masks": [
+    {
+      "yA": 5412,
+      "h": 76,
+      "yB": 5412
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 1.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 0
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 0.7
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 1.4
+    },
+    {
+      "y0": 8500,
+      "y1": 8694,
+      "pct": 1.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.19,
+    "differingPixels": 5929,
+    "compared": {
+      "width": 360,
+      "height": 8620,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6316,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6841,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 7678,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 8639,
+        "shift": 1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 4,
+    "insertedRows": 2,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.4,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.4,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.5,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 8500,
+        "y1": 8694,
+        "pct": 0.5,
+        "unaligned": 1.8
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-360/en-us-about-us/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 4,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.05%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8792/en-us-about-us-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8792/en-us-about-us-proposed.html",
+      "source": "https://www.thoughtworks.com/en-us/about-us",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "09ff2c9e0efc0209",
+      "options": "f8db89973f508ac3",
+      "reference": "7f3372bc57cce44e",
+      "archetype": "f734ae4e776ea99f",
+      "captures": "48e24e76bb49fb32",
+      "instruments": "d2a04275ebc8a03a",
+      "prototype": "f74045ceb9956539",
+      "page content": "4bfa5a00e8c8f0ca"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 8,
+          "offPage": 29,
+          "textNodes": 110,
+          "controls": 63,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.logo-rail__viewport",
+            "path": "div.logo-rail__viewport > ul.logo-rail__track > li > a",
+            "text": "google cloud partner badge",
+            "cutMin": 51,
+            "cutMax": 116
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.quote-carousel__viewport",
+            "path": "li.quote-slide > div.quote-slide__content > blockquote.quote-slide__quote > q",
+            "text": "the secret sauce of what makes thoughtworks so great is how ",
+            "cutMin": 287,
+            "cutMax": 287
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.quote-carousel__viewport",
+            "path": "li.quote-slide > div.quote-slide__content > div.quote-slide__leader > div.quote-slide__name",
+            "text": "rachel laycock",
+            "cutMin": 111,
+            "cutMax": 111
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.quote-carousel__viewport",
+            "path": "li.quote-slide > div.quote-slide__content > div.quote-slide__leader > div.quote-slide__position",
+            "text": "chief technology officer",
+            "cutMin": 185,
+            "cutMax": 185
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list__viewport",
+            "path": "ul.icon-list__cards > li.icon-list__card > div.icon-list__wrap > a.icon-list__link",
+            "text": "learn more",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list__viewport",
+            "path": "ul.icon-list__cards > li.icon-list__card > div.icon-list__wrap > div.icon-list__title",
+            "text": "thoughtworks recognized as an ai-first consulting firm by co",
+            "cutMin": 271,
+            "cutMax": 271
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.icon-list__viewport",
+            "path": "li.icon-list__card > div.icon-list__wrap > div.icon-list__cta > span.icon-list__cta-name",
+            "text": "learn more",
+            "cutMin": 90,
+            "cutMax": 90
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 1,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-01T06:27:05.143Z"
+  }
+}

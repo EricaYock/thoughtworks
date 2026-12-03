@@ -1,0 +1,217 @@
+[
+  {
+    "slug": "index",
+    "verdict": "ok",
+    "notes": "Rendered home page. H1 'Change the economics of how your business runs and grows' matches; abstract hero art, logo strip, stat cards, what's-new carousel, three-up pillars, AI/works promo, partner logo strip, photo band and navy CTA. Record has no heroHeadline field, so headings[0] was used."
+  },
+  {
+    "slug": "en-us",
+    "verdict": "ok",
+    "notes": "Same page as index (US locale), same H1 and layout. Duplicate content of index."
+  },
+  {
+    "slug": "en-us-how-we-work",
+    "verdict": "suspect",
+    "notes": "finalUrl redirected to /en-us. The screenshot and H1 are the home page, a duplicate of en-us/index, not a distinct How-we-work page."
+  },
+  {
+    "slug": "en-us-about-us",
+    "verdict": "ok",
+    "notes": "H1 'About us' matches. Split intro, photo collage, stats, tabbed history, leader quote carousel, impact tabs, partner logos, bookshelf photo band, awards carousel, news cards, insights cards, navy CTA."
+  },
+  {
+    "slug": "en-us-ai-works",
+    "verdict": "ok",
+    "notes": "Rendered with a different chrome: dark teal AI/works microsite with its own header and footer. H1 matches the 'Build new systems, modernize old ones...' hero beside the AI/works logo. Video, case carousel, 3/3/3 steps, form and FAQ accordion."
+  },
+  {
+    "slug": "en-us-alumni",
+    "verdict": "ok",
+    "notes": "H1 'Once a Thoughtworker, always a Thoughtworker' matches the navy hero with photo collage. Resource card grid, FAQ accordion, photo band and CTA."
+  },
+  {
+    "slug": "en-us-careers",
+    "verdict": "ok",
+    "notes": "H1 'Together, let's be extraordinary' matches. Sub-nav, photo collage, tabbed left rail, career-path cards, country flag list, newsletter split, awards badges, Glassdoor card and CTA."
+  },
+  {
+    "slug": "en-us-clients",
+    "verdict": "ok",
+    "notes": "H1 'Who we work with' matches. Video, industry tabs on a left rail, client logo strip, full-bleed abstract image, filterable client-story grid with left filter rail."
+  },
+  {
+    "slug": "en-us-clients-automotive",
+    "verdict": "ok",
+    "notes": "H1 'Automotive' matches the industry hero: split title and intro, wide hero image, expertise cards, SDV Pulse promo, story card grid, quote, insights, partner logos, AWS card, experts row and navy CTA."
+  },
+  {
+    "slug": "en-us-clients-cleantech-energy-utilities",
+    "verdict": "ok",
+    "notes": "H1 'Energy' matches. Same industry template, but the hero image is replaced by expertise columns. Segments, client stories, quote, content cards, partners, experts and CTA."
+  },
+  {
+    "slug": "en-us-clients-engineering-research",
+    "verdict": "suspect",
+    "notes": "Redirected off-site to research.thoughtworks.com (AI Labs). Different chrome and design: off-white page with a serif/teal headline. The H1 'Research for reliable AI in critical systems' matches the pixels, but this is not a thoughtworks.com industry page and should not be grouped with the clients-* template."
+  },
+  {
+    "slug": "en-us-clients-financial-services",
+    "verdict": "ok",
+    "notes": "H1 'Financial services' matches. Industry template: hero image, expertise cards, featured promo, client logo carousel, quote, insights, partners, AWS card, navy CTA."
+  },
+  {
+    "slug": "en-us-clients-media-publishing",
+    "verdict": "ok",
+    "notes": "H1 'Media and publishing' matches. Industry template with a Spotify promo split, story cards, quote, partners, insights and client logos."
+  },
+  {
+    "slug": "en-us-clients-not-for-profit",
+    "verdict": "ok",
+    "notes": "H1 'Not-for-profit' matches. Industry template with an illustrated BlopUp promo, story grid, quote, content cards, client logos and partners."
+  },
+  {
+    "slug": "en-us-clients-porsche",
+    "verdict": "ok",
+    "notes": "Case-study template: full-width dark image hero with white serif H1 'Customer-focused solutions for the transformation towards a digital car manufacturer', which matches. Tag chips, single-column body, pull quote, related stories, CTA. The hero image is recorded as an img (1440x420)."
+  },
+  {
+    "slug": "en-us-clients-public-sector",
+    "verdict": "ok",
+    "notes": "H1 'Public Sector and Healthcare' matches. Industry template plus a long leadership headshot grid and a federal contracting info block."
+  },
+  {
+    "slug": "en-us-clients-retail-ecommerce",
+    "verdict": "ok",
+    "notes": "H1 'Retail and e-commerce' matches. Industry template with two expertise cards, a gen-AI promo, story grid, quote, client logos, reading cards and partners."
+  },
+  {
+    "slug": "en-us-clients-sf-express",
+    "verdict": "ok",
+    "notes": "Case-study template (same as Porsche): dark image hero, H1 'The innovation partnership changing the logistics game' matches. Video, body copy, related stories, CTA."
+  },
+  {
+    "slug": "en-us-clients-travel-transport",
+    "verdict": "ok",
+    "notes": "H1 'Travel and transport' matches. Industry template with a data-driven promo, aviation feature card, story grid, quote, white-paper cards, client logos and partners."
+  },
+  {
+    "slug": "en-us-contact-us",
+    "verdict": "ok",
+    "notes": "H1 'Contact us' matches. Form with inquiry-type chips on the left, location/careers cards and an employment-verification accordion on the right. Short page."
+  },
+  {
+    "slug": "en-us-engineering",
+    "verdict": "ok",
+    "notes": "H1 'Engineering Stack' matches. Featured carousel, tabbed article cards, podcast promo, filterable 'Explore all' grid with filter rail, faces collage, Martin Fowler section, video, books CTA."
+  },
+  {
+    "slug": "en-us-insights",
+    "verdict": "ok",
+    "notes": "H1 'Unlock expert insights' matches. Hub: illustrated hero band, what's-new carousel, A-Z topic tabs, publications tabs, 'Looking for something specific' tile grid, CTA. Duplicate of 'insights' (locale variant)."
+  },
+  {
+    "slug": "insights",
+    "verdict": "ok",
+    "notes": "Same as en-us-insights (Worldwide locale). H1 'Unlock expert insights' matches."
+  },
+  {
+    "slug": "en-us-paradigmshift",
+    "verdict": "ok",
+    "notes": "Event page. Sub-nav, maze-pattern hero with the 'paradigmshift' wordmark and the tagline 'Lead the way: Turn challenges into triumphs'. The recorded H1 'Looking forward' is the section title just below and matches the pixels. Speaker talk card grid, video, CTA."
+  },
+  {
+    "slug": "en-us-perspectives",
+    "verdict": "ok",
+    "notes": "H1 'Perspectives' matches the centered hero. Dark featured-issue split, 6-card image grid, quote carousel, magenta CTA band and subscribe form."
+  },
+  {
+    "slug": "en-us-radar",
+    "verdict": "ok",
+    "notes": "H1 'Technology Radar' matches the navy hero with 3D art. Radar quadrant graphic, download/sign-up split, long theme articles with images, featured insights, contributors, subscribe form, CTA."
+  },
+  {
+    "slug": "radar-faq",
+    "verdict": "ok",
+    "notes": "H1 'FAQ' matches. Radar sub-template: dark Radar bar, navy hero, 4 video tiles, long FAQ accordion, download/sign-up split, CTA."
+  },
+  {
+    "slug": "en-us-reinvent",
+    "verdict": "ok",
+    "notes": "Event landing page (AWS re:Invent). Illustrated retro-city hero with H1 'You don't win tomorrow's race with yesterday's engine.', which matches. Sub-nav, black info band, stacked session cards with photos, play cards, video split, leaders row, form."
+  },
+  {
+    "slug": "en-us-what-we-do",
+    "verdict": "recaptured",
+    "notes": "H1 'Different priorities. One outcome. AI that works.' matches the full-bleed photo hero. A large blank white band spans roughly px 3300-4900, between the capability carousel and the glass-cube image, probably scroll-revealed content that never painted. Check the record text against the pixels for that region. | recaptured at --wait slow (stardust/.work/recrawl); uniform-band probe finds no blank band >74px in either capture; thumbnail of the recapture shows the video, tabs and capabilities carousel in the reported band — original kept"
+  },
+  {
+    "slug": "en-us-what-we-do-customer-experience",
+    "verdict": "ok",
+    "notes": "Service template: full-bleed image hero with a coral/black two-tone H1 that matches 'Customer experience services / Make every customer interaction count'. Stats column, 'How can we help' tabs, insights carousel, filterable story grid, partners, awards, abstract image band, CTA."
+  },
+  {
+    "slug": "en-us-what-we-do-data-modernization",
+    "verdict": "ok",
+    "notes": "Service template. H1 matches 'Data modernization services / Because AI is only as good as your data'. Featured-content carousel, partners, awards, glass image band, CTA."
+  },
+  {
+    "slug": "en-us-what-we-do-enterprise-ai",
+    "verdict": "ok",
+    "notes": "Service template. H1 matches 'Enterprise AI services / Governed to scale...'."
+  },
+  {
+    "slug": "en-us-what-we-do-legacy-modernization",
+    "verdict": "ok",
+    "notes": "Service template. H1 'Legacy modernization services' matches. Adds a dark 'Visionary' promo card."
+  },
+  {
+    "slug": "en-us-what-we-do-managed-services",
+    "verdict": "ok",
+    "notes": "Service template. H1 matches 'Managed services / Fuel innovation with efficiency'."
+  },
+  {
+    "slug": "en-us-what-we-do-product-development",
+    "verdict": "ok",
+    "notes": "Service template. H1 matches 'Product development services / Fast, customer-focused innovation built with AI'."
+  },
+  {
+    "slug": "en-us-what-we-do-software-engineering",
+    "verdict": "ok",
+    "notes": "Service template. H1 matches 'Software engineering services / Build with AI, ship with confidence'."
+  },
+  {
+    "slug": "en-us-what-we-do-technology-advisory-services",
+    "verdict": "suspect",
+    "notes": "Service template. H1 'Technology advisory services' matches. The navy band above the 'How can we help you?' CTA is a tall empty block (about 400px), so its background video or image never painted. The record has 1 css background and 1 video. Also has a book promo and a leaders row. | recaptured at --wait slow; the 624px uniform navy band at y=6450 persists in both captures (background media not painted in headless) — treat that band as unreliable"
+  },
+  {
+    "slug": "en-us-what-we-do-software-defined-vehicles",
+    "verdict": "recaptured",
+    "notes": "Older industry/solution layout (not the service template). H1 'Drive the power of software-defined vehicles' matches. The 'Benefits' section renders as an empty white band, probably unrendered animated content. | recaptured at --wait slow; uniform-band probe max 64px in both captures — original kept"
+  },
+  {
+    "slug": "insights-articles-building-what-matters-with-marty-cagan",
+    "verdict": "ok",
+    "notes": "Article template: grey title band with H1 'Building what matters in the AI era' (matches) and a subtitle. Tag chips, byline, numbered H2 sections, portrait with pull quote, book image, video section, related cards, CTA."
+  },
+  {
+    "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+    "verdict": "ok",
+    "notes": "Article template. H1 matches. Pull quote, diagrams, long body. Minor: blank space above the related cards, where the card images did not load (lazy)."
+  },
+  {
+    "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+    "verdict": "ok",
+    "notes": "Blog variant of the article template on a dark teal title band. H1 'Renting the frontier, owning the core IP' matches. Charts and diagrams, author box, more-insights cards, CTA."
+  },
+  {
+    "slug": "insights-topic-machine-learning-and-ai",
+    "verdict": "ok",
+    "notes": "Topic hub: dark teal band with a pixel-art pattern and H1 'Artificial intelligence insights' (matches). Featured split, card grid, CTA band, A-Z topics, abstract image band."
+  },
+  {
+    "slug": "profiles-service-line-leads-joe-murray",
+    "verdict": "ok",
+    "notes": "Profile template: short page with a grey band, serif name H1 'Joe Murray' (matches), title, bio and portrait on the right. Breadcrumb back link."
+  }
+]

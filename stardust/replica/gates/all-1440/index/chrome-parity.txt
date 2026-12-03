@@ -1,0 +1,19 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.thoughtworks.com/
+  build: https://main--16f1e0b7--aemcoder.aem.page/
+
+■ header: 1 delta(s) — 11 paired of 11/11 texts, 2/2 icons
+  region live:  header.cmp-header — given by --region, box 0,0 1440×120
+  region build: .site-header — given by --region, box 0,0 1440×120
+  PAIR         "Worldwide | English"  tag <span> → <p>; Δx -32px (1221→1189); Δy -2px (22→20); Δw +32px (134→166); Δh +4px (20→24); <button> box 220×24 → 166×24
+
+■ footer: 5 delta(s) — 31 paired of 31/31 texts, 6/6 icons
+  region live:  footer.footer__container — given by --region, box 0,6239 1440×635
+  region build: .site-footer — given by --region, box 0,6239 1440×635
+  ICON         icon #1: signature "viewBox=0 0 8.585 18 paths=1" → "social-facebook.svg"
+  ICON         icon #2: signature "viewBox=0 0 18.642 17.001 paths=1" → "social-twitter.svg"
+  ICON         ".st0 { fill: #bd4257; }"  icon #3 near ".st0 { fill: #bd4257; }": signature "viewBox=0 0 24 20 paths=1" → "social-wechat.svg"
+  ICON         ".st0 { fill: #bd4257; }"  icon #4 near ".st0 { fill: #bd4257; }": signature "viewBox=0 0 24.048 20.182 paths=1" → "social-youtube.svg"
+  ICON         icon #5: signature "viewBox=0 0 24.048 23 paths=2" → "social-instagram.svg"
+
+✗ 6 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

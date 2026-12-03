@@ -1,0 +1,179 @@
+{
+  "a": "stardust/replica/gates/wide-2560/radar-faq/origin.png",
+  "b": "stardust/replica/gates/wide-2560/radar-faq/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4692,
+    "mode": "overlap"
+  },
+  "heightDelta": -233,
+  "differingPixels": 1845724,
+  "pct": 15.37,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/radar-faq/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 19.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 19.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 17.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 22.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 53.5
+    },
+    {
+      "y0": 4500,
+      "y1": 4692,
+      "pct": 1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 11.64,
+    "differingPixels": 1476033,
+    "compared": {
+      "width": 2560,
+      "height": 4955,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1784,
+        "shift": 263,
+        "cumulative": 263
+      },
+      {
+        "y": 3131,
+        "shift": -1,
+        "cumulative": 262
+      },
+      {
+        "y": 3676,
+        "shift": -20,
+        "cumulative": 242
+      },
+      {
+        "y": 4538,
+        "shift": -9,
+        "cumulative": 233
+      }
+    ],
+    "maxOffset": 263,
+    "totalShift": 293,
+    "insertedRows": 263,
+    "deletedRows": 30,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 19.9,
+        "unaligned": 19.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 19.2,
+        "unaligned": 19.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 42.4,
+        "unaligned": 17.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 7.5,
+        "unaligned": 22.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.4,
+        "unaligned": 53.5
+      },
+      {
+        "y0": 4500,
+        "y1": 4692,
+        "pct": 4.7,
+        "unaligned": 1
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/radar-faq/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 293,
+    "pass": false
+  },
+  "reason": "pixel aligned 11.64% (unaligned 15.37%) > 10%"
+}

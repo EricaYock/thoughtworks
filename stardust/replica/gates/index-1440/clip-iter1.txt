@@ -1,0 +1,6 @@
+clip-probe http://localhost:8791/index-proposed.html @ 1440px — docH 6875, 117 text nodes, 92 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×1     in section.promo-banner  main.compensate-header-height--long > section.promo-banner > div.promo-banner__panel > h2.promo-banner__title  "together let’s be extraordinary"  cut 36px
+  🔴 TEXT HIDDEN            ×1     in section.promo-banner  main.compensate-header-height--long > section.promo-banner > div.promo-banner__panel > p.promo-banner__desc  "be courageous. shape your career journey through skills-base"  cut 21px
+  🔴 CONTROL HIDDEN         ×1     in section.promo-banner  section.promo-banner > div.promo-banner__panel > p.promo-banner__cta > a  "explore careerschevron_right"  cut 27px
+Clipped: 3 (text clipped 1, text hidden 1, controls hidden 1, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 4)
+json → stardust/replica/gates/index-1440/clip-iter1.json

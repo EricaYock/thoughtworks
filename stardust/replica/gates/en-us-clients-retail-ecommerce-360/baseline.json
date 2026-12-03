@@ -1,0 +1,78 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-30T21:49:41.418Z",
+  "url": "https://www.thoughtworks.com/en-us/clients/retail-ecommerce",
+  "width": 360,
+  "vh": 900,
+  "height": 9001,
+  "settle": true,
+  "chunks": 11,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 5,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 56,
+    "intervals": 15,
+    "chains": 41,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      19999,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 9001,
+    "pct": 0.13,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    9001,
+    9001
+  ],
+  "noiseFloor": 0.11,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 6112,
+      "h": 76,
+      "pct": 28.9
+    }
+  ],
+  "variableShare": 0.84,
+  "maskArg": "6112:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-30T21:50:22.504Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

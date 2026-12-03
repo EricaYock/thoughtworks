@@ -1,0 +1,217 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-alumni/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-alumni/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4223,
+    "mode": "overlap"
+  },
+  "heightDelta": 21,
+  "differingPixels": 1196374,
+  "pct": 11.07,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-alumni/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 38.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 8.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 32.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4223,
+      "pct": 0.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.95,
+    "differingPixels": 212836,
+    "compared": {
+      "width": 2560,
+      "height": 4260,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 922,
+        "shift": -27,
+        "cumulative": -27
+      },
+      {
+        "y": 1885,
+        "shift": 8,
+        "cumulative": -19
+      },
+      {
+        "y": 2188,
+        "shift": 8,
+        "cumulative": -11
+      },
+      {
+        "y": 4089,
+        "shift": -10,
+        "cumulative": -21
+      }
+    ],
+    "maxOffset": 27,
+    "totalShift": 53,
+    "insertedRows": 16,
+    "deletedRows": 37,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 6.5,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 38.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.6,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.6,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 32.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.6,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4244,
+        "pct": 4.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-alumni/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 42,
+    "totalShift": 53,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 53px total — −27px at y=922, +8px at y=1885, +8px at y=2188, −10px at y=4089 (bound 42px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/alumni",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/alumni",
+      "source": "https://www.thoughtworks.com/en-us/alumni",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "5b5a7c80da7cfb83",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "c185b491ee37031e",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "d8a172561009326a",
+      "shared code": "454f3c4645a2bec0",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block faq": "57b0f51e877e9f7f",
+      "block inline-media": "6fba5a0dba02340e",
+      "block stat-cards": "c19c8b3a0ad7e722",
+      "block story-banner": "f33dae21eb56bd0f",
+      "block text-cta": "81483b98abf9c6bf"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 88,
+          "controls": 63,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T10:20:27.727Z"
+  }
+}

@@ -1,0 +1,139 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T09:41:14.771Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 4,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 1,
+   "missingButtons": 3,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 13,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 5,
+   "horizontal": 8,
+   "offPage": 32,
+   "textNodes": 186,
+   "controls": 101,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 5,
+    "clipper": "ul#facet-1-1",
+    "path": "ul#facet-1-1 > li > label.facet-option > span",
+    "text": "mobile",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+    "text": "report transforming customer experience inside and out",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+    "text": "webinar",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+    "text": "how agentic ai is transforming government services with more",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card.clone > a.insight-card-link",
+    "text": "blog the inside-out advantage: why your customer experience ",
+    "cutMin": 338,
+    "cutMax": 338
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+    "text": "the inside-out advantage: why your customer experience start",
+    "cutMin": 279,
+    "cutMax": 279
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+    "text": "read more",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+    "text": "thoughtworks recognized in australia's good design awards fo",
+    "cutMin": 170,
+    "cutMax": 170
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 2,
+   "controlHidden": 1,
+   "controlClipped": 0,
+   "clamped": 1,
+   "collapsed": 0,
+   "scrollHidden": 5,
+   "horizontal": 8,
+   "offPage": 32,
+   "textNodes": 193,
+   "controls": 103,
+   "total": 3
+  },
+  "source": "content-presence"
+ }
+}

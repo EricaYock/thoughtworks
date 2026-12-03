@@ -1,0 +1,214 @@
+/* back-row — canon back row (canon.css) + program page labels / gutters */
+.back-row {
+  height: 54px;
+  margin-bottom: 1rem;
+  background: var(--c-paper);
+  box-shadow: 0 4px 8px -1px rgb(0 0 0 / 20%);
+}
+
+.back-row.sticky {
+  position: fixed;
+  top: 54px;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  transition: transform 0.2s ease-in-out, top 0.2s ease-in-out;
+}
+
+.back-row .back-row-inner {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 24px;
+}
+
+.back-row .back-row-inner p {
+  margin: 0;
+}
+
+.back-row .back-row-text-mobile p {
+  display: inline;
+}
+
+.back-row a:any-link {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 630;
+  line-height: 1.5;
+  color: var(--c-ink);
+  text-decoration: none;
+}
+
+.back-row a::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  padding: 3px;
+  margin: 0 0.5rem 1px 3px;
+  border: 2px solid var(--c-flamingo);
+  border-bottom: 0;
+  border-left: 0;
+  transform: rotate(225deg);
+}
+
+.back-row .back-row-text {
+  display: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: pre;
+}
+
+.back-row .back-row-text-mobile {
+  display: inline-block;
+}
+
+@media (width >= 425px) {
+  .back-row a::before {
+    margin-right: 0.75rem;
+  }
+}
+
+@media (width >= 576px) {
+  .back-row .back-row-inner {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 768px) {
+  .back-row {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (width >= 992px) {
+  .back-row {
+    margin-bottom: 2.5rem;
+  }
+
+  .back-row a:any-link {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1200px) {
+  .back-row {
+    height: 64px;
+  }
+
+  .back-row.sticky {
+    top: 96px;
+  }
+
+  .back-row .back-row-inner {
+    width: calc(100% - 64px);
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .back-row .back-row-text {
+    display: inline-block;
+  }
+
+  .back-row .back-row-text-mobile {
+    display: none;
+  }
+}
+
+@media (width >= 1440px) {
+  .back-row .back-row-inner {
+    width: calc(100% - 120px);
+  }
+}
+
+/* ---------- variant `fixed` (industry template): fixed under the header from the start, static
+   top; the flow spacer holds its box (height + margin-bottom: 70 / 78 / 94 / 104) ---------- */
+.back-row.fixed {
+  position: fixed;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  transition: transform 0.2s ease-in-out, top 0.2s ease-in-out;
+}
+
+.back-row.fixed + .back-row-spacer {
+  height: 70px;
+  background: var(--c-paper);
+}
+
+@media (width >= 768px) {
+  .back-row.fixed + .back-row-spacer {
+    height: 78px;
+  }
+}
+
+@media (width >= 992px) {
+  .back-row.fixed + .back-row-spacer {
+    height: 94px;
+  }
+}
+
+@media (width >= 1200px) {
+  .back-row.fixed + .back-row-spacer {
+    height: 104px;
+  }
+}
+
+/* ---------- sub navigation (industry siblings, source cmp "sub navigation"): in-page links
+   after the back link from 1200 px; below, the first label beside the back link ---------- */
+.back-row .back-row-subnav {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  margin-left: 24px;
+}
+
+.back-row .back-row-subnav ul {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.back-row .back-row-subnav-current {
+  font-size: 16px;
+  line-height: 1.15;
+  color: var(--c-ink);
+}
+
+.back-row .back-row-subnav a::before {
+  content: none;
+}
+
+.back-row .back-row-subnav a:any-link {
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.2;
+}
+
+@media (width >= 1200px) {
+  .back-row .back-row-subnav {
+    margin-left: 53px;
+  }
+
+  .back-row .back-row-subnav-current {
+    display: none;
+  }
+
+  .back-row .back-row-subnav ul {
+    display: flex;
+    gap: 24px;
+  }
+}
+
+/* ---------- variant `flush` (with fixed; cluster-static-company en-us-careers, source
+   backNavigation "no-default-margin" sub-navigation bar): no gap under the bar, no flow
+   spacer (the bar's own box holds its place) ---------- */
+.back-row.fixed.flush {
+  margin-bottom: 0;
+}
+
+.back-row.fixed.flush + .back-row-spacer {
+  height: 0;
+}

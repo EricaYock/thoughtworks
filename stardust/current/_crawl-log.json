@@ -1,0 +1,3703 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 43,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [
+      {
+        "root": "/en-us",
+        "slug": "en-us",
+        "linked": 87,
+        "uncaptured": [
+          "/en-us/about-us/accessibility",
+          "/en-us/about-us/awards-recognition",
+          "/en-us/about-us/diversity-and-inclusion",
+          "/en-us/about-us/events",
+          "/en-us/about-us/history",
+          "/en-us/about-us/leaders",
+          "/en-us/about-us/news",
+          "/en-us/about-us/news/media-resources",
+          "/en-us/about-us/our-purpose",
+          "/en-us/about-us/partnerships",
+          "/en-us/about-us/partnerships/cloud/aws",
+          "/en-us/about-us/partnerships/cloud/google-cloud",
+          "/en-us/about-us/partnerships/cloud/microsoft",
+          "/en-us/about-us/partnerships/technology/Anthropic",
+          "/en-us/about-us/partnerships/technology/Nvidia",
+          "/en-us/about-us/partnerships/technology/databricks",
+          "/en-us/about-us/partnerships/technology/mechanical-orchard",
+          "/en-us/about-us/partnerships/technology/snowflake",
+          "/en-us/about-us/privacy-policy",
+          "/en-us/about-us/social-change",
+          "/en-us/about-us/sustainability",
+          "/en-us/careers/access",
+          "/en-us/careers/benefits",
+          "/en-us/careers/graduates",
+          "/en-us/careers/jobs",
+          "/en-us/careers/learning-and-development",
+          "/en-us/careers/our-process",
+          "/en-us/clients/Bosch-Mobility-Aftermarket",
+          "/en-us/clients/DKatalis",
+          "/en-us/clients/Splio",
+          "/en-us/clients/WorkflowMAX",
+          "/en-us/clients/financial-services/paypal-china",
+          "/en-us/clients/foxtel-group",
+          "/en-us/clients/latam-emantto",
+          "/en-us/clients/life-sciences-and-medtech",
+          "/en-us/clients/major-multinational-retailer",
+          "/en-us/clients/manufacturing-and-engineering",
+          "/en-us/clients/power-and-utilities",
+          "/en-us/clients/ritchie-bros-auctioneers",
+          "/en-us/clients/scaleups",
+          "/en-us/clients/transforming-unstructured-operational-knowledge-into-ai-driven-e",
+          "/en-us/clients/united-states-department-of-veterans-affairs",
+          "/en-us/insights/articles",
+          "/en-us/insights/blog",
+          "/en-us/insights/blog/generative-ai/renting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+          "/en-us/insights/books",
+          "/en-us/insights/decoder",
+          "/en-us/insights/looking-glass",
+          "/en-us/insights/podcasts",
+          "/en-us/insights/preference-center",
+          "/en-us/insights/reports/2026-gartner--magic-quadrant--for-custom-software-development-se",
+          "/en-us/insights/reports/global-cio-survey-2026",
+          "/en-us/insights/topic/cloud",
+          "/en-us/insights/topic/customer-experience",
+          "/en-us/insights/topic/legacy-modernization",
+          "/en-us/insights/topic/machine-learning-and-ai",
+          "/en-us/insights/topic/platforms",
+          "/en-us/tai",
+          "/en-us/what-we-do/enterprise-ai/agent/works"
+        ]
+      }
+    ],
+    "detail": "uncaptured first-level targets: en-us 59"
+  },
+  "dynamicSurface": {
+    "pages": 43,
+    "pagesWithSameSiteData": 42,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 43,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/0672e960-ebfc-4d35-9282-95d501a3a4c1/0672e960-ebfc-4d35-9282-95d501a3a4c1.json",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/0672e960-ebfc-4d35-9282-95d501a3a4c1/019f1759-deff-7876-adff-be9862038218/en.json",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otFlat.json",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202606.2.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/v2/otPcTab.json",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/rest/search/config",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.thoughtworks.com/rest/search/config",
+        "pages": 41,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.company-target.com",
+        "path": "/api/v3/ip.json",
+        "query": [
+          "page",
+          "page_title",
+          "referrer"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.company-target.com/api/v3/ip.json",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft",
+          "tid",
+          "tids"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/rmkt/collect/1038996722/",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/get_info",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.factors.ai/sdk/get_info",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/user/add_properties",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.factors.ai/sdk/user/add_properties",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/event/track",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.factors.ai/sdk/event/track",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.claydar.com",
+        "path": "/bp/cxl74zIFBh/settings",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.claydar.com/bp/cxl74zIFBh/settings",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.claydar.com",
+        "path": "/tracker/event",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://api.claydar.com/tracker/event",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "tag-logger.demandbase.com",
+        "path": "/bg9s",
+        "query": [
+          "api-version",
+          "x-amz-cf-id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://tag-logger.demandbase.com/bg9s",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.googleadservices.com",
+        "path": "/ccm/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "category",
+          "cv",
+          "data",
+          "dma",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcl_ctr",
+          "gtm",
+          "gtm_ee",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "oid",
+          "oidsrc",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.googleadservices.com/ccm/conversion/11144737591/",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.googleadservices.com",
+        "path": "/pagead/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "category",
+          "cv",
+          "data",
+          "dma",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcl_ctr",
+          "gtm",
+          "gtm_ee",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "oid",
+          "oidsrc",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://www.googleadservices.com/pagead/conversion/11144737591/",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.metadata.io",
+        "path": "/pixel/config/4270.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/xml",
+        "sameSite": false,
+        "example": "https://cdn.metadata.io/pixel/config/4270.json",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.ipify.org",
+        "path": "/",
+        "query": [
+          "format"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.ipify.org/",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.metadata.io",
+        "path": "/pixel/config/default.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.metadata.io/pixel/config/default.json",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "intentstream.contanuity.com",
+        "path": "/api/site-visitors",
+        "query": [
+          "pageIdentifier"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://intentstream.contanuity.com/api/site-visitors",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "idx.liadm.com",
+        "path": "/idex/did-004v/any",
+        "query": [
+          "_fbp",
+          "cd",
+          "did",
+          "duid",
+          "pu",
+          "resolve",
+          "s_ecid"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://idx.liadm.com/idex/did-004v/any",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "rp.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "ext_s_ecid",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://rp.liadm.com/j",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "tracking.contanuity.com",
+        "path": "/tracking",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://tracking.contanuity.com/tracking",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "rp4.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "ext_s_ecid",
+          "i6",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://rp4.liadm.com/j",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "aip",
+          "cd1",
+          "cd2",
+          "cd3",
+          "cd4",
+          "cd5",
+          "cd6",
+          "cg5",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://www.google-analytics.com/j/collect",
+        "pages": 38,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "alb.reddit.com",
+        "path": "/rp",
+        "query": [
+          "event",
+          "id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://alb.reddit.com/rp",
+        "pages": 38,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "pixel-config.reddit.com",
+        "path": "/pixels/t2_aa6ajhwh/config",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://pixel-config.reddit.com/pixels/t2_aa6ajhwh/config",
+        "pages": 38,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.shareaholic.net",
+        "path": "/config/6b2351f5b26249ba68dff4ebf816c023.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://www.shareaholic.net/config/6b2351f5b26249ba68dff4ebf816c023.json",
+        "pages": 38,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_fv",
+          "_gaz",
+          "_p",
+          "_s",
+          "_ss",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.allowLinker",
+          "ep.cookieDomain",
+          "frm",
+          "gaf",
+          "gcd",
+          "gtm",
+          "ir",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://analytics.google.com/g/collect",
+        "pages": 37,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/rest/navigation/en-us",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.thoughtworks.com/rest/navigation/en-us",
+        "pages": 33,
+        "examples": [
+          "en-us",
+          "en-us-clients",
+          "en-us-what-we-do"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.factors.ai",
+        "path": "/sdk/event/update_properties",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.factors.ai/sdk/event/update_properties",
+        "pages": 31,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "stats.g.doubleclick.net",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_r",
+          "_u",
+          "_v",
+          "aip",
+          "cid",
+          "gjid",
+          "jid",
+          "t",
+          "tid",
+          "v",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://stats.g.doubleclick.net/j/collect",
+        "pages": 18,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "pages": 18,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "e.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://e.clarity.ms/collect",
+        "pages": 15,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+          "en-us-what-we-do"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "o.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://o.clarity.ms/collect",
+        "pages": 13,
+        "examples": [
+          "profiles-service-line-leads-joe-murray",
+          "insights",
+          "en-us-how-we-work"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "g.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://g.clarity.ms/collect",
+        "pages": 12,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "en-us",
+          "en-us-clients"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "geolocation.onetrust.com",
+        "path": "/cookieconsentpub/v1/geo/location",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "pages": 10,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "distillery.wistia.com",
+        "path": "/x",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://distillery.wistia.com/x",
+        "pages": 10,
+        "examples": [
+          "radar-faq",
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "en-us-clients"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "thoughtworksproductionhcqoag0q.org.coveo.com",
+        "path": "/rest/search/v2",
+        "query": [
+          "organizationId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://thoughtworksproductionhcqoag0q.org.coveo.com/rest/search/v2",
+        "pages": 10,
+        "examples": [
+          "en-us-clients",
+          "en-us-engineering",
+          "en-us-what-we-do-software-engineering"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "thoughtworksproductionhcqoag0q.analytics.org.coveo.com",
+        "path": "/rest/v15/analytics/search",
+        "query": [
+          "visitor"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://thoughtworksproductionhcqoag0q.analytics.org.coveo.com/rest/v15/analytics/search",
+        "pages": 10,
+        "examples": [
+          "en-us-clients",
+          "en-us-engineering",
+          "en-us-what-we-do-software-engineering"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/rest/navigation/en-global",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.thoughtworks.com/rest/navigation/en-global",
+        "pages": 8,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "pipedream.wistia.com",
+        "path": "/mput",
+        "query": [
+          "topic"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://pipedream.wistia.com/mput",
+        "pages": 8,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "en-us-clients",
+          "en-us-what-we-do"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "dpm.demdex.net",
+        "path": "/id",
+        "query": [
+          "d_fieldgroup",
+          "d_nsid",
+          "d_orgid",
+          "d_rtbd",
+          "d_ver",
+          "d_verify",
+          "d_visid_ver",
+          "ts"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://dpm.demdex.net/id",
+        "pages": 3,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "dpm.demdex.net",
+        "path": "/id/rd",
+        "query": [
+          "d_fieldgroup",
+          "d_nsid",
+          "d_orgid",
+          "d_rtbd",
+          "d_ver",
+          "d_verify",
+          "d_visid_ver",
+          "ts"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://dpm.demdex.net/id/rd",
+        "pages": 3,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "smetrics.thoughtworks.com",
+        "path": "/id",
+        "query": [
+          "d_fieldgroup",
+          "d_visid_ver",
+          "mcorgid",
+          "mid",
+          "ts"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-javascript",
+        "sameSite": true,
+        "example": "https://smetrics.thoughtworks.com/id",
+        "pages": 3,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "visitor.creatio.com",
+        "path": "/api/visitor/session",
+        "query": [
+          "resourceId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/problem+json",
+        "sameSite": false,
+        "example": "https://visitor.creatio.com/api/visitor/session",
+        "pages": 3,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "en-us-radar",
+          "en-us-engineering"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "privacyportal.onetrust.com",
+        "path": "/request/v1/consentreceipts/anonymous",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://privacyportal.onetrust.com/request/v1/consentreceipts/anonymous",
+        "pages": 2,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "en-us-clients-engineering-research"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us",
+        "pages": 2,
+        "examples": [
+          "en-us",
+          "en-us-how-we-work"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/c9ng48t8y6.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/c9ng48t8y6.m3u8",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/ankx4qhlhn.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/ankx4qhlhn.m3u8",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/acuc3kbdh9.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/acuc3kbdh9.m3u8",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/8982c83bb1251da3a6748d2fb0827cdb90ca7652.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/8982c83bb1251da3a6748d2fb0827cdb90ca7652.m3u8",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/b06cac607663fa000719612351df48cf39290448.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/b06cac607663fa000719612351df48cf39290448.m3u8",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a9f680d183208b06b1d41a1b92da517d5ddb986d.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a9f680d183208b06b1d41a1b92da517d5ddb986d.m3u8",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/8982c83bb1251da3a6748d2fb0827cdb90ca7652.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/8982c83bb1251da3a6748d2fb0827cdb90ca7652.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/b06cac607663fa000719612351df48cf39290448.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/b06cac607663fa000719612351df48cf39290448.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a9f680d183208b06b1d41a1b92da517d5ddb986d.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a9f680d183208b06b1d41a1b92da517d5ddb986d.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/mcyxljdwdk.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/mcyxljdwdk.m3u8",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a81def80a093a5c063808c31f7c2d249d576d7e4.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a81def80a093a5c063808c31f7c2d249d576d7e4.m3u8",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/b06cac607663fa000719612351df48cf39290448.m3u8/seg-2-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/b06cac607663fa000719612351df48cf39290448.m3u8/seg-2-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/8982c83bb1251da3a6748d2fb0827cdb90ca7652.m3u8/seg-2-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/8982c83bb1251da3a6748d2fb0827cdb90ca7652.m3u8/seg-2-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a81def80a093a5c063808c31f7c2d249d576d7e4.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a81def80a093a5c063808c31f7c2d249d576d7e4.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a9f680d183208b06b1d41a1b92da517d5ddb986d.m3u8/seg-2-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a9f680d183208b06b1d41a1b92da517d5ddb986d.m3u8/seg-2-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a81def80a093a5c063808c31f7c2d249d576d7e4.m3u8/seg-2-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a81def80a093a5c063808c31f7c2d249d576d7e4.m3u8/seg-2-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/b06cac607663fa000719612351df48cf39290448.m3u8/seg-3-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/b06cac607663fa000719612351df48cf39290448.m3u8/seg-3-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a81def80a093a5c063808c31f7c2d249d576d7e4.m3u8/seg-3-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a81def80a093a5c063808c31f7c2d249d576d7e4.m3u8/seg-3-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a9f680d183208b06b1d41a1b92da517d5ddb986d.m3u8/seg-3-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a9f680d183208b06b1d41a1b92da517d5ddb986d.m3u8/seg-3-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/8982c83bb1251da3a6748d2fb0827cdb90ca7652.m3u8/seg-3-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/8982c83bb1251da3a6748d2fb0827cdb90ca7652.m3u8/seg-3-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "radar-faq"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "platform-eu.cloud.coveo.com",
+        "path": "/rest/search/v2",
+        "query": [
+          "organizationId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://platform-eu.cloud.coveo.com/rest/search/v2",
+        "pages": 1,
+        "examples": [
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights%2Ftopic%2Fmachine-learning-and-ai",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights%2Ftopic%2Fmachine-learning-and-ai",
+        "pages": 1,
+        "examples": [
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fprofiles%2Fservice-line-leads%2Fjoe-murray",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fprofiles%2Fservice-line-leads%2Fjoe-murray",
+        "pages": 1,
+        "examples": [
+          "profiles-service-line-leads-joe-murray"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/mdwuxjug9e.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/mdwuxjug9e.json",
+        "pages": 1,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/mdwuxjug9e.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/mdwuxjug9e.m3u8",
+        "pages": 1,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/10461152e7bab356b3a5631496da5ab3805fcf5c.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/10461152e7bab356b3a5631496da5ab3805fcf5c.m3u8",
+        "pages": 1,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/10461152e7bab356b3a5631496da5ab3805fcf5c.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/10461152e7bab356b3a5631496da5ab3805fcf5c.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "smetrics.thoughtworks.com",
+        "path": "/b/ss/thoughtworks-prod/{n}/JS-2.27.0-LGU4/s24403938435594",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "sameSite": true,
+        "example": "https://smetrics.thoughtworks.com/b/ss/thoughtworks-prod/1/JS-2.27.0-LGU4/s24403938435594",
+        "pages": 1,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights%2Farticles%2Fbuilding-what-matters-with-marty-cagan",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights%2Farticles%2Fbuilding-what-matters-with-marty-cagan",
+        "pages": 1,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "smetrics.thoughtworks.com",
+        "path": "/b/ss/thoughtworks-prod/{n}/JS-2.27.0-LGU4/s27873091367160",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "sameSite": true,
+        "example": "https://smetrics.thoughtworks.com/b/ss/thoughtworks-prod/1/JS-2.27.0-LGU4/s27873091367160",
+        "pages": 1,
+        "examples": [
+          "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights%2Fblog%2Fgenerative-ai%2Frenting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights%2Fblog%2Fgenerative-ai%2Frenting-the-frontier--owning-the-core-ip--how-we-cut-ai-forecast",
+        "pages": 1,
+        "examples": [
+          "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Finsights",
+        "pages": 1,
+        "examples": [
+          "insights"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/s5nty4rx7q.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/s5nty4rx7q.json",
+        "pages": 1,
+        "examples": [
+          "en-us-clients"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/s5nty4rx7q.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/s5nty4rx7q.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-clients"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients",
+        "pages": 1,
+        "examples": [
+          "en-us-clients"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/0qw54alfb9.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/0qw54alfb9.json",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/0qw54alfb9.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/0qw54alfb9.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Finsights",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Finsights",
+        "pages": 1,
+        "examples": [
+          "en-us-insights"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fradar",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fradar",
+        "pages": 1,
+        "examples": [
+          "en-us-radar"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fperspectives",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fperspectives",
+        "pages": 1,
+        "examples": [
+          "en-us-perspectives"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fcareers",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fcareers",
+        "pages": 1,
+        "examples": [
+          "en-us-careers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/awk7jjhbcq.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/awk7jjhbcq.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-careers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/ctzsoml77z.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/ctzsoml77z.json",
+        "pages": 1,
+        "examples": [
+          "en-us-reinvent"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Freinvent",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Freinvent",
+        "pages": 1,
+        "examples": [
+          "en-us-reinvent"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/ctzsoml77z.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/ctzsoml77z.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-reinvent"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/5f8ba5a689871098afea5a63367f797b6f957388.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/5f8ba5a689871098afea5a63367f797b6f957388.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-reinvent"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/5f8ba5a689871098afea5a63367f797b6f957388.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/5f8ba5a689871098afea5a63367f797b6f957388.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "en-us-reinvent"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/pbxqzjb6wb.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/pbxqzjb6wb.json",
+        "pages": 1,
+        "examples": [
+          "en-us-engineering"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fengineering",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fengineering",
+        "pages": 1,
+        "examples": [
+          "en-us-engineering"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/pbxqzjb6wb.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/pbxqzjb6wb.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-engineering"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/46fp062qt9.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/46fp062qt9.json",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/1jau8huyt6.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/1jau8huyt6.json",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/wh9usbz1el.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/wh9usbz1el.json",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/g3e2zvb49x.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/g3e2zvb49x.json",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/oxreap8u7e.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/oxreap8u7e.json",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/9bzfl9nzag.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/9bzfl9nzag.json",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/5uonvyzfac.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/5uonvyzfac.json",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/vbv0sisn35.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/vbv0sisn35.json",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/l5ozbda24l.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/l5ozbda24l.json",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/vbv0sisn35.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/vbv0sisn35.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/5uonvyzfac.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/5uonvyzfac.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/wh9usbz1el.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/wh9usbz1el.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/46fp062qt9.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/46fp062qt9.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/l5ozbda24l.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/l5ozbda24l.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/1jau8huyt6.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/1jau8huyt6.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/g3e2zvb49x.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/g3e2zvb49x.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fparadigmshift",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fparadigmshift",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/oxreap8u7e.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/oxreap8u7e.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/9bzfl9nzag.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/9bzfl9nzag.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-paradigmshift"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fabout-us",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fabout-us",
+        "pages": 1,
+        "examples": [
+          "en-us-about-us"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fcontact-us",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fcontact-us",
+        "pages": 1,
+        "examples": [
+          "en-us-contact-us"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Falumni",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Falumni",
+        "pages": 1,
+        "examples": [
+          "en-us-alumni"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fsoftware-defined-vehicles",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fsoftware-defined-vehicles",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do-software-defined-vehicles"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fsoftware-engineering",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fsoftware-engineering",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do-software-engineering"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fcustomer-experience",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fcustomer-experience",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do-customer-experience"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fdata-modernization",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fdata-modernization",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do-data-modernization"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Flegacy-modernization",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Flegacy-modernization",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do-legacy-modernization"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fproduct-development",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fproduct-development",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do-product-development"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fmanaged-services",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fmanaged-services",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do-managed-services"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/en-us/ai/works/release/august-2026-V2-release.txt",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": true,
+        "example": "https://www.thoughtworks.com/en-us/ai/works/release/august-2026-V2-release.txt",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/medias/rmvy4mnyrp.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/medias/rmvy4mnyrp.json",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/captions/rmvy4mnyrp.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/captions/rmvy4mnyrp.json",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/rmvy4mnyrp.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/rmvy4mnyrp.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "199-qde-291.mktoweb.com",
+        "path": "/cdn-cgi/rum",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://199-qde-291.mktoweb.com/cdn-cgi/rum",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/7e183c34823b9bc6e9e6aa8a0b780a1a9f87fb9c.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/7e183c34823b9bc6e9e6aa8a0b780a1a9f87fb9c.m3u8",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/7e183c34823b9bc6e9e6aa8a0b780a1a9f87fb9c.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/7e183c34823b9bc6e9e6aa8a0b780a1a9f87fb9c.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fai%2Fworks",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fai%2Fworks",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.thoughtworks.com",
+        "path": "/en-us/about-us/partnerships.txt",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://www.thoughtworks.com/en-us/about-us/partnerships.txt",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/pagead/form-data/{n}",
+        "query": [
+          "auid",
+          "dma",
+          "ec_f",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "tag_exp",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "userId"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/pagead/form-data/1038996722",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-engineering-research"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/form-data/{n}",
+        "query": [
+          "auid",
+          "dma",
+          "ec_f",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "tag_exp",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "userId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/form-data/1038996722",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-engineering-research"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fresearch.thoughtworks.com%2F",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fresearch.thoughtworks.com%2F",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-engineering-research"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fenterprise-ai",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Fenterprise-ai",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do-enterprise-ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Ftechnology-advisory-services%3Ff-topic%3DTechnology%2520strategy%2CLeadership",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fwhat-we-do%2Ftechnology-advisory-services%3Ff-topic%3DTechnology%2520strategy%2CLeadership",
+        "pages": 1,
+        "examples": [
+          "en-us-what-we-do-technology-advisory-services"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fautomotive",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fautomotive",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-automotive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fpublic-sector",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fpublic-sector",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-public-sector"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fcleantech-energy-utilities",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fcleantech-energy-utilities",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-cleantech-energy-utilities"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fmedia-publishing",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fmedia-publishing",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-media-publishing"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fretail-ecommerce",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fretail-ecommerce",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-retail-ecommerce"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Ffinancial-services",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Ffinancial-services",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-financial-services"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fsf-express",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fsf-express",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-sf-express"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fnot-for-profit",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fnot-for-profit",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-not-for-profit"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Ftravel-transport",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Ftravel-transport",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-travel-transport"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "id.digitalzoneadops.com",
+        "path": "/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fporsche",
+        "query": [
+          "clientId",
+          "cookieEnabled",
+          "customPageVisitId",
+          "emailHash",
+          "emailHashSHA1",
+          "emailHashSHA2",
+          "visitorId"
+        ],
+        "resourceType": "image",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://id.digitalzoneadops.com/page-tracking/Thoughtworks_SitePixel_Q3_26_1920/https%3A%2F%2Fwww.thoughtworks.com%2Fen-us%2Fclients%2Fporsche",
+        "pages": 1,
+        "examples": [
+          "en-us-clients-porsche"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "bat.bing.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "www.clarity.ms",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "cdn.metadata.io",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "snap.licdn.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "cdn.matomo.cloud",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "platform.twitter.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "static.ads-twitter.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "pixel.api.blokid.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "ws.zoominfo.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "pixel.vaudit.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "app.factors.ai",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "static.claydar.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "tag.demandbase.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "cdn.claydar.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "scripts.clarity.ms",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "id.digitalzoneadops.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "d-code.liadm.com",
+        "pages": 40,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "www.google-analytics.com",
+        "pages": 38,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "munchkin.marketo.net",
+        "pages": 38,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "cdn.shareaholic.net",
+        "pages": 38,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "www.redditstatic.com",
+        "pages": 38,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "cdn.openshareweb.com",
+        "pages": 38,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      },
+      {
+        "host": "fast.wistia.net",
+        "pages": 10,
+        "examples": [
+          "radar-faq",
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "en-us-clients"
+        ]
+      },
+      {
+        "host": "fast.wistia.com",
+        "pages": 10,
+        "examples": [
+          "radar-faq",
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "en-us-clients"
+        ]
+      },
+      {
+        "host": "browser.sentry-cdn.com",
+        "pages": 7,
+        "examples": [
+          "en-us-clients",
+          "en-us-what-we-do",
+          "en-us-careers"
+        ]
+      },
+      {
+        "host": "d3gyzugod9s6e6.cloudfront.net",
+        "pages": 3,
+        "examples": [
+          "insights-articles-building-what-matters-with-marty-cagan",
+          "en-us-radar",
+          "en-us-engineering"
+        ]
+      },
+      {
+        "host": "199-qde-291.mktoweb.com",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      },
+      {
+        "host": "static.cloudflareinsights.com",
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "aem-sites",
+        "pages": 42,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      },
+      {
+        "hint": "marketo-forms",
+        "pages": 39,
+        "examples": [
+          "insights-topic-machine-learning-and-ai",
+          "profiles-service-line-leads-joe-murray",
+          "insights-articles-building-what-matters-with-marty-cagan"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 43,
+        "examples": [
+          "index",
+          "radar-faq",
+          "insights-topic-machine-learning-and-ai"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://www.thoughtworks.com/en-us/radar",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "Email",
+          "Country",
+          "Subscription_Technology_Radar__c"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-us-radar"
+        ]
+      },
+      {
+        "action": "https://www.thoughtworks.com/en-us/perspectives",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "FirstName",
+          "LastName",
+          "Email",
+          "Company",
+          "Title",
+          "Country",
+          "subscriptionPerspectives"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-us-perspectives"
+        ]
+      },
+      {
+        "action": "https://www.thoughtworks.com/en-us/reinvent",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "FirstName",
+          "LastName",
+          "Email",
+          "Company",
+          "Title",
+          "Country",
+          "customformquestionamericas1"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-us-reinvent"
+        ]
+      },
+      {
+        "action": "https://www.thoughtworks.com/en-us/contact-us",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "FirstName",
+          "LastName",
+          "Email",
+          "Company",
+          "Country",
+          "Title",
+          "personNotesAppend"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-us-contact-us"
+        ]
+      },
+      {
+        "action": "https://www.thoughtworks.com/en-us/ai/works",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "Email",
+          "Company",
+          "Country",
+          "personNotesAppend",
+          "webformConsentGeneralMarketing",
+          "consent_Privacy_Policy"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-us-ai-works"
+        ]
+      }
+    ]
+  },
+  "visionCheck": [
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "Rendered home page. H1 'Change the economics of how your business runs and grows' matches; abstract hero art, logo strip, stat cards, what's-new carousel, three-up pillars, AI/works promo, partner logo strip, photo band and navy CTA. Record has no heroHeadline field, so headings[0] was used."
+    },
+    {
+      "slug": "en-us",
+      "verdict": "ok",
+      "notes": "Same page as index (US locale), same H1 and layout. Duplicate content of index."
+    },
+    {
+      "slug": "en-us-how-we-work",
+      "verdict": "suspect",
+      "notes": "finalUrl redirected to /en-us. The screenshot and H1 are the home page, a duplicate of en-us/index, not a distinct How-we-work page."
+    },
+    {
+      "slug": "en-us-about-us",
+      "verdict": "ok",
+      "notes": "H1 'About us' matches. Split intro, photo collage, stats, tabbed history, leader quote carousel, impact tabs, partner logos, bookshelf photo band, awards carousel, news cards, insights cards, navy CTA."
+    },
+    {
+      "slug": "en-us-ai-works",
+      "verdict": "ok",
+      "notes": "Rendered with a different chrome: dark teal AI/works microsite with its own header and footer. H1 matches the 'Build new systems, modernize old ones...' hero beside the AI/works logo. Video, case carousel, 3/3/3 steps, form and FAQ accordion."
+    },
+    {
+      "slug": "en-us-alumni",
+      "verdict": "ok",
+      "notes": "H1 'Once a Thoughtworker, always a Thoughtworker' matches the navy hero with photo collage. Resource card grid, FAQ accordion, photo band and CTA."
+    },
+    {
+      "slug": "en-us-careers",
+      "verdict": "ok",
+      "notes": "H1 'Together, let's be extraordinary' matches. Sub-nav, photo collage, tabbed left rail, career-path cards, country flag list, newsletter split, awards badges, Glassdoor card and CTA."
+    },
+    {
+      "slug": "en-us-clients",
+      "verdict": "ok",
+      "notes": "H1 'Who we work with' matches. Video, industry tabs on a left rail, client logo strip, full-bleed abstract image, filterable client-story grid with left filter rail."
+    },
+    {
+      "slug": "en-us-clients-automotive",
+      "verdict": "ok",
+      "notes": "H1 'Automotive' matches the industry hero: split title and intro, wide hero image, expertise cards, SDV Pulse promo, story card grid, quote, insights, partner logos, AWS card, experts row and navy CTA."
+    },
+    {
+      "slug": "en-us-clients-cleantech-energy-utilities",
+      "verdict": "ok",
+      "notes": "H1 'Energy' matches. Same industry template, but the hero image is replaced by expertise columns. Segments, client stories, quote, content cards, partners, experts and CTA."
+    },
+    {
+      "slug": "en-us-clients-engineering-research",
+      "verdict": "suspect",
+      "notes": "Redirected off-site to research.thoughtworks.com (AI Labs). Different chrome and design: off-white page with a serif/teal headline. The H1 'Research for reliable AI in critical systems' matches the pixels, but this is not a thoughtworks.com industry page and should not be grouped with the clients-* template."
+    },
+    {
+      "slug": "en-us-clients-financial-services",
+      "verdict": "ok",
+      "notes": "H1 'Financial services' matches. Industry template: hero image, expertise cards, featured promo, client logo carousel, quote, insights, partners, AWS card, navy CTA."
+    },
+    {
+      "slug": "en-us-clients-media-publishing",
+      "verdict": "ok",
+      "notes": "H1 'Media and publishing' matches. Industry template with a Spotify promo split, story cards, quote, partners, insights and client logos."
+    },
+    {
+      "slug": "en-us-clients-not-for-profit",
+      "verdict": "ok",
+      "notes": "H1 'Not-for-profit' matches. Industry template with an illustrated BlopUp promo, story grid, quote, content cards, client logos and partners."
+    },
+    {
+      "slug": "en-us-clients-porsche",
+      "verdict": "ok",
+      "notes": "Case-study template: full-width dark image hero with white serif H1 'Customer-focused solutions for the transformation towards a digital car manufacturer', which matches. Tag chips, single-column body, pull quote, related stories, CTA. The hero image is recorded as an img (1440x420)."
+    },
+    {
+      "slug": "en-us-clients-public-sector",
+      "verdict": "ok",
+      "notes": "H1 'Public Sector and Healthcare' matches. Industry template plus a long leadership headshot grid and a federal contracting info block."
+    },
+    {
+      "slug": "en-us-clients-retail-ecommerce",
+      "verdict": "ok",
+      "notes": "H1 'Retail and e-commerce' matches. Industry template with two expertise cards, a gen-AI promo, story grid, quote, client logos, reading cards and partners."
+    },
+    {
+      "slug": "en-us-clients-sf-express",
+      "verdict": "ok",
+      "notes": "Case-study template (same as Porsche): dark image hero, H1 'The innovation partnership changing the logistics game' matches. Video, body copy, related stories, CTA."
+    },
+    {
+      "slug": "en-us-clients-travel-transport",
+      "verdict": "ok",
+      "notes": "H1 'Travel and transport' matches. Industry template with a data-driven promo, aviation feature card, story grid, quote, white-paper cards, client logos and partners."
+    },
+    {
+      "slug": "en-us-contact-us",
+      "verdict": "ok",
+      "notes": "H1 'Contact us' matches. Form with inquiry-type chips on the left, location/careers cards and an employment-verification accordion on the right. Short page."
+    },
+    {
+      "slug": "en-us-engineering",
+      "verdict": "ok",
+      "notes": "H1 'Engineering Stack' matches. Featured carousel, tabbed article cards, podcast promo, filterable 'Explore all' grid with filter rail, faces collage, Martin Fowler section, video, books CTA."
+    },
+    {
+      "slug": "en-us-insights",
+      "verdict": "ok",
+      "notes": "H1 'Unlock expert insights' matches. Hub: illustrated hero band, what's-new carousel, A-Z topic tabs, publications tabs, 'Looking for something specific' tile grid, CTA. Duplicate of 'insights' (locale variant)."
+    },
+    {
+      "slug": "insights",
+      "verdict": "ok",
+      "notes": "Same as en-us-insights (Worldwide locale). H1 'Unlock expert insights' matches."
+    },
+    {
+      "slug": "en-us-paradigmshift",
+      "verdict": "ok",
+      "notes": "Event page. Sub-nav, maze-pattern hero with the 'paradigmshift' wordmark and the tagline 'Lead the way: Turn challenges into triumphs'. The recorded H1 'Looking forward' is the section title just below and matches the pixels. Speaker talk card grid, video, CTA."
+    },
+    {
+      "slug": "en-us-perspectives",
+      "verdict": "ok",
+      "notes": "H1 'Perspectives' matches the centered hero. Dark featured-issue split, 6-card image grid, quote carousel, magenta CTA band and subscribe form."
+    },
+    {
+      "slug": "en-us-radar",
+      "verdict": "ok",
+      "notes": "H1 'Technology Radar' matches the navy hero with 3D art. Radar quadrant graphic, download/sign-up split, long theme articles with images, featured insights, contributors, subscribe form, CTA."
+    },
+    {
+      "slug": "radar-faq",
+      "verdict": "ok",
+      "notes": "H1 'FAQ' matches. Radar sub-template: dark Radar bar, navy hero, 4 video tiles, long FAQ accordion, download/sign-up split, CTA."
+    },
+    {
+      "slug": "en-us-reinvent",
+      "verdict": "ok",
+      "notes": "Event landing page (AWS re:Invent). Illustrated retro-city hero with H1 'You don't win tomorrow's race with yesterday's engine.', which matches. Sub-nav, black info band, stacked session cards with photos, play cards, video split, leaders row, form."
+    },
+    {
+      "slug": "en-us-what-we-do",
+      "verdict": "recaptured",
+      "notes": "H1 'Different priorities. One outcome. AI that works.' matches the full-bleed photo hero. A large blank white band spans roughly px 3300-4900, between the capability carousel and the glass-cube image, probably scroll-revealed content that never painted. Check the record text against the pixels for that region. | recaptured at --wait slow (stardust/.work/recrawl); uniform-band probe finds no blank band >74px in either capture; thumbnail of the recapture shows the video, tabs and capabilities carousel in the reported band — original kept"
+    },
+    {
+      "slug": "en-us-what-we-do-customer-experience",
+      "verdict": "ok",
+      "notes": "Service template: full-bleed image hero with a coral/black two-tone H1 that matches 'Customer experience services / Make every customer interaction count'. Stats column, 'How can we help' tabs, insights carousel, filterable story grid, partners, awards, abstract image band, CTA."
+    },
+    {
+      "slug": "en-us-what-we-do-data-modernization",
+      "verdict": "ok",
+      "notes": "Service template. H1 matches 'Data modernization services / Because AI is only as good as your data'. Featured-content carousel, partners, awards, glass image band, CTA."
+    },
+    {
+      "slug": "en-us-what-we-do-enterprise-ai",
+      "verdict": "ok",
+      "notes": "Service template. H1 matches 'Enterprise AI services / Governed to scale...'."
+    },
+    {
+      "slug": "en-us-what-we-do-legacy-modernization",
+      "verdict": "ok",
+      "notes": "Service template. H1 'Legacy modernization services' matches. Adds a dark 'Visionary' promo card."
+    },
+    {
+      "slug": "en-us-what-we-do-managed-services",
+      "verdict": "ok",
+      "notes": "Service template. H1 matches 'Managed services / Fuel innovation with efficiency'."
+    },
+    {
+      "slug": "en-us-what-we-do-product-development",
+      "verdict": "ok",
+      "notes": "Service template. H1 matches 'Product development services / Fast, customer-focused innovation built with AI'."
+    },
+    {
+      "slug": "en-us-what-we-do-software-engineering",
+      "verdict": "ok",
+      "notes": "Service template. H1 matches 'Software engineering services / Build with AI, ship with confidence'."
+    },
+    {
+      "slug": "en-us-what-we-do-technology-advisory-services",
+      "verdict": "suspect",
+      "notes": "Service template. H1 'Technology advisory services' matches. The navy band above the 'How can we help you?' CTA is a tall empty block (about 400px), so its background video or image never painted. The record has 1 css background and 1 video. Also has a book promo and a leaders row. | recaptured at --wait slow; the 624px uniform navy band at y=6450 persists in both captures (background media not painted in headless) — treat that band as unreliable"
+    },
+    {
+      "slug": "en-us-what-we-do-software-defined-vehicles",
+      "verdict": "recaptured",
+      "notes": "Older industry/solution layout (not the service template). H1 'Drive the power of software-defined vehicles' matches. The 'Benefits' section renders as an empty white band, probably unrendered animated content. | recaptured at --wait slow; uniform-band probe max 64px in both captures — original kept"
+    },
+    {
+      "slug": "insights-articles-building-what-matters-with-marty-cagan",
+      "verdict": "ok",
+      "notes": "Article template: grey title band with H1 'Building what matters in the AI era' (matches) and a subtitle. Tag chips, byline, numbered H2 sections, portrait with pull quote, book image, video section, related cards, CTA."
+    },
+    {
+      "slug": "insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control",
+      "verdict": "ok",
+      "notes": "Article template. H1 matches. Pull quote, diagrams, long body. Minor: blank space above the related cards, where the card images did not load (lazy)."
+    },
+    {
+      "slug": "insights-blog-generative-ai-renting-the-frontier-owning-the-core-ip-how-we-cut-ai-forecast",
+      "verdict": "ok",
+      "notes": "Blog variant of the article template on a dark teal title band. H1 'Renting the frontier, owning the core IP' matches. Charts and diagrams, author box, more-insights cards, CTA."
+    },
+    {
+      "slug": "insights-topic-machine-learning-and-ai",
+      "verdict": "ok",
+      "notes": "Topic hub: dark teal band with a pixel-art pattern and H1 'Artificial intelligence insights' (matches). Featured split, card grid, CTA band, A-Z topics, abstract image band."
+    },
+    {
+      "slug": "profiles-service-line-leads-joe-murray",
+      "verdict": "ok",
+      "notes": "Profile template: short page with a grey band, serif name H1 'Joe Murray' (matches), title, bio and portrait on the right. Breadcrumb back link."
+    }
+  ]
+}

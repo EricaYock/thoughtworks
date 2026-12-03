@@ -1,0 +1,155 @@
+/* Article page layer (archetype insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control).
+   Cumulative: imports canon.css, the industry layer (en-us-clients-retail-ecommerce.css: back-row, quote,
+   content-cards, cta-band, non-home chrome deltas) and the case-study layer (en-us-clients-porsche.css:
+   back-row share, tags, story-body, sharing spacer) first; this file adds only the article modules.
+   Values lifted from the live clientlib-site stylesheet (css-rules.mjs) and the source-spec captures
+   stardust/replica/spec/insights-articles-sovereign-ai-practical-approach-to-models-infrastructure-and-control-{1440,360}.json. */
+
+/* ---------- Hero banner (herobanner, large-banner regular): image stack + vertically centred title ---------- */
+.hero-banner {
+  display: grid;
+  grid-template-areas: "stack";
+  grid-template-columns: 1fr;
+  grid-template-rows: minmax(300px, auto);
+  background: var(--c-navy) linear-gradient(var(--c-navy), var(--c-navy));
+  color: #fff;
+}
+
+.hero-banner__media {
+  display: block;
+  grid-area: stack;
+  min-height: 300px;
+  overflow: hidden;
+}
+
+.hero-banner__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.hero-banner__overlay {
+  display: grid;
+  grid-area: stack;
+  align-self: center;
+  z-index: 1;
+  padding: 60px var(--wrap-pad);
+}
+
+.hero-banner__title {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+.hero-banner__subtitle {
+  margin-top: 24px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+@media (min-width: 576px) { .hero-banner__title { font-size: 32px; } }
+@media (min-width: 768px) { .hero-banner__inner { max-width: 76vw; } }
+
+@media (min-width: 992px) {
+  .hero-banner { grid-template-rows: minmax(450px, auto); }
+  .hero-banner__title { font-size: 40px; }
+}
+
+@media (min-width: 1024px) { .hero-banner__media { min-height: 450px; } }
+
+@media (min-width: 1200px) {
+  .hero-banner__overlay { width: 80%; max-width: 1624px; margin: 0 auto; padding-left: 0; padding-right: 0; }
+  .hero-banner__title { font-size: 48px; }
+  .hero-banner__subtitle { font-size: 24px; }
+}
+
+@media (min-width: 1440px) {
+  .hero-banner__inner { max-width: 56vw; }
+  .hero-banner__title { font-size: 56px; }
+}
+
+/* ---------- Header: the Worldwide globe toggle keeps its 24 px box (live .global button; the industry
+   layer's 20 px height is the flag variant) ---------- */
+.article-page .site-header__locale .locale__toggle { height: 24px; }
+
+/* ---------- Tags directly under the back row (article template: no top padding) ---------- */
+.tags--flush { padding-top: 20px; }
+.tags--flush .tags__list { margin-top: 0; }
+@media (min-width: 768px) { .tags--flush { padding-top: 0; } }
+@media (min-width: 992px) { .tags--flush { padding-top: 0; } }
+
+/* ---------- Byline (authorAndDate): "By <author>" + published date, on the text column ---------- */
+.byline { padding: 16px 0; }
+.byline__inner { padding: 0 var(--wrap-pad); }
+.byline__authors { margin-bottom: 16px; overflow-wrap: break-word; font-size: 16px; font-weight: 400; line-height: 1.2; }
+.byline__name { display: inline; }
+.byline__link { margin-right: -4px; border-bottom: 1px solid; font-size: 16px; font-weight: 630; line-height: 1.5; }
+.byline__link:hover { border-color: var(--c-flamingo-dark); color: var(--c-flamingo-dark); }
+.byline__published { display: flex; flex-wrap: wrap; font-size: 16px; font-weight: 360; line-height: 1.5; }
+.byline__published span { display: block; }
+
+@media (min-width: 992px) {
+  .byline { padding: 24px 0; }
+  .byline__text { width: 80%; max-width: 960px; margin: 0 auto; }
+  .byline__link, .byline__published { font-size: 18px; }
+}
+
+@media (min-width: 1200px) {
+  .byline__inner { width: 80%; max-width: 1624px; margin: 0 auto; padding: 0; }
+}
+
+/* ---------- Story body, article variant (textwithcta, text-typography): 2 rem top and bottom,
+   h2 / h3 scale and underlined inline links ---------- */
+.story-body--article { padding: 32px 0; }
+.story-body--article .story-body__text { color: #000; }
+.story-body--article .story-body__text h2 { font-size: 24px; font-weight: 700; line-height: 1.2; }
+.story-body--article .story-body__text h3 { font-size: 20px; font-weight: 700; line-height: 1.2; }
+.story-body--article .story-body__text b { font-weight: 700; }
+.story-body--article .story-body__text a { border-bottom: 1px solid; color: inherit; }
+.story-body--article .story-body__text a:hover { border-color: var(--c-flamingo-dark); color: var(--c-flamingo-dark); }
+
+@media (min-width: 992px) {
+  .story-body--article .story-body__text h2 { font-size: 32px; }
+  .story-body--article .story-body__text h3 { font-size: 24px; }
+}
+
+@media (min-width: 1200px) {
+  .story-body--article .story-body__text h2 { font-size: 40px; }
+  .story-body--article .story-body__text h3 { font-size: 28px; }
+}
+
+@media (min-width: 1440px) {
+  .story-body--article .story-body__text h3 { font-size: 32px; }
+}
+
+/* ---------- Inline figure (inlineimage): full text-column image between body blocks ---------- */
+.inline-figure { margin: 0; padding: 0 var(--wrap-pad); }
+.inline-figure img { display: block; width: 100%; height: auto; }
+
+@media (min-width: 992px) {
+  .inline-figure__frame { width: 80%; max-width: 960px; margin: 0 auto; }
+}
+
+@media (min-width: 1200px) {
+  .inline-figure { width: 80%; max-width: 1624px; margin: 0 auto; padding: 0; }
+}
+
+/* ---------- Related content cards (relatedcontentcards): white section, mist card text, no heading,
+   every card shown at every width ---------- */
+.content-cards--related { background: var(--c-paper); }
+.content-cards--related .content-cards__inner { padding-top: 0; padding-bottom: 0; }
+.content-cards--related .content-cards__grid { margin-top: 0; }
+.content-cards--related .content-card__text,
+.content-cards--related .content-card__body { background: var(--c-mist); border-bottom-color: var(--c-mist); }
+.content-cards--related .content-card__link { border-bottom: 1px solid transparent; }
+.content-cards--related:not(.is-expanded) .content-card:nth-child(n+2) { display: flex; }
+
+@media (min-width: 1440px) {
+  .content-cards--related .content-cards__inner { padding-top: 48px; }
+}

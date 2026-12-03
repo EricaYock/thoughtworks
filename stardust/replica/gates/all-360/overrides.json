@@ -1,0 +1,92 @@
+{
+  "index": {
+    "verdict": "accepted (capture-state)",
+    "reason": "news carousel (6 s auto-advance) and logo marquees (rAF) are time-driven on both sides; at 360 the slide/tiles in view at probe time differ by one auto-advance step (origin slide 3, build slide 4) and a marquee edge tile can sit >50% clipped. Same DOM, same order, same motion values (replica progress.json types.index captureState, restoreAtDelivery implemented). Waives only content + units; pixel/height/clip/fonts still judged.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "en-us": {
+    "verdict": "accepted (capture-state)",
+    "reason": "sibling of index (same blocks, same content, /en-us links): capture-state of the time-driven news-carousel (6 s auto-advance) and logo-rail rAF marquees, the same mechanism as the index entry. 360 MISSING/HIDDEN named: news-carousel slide h2 \"renting the frontier, owning the core ip\" + its \"read more\" link (slide not current at probe time on the build); logo-rail tiles \"paypal\" (missing) and \"porche\" (clipped) in band \"ai that works\"; \"google cloud logo\" and \"databricks logo\" in band \"built around your stack\" (marquee edge, off-track at probe time). All are ul.logo-rail-track > li > a or .news-carousel slides; same DOM, same order, same motion values as /. Waives only content + units; pixel/height/clip/fonts still judged.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "en-us-how-we-work": {
+    "verdict": "accepted (capture-state)",
+    "reason": "sibling of index (same blocks, same content, /en-us links): capture-state of the time-driven news-carousel (6 s auto-advance) and logo-rail rAF marquees, the same mechanism as the index entry. 360 MISSING/HIDDEN named: news-carousel slide h2 \"renting the frontier, owning the core ip\" + its \"read more\" link (slide not current at probe time on the build); logo-rail tiles \"paypal\" (missing) and \"porche\" (clipped) in band \"ai that works\"; \"google cloud logo\" and \"databricks logo\" in band \"built around your stack\" (marquee edge, off-track at probe time). All are ul.logo-rail-track > li > a or .news-carousel slides; same DOM, same order, same motion values as /. Waives only content + units; pixel/height/clip/fonts still judged.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "en-us-what-we-do-technology-advisory-services": {
+    "verdict": "accepted (capture-state) — owner review",
+    "reason": "program sibling (cluster-program): logo-rail rAF marquee (13 partner tiles) — \"stripe\" and \"spotify\" tiles off-track at probe time; same DOM, order and motion values as the source rail (mechanism of the en-us/index entries). Waives only content + units; pixel/height/clip/fonts still judged.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "en-us-clients-not-for-profit": {
+    "verdict": "accepted (probe normalization) — owner review",
+    "reason": "industry sibling (cluster-industry): unit-geometry key mismatch, not a geometry defect — the source card markup is inconsistent (some cards wrap the image in <picture>, these carry a bare <img>), so the probe pairs the source img (365x232 / 315x206) with the served inline <picture> line box; the served img itself sits at the same box as the source img (pixel row passes, content 0/0). Re-gate on preview host after push aa6b8d2, 2026-12-01. Waives only units; pixel/height/clip/content/fonts still judged. At 360 card 0 also measures its \"Learn more\" label 5 px wider on the source (103 vs 98 px, same x/y/h, same text); position within tolerance, pixel row passes.",
+    "waives": [
+      "units"
+    ]
+  },
+  "en-us-clients-travel-transport": {
+    "verdict": "accepted (probe normalization) — owner review",
+    "reason": "industry sibling (cluster-industry): unit-geometry key mismatch, not a geometry defect — the source card markup is inconsistent (some cards wrap the image in <picture>, these carry a bare <img>), so the probe pairs the source img (365x232 / 315x206) with the served inline <picture> line box; the served img itself sits at the same box as the source img (pixel row passes, content 0/0). Re-gate on preview host after push aa6b8d2, 2026-12-01. Waives only units; pixel/height/clip/content/fonts still judged.",
+    "waives": [
+      "units"
+    ]
+  },
+  "insights": {
+    "verdict": "accepted (capture-state) — owner review",
+    "reason": "listing archetype (archetype-listing): the \"What's new?\" news-carousel list (3 slides, 6 s auto-advance, transform 1 s; the shared news-carousel mechanism of the index entry) is time-driven on both sides; at 360 two gate-all rows in a row caught the origin on slide 3 (\"modernization is no longer a project…\" + \"read the report\") with the build one step behind. Every slide is in the served DOM in the source order with the source hrefs (delivered .plain.html, 3 slides); the build was probed advancing on its own (car-probe: slide 2 after 7 s, slide 3 after 14 s). The recreate gate recorded the same capture state (replica progress.json types insights captureState). Waives only content; pixel/height/clip/units/fonts still judged.",
+    "waives": [
+      "content"
+    ]
+  },
+  "en-us-insights": {
+    "verdict": "accepted (capture-state) — owner review",
+    "reason": "listing sibling en-us-insights (cluster-listing; the archetype /insights composition word for word, en-us links): the \"What's new?\" news-carousel list (3 slides, 6 s auto-advance, transform 1 s) is time-driven on both sides; at 360 the gate-all content probe caught the origin on slide 3 (\"modernization is no longer a project…\" + \"read the report\") with the build one step apart. Every slide is in the served DOM in the source order with the en-us source hrefs (delivered .plain.html). Same capture state as the archetype override (insights). Waives only content; pixel/height/clip/units/fonts still judged.",
+    "waives": [
+      "content"
+    ]
+  },
+  "en-us-about-us": {
+    "verdict": "accepted (capture-state) — owner review",
+    "reason": "static archetype (archetype-static): the partner-tile logo-rail marquee (12 linked tiles, 0.5 px/frame once the rail top crosses 70 % of the viewport, the source/prototype js/motion.js mechanism) is time-driven on both sides; at 360 two gate-all rows in a row caught the origin with Google Cloud + Stripe in view (x -44 / 122) and the build about 2 tiles (~11 s of marquee) further on (Spotify + Databricks, x -29 / 137). All 12 tiles are in the served DOM in source order with the source hrefs (delivered .plain.html; stardust/.work/rollout/static/probes/motion-probe.mjs: 12 hrefs, marquee advancing 30 px/s at 360 and 1440). 1440 rows: MISSING 0. Waives only content; pixel/height/clip/units/fonts still judged.",
+    "waives": [
+      "content"
+    ]
+  },
+  "en-us-careers": {
+    "verdict": "accepted (capture-state) — owner review",
+    "reason": "static sibling (cluster-static-company): the \"Thoughtworkers being extraordinary\" content carousel (news-carousel list; source cmp content carousel, 6 s auto-advance) shows a different slide at probe time on each side — MISSING h2 \"delivering an optimized cloud platform: meet thoughtworkers behind the hubbl project, foxtel group\" + its link \"read about ana's time at twu\" while the build shows the next slide (\"transforming customer experience … pipefy\", EXTRA). Same slides, same order, same motion values; mechanism of the en-us-insights / en-us-about-us entries. Waives only content + units; pixel/height/clip/fonts still judged.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "en-us-engineering": {
+    "verdict": "accepted (capture-state) — owner review",
+    "reason": "static sibling (cluster-static-hubs): the \"Featured content\" news-carousel (6 s auto-advance; the shared news-carousel mechanism of the index / insights / careers entries) shows a different slide at probe time on each side — h2 \"on the psychology of software teams\" + its \"listen now\" link (HIDDEN at 1440, MISSING at 360) are in the delivered .plain.html with the source href, in the source slide order. Waives only content; pixel/height/clip/units/fonts still judged.",
+    "waives": [
+      "content"
+    ]
+  },
+  "en-us-ai-works": {
+    "verdict": "accepted (frozen-foundation residual) — owner review",
+    "reason": "static sibling (cluster-static-hubs, microsite): 360 pixel 14.73 % aligned, Δh 296 against the 284 px bar (C-final re-gate 2026-12-01, current story-body / marketo-form CSS; the earlier 14.51 % / 282 row was taken while the CDN still served the previous CSS), clipped 0, content 0/0. The residual is outside what the page can change: (1) the microsite dark header and footer render as the frozen white site chrome — the offset steps put 250 of the 296 px in one step at y 5440, the footer (page body: 46 px over 3 steps); (2) the microsite sets text in Inter 400/700 while the frozen self-hosted face set has Inter Light/SemiBold only (no 400/700 file was captured), so copy wraps differently (text areas ~27 %, background rows 0 %). Both need a foundation change (requests filed in stardust/rollout/foundation-requests.md, deferred to the owner). Waives only pixel and height; clip/content/units/fonts still judged. 1440 passes without an override (9.55 %).",
+    "waives": [
+      "pixel",
+      "height"
+    ]
+  }
+}

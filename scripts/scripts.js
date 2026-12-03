@@ -74,6 +74,22 @@ function buildWidgetAutoBlocks(main) {
 }
 
 /**
+ * Turns a paragraph that is only a Wistia player link (https://fast.wistia.net/embed/…) into a
+ * `story-body video` block (the source's videocomponent; see blocks/story-body/story-body.js).
+ * @param {Element} main The container element
+ */
+function buildVideoAutoBlocks(main) {
+  main.querySelectorAll('p > a[href^="https://fast.wistia.net/embed/"]').forEach((link) => {
+    const p = link.parentElement;
+    if (p.closest('.story-body') || p.querySelectorAll('a').length !== 1
+      || p.textContent.trim() !== link.textContent.trim()) return;
+    const block = buildBlock('story-body', { elems: [link.cloneNode(true)] });
+    block.classList.add('video');
+    p.replaceWith(block);
+  });
+}
+
+/**
  * Builds all synthetic blocks in a container element.
  * @param {Element} main The container element
  */
@@ -97,6 +113,7 @@ function buildAutoBlocks(main) {
       });
     }
     buildWidgetAutoBlocks(main);
+    buildVideoAutoBlocks(main);
   } catch (error) {
     // eslint-disable-next-line no-console
     console.error('Auto Blocking failed', error);
@@ -160,6 +177,7 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
+  import('./martech.js').then((m) => m.loadConsent());
   document.documentElement.lang = 'en';
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');

@@ -1,0 +1,382 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-what-we-do-data-modernization/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-what-we-do-data-modernization/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7300,
+    "mode": "overlap"
+  },
+  "heightDelta": 121,
+  "differingPixels": 2890311,
+  "pct": 15.98,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-what-we-do-data-modernization/diff.png",
+  "masks": [
+    {
+      "yA": 6292,
+      "h": 236,
+      "yB": 6292
+    }
+  ],
+  "maskedRows": 236,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 25.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 15.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 28
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 34.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 9.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 34.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 11.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 16.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 38.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7300,
+      "pct": 0.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.87,
+    "differingPixels": 1245109,
+    "compared": {
+      "width": 2560,
+      "height": 7077,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1993,
+        "shift": -114,
+        "cumulative": -114
+      },
+      {
+        "y": 5810,
+        "shift": 3,
+        "cumulative": -111
+      },
+      {
+        "y": 7265,
+        "shift": -10,
+        "cumulative": -121
+      }
+    ],
+    "maxOffset": 121,
+    "totalShift": 127,
+    "insertedRows": 3,
+    "deletedRows": 124,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.6,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 30.5,
+        "unaligned": 25.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 10,
+        "unaligned": 15.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 13.5,
+        "unaligned": 28
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 18.8,
+        "unaligned": 34.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 8.2,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.6,
+        "unaligned": 34.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.6,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.9,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 3.7,
+        "unaligned": 38.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7421,
+        "pct": 3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-what-we-do-data-modernization/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 127,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 127px total — −114px at y=1993, +3px at y=5810, −10px at y=7265 (bound 74px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.34%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/data-modernization",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/en-us/what-we-do/data-modernization",
+      "source": "https://www.thoughtworks.com/en-us/what-we-do/data-modernization",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "f627b838a46fdd5d",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0e3abfc7966488fc",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "4a4fd019a2e29c5b",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block banner-carousel": "45ea20e4f415c903",
+      "block client-stories": "3ca2243f23c45a6f",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block hero-video": "f30b83ae1e82d0f6",
+      "block icon-list": "1ce808d125df5e0d",
+      "block image-tiles": "ed8e59db005c04cb",
+      "block insight-cards": "9c63c1e8a2f6c77e",
+      "block metrics": "946fb354c7fa9fbc",
+      "block promo-banner": "41d3072507552efc",
+      "block text-cta": "81483b98abf9c6bf",
+      "block vtabs": "0a3167a560427d08"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 12,
+          "horizontal": 10,
+          "offPage": 42,
+          "textNodes": 212,
+          "controls": 109,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 12,
+            "clipper": "ul#facet-1-1",
+            "path": "ul#facet-1-1 > li > label.facet-option > span",
+            "text": "diversity, equity and inclusion",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+            "text": "report modernizing data with strategic purpose",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+            "text": "modernizing data with strategic purpose",
+            "cutMin": 0,
+            "cutMax": 330
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+            "text": "webinar",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card.clone > a.insight-card-link",
+            "text": "blog renting the frontier, owning the core ip",
+            "cutMin": 637,
+            "cutMax": 637
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-tag",
+            "text": "blog",
+            "cutMin": 9,
+            "cutMax": 9
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.insight-cards-viewport",
+            "path": "a.insight-card-link > span.insight-card-text > p > span.insight-card-title",
+            "text": "renting the frontier, owning the core ip",
+            "cutMin": 423,
+            "cutMax": 423
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#inside-youll-discover-1",
+            "text": "inside you'll discover:",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.banner-carousel-track",
+            "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+            "text": "why modern platforms, infrastructure and practices turn mode",
+            "cutMin": 264,
+            "cutMax": 264
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T10:48:07.168Z"
+  }
+}

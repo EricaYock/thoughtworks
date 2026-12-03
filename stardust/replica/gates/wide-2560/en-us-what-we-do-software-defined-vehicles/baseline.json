@@ -1,0 +1,83 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-01T10:51:41.934Z",
+  "url": "https://www.thoughtworks.com/en-us/what-we-do/software-defined-vehicles",
+  "width": 2560,
+  "vh": 900,
+  "height": 6085,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 5,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 30,
+    "intervals": 15,
+    "chains": 15,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      6000,
+      19998,
+      20000,
+      22000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6085,
+    "pct": 0.06,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6085,
+    6085
+  ],
+  "noiseFloor": 0.05,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1372,
+      "h": 276,
+      "pct": 2.6
+    },
+    {
+      "y": 1712,
+      "h": 36,
+      "pct": 1
+    }
+  ],
+  "variableShare": 5.13,
+  "maskArg": "1372:276,1712:36",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-01T10:52:28.168Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

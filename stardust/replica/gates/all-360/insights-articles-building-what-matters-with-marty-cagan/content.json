@@ -1,0 +1,6208 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T10:09:30.007Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan",
+  "at": "2026-12-01T10:09:28.825Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9897,
+  "root": "main.compensate-header-height--short",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__logo-section > a.cmp-header__logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo-section > a.cmp-header__logo > img#tw-logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "file": "thoughtworks-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__icon > a#cmp-header__icon__button--open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.cmp-header.sticky-header > div.cmp-header__icon > a#cmp-header__icon__button--open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "label": "trigger",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__image--mobile.play-pause-show-hide > picture > img.lazyloaded",
+    "x": 0,
+    "y": 54,
+    "w": 360,
+    "h": 300,
+    "text": "",
+    "file": "tw_marty_joe_linkedin_live_WebBanner_Mob"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__overlay__container.aem-Grid > div.aem-GridColumn.aem-GridColumn--12 > h1.hero-banner__overlay__container__title",
+    "x": 24,
+    "y": 152,
+    "w": 312,
+    "h": 58,
+    "level": 1,
+    "text": "building what matters in the ai era"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h1.hero-banner__overlay__container__title > p > span",
+    "x": 24,
+    "y": 152,
+    "w": 255,
+    "h": 28,
+    "text": "Building what matters"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h1.hero-banner__overlay__container__title > p > span",
+    "x": 24,
+    "y": 181,
+    "w": 136,
+    "h": 28,
+    "text": "in the AI era"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner__overlay__container__subtitle.aem-GridColumn > span > span",
+    "x": 24,
+    "y": 234,
+    "w": 290,
+    "h": 21,
+    "text": "A conversation with Marty Cagan"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-navigation.aem-Grid > div.back-navigation__navigation > a.ce-module-tracking.back-navigation__link",
+    "x": 24,
+    "y": 369,
+    "w": 58,
+    "h": 24,
+    "text": "back",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.backNavigation__wrapper > div.social-share-container > button.share-btn",
+    "x": 330,
+    "y": 372,
+    "w": 18,
+    "h": 24,
+    "text": "social share button"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-share-container > button.share-btn > img.social-share-icon.lazyloaded",
+    "x": 330,
+    "y": 372,
+    "w": 18,
+    "h": 18,
+    "text": "social share button",
+    "file": "share-fill"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.aem-responsive-grid.cmp-tags > li > a.cmp-tags__link.ce-module-tracking",
+    "x": 24,
+    "y": 444,
+    "w": 160,
+    "h": 41,
+    "text": "product innovation",
+    "href": "/insights/topic/product-innovation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.aem-responsive-grid.cmp-tags > li > a.cmp-tags__link.ce-module-tracking",
+    "x": 204,
+    "y": 444,
+    "w": 99,
+    "h": 41,
+    "text": "ai and ml",
+    "href": "/machine-learning-artifical-intelligence"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.aem-responsive-grid.cmp-tags > li > a.cmp-tags__link.ce-module-tracking",
+    "x": 24,
+    "y": 505,
+    "w": 77,
+    "h": 41,
+    "text": "article",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.author-dates__authors > div.author-dates__authors__name > a.author-dates__authors__profile-link",
+    "x": 48,
+    "y": 584,
+    "w": 87,
+    "h": 21,
+    "text": "joe murray",
+    "href": "/profiles/service-line-leads/joe-murray"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid-text-block > div.author-dates__published > span",
+    "x": 24,
+    "y": 622,
+    "w": 235,
+    "h": 24,
+    "text": "Published: November 26, 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-responsive-grid-text-block > div.author-dates__published > span",
+    "x": 24,
+    "y": 646,
+    "w": 266,
+    "h": 24,
+    "text": "| Last updated: November 26, 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 718,
+    "w": 312,
+    "h": 96,
+    "text": "AI has made it easier than ever to build products. But building faster hasn't ne"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 838,
+    "w": 312,
+    "h": 120,
+    "text": "I sat down with , to discuss what it takes to build successful products in the A"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 982,
+    "w": 312,
+    "h": 96,
+    "text": "From empowering teams to making better product decisions, here are five takeaway"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 24,
+    "y": 1142,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "1. building faster doesn't mean building better"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 1263,
+    "w": 312,
+    "h": 96,
+    "text": "Many companies aren't seeing better results despite the increase in development "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 1383,
+    "w": 312,
+    "h": 168,
+    "text": "In the traditional project model, stakeholders decide which features go on the r"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 1575,
+    "w": 312,
+    "h": 72,
+    "text": "But as AI accelerates that process, leaders are starting to realize what the rea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > blockquote > q",
+    "x": 57,
+    "y": 1679,
+    "w": 265,
+    "h": 264,
+    "text": "A lot of people thought all that was wrong in the past was that it was too slow."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-quote__text.aem-responsive-grid-text-block > div.cmp-quote__text__author > span.cmp-quote__text__author__name",
+    "x": 58,
+    "y": 1970,
+    "w": 112,
+    "h": 21,
+    "text": "Marty Cagan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 2026,
+    "w": 312,
+    "h": 168,
+    "text": "The product operating model has proven to be more effective because it takes the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 2218,
+    "w": 312,
+    "h": 216,
+    "text": "Making this work means putting evidence at the center of decision-making. In our"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > b > i",
+    "x": 24,
+    "y": 2460,
+    "w": 142,
+    "h": 20,
+    "text": "See more at 02:32"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 24,
+    "y": 2546,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "2. solving a real problem doesn't guarantee a successful product"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 2697,
+    "w": 312,
+    "h": 96,
+    "text": "Product teams can spend a lot of time solving a problem, only to find that custo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > blockquote > q",
+    "x": 57,
+    "y": 2825,
+    "w": 269,
+    "h": 288,
+    "text": "A lot of people hear that and think it means, 'Well, the product team should hav"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-quote__text.aem-responsive-grid-text-block > div.cmp-quote__text__author > span.cmp-quote__text__author__name",
+    "x": 58,
+    "y": 3140,
+    "w": 112,
+    "h": 21,
+    "text": "Marty Cagan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 3196,
+    "w": 312,
+    "h": 168,
+    "text": "Understanding the problem is essential, but it's only half the equation. Custome"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 3388,
+    "w": 312,
+    "h": 144,
+    "text": "That's why I prefer to think of an MVP as a minimum lovable product, rather than"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > b > i",
+    "x": 24,
+    "y": 3558,
+    "w": 143,
+    "h": 20,
+    "text": "See more at 08:05"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 24,
+    "y": 3644,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "3. the biggest product risks are often the ones nobody owns"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 3794,
+    "w": 312,
+    "h": 72,
+    "text": "Marty famously introduced the four big risks product teams need to address when "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > ul > li",
+    "x": 64,
+    "y": 3890,
+    "w": 272,
+    "h": 24,
+    "text": "Can people use it?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > ul > li",
+    "x": 64,
+    "y": 3914,
+    "w": 272,
+    "h": 24,
+    "text": "Can we build it?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > ul > li",
+    "x": 64,
+    "y": 3938,
+    "w": 272,
+    "h": 48,
+    "text": "Will customers choose it over the alternatives?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-container > ul > li",
+    "x": 64,
+    "y": 3986,
+    "w": 272,
+    "h": 72,
+    "text": "Does it work for the business as a whole, including legal, compliance and sales?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 4082,
+    "w": 312,
+    "h": 168,
+    "text": "In the traditional project model, teams are typically responsible for usability "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 4274,
+    "w": 312,
+    "h": 216,
+    "text": "Preventing this starts with bringing together cross-functional teams with clear "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 4514,
+    "w": 312,
+    "h": 120,
+    "text": "Each discipline brings a different perspective, but the team shares responsibili"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > b > i",
+    "x": 24,
+    "y": 4660,
+    "w": 141,
+    "h": 20,
+    "text": "See more at 07:20"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 24,
+    "y": 4746,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "4. forward-deployed engineering is the product model in action"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 4896,
+    "w": 312,
+    "h": 96,
+    "text": "Forward-deployed engineering is getting a lot of attention, partly because of co"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 5016,
+    "w": 312,
+    "h": 168,
+    "text": "But what makes it valuable isn't just the engineering. It’s the product operatin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > blockquote > q",
+    "x": 57,
+    "y": 5216,
+    "w": 263,
+    "h": 240,
+    "text": "If you're trying to solve a hard problem for a client, whether it's in the secur"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-quote__text.aem-responsive-grid-text-block > div.cmp-quote__text__author > span.cmp-quote__text__author__name",
+    "x": 58,
+    "y": 5483,
+    "w": 112,
+    "h": 21,
+    "text": "Marty Cagan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 5539,
+    "w": 312,
+    "h": 192,
+    "text": "At Thoughtworks, rather than embedding a single engineer with a client, we deplo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 5755,
+    "w": 312,
+    "h": 192,
+    "text": "As John Doerr famously puts it, companies need missionaries, not mercenaries. Th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > b > i",
+    "x": 24,
+    "y": 5973,
+    "w": 137,
+    "h": 20,
+    "text": "See more at 19:18"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 24,
+    "y": 6059,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "5. ai should challenge your thinking, not just give you answers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 6210,
+    "w": 312,
+    "h": 120,
+    "text": "When I asked Marty what one thing people should change on Monday to improve how "
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 6210,
+    "w": 312,
+    "h": 120,
+    "label": "count product",
+    "value": "7",
+    "via": "count"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 6354,
+    "w": 312,
+    "h": 168,
+    "text": "Marty learned the craft of product from managers who coached him weekly. Today, "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-and-text__container > div.cmp-image-and-text__container__image.row > img.lazyloaded",
+    "x": 24,
+    "y": 6570,
+    "w": 312,
+    "h": 220,
+    "text": "",
+    "file": "tw_012023_playbook_cards"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-and-text__container__text.text-on-right > div.text-typography > p",
+    "x": 24,
+    "y": 6814,
+    "w": 312,
+    "h": 192,
+    "text": "I've found it equally useful as a partner that challenges my thinking, bouncing "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-and-text__container__text.text-on-right > div.text-typography > p",
+    "x": 24,
+    "y": 7030,
+    "w": 312,
+    "h": 48,
+    "text": "Marty's recent article, , explains how to get started."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-typography > p > a.pop-out",
+    "x": 24,
+    "y": 7032,
+    "w": 307,
+    "h": 44,
+    "text": "product coaching and ai",
+    "href": "/product-coaching-and-ai/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-image-and-text__container__text.text-on-right > div.text-typography > p",
+    "x": 24,
+    "y": 7102,
+    "w": 312,
+    "h": 144,
+    "text": "And if you're looking for more ways to strengthen your product thinking, our is "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-typography > p > a",
+    "x": 24,
+    "y": 7152,
+    "w": 208,
+    "h": 21,
+    "text": "product thinking playbook",
+    "href": "/en-br/insights/e-books/product-thinking-playbook"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > i > b",
+    "x": 24,
+    "y": 7272,
+    "w": 142,
+    "h": 20,
+    "text": "See more at 45:50"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > h2",
+    "x": 24,
+    "y": 7342,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "watch the conversation with marty cagan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 7424,
+    "w": 312,
+    "h": 72,
+    "text": "There's plenty more to unpack from our 50-minute conversation. The full recordin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 64,
+    "y": 7520,
+    "w": 272,
+    "h": 48,
+    "text": "Marty's take on SAFe, Agile and the pursuit of predictability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 64,
+    "y": 7568,
+    "w": 272,
+    "h": 48,
+    "text": "How far AI can go in replacing human product judgment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 64,
+    "y": 7616,
+    "w": 272,
+    "h": 48,
+    "text": "Why AI won't replace enterprise SaaS software overnight"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 64,
+    "y": 7664,
+    "w": 272,
+    "h": 48,
+    "text": "The roles and skills teams need to make the product model work"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-text-wcta__content.text-typography > div.text-container > p",
+    "x": 24,
+    "y": 7736,
+    "w": 312,
+    "h": 24,
+    "text": "Watch below."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.animated-image-collection.aem-responsive-grid > div.padding-top > h2.cmp-content-cards__heading",
+    "x": 24,
+    "y": 8199,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "related content"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.card-collection.aem-Grid--small--12 > li.cmp-content-card > a.cmp-content-card__cta.ce-module-tracking",
+    "x": 24,
+    "y": 8260,
+    "w": 332,
+    "h": 424,
+    "text": "article the action gap: all that customer insight. now what? learn more",
+    "href": "/insights/articles/the-action-gap-customer-insight"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.cmp-content-card__cta.ce-module-tracking > div.cmp-content-card__image > img.ls-is-cached.lazyloaded",
+    "x": 24,
+    "y": 8260,
+    "w": 332,
+    "h": 232,
+    "text": "",
+    "file": "abs_blogs_055"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.animated-image-collection.aem-responsive-grid > div.view-more-cta > a",
+    "x": 139,
+    "y": 8716,
+    "w": 82,
+    "h": 38,
+    "text": "view more",
+    "href": "void(0)"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.cta-banner > div.aem-Grid.aem-Grid--large--10 > h2.cta-banner__title.aem-GridColumn",
+    "x": 24,
+    "y": 8850,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "bigger ambition. smaller bets. better returns."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--large--10 > div.cta-banner__cta.aem-GridColumn > a.cta-banner__cta__button.ce-module-tracking",
+    "x": 74,
+    "y": 8968,
+    "w": 213,
+    "h": 48,
+    "text": "explore our approach",
+    "href": "/what-we-do/product-development"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 9081,
+    "w": 360,
+    "h": 73,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9153,
+    "w": 67,
+    "h": 20,
+    "text": "about us",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9192,
+    "w": 89,
+    "h": 20,
+    "text": "what we do",
+    "href": "/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9231,
+    "w": 94,
+    "h": 20,
+    "text": "partnerships",
+    "href": "/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9271,
+    "w": 137,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9310,
+    "w": 74,
+    "h": 20,
+    "text": "ai/works™",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9349,
+    "w": 104,
+    "h": 20,
+    "text": "agent/works™",
+    "href": "/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9388,
+    "w": 55,
+    "h": 20,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9427,
+    "w": 43,
+    "h": 20,
+    "text": "news",
+    "href": "/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9467,
+    "w": 223,
+    "h": 20,
+    "text": "diversity, equity and inclusion",
+    "href": "/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9506,
+    "w": 58,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer__list__content.expand > li.footer__list__content-links > a.ce-module-tracking.footer__list__content-link",
+    "x": 24,
+    "y": 9545,
+    "w": 82,
+    "h": 20,
+    "text": "contact us",
+    "href": "/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 9596,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn > h2.footer__list__heading.footer__list--alignment",
+    "x": 0,
+    "y": 9669,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > h2.footer__connect-with-us",
+    "x": 0,
+    "y": 9758,
+    "w": 360,
+    "h": 24,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#linkedin-link",
+    "x": 77,
+    "y": 9807,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#facebook-link",
+    "x": 114,
+    "y": 9808,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#twitter-link",
+    "x": 139,
+    "y": 9808,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#wechat-link",
+    "x": 177,
+    "y": 9808,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#youtube-link",
+    "x": 219,
+    "y": 9808,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li.social-icons__item > a#instagram-link",
+    "x": 259,
+    "y": 9808,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.aem-GridColumn > footer.footer__container > div.footer__copyright",
+    "x": 0,
+    "y": 9839,
+    "w": 360,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 97,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--16f1e0b7--aemcoder.aem.live/insights/articles/building-what-matters-with-marty-cagan",
+  "at": "2026-12-01T10:09:29.933Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9875,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a.site-header-logo",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-header-logo > picture > img",
+    "x": 24,
+    "y": 17,
+    "w": 136,
+    "h": 20,
+    "text": "thoughtworks",
+    "file": "media_1f9e7a6f48da36daf529922db036050137"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a#menu-open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.site-header-bar > a#menu-open",
+    "x": 274,
+    "y": 1,
+    "w": 62,
+    "h": 52,
+    "label": "trigger",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-media > picture > img",
+    "x": 0,
+    "y": 54,
+    "w": 360,
+    "h": 300,
+    "text": "",
+    "file": "media_10d72abb72467bb2a451595f7acec943ed"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-overlay > div.story-banner-inner > h1#building-what-mattersin-the-ai-era",
+    "x": 24,
+    "y": 152,
+    "w": 312,
+    "h": 58,
+    "level": 1,
+    "text": "building what matters in the ai era"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-banner-overlay > div.story-banner-inner > p",
+    "x": 24,
+    "y": 234,
+    "w": 312,
+    "h": 22,
+    "text": "A conversation with Marty Cagan"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-row-inner > p > a",
+    "x": 24,
+    "y": 369,
+    "w": 58,
+    "h": 24,
+    "text": "back",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-row.block > div.social-share-dock > button.social-share-btn",
+    "x": 330,
+    "y": 372,
+    "w": 18,
+    "h": 24,
+    "text": "social share button"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.back-row.block > div.social-share-dock > button.social-share-btn",
+    "x": 330,
+    "y": 372,
+    "w": 18,
+    "h": 24,
+    "label": "trigger",
+    "value": "social share button",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-share-dock > button.social-share-btn > img.social-share-icon",
+    "x": 330,
+    "y": 372,
+    "w": 18,
+    "h": 18,
+    "text": "social share button",
+    "file": "share-fill"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 444,
+    "w": 160,
+    "h": 41,
+    "text": "product innovation",
+    "href": "/insights/topic/product-innovation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 204,
+    "y": 444,
+    "w": 99,
+    "h": 41,
+    "text": "ai and ml",
+    "href": "/machine-learning-artifical-intelligence"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 505,
+    "w": 77,
+    "h": 41,
+    "text": "article",
+    "href": "/insights/articles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.byline-authors > p > a",
+    "x": 48,
+    "y": 584,
+    "w": 87,
+    "h": 21,
+    "text": "joe murray",
+    "href": "/profiles/service-line-leads/joe-murray"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.byline-text > div.byline-published > p",
+    "x": 24,
+    "y": 622,
+    "w": 312,
+    "h": 48,
+    "text": "Published: November 26, 2026 | Last updated: November 26, 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 718,
+    "w": 312,
+    "h": 96,
+    "text": "AI has made it easier than ever to build products. But building faster hasn't ne"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 838,
+    "w": 312,
+    "h": 120,
+    "text": "I sat down with , to discuss what it takes to build successful products in the A"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 982,
+    "w": 312,
+    "h": 96,
+    "text": "From empowering teams to making better product decisions, here are five takeaway"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#building-faster-doesnt-mean-building-better",
+    "x": 24,
+    "y": 1142,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "1. building faster doesn't mean building better"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 1263,
+    "w": 312,
+    "h": 96,
+    "text": "Many companies aren't seeing better results despite the increase in development "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 1383,
+    "w": 312,
+    "h": 144,
+    "text": "In the traditional project model, stakeholders decide which features go on the r"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 1551,
+    "w": 312,
+    "h": 72,
+    "text": "But as AI accelerates that process, leaders are starting to realize what the rea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-text > div.quote-quote > p",
+    "x": 57,
+    "y": 1655,
+    "w": 269,
+    "h": 264,
+    "text": "A lot of people thought all that was wrong in the past was that it was too slow."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-author > div.quote-name > p",
+    "x": 58,
+    "y": 1943,
+    "w": 268,
+    "h": 27,
+    "text": "Marty Cagan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 2002,
+    "w": 312,
+    "h": 168,
+    "text": "The product operating model has proven to be more effective because it takes the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 2194,
+    "w": 312,
+    "h": 216,
+    "text": "Making this work means putting evidence at the center of decision-making. In our"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 24,
+    "y": 2436,
+    "w": 142,
+    "h": 20,
+    "text": "See more at 02:32"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#solving-a-real-problem-doesnt-guarantee-a-successful-product",
+    "x": 24,
+    "y": 2522,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "2. solving a real problem doesn't guarantee a successful product"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 2673,
+    "w": 312,
+    "h": 96,
+    "text": "Product teams can spend a lot of time solving a problem, only to find that custo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-text > div.quote-quote > p",
+    "x": 57,
+    "y": 2801,
+    "w": 269,
+    "h": 288,
+    "text": "A lot of people hear that and think it means, 'Well, the product team should hav"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-author > div.quote-name > p",
+    "x": 58,
+    "y": 3113,
+    "w": 268,
+    "h": 27,
+    "text": "Marty Cagan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 3172,
+    "w": 312,
+    "h": 168,
+    "text": "Understanding the problem is essential, but it's only half the equation. Custome"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 3364,
+    "w": 312,
+    "h": 144,
+    "text": "That's why I prefer to think of an MVP as a minimum lovable product, rather than"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 24,
+    "y": 3534,
+    "w": 143,
+    "h": 20,
+    "text": "See more at 08:05"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#the-biggest-product-risks-are-often-the-ones-nobody-owns",
+    "x": 24,
+    "y": 3620,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "3. the biggest product risks are often the ones nobody owns"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 3770,
+    "w": 312,
+    "h": 72,
+    "text": "Marty famously introduced the four big risks product teams need to address when "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > ul > li",
+    "x": 64,
+    "y": 3866,
+    "w": 272,
+    "h": 24,
+    "text": "Can people use it?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > ul > li",
+    "x": 64,
+    "y": 3890,
+    "w": 272,
+    "h": 24,
+    "text": "Can we build it?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > ul > li",
+    "x": 64,
+    "y": 3914,
+    "w": 272,
+    "h": 48,
+    "text": "Will customers choose it over the alternatives?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-text > ul > li",
+    "x": 64,
+    "y": 3962,
+    "w": 272,
+    "h": 72,
+    "text": "Does it work for the business as a whole, including legal, compliance and sales?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 4058,
+    "w": 312,
+    "h": 168,
+    "text": "In the traditional project model, teams are typically responsible for usability "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 4250,
+    "w": 312,
+    "h": 216,
+    "text": "Preventing this starts with bringing together cross-functional teams with clear "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 4490,
+    "w": 312,
+    "h": 120,
+    "text": "Each discipline brings a different perspective, but the team shares responsibili"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 24,
+    "y": 4636,
+    "w": 141,
+    "h": 20,
+    "text": "See more at 07:20"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#forward-deployed-engineering-is-the-product-model-in-action",
+    "x": 24,
+    "y": 4722,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "4. forward-deployed engineering is the product model in action"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 4872,
+    "w": 312,
+    "h": 96,
+    "text": "Forward-deployed engineering is getting a lot of attention, partly because of co"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 4992,
+    "w": 312,
+    "h": 168,
+    "text": "But what makes it valuable isn't just the engineering. It’s the product operatin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-text > div.quote-quote > p",
+    "x": 57,
+    "y": 5192,
+    "w": 269,
+    "h": 240,
+    "text": "If you're trying to solve a hard problem for a client, whether it's in the secur"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-author > div.quote-name > p",
+    "x": 58,
+    "y": 5456,
+    "w": 268,
+    "h": 27,
+    "text": "Marty Cagan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 5515,
+    "w": 312,
+    "h": 192,
+    "text": "At Thoughtworks, rather than embedding a single engineer with a client, we deplo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 5731,
+    "w": 312,
+    "h": 192,
+    "text": "As John Doerr famously puts it, companies need missionaries, not mercenaries. Th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 24,
+    "y": 5949,
+    "w": 137,
+    "h": 20,
+    "text": "See more at 19:18"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#ai-should-challenge-your-thinking-not-just-give-you-answers",
+    "x": 24,
+    "y": 6035,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "5. ai should challenge your thinking, not just give you answers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 6186,
+    "w": 312,
+    "h": 120,
+    "text": "When I asked Marty what one thing people should change on Monday to improve how "
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 6186,
+    "w": 312,
+    "h": 120,
+    "label": "count product",
+    "value": "7",
+    "via": "count"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 6330,
+    "w": 312,
+    "h": 168,
+    "text": "Marty learned the craft of product from managers who coached him weekly. Today, "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-media > picture > img",
+    "x": 24,
+    "y": 6546,
+    "w": 312,
+    "h": 220,
+    "text": "",
+    "file": "media_15ea9d95857d8cce464524604db35d02b4"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-inner > div.media-text-desc > p",
+    "x": 24,
+    "y": 6790,
+    "w": 312,
+    "h": 192,
+    "text": "I've found it equally useful as a partner that challenges my thinking, bouncing "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-inner > div.media-text-desc > p",
+    "x": 24,
+    "y": 7006,
+    "w": 312,
+    "h": 48,
+    "text": "Marty's recent article, , explains how to get started."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-desc > p > a",
+    "x": 24,
+    "y": 7008,
+    "w": 307,
+    "h": 45,
+    "text": "product coaching and ai",
+    "href": "/product-coaching-and-ai/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-inner > div.media-text-desc > p",
+    "x": 24,
+    "y": 7078,
+    "w": 312,
+    "h": 144,
+    "text": "And if you're looking for more ways to strengthen your product thinking, our is "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-desc > p > a",
+    "x": 24,
+    "y": 7128,
+    "w": 208,
+    "h": 21,
+    "text": "product thinking playbook",
+    "href": "/en-br/insights/e-books/product-thinking-playbook"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 24,
+    "y": 7248,
+    "w": 142,
+    "h": 20,
+    "text": "See more at 45:50"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > h2#watch-the-conversation-with-marty-cagan",
+    "x": 24,
+    "y": 7318,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "watch the conversation with marty cagan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 7399,
+    "w": 312,
+    "h": 72,
+    "text": "There's plenty more to unpack from our 50-minute conversation. The full recordin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 64,
+    "y": 7495,
+    "w": 272,
+    "h": 48,
+    "text": "Marty's take on SAFe, Agile and the pursuit of predictability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 64,
+    "y": 7543,
+    "w": 272,
+    "h": 48,
+    "text": "How far AI can go in replacing human product judgment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 64,
+    "y": 7591,
+    "w": 272,
+    "h": 48,
+    "text": "Why AI won't replace enterprise SaaS software overnight"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 64,
+    "y": 7639,
+    "w": 272,
+    "h": 48,
+    "text": "The roles and skills teams need to make the product model work"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-body-inner > div.story-body-text > p",
+    "x": 24,
+    "y": 7711,
+    "w": 312,
+    "h": 24,
+    "text": "Watch below."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-cards-inner > div.content-cards-heading > h2#related-content",
+    "x": 24,
+    "y": 8175,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "related content"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.content-cards-grid > li.content-card > a.content-card-link",
+    "x": 24,
+    "y": 8236,
+    "w": 332,
+    "h": 424,
+    "text": "article the action gap: all that customer insight. now what? learn more",
+    "href": "/insights/articles/the-action-gap-customer-insight"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-card-media > picture > img",
+    "x": 24,
+    "y": 8236,
+    "w": 332,
+    "h": 232,
+    "text": "",
+    "file": "media_10abddb86e68872c9f867540603ca8b395"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content-cards-inner > div.content-cards-more > a.content-cards-toggle",
+    "x": 139,
+    "y": 8694,
+    "w": 82,
+    "h": 38,
+    "text": "view more",
+    "href": "/insights/articles/building-what-matters-with-marty-cagan"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-inner > div.cta-band-title > h2#bigger-ambition-smaller-bets-better-returns",
+    "x": 24,
+    "y": 8828,
+    "w": 312,
+    "h": 58,
+    "level": 2,
+    "text": "bigger ambition. smaller bets. better returns."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-cta > p.button-wrapper > a.button.primary",
+    "x": 74,
+    "y": 8946,
+    "w": 213,
+    "h": 48,
+    "text": "explore our approach",
+    "href": "/what-we-do/product-development"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list.is-open > h2#company",
+    "x": 0,
+    "y": 9059,
+    "w": 360,
+    "h": 73,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9131,
+    "w": 67,
+    "h": 20,
+    "text": "about us",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9170,
+    "w": 89,
+    "h": 20,
+    "text": "what we do",
+    "href": "/what-we-do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9209,
+    "w": 94,
+    "h": 20,
+    "text": "partnerships",
+    "href": "/about-us/partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9248,
+    "w": 137,
+    "h": 20,
+    "text": "who we work with",
+    "href": "/clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9288,
+    "w": 74,
+    "h": 20,
+    "text": "ai/works™",
+    "href": "/ai/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9327,
+    "w": 104,
+    "h": 20,
+    "text": "agent/works™",
+    "href": "/what-we-do/enterprise-ai/agent/works"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9366,
+    "w": 55,
+    "h": 20,
+    "text": "ai labs",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9405,
+    "w": 43,
+    "h": 20,
+    "text": "news",
+    "href": "/about-us/news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9444,
+    "w": 223,
+    "h": 20,
+    "text": "diversity, equity and inclusion",
+    "href": "/about-us/diversity-and-inclusion"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9484,
+    "w": 58,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9523,
+    "w": 82,
+    "h": 20,
+    "text": "contact us",
+    "href": "/contact-us"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#insights",
+    "x": 0,
+    "y": 9574,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.site-footer-lists > section.site-footer-list > h2#site-info",
+    "x": 0,
+    "y": 9647,
+    "w": 360,
+    "h": 72,
+    "level": 2,
+    "text": "site info"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer > h2#connect-with-us",
+    "x": 0,
+    "y": 9736,
+    "w": 360,
+    "h": 24,
+    "level": 2,
+    "text": "connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 77,
+    "y": 9785,
+    "w": 21,
+    "h": 15,
+    "text": "read thoughtworks company news on linkedin",
+    "href": "/company/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-linkedin > img",
+    "x": 77,
+    "y": 9776,
+    "w": 21,
+    "h": 21,
+    "text": "",
+    "file": "social-linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 114,
+    "y": 9786,
+    "w": 10,
+    "h": 15,
+    "text": "visit thoughtworks on facebook",
+    "href": "/Thoughtworks"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 139,
+    "y": 9786,
+    "w": 22,
+    "h": 15,
+    "text": "follow @thoughtworks on twitter",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-twitter > img",
+    "x": 139,
+    "y": 9776,
+    "w": 22,
+    "h": 22,
+    "text": "",
+    "file": "social-twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a.js-wechat",
+    "x": 177,
+    "y": 9786,
+    "w": 26,
+    "h": 15,
+    "text": "thoughtworks china wechat subscription account qr code",
+    "href": "/insights/articles/building-what-matters-with-marty-cagan"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.js-wechat > span.icon.icon-social-wechat > img",
+    "x": 177,
+    "y": 9776,
+    "w": 26,
+    "h": 22,
+    "text": "",
+    "file": "social-wechat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 219,
+    "y": 9786,
+    "w": 24,
+    "h": 15,
+    "text": "watch thoughtworks videos on youtube",
+    "href": "/user/thoughtworks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-youtube > img",
+    "x": 219,
+    "y": 9776,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social-icons > li > a",
+    "x": 259,
+    "y": 9786,
+    "w": 24,
+    "h": 15,
+    "text": "follow thoughtworks on instagram",
+    "href": "/thoughtworks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-social-instagram > img",
+    "x": 259,
+    "y": 9776,
+    "w": 24,
+    "h": 22,
+    "text": "",
+    "file": "social-instagram"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.site-footer-copyright > p",
+    "x": 0,
+    "y": 9817,
+    "w": 360,
+    "h": 18,
+    "text": "© 2026 Thoughtworks, Inc."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 96,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "building what matters in the ai era",
+   "variable": false,
+   "origin": {
+    "link": 5,
+    "button": 1,
+    "text": 8,
+    "image": 1
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "1. building faster doesn't mean building better",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 8,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "2. solving a real problem doesn't guarantee a successful product",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "3. the biggest product risks are often the ones nobody owns",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "4. forward-deployed engineering is the product model in action",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "5. ai should challenge your thinking, not just give you answers",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 6,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "watch the conversation with marty cagan",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "related content",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "bigger ambition. smaller bets. better returns.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 274,
+    "y": 18,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 152,
+    "w": 255,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 181,
+    "w": 136,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 234,
+    "w": 290,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 371,
+    "w": 38,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 455,
+    "w": 128,
+    "h": 17
+   },
+   {
+    "x": 220,
+    "y": 455,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 516,
+    "w": 45,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 584,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 584,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 624,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 648,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 720,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 744,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 768,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 792,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 840,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 142,
+    "y": 840,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 864,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 888,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 912,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 126,
+    "y": 912,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 936,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 984,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1008,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1032,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1056,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1141,
+    "w": 283,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 1169,
+    "w": 241,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 1265,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1289,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1313,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1337,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1385,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1409,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1433,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1457,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1481,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1505,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1529,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1577,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1601,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1625,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 63,
+    "y": 1679,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1703,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1727,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1751,
+    "w": 265,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1775,
+    "w": 243,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1799,
+    "w": 190,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1823,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1847,
+    "w": 243,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1871,
+    "w": 262,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1895,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1919,
+    "w": 130,
+    "h": 24
+   },
+   {
+    "x": 58,
+    "y": 1970,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2028,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2052,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2076,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2100,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2124,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2148,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2172,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2220,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2244,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2268,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2292,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2316,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2340,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2364,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2388,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2412,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2460,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2545,
+    "w": 284,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2574,
+    "w": 230,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2603,
+    "w": 223,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2699,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2723,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2747,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2771,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 63,
+    "y": 2825,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2849,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2873,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2897,
+    "w": 231,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2921,
+    "w": 199,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2945,
+    "w": 195,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2969,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2993,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 3017,
+    "w": 248,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 3041,
+    "w": 201,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 3065,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 3089,
+    "w": 135,
+    "h": 24
+   },
+   {
+    "x": 58,
+    "y": 3140,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3198,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3222,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3246,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3270,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3294,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3318,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3342,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3390,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3414,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3438,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3462,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3486,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3510,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3558,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3643,
+    "w": 263,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 3671,
+    "w": 273,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 3700,
+    "w": 156,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 3796,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3820,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3844,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3892,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 140,
+    "y": 3892,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3916,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 151,
+    "y": 3916,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3940,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 116,
+    "y": 3940,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3964,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3988,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 131,
+    "y": 3988,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 4012,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 4036,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4084,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4108,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4132,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4156,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4180,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4204,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4228,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4276,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4300,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4324,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4348,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4372,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4396,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4420,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4444,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4468,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4516,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4540,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4564,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4588,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4612,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4660,
+    "w": 141,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4745,
+    "w": 242,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4774,
+    "w": 306,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4803,
+    "w": 177,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4898,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4922,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4946,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4970,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5018,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5042,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5066,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5090,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5114,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5138,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5162,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 5216,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5240,
+    "w": 241,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5264,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5288,
+    "w": 221,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5312,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5336,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5360,
+    "w": 159,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5384,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5408,
+    "w": 263,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5432,
+    "w": 240,
+    "h": 24
+   },
+   {
+    "x": 58,
+    "y": 5483,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 5541,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5565,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5589,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5613,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5637,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5661,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5685,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5709,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5757,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5781,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5805,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5829,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5853,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5877,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5901,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5925,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5973,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6058,
+    "w": 254,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6087,
+    "w": 307,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6116,
+    "w": 147,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6212,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6236,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6260,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6284,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6308,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6356,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6380,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6404,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6428,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6452,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6476,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6500,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6816,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6840,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6864,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6888,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6912,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6936,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6960,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6984,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7032,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 7032,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7056,
+    "w": 49,
+    "h": 20
+   },
+   {
+    "x": 90,
+    "y": 7056,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7104,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7128,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7152,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 232,
+    "y": 7152,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7176,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7200,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7224,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7272,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7341,
+    "w": 276,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7370,
+    "w": 206,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7426,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7450,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7474,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7522,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7546,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7570,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7594,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7618,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7642,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7666,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7690,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7738,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8198,
+    "w": 184,
+    "h": 29
+   },
+   {
+    "x": 48,
+    "y": 8515,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 8547,
+    "w": 224,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 8571,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 8627,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 139,
+    "y": 8715,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 39,
+    "y": 8849,
+    "w": 283,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 8878,
+    "w": 233,
+    "h": 29
+   },
+   {
+    "x": 98,
+    "y": 8982,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9108,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9153,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9192,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9231,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9271,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9310,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9349,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9388,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9427,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9467,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9506,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9545,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9622,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9695,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 117,
+    "y": 9760,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 9840,
+    "w": 154,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 274,
+    "y": 18,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 152,
+    "w": 255,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 181,
+    "w": 136,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 234,
+    "w": 290,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 371,
+    "w": 38,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 455,
+    "w": 128,
+    "h": 17
+   },
+   {
+    "x": 220,
+    "y": 455,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 516,
+    "w": 45,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 584,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 584,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 624,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 648,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 720,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 744,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 768,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 792,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 840,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 142,
+    "y": 840,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 864,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 888,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 912,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 126,
+    "y": 912,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 936,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 984,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1008,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1032,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1056,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1141,
+    "w": 283,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 1169,
+    "w": 241,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 1265,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1289,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1313,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1337,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1385,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1409,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1433,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1457,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1481,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1505,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1553,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1577,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1601,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 63,
+    "y": 1655,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1679,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1703,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1727,
+    "w": 265,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1751,
+    "w": 243,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1775,
+    "w": 190,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1799,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1823,
+    "w": 243,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1847,
+    "w": 262,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1871,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 1895,
+    "w": 130,
+    "h": 24
+   },
+   {
+    "x": 58,
+    "y": 1946,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2004,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2028,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2052,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2076,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2100,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2124,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2148,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2196,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2220,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2244,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2268,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2292,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2316,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2340,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2364,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2388,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2436,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2521,
+    "w": 284,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2550,
+    "w": 230,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2579,
+    "w": 223,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2675,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2699,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2723,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2747,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 63,
+    "y": 2801,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2825,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2849,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2873,
+    "w": 231,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2897,
+    "w": 199,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2921,
+    "w": 195,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2945,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2969,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 2993,
+    "w": 248,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 3017,
+    "w": 201,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 3041,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 3065,
+    "w": 130,
+    "h": 24
+   },
+   {
+    "x": 58,
+    "y": 3116,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3174,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3198,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3222,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3246,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3270,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3294,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3318,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3366,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3390,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3414,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3438,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3462,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3486,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3534,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3619,
+    "w": 263,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 3647,
+    "w": 273,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 3676,
+    "w": 156,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 3772,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3796,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3820,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3868,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 136,
+    "y": 3868,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3892,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 3892,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3916,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 112,
+    "y": 3916,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3940,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3964,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 131,
+    "y": 3964,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3988,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 4012,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4060,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4084,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4108,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4132,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4156,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4180,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4204,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4252,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4276,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4300,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4324,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4348,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4372,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4396,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4420,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4444,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4492,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4516,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4540,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4564,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4588,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4636,
+    "w": 141,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4721,
+    "w": 242,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4750,
+    "w": 306,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4779,
+    "w": 177,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4874,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4898,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4922,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4946,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4994,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5018,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5042,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5066,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5090,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5114,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5138,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 5192,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5216,
+    "w": 241,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5240,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5264,
+    "w": 221,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5288,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5312,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5336,
+    "w": 159,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5360,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5384,
+    "w": 263,
+    "h": 24
+   },
+   {
+    "x": 57,
+    "y": 5408,
+    "w": 240,
+    "h": 24
+   },
+   {
+    "x": 58,
+    "y": 5459,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 5517,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5541,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5565,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5589,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5613,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5637,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5661,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5685,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5733,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5757,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5781,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5805,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5829,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5853,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5877,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5901,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5949,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6034,
+    "w": 254,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6063,
+    "w": 307,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6092,
+    "w": 147,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6188,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6212,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6236,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6260,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6284,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6332,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6356,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6380,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6404,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6428,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6452,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6476,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6792,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6816,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6840,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6864,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6888,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6912,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6936,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6960,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7008,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 7008,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7032,
+    "w": 49,
+    "h": 20
+   },
+   {
+    "x": 90,
+    "y": 7032,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7080,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7104,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7128,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 232,
+    "y": 7128,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7152,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7176,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7200,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7248,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7317,
+    "w": 276,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7346,
+    "w": 206,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7401,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7425,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7449,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7497,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7521,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7545,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7569,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7593,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7617,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7641,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 7665,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7713,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8174,
+    "w": 184,
+    "h": 29
+   },
+   {
+    "x": 48,
+    "y": 8491,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 8523,
+    "w": 224,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 8547,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 8603,
+    "w": 98,
+    "h": 21
+   },
+   {
+    "x": 139,
+    "y": 8693,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 39,
+    "y": 8827,
+    "w": 283,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 8856,
+    "w": 233,
+    "h": 29
+   },
+   {
+    "x": 98,
+    "y": 8960,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9085,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9131,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9170,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9209,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9248,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9288,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9327,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9366,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9405,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9444,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9484,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9523,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9600,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9673,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 117,
+    "y": 9738,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 9818,
+    "w": 154,
+    "h": 15
+   }
+  ]
+ }
+}

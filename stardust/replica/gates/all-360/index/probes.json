@@ -1,0 +1,85 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T14:44:14.330Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 1,
+   "hiddenHeadings": 0,
+   "extraHeadings": 5,
+   "missingLinks": 0,
+   "hiddenLinks": 2,
+   "movedLinks": 0,
+   "extraLinks": 5,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 13,
+   "structural": 3,
+   "missing": 1,
+   "hidden": 2
+  },
+  "variable": [
+   ".cmp-image-tile-carousel=.logo-rail",
+   ".cmp-content-carousel=.news-carousel"
+  ],
+  "reason": "capture-state: the logo marquees (rAF 0.5 px/frame) and the news carousel (6 s auto-advance) start on the 70% viewport line on both origin and build; which tiles/slide sit in view at probe time depends on elapsed time on each side (replica progress.json types.index captureState). Counts only inside these regions; HIDDEN still counts.",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 44,
+   "textNodes": 83,
+   "controls": 79,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "div.logo-rail-viewport",
+    "path": "div.logo-rail-viewport > ul.logo-rail-track > li > a",
+    "text": "",
+    "cutMin": 47,
+    "cutMax": 103
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 2,
+   "controlHidden": 1,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 1,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 97,
+   "textNodes": 118,
+   "controls": 105,
+   "total": 3
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 14,
+   "within": 51,
+   "off": 6,
+   "hidden": 2,
+   "missing": 1,
+   "errors": 0,
+   "requiredOff": 9
+  },
+  "required": true,
+  "errors": []
+ }
+}

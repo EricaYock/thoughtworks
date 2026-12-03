@@ -1,0 +1,2519 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-30T21:19:15.741Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.thoughtworks.com/",
+  "at": "2026-11-30T20:59:35.459Z",
+  "docH": 8543
+ },
+ "eds": {
+  "url": "http://localhost:8791/index-proposed.html",
+  "at": "2026-11-30T21:19:15.579Z",
+  "docH": 8542
+ },
+ "results": [
+  {
+   "sel": ".cmp-service-cards__card=.stat-card",
+   "family": "stat-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-3 > a.cmp-service-cards__card.ce-module-tracking"
+     },
+     "eds": {
+      "path": "section.stat-cards.pad-b > div.stat-cards__grid > a.stat-card"
+     },
+     "rows": [
+      {
+       "key": "text:50% faster order verification",
+       "role": "text",
+       "text": "50% faster order verification",
+       "edsText": "50% faster order verification",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 40,
+        "w": 297,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 40,
+        "w": 297,
+        "h": 24,
+        "sel": "span.stat-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "20/24/700"
+       }
+      },
+      {
+       "key": "text:with agentic ai, turning specialist expe",
+       "role": "text",
+       "text": "with agentic ai, turning specialist expertise knowledge into",
+       "edsText": "with agentic ai, turning specialist expertise knowledge into",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 80,
+        "w": 297,
+        "h": 96
+       },
+       "eds": {
+        "x": 16,
+        "y": 80,
+        "w": 297,
+        "h": 96,
+        "sel": "p.stat-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/360",
+        "eds": "16/24/360"
+       }
+      },
+      {
+       "key": "text:read the story",
+       "role": "text",
+       "text": "read the story",
+       "edsText": "read the story",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 202,
+        "w": 113,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 202,
+        "w": 113,
+        "h": 20,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/630",
+        "eds": "16/24/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 206,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 139,
+        "y": 206,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1504,
+       "w": 329,
+       "h": 272
+      },
+      "eds": {
+       "x": 15,
+       "y": 1504,
+       "w": 329,
+       "h": 272
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-3 > a.cmp-service-cards__card.ce-module-tracking"
+     },
+     "eds": {
+      "path": "section.stat-cards.pad-b > div.stat-cards__grid > a.stat-card"
+     },
+     "rows": [
+      {
+       "key": "text:90% cost savings",
+       "role": "text",
+       "text": "90% cost savings",
+       "edsText": "90% cost savings",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 40,
+        "w": 297,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 40,
+        "w": 297,
+        "h": 24,
+        "sel": "span.stat-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "20/24/700"
+       }
+      },
+      {
+       "key": "text:with 80% faster analysis of the legacy m",
+       "role": "text",
+       "text": "with 80% faster analysis of the legacy mainframe code behind",
+       "edsText": "with 80% faster analysis of the legacy mainframe code behind",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 80,
+        "w": 297,
+        "h": 72
+       },
+       "eds": {
+        "x": 16,
+        "y": 80,
+        "w": 297,
+        "h": 72,
+        "sel": "p.stat-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/360",
+        "eds": "16/24/360"
+       }
+      },
+      {
+       "key": "text:read the story",
+       "role": "text",
+       "text": "read the story",
+       "edsText": "read the story",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 178,
+        "w": 113,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 178,
+        "w": 113,
+        "h": 20,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/630",
+        "eds": "16/24/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 182,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 139,
+        "y": 182,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1808,
+       "w": 329,
+       "h": 248
+      },
+      "eds": {
+       "x": 15,
+       "y": 1808,
+       "w": 329,
+       "h": 248
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.aem-responsive-grid > div.cmp-service-cards__card-container.size-3 > a.cmp-service-cards__card.ce-module-tracking"
+     },
+     "eds": {
+      "path": "section.stat-cards.pad-b > div.stat-cards__grid > a.stat-card"
+     },
+     "rows": [
+      {
+       "key": "text:429% projected roi",
+       "role": "text",
+       "text": "429% projected roi",
+       "edsText": "429% projected roi",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 40,
+        "w": 297,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 40,
+        "w": 297,
+        "h": 24,
+        "sel": "span.stat-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "20/24/700"
+       }
+      },
+      {
+       "key": "text:over three years and a four-month paybac",
+       "role": "text",
+       "text": "over three years and a four-month payback, from an agentic a",
+       "edsText": "over three years and a four-month payback, from an agentic a",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 80,
+        "w": 297,
+        "h": 96
+       },
+       "eds": {
+        "x": 16,
+        "y": 80,
+        "w": 297,
+        "h": 96,
+        "sel": "p.stat-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/360",
+        "eds": "16/24/360"
+       }
+      },
+      {
+       "key": "text:read the story",
+       "role": "text",
+       "text": "read the story",
+       "edsText": "read the story",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 202,
+        "w": 113,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 202,
+        "w": 113,
+        "h": 20,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/630",
+        "eds": "16/24/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 206,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 139,
+        "y": 206,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2088,
+       "w": 329,
+       "h": 272
+      },
+      "eds": {
+       "x": 15,
+       "y": 2088,
+       "w": 329,
+       "h": 272
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-collection-of-media__card=.media-card",
+   "family": "media-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-collection-of-media.aem-responsive-grid > div.cmp-collection-of-media__card-collection.aem-Grid > div.cmp-collection-of-media__card.aem-GridColumn"
+     },
+     "eds": {
+      "path": "section.media-cards.pad-b > div.media-cards__grid > article.media-card"
+     },
+     "rows": [
+      {
+       "key": "image:img.image.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 328,
+        "h": 6
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 328,
+        "h": 6,
+        "sel": "img.media-card__bar",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "heading:rebuild core systems",
+       "role": "heading",
+       "text": "rebuild core systems",
+       "edsText": "rebuild core systems",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 22,
+        "w": 328,
+        "h": 26
+       },
+       "eds": {
+        "x": 13,
+        "y": 22,
+        "w": 328,
+        "h": 26,
+        "sel": "h2.media-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/630",
+        "eds": "22/26/630"
+       }
+      },
+      {
+       "key": "text:modernize core systems and move delivery",
+       "role": "text",
+       "text": "modernize core systems and move delivery onto an agentic sof",
+       "edsText": "modernize core systems and move delivery onto an agentic sof",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 65,
+        "w": 328,
+        "h": 96
+       },
+       "eds": {
+        "x": 13,
+        "y": 65,
+        "w": 328,
+        "h": 96,
+        "sel": "p.media-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/360",
+        "eds": "16/24/360"
+       }
+      },
+      {
+       "key": "link:legacy modernization",
+       "role": "link",
+       "text": "legacy modernization",
+       "edsText": "legacy modernization",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 179,
+        "w": 194,
+        "h": 20
+       },
+       "eds": {
+        "x": 13,
+        "y": 179,
+        "w": 193,
+        "h": 20,
+        "sel": "a.link-arrow",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 195,
+        "y": 183,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 195,
+        "y": 183,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 4,
+       "y": 4205,
+       "w": 353,
+       "h": 265
+      },
+      "eds": {
+       "x": 4,
+       "y": 4205,
+       "w": 353,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-collection-of-media.aem-responsive-grid > div.cmp-collection-of-media__card-collection.aem-Grid > div.cmp-collection-of-media__card.aem-GridColumn"
+     },
+     "eds": {
+      "path": "section.media-cards.pad-b > div.media-cards__grid > article.media-card"
+     },
+     "rows": [
+      {
+       "key": "image:img.image.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 328,
+        "h": 6
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 328,
+        "h": 6,
+        "sel": "img.media-card__bar",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "heading:rewire for agents",
+       "role": "heading",
+       "text": "rewire for agents",
+       "edsText": "rewire for agents",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 22,
+        "w": 328,
+        "h": 26
+       },
+       "eds": {
+        "x": 13,
+        "y": 22,
+        "w": 328,
+        "h": 26,
+        "sel": "h2.media-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/630",
+        "eds": "22/26/630"
+       }
+      },
+      {
+       "key": "text:start with a critical workflow or transf",
+       "role": "text",
+       "text": "start with a critical workflow or transform entire operation",
+       "edsText": "start with a critical workflow or transform entire operation",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 65,
+        "w": 328,
+        "h": 120
+       },
+       "eds": {
+        "x": 13,
+        "y": 65,
+        "w": 328,
+        "h": 120,
+        "sel": "p.media-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/360",
+        "eds": "16/24/360"
+       }
+      },
+      {
+       "key": "link:enterprise ai",
+       "role": "link",
+       "text": "enterprise ai",
+       "edsText": "enterprise ai",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 203,
+        "w": 122,
+        "h": 20
+       },
+       "eds": {
+        "x": 13,
+        "y": 203,
+        "w": 121,
+        "h": 20,
+        "sel": "a.link-arrow",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 123,
+        "y": 207,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 123,
+        "y": 207,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 4,
+       "y": 4470,
+       "w": 353,
+       "h": 289
+      },
+      "eds": {
+       "x": 4,
+       "y": 4470,
+       "w": 353,
+       "h": 289
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-collection-of-media.aem-responsive-grid > div.cmp-collection-of-media__card-collection.aem-Grid > div.cmp-collection-of-media__card.aem-GridColumn"
+     },
+     "eds": {
+      "path": "section.media-cards.pad-b > div.media-cards__grid > article.media-card"
+     },
+     "rows": [
+      {
+       "key": "image:img.image.ls-is-cached#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 328,
+        "h": 6
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 328,
+        "h": 6,
+        "sel": "img.media-card__bar",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "heading:reimagine for growth",
+       "role": "heading",
+       "text": "reimagine for growth",
+       "edsText": "reimagine for growth",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 22,
+        "w": 328,
+        "h": 26
+       },
+       "eds": {
+        "x": 13,
+        "y": 22,
+        "w": 328,
+        "h": 26,
+        "sel": "h2.media-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/630",
+        "eds": "22/26/630"
+       }
+      },
+      {
+       "key": "text:when building costs less, ideas you shel",
+       "role": "text",
+       "text": "when building costs less, ideas you shelved deserve another ",
+       "edsText": "when building costs less, ideas you shelved deserve another ",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 65,
+        "w": 328,
+        "h": 96
+       },
+       "eds": {
+        "x": 13,
+        "y": 65,
+        "w": 328,
+        "h": 96,
+        "sel": "p.media-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/360",
+        "eds": "16/24/360"
+       }
+      },
+      {
+       "key": "link:product development",
+       "role": "link",
+       "text": "product development",
+       "edsText": "product development",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 179,
+        "w": 188,
+        "h": 20
+       },
+       "eds": {
+        "x": 13,
+        "y": 179,
+        "w": 187,
+        "h": 20,
+        "sel": "a.link-arrow",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 183,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 189,
+        "y": 183,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 4,
+       "y": 4758,
+       "w": 353,
+       "h": 265
+      },
+      "eds": {
+       "x": 4,
+       "y": 4758,
+       "w": 353,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".footer__list=.site-footer__list",
+   "family": "footer-list",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.footer-links > div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn"
+     },
+     "eds": {
+      "path": "footer.site-footer > nav.site-footer__lists > section.site-footer__list.is-open"
+     },
+     "rows": [
+      {
+       "key": "heading:company",
+       "role": "heading",
+       "text": "company",
+       "edsText": "company",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 73
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 73,
+        "sel": "h2.site-footer__heading",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/630",
+        "eds": "16/24/630"
+       }
+      },
+      {
+       "key": "link:about us",
+       "role": "link",
+       "text": "about us",
+       "edsText": "about us",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 72,
+        "w": 67,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 72,
+        "w": 67,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:what we do",
+       "role": "link",
+       "text": "what we do",
+       "edsText": "what we do",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 111,
+        "w": 89,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 111,
+        "w": 89,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:partnerships",
+       "role": "link",
+       "text": "partnerships",
+       "edsText": "partnerships",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 150,
+        "w": 94,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 150,
+        "w": 94,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:who we work with",
+       "role": "link",
+       "text": "who we work with",
+       "edsText": "who we work with",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 190,
+        "w": 137,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 190,
+        "w": 137,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:ai/works™",
+       "role": "link",
+       "text": "ai/works™",
+       "edsText": "ai/works™",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 229,
+        "w": 74,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 229,
+        "w": 74,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:agent/works™",
+       "role": "link",
+       "text": "agent/works™",
+       "edsText": "agent/works™",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 268,
+        "w": 104,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 268,
+        "w": 104,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:ai labs",
+       "role": "link",
+       "text": "ai labs",
+       "edsText": "ai labs",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 307,
+        "w": 55,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 307,
+        "w": 55,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:news",
+       "role": "link",
+       "text": "news",
+       "edsText": "news",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 346,
+        "w": 43,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 346,
+        "w": 43,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:diversity, equity and inclusion",
+       "role": "link",
+       "text": "diversity, equity and inclusion",
+       "edsText": "diversity, equity and inclusion",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 386,
+        "w": 223,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 386,
+        "w": 223,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:careers",
+       "role": "link",
+       "text": "careers",
+       "edsText": "careers",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 425,
+        "w": 58,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 425,
+        "w": 58,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      },
+      {
+       "key": "link:contact us",
+       "role": "link",
+       "text": "contact us",
+       "edsText": "contact us",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 464,
+        "w": 82,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 464,
+        "w": 82,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/360",
+        "eds": "16/19/360"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 7736,
+       "w": 360,
+       "h": 505
+      },
+      "eds": {
+       "x": 0,
+       "y": 7736,
+       "w": 360,
+       "h": 505
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 12,
+      "within": 12,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.footer-links > div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn"
+     },
+     "eds": {
+      "path": "footer.site-footer > nav.site-footer__lists > section.site-footer__list"
+     },
+     "rows": [
+      {
+       "key": "heading:insights",
+       "role": "heading",
+       "text": "insights",
+       "edsText": "insights",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 72
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 72,
+        "sel": "h2.site-footer__heading",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/630",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 8241,
+       "w": 360,
+       "h": 73
+      },
+      "eds": {
+       "x": 0,
+       "y": 8241,
+       "w": 360,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.footer-links > div.footer__list-wrapper.aem-Grid > section.footer__list.aem-GridColumn"
+     },
+     "eds": {
+      "path": "footer.site-footer > nav.site-footer__lists > section.site-footer__list"
+     },
+     "rows": [
+      {
+       "key": "heading:site info",
+       "role": "heading",
+       "text": "site info",
+       "edsText": "site info",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 72
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 72,
+        "sel": "h2.site-footer__heading",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/630",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 8314,
+       "w": 360,
+       "h": 73
+      },
+      "eds": {
+       "x": 0,
+       "y": 8314,
+       "w": 360,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-image-tile-carousel .cmp-image-tile-item=.logo-rail__track li",
+   "family": "logo-tile",
+   "required": false,
+   "originMatches": 17,
+   "edsMatches": 34,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-image-tile-carousel > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.logo-rail__viewport > ul.logo-rail__track > li"
+     },
+     "rows": [
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:latam",
+       "role": "image",
+       "text": "latam",
+       "edsText": "latam",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": -116,
+       "y": 920,
+       "w": 146,
+       "h": 58
+      },
+      "eds": {
+       "x": -116,
+       "y": 920,
+       "w": 146,
+       "h": 58
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-image-tile-carousel > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.logo-rail__viewport > ul.logo-rail__track > li"
+     },
+     "rows": [
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:paypal",
+       "role": "image",
+       "text": "paypal",
+       "edsText": "paypal",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 50,
+       "y": 920,
+       "w": 146,
+       "h": 58
+      },
+      "eds": {
+       "x": 50,
+       "y": 920,
+       "w": 146,
+       "h": 58
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-image-tile-carousel > ul.cmp-image-tile-collection.six-images > li.cmp-image-tile-item"
+     },
+     "eds": {
+      "path": "div.logo-rail__viewport > ul.logo-rail__track > li"
+     },
+     "rows": [
+      {
+       "key": "link:a.cmp-image-tile__wrapper__image.ce-module-tracking#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "image:porche",
+       "role": "image",
+       "text": "porche",
+       "edsText": "porche",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 58,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 216,
+       "y": 920,
+       "w": 146,
+       "h": 58
+      },
+      "eds": {
+       "x": 216,
+       "y": 920,
+       "w": 146,
+       "h": 58
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-content-carousel__slides__list-item=.news-slide",
+   "family": "news-slide",
+   "required": false,
+   "originMatches": 15,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-content-carousel__slides > ul.cmp-content-carousel__slides__list > li.cmp-content-carousel__slides__list-item"
+     },
+     "eds": {
+      "path": "div.news-carousel__viewport > ul.news-carousel__track > li.news-slide"
+     },
+     "rows": [
+      {
+       "key": "image:img.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 213,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-image-and-text__container__text.text-on-left#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 213,
+        "w": 320,
+        "h": 189
+       },
+       "eds": {
+        "x": 0,
+        "y": 213,
+        "w": 320,
+        "h": 189,
+        "sel": "div.news-slide__text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:blog",
+       "role": "text",
+       "text": "blog",
+       "edsText": "blog",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 231,
+        "w": 37,
+        "h": 27
+       },
+       "eds": {
+        "x": 18,
+        "y": 231,
+        "w": 37,
+        "h": 27,
+        "sel": "div.news-slide__tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/400",
+        "eds": "18/27/400"
+       }
+      },
+      {
+       "key": "heading:renting the frontier, owning the core ip",
+       "role": "heading",
+       "text": "renting the frontier, owning the core ip",
+       "edsText": "renting the frontier, owning the core ip",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 270,
+        "w": 284,
+        "h": 48
+       },
+       "eds": {
+        "x": 18,
+        "y": 270,
+        "w": 284,
+        "h": 48,
+        "sel": "h2.news-slide__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "20/24/700"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 362,
+        "w": 104,
+        "h": 20
+       },
+       "eds": {
+        "x": 18,
+        "y": 362,
+        "w": 104,
+        "h": 20,
+        "sel": "a.link-arrow",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 111,
+        "y": 366,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 111,
+        "y": 366,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 2570,
+       "w": 320,
+       "h": 420
+      },
+      "eds": {
+       "x": 16,
+       "y": 2570,
+       "w": 320,
+       "h": 420
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-content-carousel__slides > ul.cmp-content-carousel__slides__list > li.cmp-content-carousel__slides__list-item"
+     },
+     "eds": {
+      "path": "div.news-carousel__viewport > ul.news-carousel__track > li.news-slide"
+     },
+     "rows": [
+      {
+       "key": "image:img.ls-is-cached.lazyloaded#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 213,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-image-and-text__container__text.text-on-left#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 213,
+        "w": 320,
+        "h": 189
+       },
+       "eds": {
+        "x": 0,
+        "y": 213,
+        "w": 320,
+        "h": 189,
+        "sel": "div.news-slide__text",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "text:report",
+       "role": "text",
+       "text": "report",
+       "edsText": "report",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 231,
+        "w": 57,
+        "h": 27
+       },
+       "eds": {
+        "x": 18,
+        "y": 231,
+        "w": 57,
+        "h": 27,
+        "sel": "div.news-slide__tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "18/27/400",
+        "eds": "18/27/400"
+       }
+      },
+      {
+       "key": "heading:h2.cmp-image-and-text__container__text__title#1",
+       "role": "heading",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 270,
+        "w": 284,
+        "h": 72
+       },
+       "eds": {
+        "x": 18,
+        "y": 270,
+        "w": 284,
+        "h": 72,
+        "sel": "h2.news-slide__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "20/24/700"
+       }
+      },
+      {
+       "key": "link:a.ctaDefaultLink.cmp__link-with-arrow#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 362,
+        "w": 108,
+        "h": 20
+       },
+       "eds": {
+        "x": 18,
+        "y": 362,
+        "w": 108,
+        "h": 20,
+        "sel": "a.link-arrow",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/630"
+       }
+      },
+      {
+       "key": "text:learn more",
+       "role": "text",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 362,
+        "w": 91,
+        "h": 20
+       },
+       "eds": {
+        "x": 18,
+        "y": 362,
+        "w": 91,
+        "h": 20,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/630",
+        "eds": "16/24/630"
+       }
+      },
+      {
+       "key": "box:span.cta-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 366,
+        "w": 13,
+        "h": 13
+       },
+       "eds": {
+        "x": 115,
+        "y": 366,
+        "w": 13,
+        "h": 13,
+        "sel": "span.cta-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/24/630"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 352,
+       "y": 2570,
+       "w": 320,
+       "h": 420
+      },
+      "eds": {
+       "x": 352,
+       "y": 2570,
+       "w": 320,
+       "h": 420
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 14,
+  "within": 60,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,314 @@
+{
+  "a": "stardust/replica/gates/wide-2560/insights-articles-building-what-matters-with-marty-cagan/origin.png",
+  "b": "stardust/replica/gates/wide-2560/insights-articles-building-what-matters-with-marty-cagan/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 8131,
+    "mode": "overlap"
+  },
+  "heightDelta": 24,
+  "differingPixels": 1432694,
+  "pct": 6.88,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/insights-articles-building-what-matters-with-marty-cagan/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 15.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 17.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 6.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 5.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 7.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 10.7
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 3.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8131,
+      "pct": 0.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.39,
+    "differingPixels": 716879,
+    "compared": {
+      "width": 2560,
+      "height": 8250,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 427,
+        "shift": 95,
+        "cumulative": 95
+      },
+      {
+        "y": 2775,
+        "shift": -38,
+        "cumulative": 57
+      },
+      {
+        "y": 4454,
+        "shift": -39,
+        "cumulative": 18
+      },
+      {
+        "y": 7319,
+        "shift": -32,
+        "cumulative": -14
+      },
+      {
+        "y": 7999,
+        "shift": -10,
+        "cumulative": -24
+      }
+    ],
+    "maxOffset": 95,
+    "totalShift": 214,
+    "insertedRows": 95,
+    "deletedRows": 119,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 17.9,
+        "unaligned": 15.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2,
+        "unaligned": 17.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 6.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 10,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 10.1,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 9.1,
+        "unaligned": 10.7
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.1,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8155,
+        "pct": 5.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/insights-articles-building-what-matters-with-marty-cagan/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 82,
+    "totalShift": 214,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 214px total — +95px at y=427, −38px at y=2775, −39px at y=4454, −32px at y=7319, −10px at y=7999 (bound 82px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--16f1e0b7--aemcoder.aem.live/insights/articles/building-what-matters-with-marty-cagan",
+    "key": {
+      "v": 3,
+      "build": "https://main--16f1e0b7--aemcoder.aem.live/insights/articles/building-what-matters-with-marty-cagan",
+      "source": "https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "07c3556260639ffb",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "cff89a830c678c6d",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "f948a1d42f1cbd6e",
+      "shared code": "454f3c4645a2bec0",
+      "block back-row": "b490e04f231479c2",
+      "block byline": "669c109e521db5da",
+      "block content-cards": "cacbebb4fb396d4c",
+      "block cta-band": "c0b7e2d6b2997571",
+      "block media-text": "49464cad24e959ac",
+      "block quote": "a85c0ad15ebbb700",
+      "block social-share": "a78be3166b5fc065",
+      "block story-banner": "f33dae21eb56bd0f",
+      "block story-body": "d7c38fa97a31a902",
+      "block tags": "c75cdf2159cc16d8"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 123,
+          "controls": 63,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T10:58:47.826Z"
+  }
+}

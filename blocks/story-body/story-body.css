@@ -1,0 +1,363 @@
+/* story-body — centred 80 % text block (prototype en-us-clients-porsche.css, .story-body;
+   live cmp-text-wcta: 2 rem top, cmp__padding-bottom 60 px) */
+.story-body {
+  padding: 32px 0 var(--section-pad);
+}
+
+.story-body .story-body-inner {
+  padding: 0 24px;
+}
+
+.story-body .story-body-text {
+  color: #221d1f;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+.story-body .story-body-text :is(p, h2, h3, h4, h5, h6, ul, ol) {
+  margin: 0;
+}
+
+.story-body .story-body-text p {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.story-body .story-body-text :is(h2, h3, h4, h5, h6) {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: var(--fw-light);
+  line-height: 1.5;
+}
+
+@media (width >= 576px) {
+  .story-body .story-body-inner {
+    padding: 0 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .story-body .story-body-text {
+    width: 80%;
+    max-width: 960px;
+    margin: 0 auto;
+    font-size: 18px;
+  }
+
+  .story-body .story-body-text :is(h2, h3, h4, h5, h6) {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .story-body .story-body-inner {
+    width: 80%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+/* ---------- variant `video` (cluster-case-study, sf-express): the source videocomponent —
+   a 16:9 Wistia player in the story column, .video-wrapper margin 40px 0 ---------- */
+.story-body.video {
+  padding: 40px 0;
+}
+
+.story-body.video .story-body-video {
+  position: relative;
+  padding: 56.25% 0 0;
+}
+
+.story-body.video .story-body-video-frame {
+  position: absolute;
+  inset: 0;
+}
+
+.story-body.video .story-body-video-frame > * {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- variant `article` (archetype-article): the article body — 2 rem top and bottom,
+   h2 / h3 scale and underlined inline links (prototype .story-body--article) ---------- */
+.story-body.article {
+  padding: 32px 0;
+}
+
+.story-body.article .story-body-text {
+  color: #000;
+}
+
+.story-body.article .story-body-text h2 {
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.story-body.article .story-body-text h3 {
+  font-size: 20px;
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.story-body.article .story-body-text :is(b, strong) {
+  font-weight: var(--fw-bold);
+}
+
+.story-body.article .story-body-text a:any-link {
+  border-bottom: 1px solid;
+  color: inherit;
+}
+
+.story-body.article .story-body-text a:any-link:hover {
+  border-color: var(--c-flamingo-dark);
+  color: var(--c-flamingo-dark);
+}
+
+@media (width >= 992px) {
+  .story-body.article .story-body-text h2 {
+    font-size: 32px;
+  }
+
+  .story-body.article .story-body-text h3 {
+    font-size: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  .story-body.article .story-body-text h2 {
+    font-size: 40px;
+  }
+
+  .story-body.article .story-body-text h3 {
+    font-size: 28px;
+  }
+}
+
+@media (width >= 1440px) {
+  .story-body.article .story-body-text h3 {
+    font-size: 32px;
+  }
+}
+
+/* `pad-b` with `article` (cluster-article siblings, source textwithcta cmp__padding-bottom):
+   the section padding under the text */
+.story-body.article.pad-b {
+  padding-bottom: calc(32px + var(--section-pad));
+}
+
+/* external links in the article body (cluster-article siblings, source a.pop-out): a 12 px
+   pop-out glyph 5 px after the link text */
+.story-body.article .story-body-text a[href^="http"]:not([href*="thoughtworks.com"])::after {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 5px;
+  background: transparent url("/icons/popout-icon-black.svg") no-repeat center / contain;
+}
+
+/* lists in the article body (cluster-article siblings, source text-container ul): items 40 px in */
+.story-body.article .story-body-text :is(ul, ol) {
+  padding: 0;
+}
+
+.story-body.article .story-body-text li {
+  margin-left: 40px;
+}
+
+/* section style `video-wide` (cluster-static-hubs: what-we-do, clients): the hub pages'
+   videocomponent spans the full 80 % grid column (1152 px at 1440), not the 960 px column */
+.section.video-wide .story-body.video .story-body-text {
+  width: 100%;
+  max-width: none;
+}
+
+/* stylelint-disable no-descending-specificity -- additive variant block, ordered after the
+   base rules on purpose */
+
+/* ---------- variant `text` (cluster-static-radar: radar, radar FAQ, reinvent, paradigmshift —
+   source textwithcta text-typography on the static siblings): 32 px above and below, the
+   source type scale (h2 40 / h3 32 / h4 24 px bold, copy 18 px light; 24 / 20 / 18 / 16 px
+   below 992 px). `black` / `navy` — author-set band colour, white text; `mist` — mist band;
+   `center-head` — headings centred (source text-align on the headings); `cta-center` — the
+   button paragraph centred; `pad-t` / `pad-b` — 60 px instead of 32 px (cmp__padding-*) ---------- */
+.story-body.text {
+  padding: 32px 0;
+}
+
+.story-body.text.pad-t {
+  padding-top: var(--section-pad);
+}
+
+.story-body.text.pad-b {
+  padding-bottom: var(--section-pad);
+}
+
+.story-body.text.black {
+  background: var(--c-ink);
+}
+
+.story-body.text.navy {
+  background: var(--c-navy);
+}
+
+.story-body.text.mist {
+  background: var(--c-mist);
+}
+
+.story-body.text .story-body-text {
+  color: var(--c-ink);
+}
+
+.story-body.text:is(.black, .navy) .story-body-text {
+  color: var(--c-paper);
+}
+
+.story-body.text .story-body-text :is(h1, h2, h3, h4, h5, h6) {
+  color: inherit;
+  font-family: var(--font-sans);
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+.story-body.text .story-body-text h2 {
+  font-size: 24px;
+}
+
+.story-body.text .story-body-text h3 {
+  font-size: 20px;
+}
+
+.story-body.text .story-body-text h4 {
+  font-size: 18px;
+}
+
+.story-body.text .story-body-text ul {
+  padding-left: 1.5em;
+}
+
+.story-body.text .story-body-text a:any-link {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.story-body.text.center-head .story-body-text :is(h1, h2, h3, h4, h5, h6) {
+  text-align: center;
+}
+
+.story-body.text.cta-center .story-body-text .button-wrapper,
+.story-body.text.cta-center .story-body-text p:has(> strong > a) {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.story-body.text .story-body-text a.button:any-link {
+  text-decoration: none;
+}
+
+@media (width >= 992px) {
+  .story-body.text .story-body-text h2 {
+    font-size: 40px;
+  }
+
+  .story-body.text .story-body-text h3 {
+    font-size: 32px;
+  }
+
+  .story-body.text .story-body-text h4 {
+    font-size: 24px;
+  }
+}
+
+/* section style `video-expand` (cluster-static-hubs, /en-us/clients): the mist band behind the
+   video (source .expanding-background-animation, rgb(237 241 243), scaleX 0.7862 → 1 on scroll) */
+.section.video-expand .story-body.video {
+  position: relative;
+  isolation: isolate;
+}
+
+.section.video-expand .story-body-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--c-mist);
+  transform: scaleX(0.7862);
+}
+
+/* section style `video-pad-t` (cluster-static-radar, en-us-paradigmshift — source
+   experiencefragment cmp__padding-top): 60 px above the auto-blocked video */
+.section.video-pad-t .story-body.video {
+  padding-top: var(--section-pad);
+}
+
+/* `text`: an h1 in the copy (paradigmshift "Looking forward") is the serif display line,
+   and the button paragraph sits 32 px under the copy */
+.story-body.text .story-body-text h1 {
+  font-family: var(--font-serif);
+  font-size: 24px;
+}
+
+/* the source CTA line box: the inline-block button + its strut (6 px under it) */
+.story-body.text .story-body-text p.button-wrapper {
+  margin-top: 32px;
+  padding-bottom: 6px;
+}
+
+@media (width >= 992px) {
+  .story-body.text .story-body-text h1 {
+    font-size: 56px;
+  }
+}
+
+/* section style `aiw-video` (additive, cluster-static-hubs, /en-us/ai/works — source cmp
+   "feature-section"): the auto-blocked Wistia player inside the landing page's rounded teal
+   shell. Measured on the live source: 1440 → padding 80px 0, shell 1200 px padding 16 radius 76
+   rgb(0 61 79) with a 0 10 20.1 rgb(0 29 37 / 40%) shadow, player card radius 60 on
+   rgb(0 42 54); 360 → padding 40px 0, shell padding 8 radius 28, card radius 20. */
+.section.aiw-video .story-body.video {
+  padding: 40px 0;
+}
+
+.section.aiw-video .story-body.video .story-body-inner {
+  box-sizing: border-box;
+  width: auto;
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.section.aiw-video .story-body.video .story-body-text {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 8px;
+  border-radius: 28px;
+  background-color: rgb(0 61 79);
+  box-shadow: 0 10px 20.1px rgb(0 29 37 / 40%);
+}
+
+.section.aiw-video .story-body.video .story-body-video {
+  overflow: hidden;
+  border-radius: 20px;
+  background-color: rgb(0 42 54);
+}
+
+@media (width >= 1200px) {
+  .section.aiw-video .story-body.video {
+    padding: 80px 0;
+  }
+
+  .section.aiw-video .story-body.video .story-body-text {
+    padding: 16px;
+    border-radius: 76px;
+  }
+
+  .section.aiw-video .story-body.video .story-body-video {
+    border-radius: 60px;
+  }
+}

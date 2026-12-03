@@ -1,0 +1,129 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T10:04:44.533Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 6,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 7,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 7,
+   "offPage": 52,
+   "textNodes": 151,
+   "controls": 78,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+    "text": "report modernizing data with strategic purpose",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-viewport",
+    "path": "div.insight-cards-viewport > ul.insight-cards-track > li.insight-card > a.insight-card-link",
+    "text": "blog data products: how to get more value from enterprise da",
+    "cutMin": 278,
+    "cutMax": 278
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.banner-carousel-track",
+    "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-title > h4#inside-youll-discover-1",
+    "text": "inside you'll discover:",
+    "cutMin": 163,
+    "cutMax": 163
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.banner-carousel-track",
+    "path": "ul.banner-carousel-track > li.banner-carousel-slide > div.banner-carousel-slide-desc > p",
+    "text": "why modern platforms, infrastructure and practices turn mode",
+    "cutMin": 212,
+    "cutMax": 212
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "ul.icon-list-cards > li.icon-list-card > div.icon-list-wrap > a.icon-list-link",
+    "text": "learn more",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "li.icon-list-card > div.icon-list-wrap > div.icon-list-title > p",
+    "text": "thoughtworks awarded databricks partner of the year in latin",
+    "cutMin": 274,
+    "cutMax": 274
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.icon-list-viewport",
+    "path": "div.icon-list-wrap > div.icon-list-cta > p > span.icon-list-cta-name",
+    "text": "learn more",
+    "cutMin": 90,
+    "cutMax": 90
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 2,
+   "controlHidden": 1,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 53,
+   "textNodes": 157,
+   "controls": 83,
+   "total": 3
+  },
+  "source": "content-presence"
+ }
+}

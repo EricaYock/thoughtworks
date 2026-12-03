@@ -1,0 +1,251 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-us-radar/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-us-radar/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 8224,
+    "mode": "overlap"
+  },
+  "heightDelta": 179,
+  "differingPixels": 3387652,
+  "pct": 16.09,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-us-radar/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 20
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 20.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 29.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 23
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 23.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 27.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 24.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 20.3
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 1.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 15.1
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 52.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8224,
+      "pct": 0.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 12.79,
+    "differingPixels": 2751981,
+    "compared": {
+      "width": 2560,
+      "height": 8404,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 5637,
+        "shift": -173,
+        "cumulative": -173
+      },
+      {
+        "y": 6313,
+        "shift": 1,
+        "cumulative": -172
+      },
+      {
+        "y": 8251,
+        "shift": -7,
+        "cumulative": -179
+      }
+    ],
+    "maxOffset": 179,
+    "totalShift": 181,
+    "insertedRows": 1,
+    "deletedRows": 180,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 20,
+        "unaligned": 20
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 20.7,
+        "unaligned": 20.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 29.9,
+        "unaligned": 29.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 23,
+        "unaligned": 23
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 23.2,
+        "unaligned": 23.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 27.2,
+        "unaligned": 27.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 47.6,
+        "unaligned": 24.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 9,
+        "unaligned": 20.3
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.4,
+        "unaligned": 15.1
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 4.3,
+        "unaligned": 52.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8403,
+        "pct": 2.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-us-radar/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 84,
+    "totalShift": 181,
+    "pass": false
+  },
+  "reason": "pixel aligned 12.79% (unaligned 16.09%) > 10%"
+}
