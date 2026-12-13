@@ -27,7 +27,31 @@ function el(tag, className, ...nodes) {
   return e;
 }
 
-const widthOf = (pic) => parseInt(pic.querySelector('img')?.getAttribute('width') || '0', 10);
+// The crop's width: the delivered <img width>, else the crop width in the file name
+// (e.g. banner-1440.jpg), for images that arrive without width (unoptimised local content)
+const widthOf = (pic) => {
+  const img = pic.querySelector('img');
+  const attr = parseInt(img?.getAttribute('width') || '0', 10);
+  if (attr) return attr;
+  const m = (img?.getAttribute('src') || '').match(/-(\d{3,4})\.\w+(?:\?|$)/);
+  return m ? parseInt(m[1], 10) : 0;
+};
+
+// every picture in a text-free node: one per paragraph as delivered, or several in one
+// paragraph (crops authored side by side in a cell are wrapped in a single <p> by
+// decorateBlock); a bare <img> (no <picture>) is wrapped so it is handled like a picture
+function picturesOf(node) {
+  if (node.tagName === 'PICTURE') return [node];
+  const imgs = node.tagName === 'IMG' ? [node] : [...node.querySelectorAll('img')];
+  return imgs.map((img) => {
+    const pic = img.closest('picture');
+    if (pic) return pic;
+    const wrapper = document.createElement('picture');
+    img.replaceWith(wrapper);
+    wrapper.append(img);
+    return wrapper;
+  });
+}
 
 function artDirect(main, crops) {
   // narrowest first: the first <source> whose media matches wins
@@ -36,11 +60,16 @@ function artDirect(main, crops) {
     .sort((a, b) => widthOf(a) - widthOf(b))
     .map((p) => {
       const w = widthOf(p);
+      const optimised = p.querySelector('source');
       const src = new URL(p.querySelector('img').getAttribute('src'), window.location.href);
       const source = document.createElement('source');
       source.media = `(max-width: ${w}px)`;
-      source.type = 'image/webp';
-      source.srcset = `${src.pathname}?width=${w}&format=webply&optimize=medium`;
+      if (optimised) {
+        source.type = 'image/webp';
+        source.srcset = `${src.pathname}?width=${w}&format=webply&optimize=medium`;
+      } else {
+        source.srcset = src.pathname;
+      }
       return source;
     });
   main.prepend(...sources);
@@ -60,8 +89,8 @@ export default function decorate(block) {
   const pictures = [];
   const overlay = el('div', 'story-banner-inner');
   els.forEach((node) => {
-    const pic = node.tagName === 'PICTURE' ? node : node.querySelector('picture');
-    if (pic && !node.textContent.trim()) pictures.push(pic);
+    const pics = node.textContent.trim() ? [] : picturesOf(node);
+    if (pics.length) pictures.push(...pics);
     else overlay.append(node);
   });
   const media = el('div', 'story-banner-media');
