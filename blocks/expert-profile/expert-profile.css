@@ -1,0 +1,102 @@
+/* Expert Profile block */
+
+.expert-profile .expert-profile-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+  max-width: 900px;
+  margin: 24px 0;
+  padding: 24px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.expert-profile .expert-profile-headshot {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+
+.expert-profile .expert-profile-body {
+  flex: 1 1 320px;
+  min-width: 260px;
+}
+
+.expert-profile .expert-profile-name {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.expert-profile .expert-profile-meta {
+  margin: 0 0 16px;
+  color: #666;
+  font-weight: 600;
+}
+
+.expert-profile .expert-profile-tags {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.expert-profile .expert-profile-tags li {
+  padding: 4px 12px;
+  background: #f0f4ff;
+  color: #2a4b9b;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.expert-profile .expert-profile-bio {
+  margin: 0 0 16px;
+  line-height: 1.6;
+}
+
+.expert-profile .expert-profile-pubs-heading {
+  margin: 16px 0 8px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #888;
+}
+
+.expert-profile .expert-profile-pubs {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+.expert-profile .expert-profile-social {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #2a4b9b;
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.expert-profile .expert-profile-social:hover {
+  background: #1d3772;
+}
+
+@media (max-width: 600px) {
+  .expert-profile .expert-profile-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .expert-profile .expert-profile-tags {
+    justify-content: center;
+  }
+}
